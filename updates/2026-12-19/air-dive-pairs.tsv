@@ -1,0 +1,5 @@
+﻿split	layout	seed	model_a	model_b	score_a	score_b	actions_a	actions_b	same_commands_hash	same_aperture_hash	same_rgb_hash
+development	0	0	gpt-6-astra	Qwen3VL-4B-Instruct-Q4_K_M	100.0	100.0	400	400	True	True	False
+pilot	24	0	gpt-6-astra	Qwen3VL-4B-Instruct-Q4_K_M	100.0	100.0	403	403	True	True	False
+pilot	25	1	Qwen3VL-4B-Instruct-Q4_K_M	gpt-6-astra	100.0	100.0	404	404	True	True	False
+pilot	26	2	gpt-6-astra	Qwen3VL-4B-Instruct-Q4_K_M	100.0	100.0	401	401	True	True	False

@@ -1,0 +1,153 @@
+﻿arXiv编号	版本	公告分区	公告类型	旧图谱已含	Awesome_RUA新增时间_SGT	本次记录	标题	论文
+2612.27239	v1	cs.RO	新稿	否		目录筛选	Offline Abstract World Model for Autonomous Racing from LiDAR	https://arxiv.org/abs/2612.27239v1
+2612.27250		cs.RO	新稿	否		目录筛选	Online Predictive Coding for Adaptive Shape Control of Soft Robots	https://arxiv.org/abs/2612.27250
+2612.27251	v1	cs.RO	新稿	否		目录筛选	AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control	https://arxiv.org/abs/2612.27251v1
+2612.27272	v1	cs.RO	新稿	否		目录筛选	Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders	https://arxiv.org/abs/2612.27272v1
+2612.27292	v1	cs.RO	新稿	否		目录筛选	Transformation Formulas for the Dual Moore--Penrose Generalized Inverse with Applications to Motion Estimation and Load Reconstruction	https://arxiv.org/abs/2612.27292v1
+2612.27334	v1	cs.RO	新稿	否		ToyBlocks，表 16–17 技能说明对照	ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation	https://arxiv.org/abs/2612.27334v1
+2612.27404	v1	cs.RO	新稿	是	12-18 14:10	目录筛选	COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks	https://arxiv.org/abs/2612.27404v1
+2612.27440	v1	cs.RO	新稿	是	12-18 14:10	目录筛选	Evaluating Foundation Models and Language Reasoning over Explicit and Implicit Command Understanding for Indoor Navigation	https://arxiv.org/abs/2612.27440v1
+2612.27445	v1	cs.RO	新稿	否		目录筛选	Improving Generalist Policies via Contrastive Flow at Test-Time	https://arxiv.org/abs/2612.27445v1
+2612.27471	v1	cs.RO	新稿	是	12-18 14:10	COHERE，§IV、真机经验复用与重置	Scaling Unattended Evolution of Robot-Use Agents in the Real World	https://arxiv.org/abs/2612.27471v1
+2612.27496	v1	cs.RO	新稿	否		目录筛选	End-to-End Test-Time Training for Object Navigation	https://arxiv.org/abs/2612.27496v1
+2612.27525	v1	cs.RO	新稿	否		目录筛选	LOFT-Sim: A Fast-Time Traffic Simulator for Aggregate-Based Urban Air Mobility Operations over Structured Airspace	https://arxiv.org/abs/2612.27525v1
+2612.27559	v1	cs.RO	新稿	否		目录筛选	Benchmarking Deep Reinforcement Learning With Runtime Safety Monitoring for Cartesian Path Tracking of Free-Floating Space Robot Manipulators	https://arxiv.org/abs/2612.27559v1
+2612.27608	v1	cs.RO	新稿	否		目录筛选	Joint Path Planning of Truck and Drone Delivery System Under Wind Disturbances	https://arxiv.org/abs/2612.27608v1
+2612.27750	v1	cs.RO	新稿	否		目录筛选	Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting	https://arxiv.org/abs/2612.27750v1
+2612.27774	v1	cs.RO	新稿	是	12-18 14:10	目录筛选	Reading the Up Axis in the Gripper Plane: What Should a Vision-Language Model Report?	https://arxiv.org/abs/2612.27774v1
+2612.27860	v1	cs.RO	新稿	是	12-18 14:10	目录筛选	Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents	https://arxiv.org/abs/2612.27860v1
+2612.27954	v1	cs.RO	新稿	否		目录筛选	Multiple Shooting for Gradient-Based Planning with World Models	https://arxiv.org/abs/2612.27954v1
+2612.27959	v1	cs.RO	新稿	是	12-18 14:10	目录筛选	Language-Guided Manipulation Planning with Implicit and Explicit Specifications	https://arxiv.org/abs/2612.27959v1
+2612.27965	v1	cs.RO	新稿	否		目录筛选	Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation	https://arxiv.org/abs/2612.27965v1
+2612.27980	v1	cs.RO	新稿	否		目录筛选	A Lightweight Model with Structured Actuation Memory for Full-Centerline Prediction of a Tendon-Driven Continuum Robot	https://arxiv.org/abs/2612.27980v1
+2612.28005	v1	cs.RO	新稿	否		目录筛选	Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL	https://arxiv.org/abs/2612.28005v1
+2612.28078	v1	cs.RO	新稿	否		目录筛选	DA-PHNO: Disturbance-Aware Port-Hamiltonian Neural ODE for Quadrotor Dynamics Modeling under Wind	https://arxiv.org/abs/2612.28078v1
+2612.28101	v1	cs.RO	新稿	否		目录筛选	The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity	https://arxiv.org/abs/2612.28101v1
+2612.28126	v1	cs.RO	新稿	否		目录筛选	Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics	https://arxiv.org/abs/2612.28126v1
+2612.28129	v1	cs.RO	新稿	是	12-18 14:10	目录筛选	Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation	https://arxiv.org/abs/2612.28129v1
+2612.28134	v1	cs.RO	新稿	否		目录筛选	ViViTac: A Gripper with Vision, Vibration, and Tactile Sensing for Operating Hinged Tools	https://arxiv.org/abs/2612.28134v1
+2612.28140	v1	cs.RO	新稿	否		目录筛选	DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators	https://arxiv.org/abs/2612.28140v1
+2612.28160	v1	cs.RO	新稿	否		目录筛选	GoWAM: World Action Models with Subgoal Imagination	https://arxiv.org/abs/2612.28160v1
+2612.28177	v1	cs.RO	新稿	否		目录筛选	Gae-WAM: Aligning Visual and Action Predictions through Geometric Action Effects	https://arxiv.org/abs/2612.28177v1
+2612.28180	v1	cs.RO	新稿	否		目录筛选	IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR	https://arxiv.org/abs/2612.28180v1
+2612.28200	v1	cs.RO	新稿	否		目录筛选	ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation	https://arxiv.org/abs/2612.28200v1
+2612.28250	v1	cs.RO	新稿	否		目录筛选	PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation	https://arxiv.org/abs/2612.28250v1
+2612.28251	v1	cs.RO	新稿	否		目录筛选	Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra	https://arxiv.org/abs/2612.28251v1
+2612.28265	v1	cs.RO	新稿	是	12-18 14:10	AOE，表 5、图 5–6 和部署反馈	Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation	https://arxiv.org/abs/2612.28265v1
+2612.28275	v1	cs.RO	新稿	否		SuperServo，对应仓库新任务单独核查	SuperServo: How Can Precise System 0 Empower System 2 for Robotics?	https://arxiv.org/abs/2612.28275v1
+2612.28282	v1	cs.RO	新稿	否		目录筛选	EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild	https://arxiv.org/abs/2612.28282v1
+2612.28301		cs.RO	新稿	否		目录筛选	An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network	https://arxiv.org/abs/2612.28301
+2612.28310	v1	cs.RO	新稿	否		目录筛选	PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models	https://arxiv.org/abs/2612.28310v1
+2612.28315	v1	cs.RO	新稿	否		目录筛选	Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation	https://arxiv.org/abs/2612.28315v1
+2612.28344	v1	cs.RO	新稿	是	12-18 14:10	GrimoDex，表 1 和跨本体实验	GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?	https://arxiv.org/abs/2612.28344v1
+2612.28387	v1	cs.RO	新稿	否		目录筛选	GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models	https://arxiv.org/abs/2612.28387v1
+2612.28394	v1	cs.RO	新稿	否		目录筛选	Active Endoscope Control for Bimanual Handover:Action Feasibility and Lower Bounds on Motion	https://arxiv.org/abs/2612.28394v1
+2612.28444	v1	cs.RO	新稿	否		目录筛选	Autonomous Aerial Man-Overboard Search Operations	https://arxiv.org/abs/2612.28444v1
+2612.28459	v1	cs.RO	新稿	否		目录筛选	One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses	https://arxiv.org/abs/2612.28459v1
+2612.28474	v1	cs.RO	新稿	否		目录筛选	Exact Input Coupling with Bounded Drift Residuals: Koopman Modeling and Control of Quadrotors	https://arxiv.org/abs/2612.28474v1
+2612.28519	v1	cs.RO	新稿	否		目录筛选	CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model	https://arxiv.org/abs/2612.28519v1
+2612.28604	v1	cs.RO	新稿	否		目录筛选	Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation	https://arxiv.org/abs/2612.28604v1
+2612.28606	v1	cs.RO	新稿	否		目录筛选	Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals	https://arxiv.org/abs/2612.28606v1
+2612.28667	v1	cs.RO	新稿	否		目录筛选	SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation	https://arxiv.org/abs/2612.28667v1
+2612.28708	v1	cs.RO	新稿	否		目录筛选	Real-Time Residual-Stabilized Cartesian Backbone Dynamics for Planar Tendon-Driven Continuum Robots	https://arxiv.org/abs/2612.28708v1
+2612.28726		cs.RO	新稿	是	12-18 14:10	目录筛选	RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments	https://arxiv.org/abs/2612.28726
+2612.28804	v1	cs.RO	新稿	否		目录筛选	SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning	https://arxiv.org/abs/2612.28804v1
+2612.28817	v1	cs.RO	新稿	是	12-18 14:10	目录筛选	ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments	https://arxiv.org/abs/2612.28817v1
+2612.28852	v1	cs.RO	新稿	否		目录筛选	Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning	https://arxiv.org/abs/2612.28852v1
+2612.28861	v1	cs.RO	新稿	否		目录筛选	Pose Error in Robotics: A Geometric Tutorial with Complex Numbers, Quaternions and Dual Quaternions	https://arxiv.org/abs/2612.28861v1
+2612.28879	v1	cs.RO	新稿	是	12-18 14:10	Native-RUA，§3.3、代码和数据清单	Native-RUA: Learning to Use Robots Beyond Action Policies	https://arxiv.org/abs/2612.28879v1
+2612.28887	v1	cs.RO	新稿	否		目录筛选	Teaching Artificial Intelligence through Physical Robot Path Planning without Prior ROS Knowledge	https://arxiv.org/abs/2612.28887v1
+2612.28923	v1	cs.RO	新稿	否		目录筛选	MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers	https://arxiv.org/abs/2612.28923v1
+2612.28978	v1	cs.RO	新稿	否		目录筛选	ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation	https://arxiv.org/abs/2612.28978v1
+2612.28982	v1	cs.RO	新稿	否		目录筛选	Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation	https://arxiv.org/abs/2612.28982v1
+2612.28983	v1	cs.RO	新稿	否		目录筛选	Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction	https://arxiv.org/abs/2612.28983v1
+2612.29037	v1	cs.RO	新稿	否		目录筛选	DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising	https://arxiv.org/abs/2612.29037v1
+2612.29047	v1	cs.RO	新稿	否		目录筛选	Some Robots Downstairs: Do robots have a place in Sterile Processing?	https://arxiv.org/abs/2612.29047v1
+2612.29055	v1	cs.RO	新稿	否		目录筛选	URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes	https://arxiv.org/abs/2612.29055v1
+2612.29072	v1	cs.RO	新稿	是	12-18 14:10	PEAR-Go，§3.1、表 2、数据卡和训练代码	PEAR-Go: Learning to Use Robots Efficiently	https://arxiv.org/abs/2612.29072v1
+2612.29099	v1	cs.RO	新稿	是	12-18 14:10	HERON-WorldRUA，§4 和表 3	HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks	https://arxiv.org/abs/2612.29099v1
+2612.29101	v1	cs.RO	新稿	否		目录筛选	Multi-Robot Pushing with Differential Drive Dynamics in Cluttered Scenes	https://arxiv.org/abs/2612.29101v1
+2612.29141	v1	cs.RO	新稿	否		目录筛选	Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference	https://arxiv.org/abs/2612.29141v1
+2612.29172	v1	cs.RO	新稿	是	12-18 14:10	目录筛选	When Maps Are Incomplete: Evaluating Vision-Language-Guided Navigation Against Nav2	https://arxiv.org/abs/2612.29172v1
+2612.29177	v1	cs.RO	新稿	否		目录筛选	Life in Higher Dimensions	https://arxiv.org/abs/2612.29177v1
+2612.29191	v1	cs.RO	新稿	否		目录筛选	DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network	https://arxiv.org/abs/2612.29191v1
+2612.29249	v1	cs.RO	新稿	否		目录筛选	Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving	https://arxiv.org/abs/2612.29249v1
+2612.29261	v1	cs.RO	新稿	否		目录筛选	Imitative Autonomous Play for Robotic World Model Data Collection	https://arxiv.org/abs/2612.29261v1
+2612.29267	v1	cs.RO	新稿	否		目录筛选	MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models	https://arxiv.org/abs/2612.29267v1
+2612.29272	v1	cs.RO	新稿	否		目录筛选	DexLoop: A Scalable, Generalizable, Asynchronous Learning System for Real-World Robot Post-Training	https://arxiv.org/abs/2612.29272v1
+2612.29330	v1	cs.RO	新稿	否		目录筛选	Flow Policy Optimization with Steerable Editing	https://arxiv.org/abs/2612.29330v1
+2612.29333	v1	cs.RO	新稿	否		WISP，表 I–II	WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming	https://arxiv.org/abs/2612.29333v1
+2612.29337	v1	cs.RO	新稿	否		MMP，齿轮重抓和实机闭环失败	Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics	https://arxiv.org/abs/2612.29337v1
+2612.29342	v1	cs.RO	新稿	否		目录筛选	SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation	https://arxiv.org/abs/2612.29342v1
+2612.29351	v1	cs.RO	新稿	否		目录筛选	EgoCraft: A Recipe for Turning Human Experience into Robot Skills	https://arxiv.org/abs/2612.29351v1
+2612.29367	v1	cs.RO	新稿	否		目录筛选	DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies	https://arxiv.org/abs/2612.29367v1
+2612.29375	v1	cs.RO	新稿	否		目录筛选	WAMology: What Matters in World Action Modeling	https://arxiv.org/abs/2612.29375v1
+2612.29411	v1	cs.RO	新稿	否		FOCUS，§5、图 4 和局限	What Your Policy Cannot See: Robot Data Curation via Observability Estimation	https://arxiv.org/abs/2612.29411v1
+2612.29429	v1	cs.RO	新稿	否		目录筛选	Hybrid Analytic Differentiability for Physics Simulation	https://arxiv.org/abs/2612.29429v1
+2612.27557	v1	cs.RO	跨列	否		目录筛选	Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models	https://arxiv.org/abs/2612.27557v1
+2612.27577	v1	cs.RO	跨列	否		目录筛选	FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving	https://arxiv.org/abs/2612.27577v1
+2612.27617	v1	cs.RO	跨列	否		目录筛选	TC-Next: Implement Profiles for a Plug-and-Play ISO 11783 Task Controller	https://arxiv.org/abs/2612.27617v1
+2612.27786	v1	cs.RO	跨列	否		目录筛选	CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture	https://arxiv.org/abs/2612.27786v1
+2612.27870	v1	cs.RO	跨列	否		目录筛选	Inside the Maze: Explicit Planning Costs for Navigation Latent World Models	https://arxiv.org/abs/2612.27870v1
+2612.27871	v1	cs.RO	跨列	否		目录筛选	Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies	https://arxiv.org/abs/2612.27871v1
+2612.27881	v1	cs.RO	跨列	否		目录筛选	AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding	https://arxiv.org/abs/2612.27881v1
+2612.27906	v1	cs.RO	跨列	否		目录筛选	STaR: Learning Radar Semantic Occupancy with Spatially Grounded Temporal Aggregation	https://arxiv.org/abs/2612.27906v1
+2612.27969	v1	cs.RO	跨列	否		目录筛选	Omnidirectional Terrain Classification for Single-Camera Mobile Robots Using Panoramas From a LiDAR-Conditioned Diffusion Model	https://arxiv.org/abs/2612.27969v1
+2612.28003	v1	cs.RO	跨列	否		目录筛选	KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms	https://arxiv.org/abs/2612.28003v1
+2612.28455	v1	cs.RO	跨列	否		目录筛选	Time-Optimal Autonomous Racing using Economic and Tuned-Tracking Model Predictive Control	https://arxiv.org/abs/2612.28455v1
+2612.28528	v1	cs.RO	跨列	否		目录筛选	A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models	https://arxiv.org/abs/2612.28528v1
+2612.28607	v1	cs.RO	跨列	否		目录筛选	Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking	https://arxiv.org/abs/2612.28607v1
+2612.28663	v1	cs.RO	跨列	否		目录筛选	On-the-fly Knowledge Distillation of Vision Foundation Models on Ultra-low-power MCUs	https://arxiv.org/abs/2612.28663v1
+2612.28750	v1	cs.RO	跨列	否		目录筛选	When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators	https://arxiv.org/abs/2612.28750v1
+2612.28885	v1	cs.RO	跨列	否		目录筛选	MoM: Metric World Mapping on Maps	https://arxiv.org/abs/2612.28885v1
+2612.29012	v1	cs.RO	跨列	否		目录筛选	TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators	https://arxiv.org/abs/2612.29012v1
+2612.29032	v1	cs.RO	跨列	否		目录筛选	Robust Collaborative Perception for Smart Cities and Low-Altitude Economy	https://arxiv.org/abs/2612.29032v1
+2612.29142	v1	cs.RO	跨列	否		目录筛选	EMCoP: Efficient Multi-Task Cooperative Perception	https://arxiv.org/abs/2612.29142v1
+2612.29206	v1	cs.RO	跨列	否		目录筛选	Tail2Drive: A Collaborative Benchmark for Long-Tail Driving	https://arxiv.org/abs/2612.29206v1
+2612.29296	v1	cs.RO	跨列	否		TENET，§2.4、图 6 和实验设计	Executable contracts and version selection govern capability retention in artificial intelligence agents	https://arxiv.org/abs/2612.29296v1
+2612.29441	v1	cs.RO	跨列	否		目录筛选	MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning	https://arxiv.org/abs/2612.29441v1
+2505.06832	v2	cs.RO	修订	否		目录筛选	UniDiffGrasp: A Unified Framework Integrating VLM Reasoning and VLM-Guided Part Diffusion for Open-Vocabulary Constrained Grasping with Dual Arms	https://arxiv.org/abs/2505.06832v2
+2603.11383	v3	cs.RO	修订	否		目录筛选	Vision-Based Hand Shadowing for Robotic Manipulation via Inverse Kinematics	https://arxiv.org/abs/2603.11383v3
+2603.16273	v4	cs.RO	修订	否		目录筛选	GenZ-LIO: Generalizable LiDAR-Inertial Odometry Beyond Confined-Open Boundaries	https://arxiv.org/abs/2603.16273v4
+2605.02739	v2	cs.RO	修订	否		目录筛选	Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference	https://arxiv.org/abs/2605.02739v2
+2607.08359	v2	cs.RO	修订	否		目录筛选	FSD-VLN: Fast-Slow Dual-System Modeling for Aerial Long-Horizon Vision-Language Navigation	https://arxiv.org/abs/2607.08359v2
+2608.06991	v2	cs.RO	修订	否		目录筛选	Exact Thrust-Reversal Limits of a Bidirectional Propeller under Bounded Motor Torque	https://arxiv.org/abs/2608.06991v2
+2609.07126	v2	cs.RO	修订	否		目录筛选	Beyond Task Success: Stage-Wise Reliability of World Model Planning under Sensing Degradation	https://arxiv.org/abs/2609.07126v2
+2609.23841	v2	cs.RO	修订	是	12-18 14:10	目录筛选	Structured World-State Reasoning for Agentic Robotic Search	https://arxiv.org/abs/2609.23841v2
+2609.33095	v2	cs.RO	修订	否		目录筛选	REALM: A Coarse-to-Fine Generative Framework for Embodied Reactive Listening	https://arxiv.org/abs/2609.33095v2
+2609.38966	v3	cs.RO	修订	否		目录筛选	Video2SwimFish: An Automated Pipeline for Reconstructing Controllable Fish Models and Biological Locomotion from Real Fish Videos	https://arxiv.org/abs/2609.38966v3
+2610.00317	v2	cs.RO	修订	否		目录筛选	DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies	https://arxiv.org/abs/2610.00317v2
+2610.12747	v2	cs.RO	修订	否		目录筛选	Ego-Trajectory Prediction for Autonomous Driving in Roadway Work Zones Using Multimodal Human-Driving Data	https://arxiv.org/abs/2610.12747v2
+2610.20596	v2	cs.RO	修订	否		目录筛选	CoWear: Towards Collaborative Wearable Inertial Localization with Multiple Smart Devices	https://arxiv.org/abs/2610.20596v2
+2610.23479	v4	cs.RO	修订	是	12-18 14:10	v4 对照 v3，新增 HexaRUA 训练与迁移，表 6–8	HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World	https://arxiv.org/abs/2610.23479v4
+2610.30528	v2	cs.RO	修订	否		目录筛选	Decision Making and Ride Comfort Evaluation Based on Lane-Change Prediction for Autonomous Vehicles	https://arxiv.org/abs/2610.30528v2
+2610.40799	v3	cs.RO	修订	是		v3 与 v2 摘要一致，未推定正文不变	CaPtain: Post-Training Open Robot-Use Agents with a Physics Critic	https://arxiv.org/abs/2610.40799v3
+2611.16728	v3	cs.RO	修订	否		目录筛选	EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming	https://arxiv.org/abs/2611.16728v3
+2611.21596	v2	cs.RO	修订	否		目录筛选	SADL: On the Demand-Supply Geometry of Representation Collapse	https://arxiv.org/abs/2611.21596v2
+2611.30041	v3	cs.RO	修订	否		目录筛选	Spiking World-Action Models for Robotic Manipulation	https://arxiv.org/abs/2611.30041v3
+2611.32523	v2	cs.RO	修订	否		目录筛选	AirLeg: A Robust and Accurate Self-Supervised Visual-Inertial-Leg SLAM System	https://arxiv.org/abs/2611.32523v2
+2611.39288	v2	cs.RO	修订	否		目录筛选	DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations	https://arxiv.org/abs/2611.39288v2
+2612.13021	v2	cs.RO	修订	否		目录筛选	Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation	https://arxiv.org/abs/2612.13021v2
+2612.13613	v2	cs.RO	修订	否		目录筛选	VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms	https://arxiv.org/abs/2612.13613v2
+2612.14417	v2	cs.RO	修订	是	12-18 20:09	v2 对照 v1 摘要，新版真机测试及附录 L	Large Language Models Can Edit Robot Policies in Weight Space	https://arxiv.org/abs/2612.14417v2
+2612.15907	v2	cs.RO	修订	是	12-18 14:10	目录筛选	Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation	https://arxiv.org/abs/2612.15907v2
+2612.16356	v2	cs.RO	修订	是		v2 摘要增加项目页链接	Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent	https://arxiv.org/abs/2612.16356v2
+2612.17736	v2	cs.RO	修订	否		目录筛选	How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study	https://arxiv.org/abs/2612.17736v2
+2612.17963	v2	cs.RO	修订	否		目录筛选	Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference	https://arxiv.org/abs/2612.17963v2
+2612.18079	v2	cs.RO	修订	否		目录筛选	A Generalist via Latent Actions for Real-World Robot Manipulation	https://arxiv.org/abs/2612.18079v2
+2612.18237	v2	cs.RO	修订	是		目录筛选	SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation	https://arxiv.org/abs/2612.18237v2
+2612.19032	v2	cs.RO	修订	是		目录筛选	Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation	https://arxiv.org/abs/2612.19032v2
+2612.19314	v2	cs.RO	修订	否		目录筛选	Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy	https://arxiv.org/abs/2612.19314v2
+2612.20742	v2	cs.RO	修订	否		目录筛选	"""Subtask Is All You Need"" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench"	https://arxiv.org/abs/2612.20742v2
+2612.22483	v3	cs.RO	修订	是		v3 对照 v2 摘要，核对表 1 和仓库	Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents	https://arxiv.org/abs/2612.22483v3
+2612.23841	v2	cs.RO	修订	否		目录筛选	CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement	https://arxiv.org/abs/2612.23841v2
+2612.24999	v2	cs.RO	修订	否		目录筛选	Hierarchical Policy Learning for Dexterous Manipulation: Status and Future	https://arxiv.org/abs/2612.24999v2
+2612.26252	v2	cs.RO	修订	是		v2 与 v1 摘要一致，未推定正文不变	RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks	https://arxiv.org/abs/2612.26252v2
+2612.26939	v2	cs.RO	修订	否		目录筛选	EtherWM: Large Video Models for Minute-Long Robot World Modeling	https://arxiv.org/abs/2612.26939v2
+2505.12354	v2	cs.RO	修订	否		目录筛选	A universal policy wrapper with guarantees	https://arxiv.org/abs/2505.12354v2
+2602.02293	v2	cs.RO	修订	否		目录筛选	Before Autonomy Takes Control: Software Testing in Robotics	https://arxiv.org/abs/2602.02293v2
+2602.02814	v2	cs.RO	修订	否		目录筛选	Sub-optimality bounds for certainty equivalent policies in partially observed systems	https://arxiv.org/abs/2602.02814v2
+2612.23883	v2	cs.RO	修订	否		目录筛选	Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization	https://arxiv.org/abs/2612.23883v2
+2612.24290	v2	cs.RO	修订	否		目录筛选	Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition	https://arxiv.org/abs/2612.24290v2
+2612.27944	v1	cs.AI	新稿	是	12-18 14:10	目录筛选	ATHENA: A Task-agnostic Harness for Embodied Navigation Agents	https://arxiv.org/abs/2612.27944v1
+2612.29393	v1	cs.AI	新稿	是	12-18 14:10	目录筛选	Benchmarking Embodied Fluid Intelligence	https://arxiv.org/abs/2612.29393v1

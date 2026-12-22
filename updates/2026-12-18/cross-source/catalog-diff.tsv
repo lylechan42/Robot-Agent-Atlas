@@ -1,0 +1,408 @@
+﻿目录日期	标题	论文链接	arXiv ID	在324节点中	晚间材料含相同arXiv链接	目录代码线索
+2026-12-16	Just Because You're Too Late: How Physics Shapes the Value of Information in Streaming Robot-Use Agents	https://doi.org/10.5281/zenodo.25306657		否	否	https://github.com/mikamikasuki/StreamingRUA
+2026-12-15	RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation	https://arxiv.org/abs/2612.24939	2612.24939	是	否	
+2026-12-15	Mind the Cache: Agentic KV Memory Control for World Action Models (AMiND)	https://arxiv.org/abs/2612.24836	2612.24836	是	否	
+2026-12-15	Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention (ReSET)	https://arxiv.org/abs/2612.24820	2612.24820	是	否	
+2026-12-15	Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents (Glancer)	https://arxiv.org/abs/2612.24607	2612.24607	是	否	https://github.com/Jackie-Li-0228/Glancer
+2026-12-15	RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents	https://arxiv.org/abs/2612.25122	2612.25122	是	否	
+2026-12-14	AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots	https://arxiv.org/abs/2612.22959	2612.22959	是	否	https://github.com/BWR-hhh/AtomHarness
+2026-12-14	SPAR: Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment	https://arxiv.org/abs/2612.22941	2612.22941	是	否	https://github.com/manyuan97/spar
+2026-12-14	PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation	https://arxiv.org/abs/2612.22936	2612.22936	是	否	https://github.com/EchO-NN/PRIORA
+2026-12-14	Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents	https://arxiv.org/abs/2612.22791	2612.22791	是	否	https://github.com/DataArcTech/Bayesian-RUA
+2026-12-14	Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents	https://arxiv.org/abs/2612.22483	2612.22483	是	是	
+2026-12-14	Emerge-ICL: A Unified Interaction Context for Robot Use Agent System	https://arxiv.org/abs/2612.22199	2612.22199	是	否	https://github.com/EMERGE-Policy/EMERGE-ICL
+2026-12-14	Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System	https://arxiv.org/abs/2612.22178	2612.22178	是	否	https://github.com/EMERGE-Policy/EMERGE-Harness
+2026-12-14	Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation	https://arxiv.org/abs/2612.22108	2612.22108	是	否	
+2026-12-14	InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation	https://arxiv.org/abs/2612.21930	2612.21930	是	否	https://github.com/inspatio/InSpatio-R2S2R
+2026-12-14	Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents (TurboRUA)	https://arxiv.org/abs/2612.21840	2612.21840	是	否	https://github.com/Littleor/TurboRUA
+2026-12-14	Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier (PCAT)	https://arxiv.org/abs/2612.21809	2612.21809	是	否	
+2026-12-14	The Peak Attracts Hypocritical Allegiance, While Dusk Witnesses Devout Believers	https://doi.org/10.5281/zenodo.25214329		否	否	https://github.com/mikamikasuki/The-Peak-attracts-hypocritical-allegiance-while-Dusk-witnesses-devout-believers
+2026-12-13	AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control	https://arxiv.org/abs/2612.20951	2612.20951	是	否	
+2026-12-13	RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching	https://arxiv.org/abs/2612.20904	2612.20904	是	否	
+2026-12-13	APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution	https://arxiv.org/abs/2612.20788	2612.20788	是	否	https://github.com/RLinf/APXinf-robo
+2026-12-13	Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks	https://arxiv.org/abs/2612.20497	2612.20497	是	否	https://github.com/leilegelei1/nav-rua
+2026-12-12	Self-Shot In-Context Learning for Robot-Use Agents	https://arxiv.org/abs/2612.20074	2612.20074	是	否	https://github.com/ai-nuts/self-shot-code
+2026-12-12	DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills	https://arxiv.org/abs/2612.19550	2612.19550	是	否	
+2026-12-12	Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands (CurrentDojo)	https://arxiv.org/abs/2612.19531	2612.19531	是	否	
+2026-12-11	PLAMI: Efficient Robot Agents for Long-Horizon Manipulation	https://arxiv.org/abs/2612.19034	2612.19034	是	否	
+2026-12-11	Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot	https://arxiv.org/abs/2612.18668	2612.18668	是	否	
+2026-12-11	Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces	https://arxiv.org/abs/2612.18627	2612.18627	是	否	https://github.com/RLinf/RUAInfer
+2026-12-11	One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again	https://arxiv.org/abs/2612.18240	2612.18240	是	否	
+2026-12-11	CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks	https://arxiv.org/abs/2612.18192	2612.18192	是	否	https://github.com/PKU-VaLuE-Lab/CoGrow
+2026-12-11	VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory	https://arxiv.org/abs/2612.18131	2612.18131	是	否	https://github.com/MadeAgents/VenomAgent
+2026-12-11	EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation	https://arxiv.org/abs/2612.18100	2612.18100	是	否	
+2026-12-11	ReCaP: Resumable Code as Policy with On-Demand LLM Recovery	https://arxiv.org/abs/2612.17848	2612.17848	是	否	
+2026-12-10	PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent	https://arxiv.org/abs/2612.17172	2612.17172	是	否	
+2026-12-10	From My Robot to Yours: Turning Local Experience into Transferable Robot Skills (OpenSauce)	https://arxiv.org/abs/2612.17072	2612.17072	是	否	
+2026-12-10	REVEAL: Agentic In-Hand Manipulation for Visual Exploration	https://arxiv.org/abs/2612.16866	2612.16866	是	否	
+2026-12-10	LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints	https://arxiv.org/abs/2612.16642	2612.16642	是	否	
+2026-12-10	Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent	https://arxiv.org/abs/2612.16356	2612.16356	是	是	
+2026-12-10	BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy	https://arxiv.org/abs/2612.16041	2612.16041	是	否	
+2026-12-10	What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark? (starRoboEval)	https://arxiv.org/abs/2612.17522	2612.17522	是	否	https://github.com/starVLA/starRoboEval
+2026-12-10	The Vase Test: When Honest Work Fails the Check in Robot-Use Agents	https://arxiv.org/abs/2612.17223	2612.17223	是	否	https://github.com/freddefokue/vase-test
+2026-12-09	AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim	https://arxiv.org/abs/2612.15487	2612.15487	否	否	https://github.com/KevinXu02/aha-3d
+2026-12-09	Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use	https://arxiv.org/abs/2612.15470	2612.15470	是	否	
+2026-12-09	RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding	https://arxiv.org/abs/2612.15093	2612.15093	是	否	
+2026-12-09	SpecRUA: Speculative Robot-Use Agents	https://arxiv.org/abs/2612.14929	2612.14929	是	否	https://github.com/LAMDA-effML/SpecRUA
+2026-12-09	Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners (PACE)	https://arxiv.org/abs/2612.14682	2612.14682	是	否	
+2026-12-09	PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation	https://arxiv.org/abs/2612.14496	2612.14496	是	否	
+2026-12-09	Large Language Models Can Edit Robot Policies in Weight Space (EDIT)	https://arxiv.org/abs/2612.14417	2612.14417	是	是	
+2026-12-09	Dataset as Policy: Generalizing Dexterity through Agentic Composition (DaP)	https://arxiv.org/abs/2612.14378	2612.14378	是	否	
+2026-12-09	MobileRUA: An Agent Framework for Household Mobile Manipulation	https://arxiv.org/abs/2612.14377	2612.14377	是	否	https://github.com/kaname-madoka18/MobileRUA
+2026-12-08	Agentic Progress Estimation for Robotic Tasks (APE)	https://arxiv.org/abs/2612.13848	2612.13848	是	否	
+2026-12-08	Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations	https://arxiv.org/abs/2612.13810	2612.13810	是	否	https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0
+2026-12-08	FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL	https://arxiv.org/abs/2612.13580	2612.13580	是	否	
+2026-12-08	CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation	https://arxiv.org/abs/2612.13474	2612.13474	是	否	
+2026-12-08	Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents	https://arxiv.org/abs/2612.13193	2612.13193	是	否	
+2026-12-08	Kinex: One Self-Improving Agent for Every Robot	https://arxiv.org/abs/2612.12448	2612.12448	是	否	https://github.com/stacx-lab/kinex
+2026-12-08	AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing	https://arxiv.org/abs/2612.12289	2612.12289	否	否	
+2026-12-08	SimNet++: From Real Captures to Physically Interactive Worlds	https://arxiv.org/abs/2612.13621	2612.13621	否	否	https://github.com/quan-meng/simnetpp
+2026-12-08	CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs	https://arxiv.org/abs/2612.13899	2612.13899	否	否	
+2026-12-07	RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design	https://arxiv.org/abs/2612.11103	2612.11103	是	否	
+2026-12-07	R²SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents	https://arxiv.org/abs/2612.11024	2612.11024	是	否	
+2026-12-07	AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases	https://arxiv.org/abs/2612.10606	2612.10606	是	否	
+2026-12-07	ToaSt: Touch as a State for Agentic Robot Manipulation	https://arxiv.org/abs/2612.10533	2612.10533	是	否	
+2026-12-07	Robot Manipulation without Visual Tokens	https://zhangcxlvii.github.io/robot-manipulation-without-visual-tokens/assets/Robot_Manipulation_without_Visual_Tokens_git.pdf		否	否	
+2026-12-07	CARIO: Coding Agents for Long-Horizon Mobile Manipulation	https://arxiv.org/abs/2612.10357	2612.10357	是	否	
+2026-12-07	Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding	https://arxiv.org/abs/2612.10332	2612.10332	是	否	
+2026-12-06	SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control	https://arxiv.org/abs/2612.09664	2612.09664	否	否	
+2026-12-05	LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation	https://arxiv.org/abs/2612.08956	2612.08956	是	否	https://github.com/Yangning-k/LoopVLN_Code
+2026-12-05	RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice	https://arxiv.org/abs/2612.08837	2612.08837	是	否	
+2026-12-05	Social Harness: Continual Self-Improvement for Robot Social Intelligence	https://arxiv.org/abs/2612.08766	2612.08766	是	否	
+2026-12-05	Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim	https://arxiv.org/abs/2612.08678	2612.08678	是	否	https://github.com/zcychar/Harness4D
+2026-12-04	Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show	https://arxiv.org/abs/2612.06775	2612.06775	是	否	
+2026-12-04	What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents (EmbRSI-Bench)	https://arxiv.org/abs/2612.08379	2612.08379	否	否	
+2026-12-04	Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning	https://arxiv.org/abs/2612.07823	2612.07823	否	否	
+2026-12-04	AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction	https://arxiv.org/abs/2612.07435	2612.07435	是	否	
+2026-12-04	BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies	https://arxiv.org/abs/2612.07080	2612.07080	否	否	https://github.com/Embodion/BennuFork
+2026-12-04	Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work	https://arxiv.org/abs/2612.06958	2612.06958	是	否	
+2026-12-04	Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics	https://arxiv.org/abs/2612.06920	2612.06920	是	否	https://github.com/By-Crux/thinking-faster
+2026-12-04	SpecMotion: Toward Open-Ended Robot Motion Control	https://arxiv.org/abs/2612.06860	2612.06860	是	否	
+2026-12-04	DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation	https://arxiv.org/abs/2612.06747	2612.06747	否	否	
+2026-12-03	Agentic Policies: A Tutorial	https://arxiv.org/abs/2612.06301	2612.06301	是	否	https://github.com/VT-Collab/agentic-tutorial
+2026-12-03	Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots	https://arxiv.org/abs/2612.05701	2612.05701	否	否	https://github.com/Roban-AI/levels-of-embodied-intelligence
+2026-12-03	Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution	https://arxiv.org/abs/2612.06597	2612.06597	是	否	
+2026-12-03	LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts	https://arxiv.org/abs/2612.06147	2612.06147	是	否	https://github.com/BofangJia/LoopEngine
+2026-12-03	Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies	https://arxiv.org/abs/2612.05317	2612.05317	否	否	https://github.com/dreamkeeperhu/Pass-Critic
+2026-12-03	Robots Should Not Start Over	https://arxiv.org/abs/2612.05284	2612.05284	是	否	https://github.com/robbyant-research/Agentic-SnowBall
+2026-12-03	SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation	https://arxiv.org/abs/2612.04911	2612.04911	否	否	
+2026-12-03	Language to Co-Design (L2D): Towards Self Evolving Robots	https://arxiv.org/abs/2612.06259	2612.06259	否	否	
+2026-12-03	Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates	https://arxiv.org/abs/2612.06252	2612.06252	是	否	
+2026-12-03	Fast-RUA: Post-Training a Real-Time Robot-Use Agent	https://arxiv.org/abs/2612.06021	2612.06021	是	否	https://github.com/roboterax/Fast-RUA
+2026-12-03	ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors	https://arxiv.org/abs/2612.05833	2612.05833	是	否	
+2026-12-03	Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement	https://arxiv.org/abs/2612.05648	2612.05648	是	否	https://github.com/hesd10/trajectory-diagnosis
+2026-12-03	Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning	https://arxiv.org/abs/2612.05579	2612.05579	是	否	
+2026-12-03	World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds	https://arxiv.org/abs/2612.05553	2612.05553	否	否	
+2026-12-03	From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training	https://arxiv.org/abs/2612.05163	2612.05163	是	否	
+2026-12-03	CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning	https://arxiv.org/abs/2612.05148	2612.05148	是	否	
+2026-12-03	HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation	https://arxiv.org/abs/2612.05107	2612.05107	是	否	
+2026-12-03	Diagnosis-Guided Recovery from Curriculum Stalls in Agentic Robot Reinforcement Learning	https://arxiv.org/abs/2612.05022	2612.05022	是	否	
+2026-12-03	Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents	https://arxiv.org/abs/2612.05002	2612.05002	是	否	https://github.com/Harbara-Ai/ManipISA
+2026-12-03	PAT: A Local Physical Agent That Teaches Its Own VLA	https://arxiv.org/abs/2612.04896	2612.04896	否	否	
+2026-12-03	RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution	https://arxiv.org/abs/2612.05133	2612.05133	否	否	
+2026-12-02	Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models	https://arxiv.org/abs/2612.03897	2612.03897	否	否	
+2026-12-02	USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation	https://arxiv.org/abs/2612.03411	2612.03411	是	否	https://github.com/NVlabs/USDCraft
+2026-12-02	Rethinking Active Perception with Passive VLMs	https://arxiv.org/abs/2612.03306	2612.03306	否	否	https://github.com/Leesangoh/rethinking-active-perception-code
+2026-12-02	ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation	https://arxiv.org/abs/2612.03729	2612.03729	是	否	https://github.com/Gamma-Robot/ActiveMoMa
+2026-12-02	EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents	https://arxiv.org/abs/2612.03276	2612.03276	是	否	
+2026-12-02	On-Policy Distillation for Compact VLM Planners in Physical Harnesses	https://arxiv.org/abs/2612.03077	2612.03077	是	否	https://github.com/LilRodriguez/opd4phyAgent
+2026-12-02	ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation	https://arxiv.org/abs/2612.02981	2612.02981	是	否	
+2026-12-02	ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems	https://arxiv.org/abs/2612.02952	2612.02952	否	否	
+2026-12-01	Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches	https://arxiv.org/abs/2612.01746	2612.01746	否	否	
+2026-12-01	WASD: Writing Agents Steer Dreams	https://arxiv.org/abs/2612.02446	2612.02446	否	否	
+2026-12-01	ORCAs: Orchestrated Coding Agents for Scalable Demonstration Generation via Planning Program Synthesis	https://arxiv.org/abs/2612.00846	2612.00846	否	否	
+2026-12-01	InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning	https://arxiv.org/abs/2612.04415	2612.04415	是	否	https://github.com/InSync-robotics/InSync
+2026-12-01	Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning	https://arxiv.org/abs/2612.02557	2612.02557	是	否	https://github.com/molinx-ai/Neso
+2026-12-01	GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots	https://arxiv.org/abs/2612.02290	2612.02290	是	否	
+2026-12-01	KnowinAgent-for-RoboDojo Technical Report	https://arxiv.org/abs/2612.01893	2612.01893	否	否	
+2026-12-01	HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation	https://arxiv.org/abs/2612.01281	2612.01281	否	否	
+2026-12-01	SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation	https://arxiv.org/abs/2612.01225	2612.01225	否	否	
+2026-12-01	TouchMem: Improving Embodied Coding Agents with Tactile Memory	https://arxiv.org/abs/2612.01109	2612.01109	是	否	https://github.com/FVL-Repo/TouchMem
+2026-12-01	Cléo: From Robot-Use To Robot-Dev Agents	https://arxiv.org/abs/2612.07934	2612.07934	是	否	
+2026-11-30	Towards Agentic Embodied Intelligence	https://arxiv.org/abs/2611.40518	2611.40518	否	否	
+2026-11-30	AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly	https://arxiv.org/abs/2611.40798	2611.40798	否	否	https://github.com/AlayaLab/AgentAssemble
+2026-11-30	Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot	https://arxiv.org/abs/2612.00384	2612.00384	否	否	
+2026-11-30	Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation	https://arxiv.org/abs/2611.41846	2611.41846	是	否	
+2026-11-30	RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling	https://arxiv.org/abs/2611.40946	2611.40946	否	否	
+2026-11-30	CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation	https://arxiv.org/abs/2611.40563	2611.40563	是	否	
+2026-11-30	WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation	https://arxiv.org/abs/2611.41757	2611.41757	否	否	
+2026-11-29	Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds	https://arxiv.org/abs/2611.39809	2611.39809	否	否	
+2026-11-29	Agentic Robotics: A Functional Perspective	https://arxiv.org/abs/2611.39572	2611.39572	是	否	https://github.com/Agentic-Robotics/Agentic-Robotics
+2026-11-29	RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving	https://arxiv.org/abs/2611.39431	2611.39431	是	否	https://github.com/RoboAgentLab/awesome-agentic-robotics
+2026-11-29	Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware	https://arxiv.org/abs/2611.39816	2611.39816	否	否	
+2026-11-29	EmbodiedBrain: 3D Visual Harness for Embodied Agents	https://arxiv.org/abs/2611.39655	2611.39655	否	否	
+2026-11-29	Grounded Recursive Self-Improvement of Robot Agents	https://arxiv.org/abs/2611.39595	2611.39595	是	否	
+2026-11-29	Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation	https://arxiv.org/abs/2611.39453	2611.39453	否	否	https://github.com/OrangeRangeAngeNge/Demo2Skill
+2026-11-29	ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video	https://arxiv.org/abs/2611.39194	2611.39194	否	否	
+2026-11-28	Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision	https://arxiv.org/abs/2611.38632	2611.38632	是	否	
+2026-11-27	Structuring Robotic Harnesses Through Adversarial and Collaborative Play	https://arxiv.org/abs/2611.37676	2611.37676	否	否	
+2026-11-27	Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents	https://arxiv.org/abs/2611.36808	2611.36808	是	否	
+2026-11-26	LEAP: Lean as Policy for Verifiable Robot Control	https://arxiv.org/abs/2611.36564	2611.36564	是	否	https://github.com/WeichenFan/LEAP
+2026-11-25	Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents	https://arxiv.org/abs/2611.34778	2611.34778	是	否	https://github.com/google-research/x-as-policies
+2026-11-25	SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator	https://arxiv.org/abs/2611.34750	2611.34750	否	否	
+2026-11-25	RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution	https://arxiv.org/abs/2611.34675	2611.34675	否	否	https://github.com/kaiknower/RoboEvo2
+2026-11-25	SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation	https://arxiv.org/abs/2611.33915	2611.33915	是	否	https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation
+2026-11-25	RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills	https://arxiv.org/abs/2611.33739	2611.33739	否	否	
+2026-11-25	Skeptic: Grounding Failure Diagnosis for Robot Skill Discovery	https://arxiv.org/abs/2611.33560	2611.33560	否	否	https://github.com/lmsdss/Skeptic
+2026-11-25	DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering	https://arxiv.org/abs/2611.34671	2611.34671	否	否	https://github.com/RobbinW/DemoFoundry
+2026-11-24	Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning	https://arxiv.org/abs/2611.32813	2611.32813	否	否	
+2026-11-24	Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation	https://arxiv.org/abs/2611.32533	2611.32533	否	否	
+2026-11-24	VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation	https://arxiv.org/abs/2611.32245	2611.32245	否	否	
+2026-11-24	Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation	https://arxiv.org/abs/2611.32238	2611.32238	否	否	
+2026-11-24	SkillHarness: Execution-Aware Coordination with Plug-and-Play Skills for Long-Horizon Traversal	https://arxiv.org/abs/2611.32186	2611.32186	否	否	
+2026-11-24	MARGIN: A Risk-Aware Agent for Robot Program Refinement	https://arxiv.org/abs/2611.32093	2611.32093	否	否	
+2026-11-24	RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation	https://arxiv.org/abs/2611.32016	2611.32016	是	否	
+2026-11-24	RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments	https://arxiv.org/abs/2611.31894	2611.31894	否	否	https://github.com/ZainZh/RESET
+2026-11-23	ACAP: Asynchronous Coding Agents for Efficient Robot Control	https://arxiv.org/abs/2611.31205	2611.31205	否	否	
+2026-11-23	Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness	https://arxiv.org/abs/2611.31201	2611.31201	是	否	https://github.com/DravenALG/Embo-Harness
+2026-11-23	Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation	https://arxiv.org/abs/2611.31098	2611.31098	是	否	https://github.com/real2worlds2real/real2worlds2real
+2026-11-23	ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation	https://arxiv.org/abs/2611.31053	2611.31053	否	否	https://github.com/xuyicheng-zju/ReWeave
+2026-11-23	Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation	https://arxiv.org/abs/2611.30997	2611.30997	否	否	
+2026-11-23	Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero	https://arxiv.org/abs/2611.30550	2611.30550	否	否	https://github.com/polyadic-research/roboharness0
+2026-11-23	Calibrating World Action Models: From Adaptive System 2 Takeover to Self-Evolution	https://arxiv.org/abs/2611.30188	2611.30188	否	否	
+2026-11-23	Agent on Guard: Self-Improving Runtime Intervention for Robust Robotic Manipulation	https://arxiv.org/abs/2611.30101	2611.30101	否	否	
+2026-11-23	SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems	https://arxiv.org/abs/2611.29912	2611.29912	否	否	
+2026-11-22	Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation	https://arxiv.org/abs/2611.29377	2611.29377	是	否	https://github.com/NTUMARS/Contact-Harness
+2026-11-20	EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection	https://arxiv.org/abs/2611.27797	2611.27797	否	否	
+2026-11-20	Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation	https://arxiv.org/abs/2611.27689	2611.27689	否	否	
+2026-11-20	NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation	https://arxiv.org/abs/2611.27499	2611.27499	否	否	
+2026-11-20	Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance	https://arxiv.org/abs/2611.27182	2611.27182	是	否	
+2026-11-19	Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience	https://arxiv.org/abs/2611.26376	2611.26376	否	否	
+2026-11-19	Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation	https://arxiv.org/abs/2611.26341	2611.26341	否	否	
+2026-11-19	EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL	https://arxiv.org/abs/2611.26196	2611.26196	是	否	
+2026-11-19	A$^2$-VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery	https://arxiv.org/abs/2611.25656	2611.25656	否	否	
+2026-11-19	AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control	https://arxiv.org/abs/2611.26613	2611.26613	否	否	https://github.com/cxcscmu/AgentRoboCritic
+2026-11-17	When the World Is the Test Suite: Agentic Intelligence for the Physical World	https://arxiv.org/abs/2611.22291	2611.22291	否	否	https://github.com/PhysicalWorldAgent/Awesome-PhysicalWorldAgent
+2026-11-17	InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation	https://arxiv.org/abs/2611.22584	2611.22584	否	否	https://github.com/LingwuPro/InteractVLA
+2026-11-16	ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models	https://arxiv.org/abs/2611.21099	2611.21099	否	否	https://github.com/showlab/ForceHarness
+2026-11-13	Envisioning Agentic Robotics: A New Era of Robotic Systems	https://arxiv.org/abs/2611.18359	2611.18359	否	否	
+2026-11-13	PEAR: Training Reasoning Models in Simulation to Natively Use Real Robots	https://arxiv.org/abs/2611.18562	2611.18562	是	否	https://github.com/mit-han-lab/pear
+2026-11-13	ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents	https://arxiv.org/abs/2611.18176	2611.18176	否	否	https://github.com/ZERITH-ZLab/ESI
+2026-11-12	Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training	https://arxiv.org/abs/2611.17394	2611.17394	否	否	
+2026-11-12	ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience	https://arxiv.org/abs/2611.16872	2611.16872	是	否	
+2026-11-12	Reins: Frontier Multimodal Models Driving Real Robot Arms on Long-Horizon Tasks, Zero-Shot	https://arxiv.org/abs/2611.16632	2611.16632	否	否	
+2026-11-12	What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation	https://arxiv.org/abs/2611.16246	2611.16246	否	否	
+2026-11-12	BWM-Forge: Agentic World Programming for Embodied Intelligence	https://arxiv.org/abs/2611.16221	2611.16221	否	否	https://github.com/Lcixs/BWM-Forge
+2026-11-11	JustRUA: A Controlled Study of GPT-6 Robot-Use Agents	https://arxiv.org/abs/2611.16009	2611.16009	是	否	https://github.com/ZefanW/JustRUA
+2026-11-10	LEASH: Stay Safe in Agentic Robotics	https://arxiv.org/abs/2611.14115	2611.14115	是	否	
+2026-11-09	RoboACE: Adversarial Co-Evolution for Robot Self-Improvement	https://arxiv.org/abs/2611.13034	2611.13034	否	否	https://github.com/DeLin1001/RoboACE
+2026-11-09	Flip Anything with Agentic Robotics Self-Learning	https://arxiv.org/abs/2611.11941	2611.11941	否	否	
+2026-11-09	World In-Context Learning for Agentic Robot Manipulation	https://arxiv.org/abs/2611.12885	2611.12885	否	否	https://github.com/ArcheOne-AI/RoboScript
+2026-11-09	Embodied First Exam	https://arxiv.org/abs/2611.12177	2611.12177	否	否	https://github.com/mll-lab-nu/embodied-first-exam
+2026-11-08	Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents	https://arxiv.org/abs/2611.11509	2611.11509	否	否	
+2026-11-08	When Coding Agents Get Arms: Safety Risks Across the Digital-Physical Boundary	https://arxiv.org/abs/2611.11438	2611.11438	否	否	
+2026-11-07	REINS: A Self-Evolving Agent Harness for Real-Time Trajectory Planning	https://arxiv.org/abs/2611.10748	2611.10748	否	否	https://github.com/ZhihongCui/REINS
+2026-11-07	ReSkill: Selective Self-Improvement for Robot Manipulation	https://arxiv.org/abs/2611.10510	2611.10510	否	否	
+2026-11-06	On Agentic Manipulation Policies	https://arxiv.org/abs/2611.09892	2611.09892	是	否	
+2026-11-06	Toward the Era of Agentic Embodied Intelligence	https://arxiv.org/abs/2611.09124	2611.09124	否	否	
+2026-11-06	A Controlled Study of Models, Skills, Feedback, and Curriculum in Agentic Robotics	https://arxiv.org/abs/2611.09030	2611.09030	否	否	
+2026-11-06	Computer-Use Agents Are Embodied Generalists	https://arxiv.org/abs/2611.09847	2611.09847	否	否	
+2026-11-06	Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents	https://arxiv.org/abs/2611.08946	2611.08946	否	否	
+2026-11-05	HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness	https://arxiv.org/abs/2611.08039	2611.08039	否	否	
+2026-11-05	Learning the Task or Learning the Verifier? Rethinking Criteria Exposure in Embodied Self-Improvement	https://arxiv.org/abs/2611.08318	2611.08318	是	否	
+2026-11-05	RoboARCade: Benchmarking Agentic Robot Control	https://arxiv.org/abs/2611.08209	2611.08209	否	否	
+2026-11-02	TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation	https://arxiv.org/abs/2611.03584	2611.03584	否	否	
+2026-11-02	Closing the Dynamics Gap through Self-Directed Robotic Interaction	https://arxiv.org/abs/2611.02691	2611.02691	是	否	
+2026-11-02	RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild	https://arxiv.org/abs/2611.02497	2611.02497	否	否	https://github.com/RoboColosseum/robocolosseum-client
+2026-11-01	Democratizing Robot-Use Agents: A Unified Harness with Open Models	https://arxiv.org/abs/2611.01560	2611.01560	是	否	https://github.com/Open-RUA/uni-robot-agent
+2026-10-31	From Internal Evidence to Behavioral Commitment in Embodied Skill Selection	https://arxiv.org/abs/2612.00018	2612.00018	否	否	
+2026-10-31	Auriga Technical Report: A Task-Agnostic Agent Harness for Zero-Shot Embodied Manipulation	https://arxiv.org/abs/2611.01112	2611.01112	否	否	https://github.com/lose4578/Auriga
+2026-10-30	RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory	https://arxiv.org/abs/2610.42141	2610.42141	是	否	https://github.com/roboarchitect-ai/RoboArchitect
+2026-10-30	REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control	https://arxiv.org/abs/2610.42053	2610.42053	否	否	https://github.com/InfRec-Cardinal/REA
+2026-10-30	BioAgent: Self-Directed Skill Acquisition and Capability Growth for Long-Horizon Laboratory Protocols	https://arxiv.org/abs/2610.41383	2610.41383	否	否	
+2026-10-30	TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents	https://arxiv.org/abs/2610.41216	2610.41216	否	否	https://github.com/Garfield-kh/TinyAstral
+2026-10-29	CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents	https://arxiv.org/abs/2610.40799	2610.40799	是	是	https://github.com/waltstephen/CaPtain
+2026-10-29	Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory	https://arxiv.org/abs/2610.39446	2610.39446	否	否	
+2026-10-29	Gym-Anything for Robotics: Scaling physical simulations with digital agents	https://arxiv.org/abs/2610.40565	2610.40565	是	否	https://github.com/gym-anything/robotics
+2026-10-26	Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics (ZAP)	https://arxiv.org/abs/2610.35817	2610.35817	是	否	
+2026-10-26	EmbodiedLab: Beyond Manipulation, Benchmarking Embodied Agents That Act to Know	https://arxiv.org/abs/2610.35385	2610.35385	否	否	https://github.com/HexaFuture/EmbodiedLab
+2026-10-26	RobotAgentBench: Towards Open-world Robot Autonomy	https://arxiv.org/abs/2610.34649	2610.34649	否	否	https://github.com/AetherLabsAI/RobotAgentBench
+2026-10-22	WorldMirror: Agentic Real-to-Sim Generation of Interactive Worlds from In-the-Wild Robot Demonstrations	https://arxiv.org/abs/2610.31834	2610.31834	否	否	
+2026-10-22	BrickWright: Agentic Creation of Physically Feasible Brick Builds	https://arxiv.org/abs/2610.31651	2610.31651	否	否	https://github.com/AvaLovelace1/brickwright
+2026-10-22	FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies	https://arxiv.org/abs/2610.31427	2610.31427	否	否	https://github.com/FastHarness/fast-harness
+2026-10-21	Multimodal Embodied Agents: A Unified Capability-centric Perspective from Computer-Use to Robot-Use	https://arxiv.org/abs/2610.30108	2610.30108	否	否	https://github.com/showlab/Awesome-Multimodal-Embodied-Agent
+2026-10-21	TARSphere: A Robot-Oriented Full-Stack Framework for Long-Horizon Embodied Agents in Evolving Physical and Social Environments	https://arxiv.org/abs/2610.30043	2610.30043	否	否	https://github.com/xuyicheng-zju/TARSphere
+2026-10-21	From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation	https://arxiv.org/abs/2610.29560	2610.29560	否	否	https://github.com/StevenKKXS/SERA
+2026-10-21	Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control	https://arxiv.org/abs/2610.29329	2610.29329	否	否	
+2026-10-21	Agentic World Action Models	https://arxiv.org/abs/2610.30136	2610.30136	是	否	https://github.com/ZhuoyangLiu2005/agentic-wam
+2026-10-21	From Reasoning to Action: Benchmarking Frontier AI Models on LIBERO-10 Robot Manipulation Tasks	https://arxiv.org/abs/2610.30051	2610.30051	否	否	https://github.com/IRVLUTD/LLM_LIBERO
+2026-10-20	Flora: An Open Model Suite for Scaling Robotics Data Engines	https://research.nvidia.com/labs/gear/flora/assets/paper/flora.pdf		否	否	
+2026-10-20	OmniBrain-0: A Unified Agentic Model for Embodied Intelligence	https://arxiv.org/abs/2610.36013	2610.36013	否	否	
+2026-10-20	AgenticRoboRL: Bringing Coding-Agent Post-Training to Agentic Robotics	https://arxiv.org/abs/2610.28589	2610.28589	否	否	https://github.com/xinxinliu-ai/AgenticRoboRL
+2026-10-20	Embodied Task Agents Can Perform Fine Manipulation through Tactile In-Context Learning (Tactile-ETA)	https://arxiv.org/abs/2610.27613	2610.27613	否	否	https://github.com/No-518/Tactile-ETA
+2026-10-19	Physical AI: Concepts, Techniques, and Challenges	https://arxiv.org/abs/2610.27045	2610.27045	否	否	
+2026-10-19	Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-policy	https://arxiv.org/abs/2610.26848	2610.26848	否	否	https://github.com/PhysRSI-Eval/PhysRSI-Eval-code
+2026-10-19	Embodied Playground: A Long-Horizon Agentic Robotics Benchmark for Physical, Strategic, and Spatial Reasoning	https://arxiv.org/abs/2610.27039	2610.27039	否	否	https://github.com/Winniechen2002/Embodied-Playground
+2026-10-18	Compile Once, Run Cheap: Frozen, Portable Skills for Embodied Agents, and What Recursive Self-Improvement Adds	https://arxiv.org/abs/2610.25114	2610.25114	否	否	https://github.com/Orillusion/embodied-skill-rsi
+2026-10-18	The Bitter Lesson Comes to Robotics	https://arxiv.org/abs/2610.25287	2610.25287	否	否	
+2026-10-16	HexaShell: A Thin Harness for Exploring the Limits of VLM Agents as Robot Coding Agents	https://arxiv.org/abs/2610.23479	2610.23479	是	是	https://github.com/HexaFuture/HexaShell
+2026-10-16	InstAgent: A Recursively Self-Improving Agent Operating System for Heterogeneous Robot Collaboration	https://arxiv.org/abs/2610.23098	2610.23098	否	否	
+2026-10-16	CoEvolve: Self-Evolving Code Policies from Skills to Strategies for Humanoid Robots	https://arxiv.org/abs/2610.23288	2610.23288	否	否	
+2026-10-16	Self-Building Labs	https://arxiv.org/abs/2610.23826	2610.23826	否	否	
+2026-10-15	Spatial Memory by Agents, for Agents	https://arxiv.org/abs/2610.22736	2610.22736	否	否	
+2026-10-15	CarryOn: A Dual-Loop Harness for Personalized and Reliable Robot Assistance	https://arxiv.org/abs/2610.21453	2610.21453	否	否	https://github.com/JIA-Lab-research/CarryOn
+2026-10-14	Towards Agentic Robots: Model, Data, Environment, and Harness	https://arxiv.org/abs/2610.20442	2610.20442	是	否	https://github.com/chonghanqin/Awesome-Agentic-Robots
+2026-10-14	AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents	https://arxiv.org/abs/2610.20474	2610.20474	否	否	
+2026-10-14	MUCO: A Mani-Unit-Structured Manipulation Framework for Compositional Long-Horizon Robot Tasks	https://arxiv.org/abs/2610.19913	2610.19913	否	否	
+2026-10-14	ACRO: Actor-Critic Rollout Orchestration	https://arxiv.org/abs/2610.19677	2610.19677	否	否	https://github.com/JunHoo-Lee/ACRO
+2026-10-14	Cracking Mobile Manipulation: From Failure Diagnosis to Agentic Robot System	https://arxiv.org/abs/2610.19600	2610.19600	否	否	https://github.com/PKU-VaLuE-Lab/Cracking-Mobile-Manipulation
+2026-10-13	EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence	https://arxiv.org/abs/2610.18867	2610.18867	是	否	https://github.com/Einsia/EmbodiedEvo
+2026-10-13	ChunkAct: Action Chunking for Agentic Robotics	https://arxiv.org/abs/2610.18874	2610.18874	否	否	
+2026-10-13	Let the Mind Conceive, Let the Hand Achieve: Following Multimodal Instructions for Long-Horizon Robotic Manipulation (Orchestra)	https://arxiv.org/abs/2610.18352	2610.18352	否	否	https://github.com/youpengwen/Orchestra
+2026-10-13	YUBI-Real2Sim: 3DGS Scene Verification for Reliable Policy Evaluation	https://arxiv.org/abs/2610.17521	2610.17521	否	否	
+2026-10-13	SEAR: Self-Evolving Agentic Robotics	https://arxiv.org/abs/2610.18792	2610.18792	否	否	
+2026-10-12	Can a Frontier VLM Serve as a Robot Policy for Memory-Dependent Manipulation?	https://arxiv.org/abs/2610.17350	2610.17350	否	否	https://github.com/jackbjed/embodied-astra-robomme
+2026-10-12	Interactive Navigation Beyond Reachability: Benchmark and Agentic Framework	https://arxiv.org/abs/2610.17089	2610.17089	否	否	https://github.com/ZGCA-HMI-Lab/MultINav
+2026-10-12	Embodied Skill Bench: Benchmarking How Well Agents with Embodied Skills Perform on Physical Tasks	https://arxiv.org/abs/2610.16238	2610.16238	否	否	https://github.com/HanZhi306/EmbodiedSkill-Bench
+2026-10-11	RSI-Nav: Data-Centric Recursive Self-Improvement for Navigation via Policy-Synchronized Language-Action Dual Bootstrapping	https://arxiv.org/abs/2610.15782	2610.15782	否	否	https://github.com/OpenGVLab/RSI-Nav
+2026-10-09	Harness²: Recursive Agent Harnessing for an Open World	https://arxiv.org/abs/2610.14224	2610.14224	否	否	https://github.com/google-research/harness2
+2026-10-09	BT-Agent: Deploying Onboard Robot Agents with Behavior Trees and Multi-Fidelity Evaluation	https://arxiv.org/abs/2610.13862	2610.13862	否	否	https://github.com/fabiohuebel/bt-agent
+2026-10-09	EmbodiedCLBench: Evaluating Continual Learning for Self-Evolving Embodied Agents	https://arxiv.org/abs/2610.13021	2610.13021	否	否	https://github.com/PKU-VaLuE-Lab/EmbodiedCLBench
+2026-10-08	Fly-by-Code: Embodied Coding Agents for Aerial Manipulation with Active Visual and Physical Feedback	https://arxiv.org/abs/2610.12549	2610.12549	否	否	
+2026-10-08	USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation	https://arxiv.org/abs/2610.11322	2610.11322	否	否	
+2026-10-08	Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement	https://arxiv.org/abs/2610.12369	2610.12369	否	否	
+2026-10-08	SpatialHarness: Test-Time Spatial Scaffolding for Fine Robotic Manipulation	https://arxiv.org/abs/2610.12457	2610.12457	否	否	
+2026-10-08	SuperNav: An Agentic Navigation System for Any Task in Any Scene	https://arxiv.org/abs/2610.12126	2610.12126	否	否	https://github.com/zju3dv/SuperNav
+2026-10-07	EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution	https://arxiv.org/abs/2610.10498	2610.10498	否	否	
+2026-10-07	Agentic RSR: Real-to-Sim-to-Real through Scene Reconstruction and Execution-Grounded Robot Policies	https://arxiv.org/abs/2610.10479	2610.10479	否	否	https://github.com/HY-LiYihan/agentic_rsr
+2026-10-07	RoboQuest: Generalist Physical Agents that Search, Inspect and Test	https://arxiv.org/abs/2610.10388	2610.10388	否	否	https://github.com/declare-lab/RoboQuest
+2026-10-07	RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments	https://arxiv.org/abs/2610.10409	2610.10409	是	否	https://github.com/robotworldai/robotworld
+2026-10-06	EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation	https://arxiv.org/abs/2610.07969	2610.07969	否	否	
+2026-10-06	Co-Evolving Robot Orchestrators and Policies through Deployment (Robo-COP)	https://arxiv.org/abs/2610.09228	2610.09228	否	否	
+2026-10-04	RobotUse: Allocating Computation, Context, and Decisions	https://arxiv.org/abs/2610.04929	2610.04929	否	否	https://github.com/robotuse-team/RobotUse
+2026-10-03	Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos	https://arxiv.org/abs/2610.04432	2610.04432	否	否	https://github.com/AetherLabsAI/Video2World
+2026-10-02	Skill2Real: Agentic Skill Learning for Zero-Shot Sim-to-Real Robot Manipulation	https://arxiv.org/abs/2610.02788	2610.02788	否	否	
+2026-10-01	OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies	https://arxiv.org/abs/2610.02459	2610.02459	是	否	https://github.com/terminalworld/OpenRUA
+2026-10-01	Reconstruct, Practice, Go Real: Guided Self-Improvement for Embodied Agents	https://arxiv.org/abs/2610.02204	2610.02204	否	否	
+2026-10-01	Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens	https://arxiv.org/abs/2610.01939	2610.01939	否	否	https://github.com/DAGroup-PKU/PyRUA-Lean
+2026-10-01	Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation	https://arxiv.org/abs/2610.01178	2610.01178	否	否	
+2026-10-01	Are Frontier VLM Agents Ready to Be Robot Generalists? An Empirical Study with the Embodied Agent Arena	https://arxiv.org/abs/2610.00854	2610.00854	否	否	https://github.com/embodied-agent-arena/embodied-agent-arena
+2026-09-30	DynaHarness: A Dynamic Physical Harness for Self-Evolving Robot Agents	https://arxiv.org/abs/2609.40306	2609.40306	否	否	
+2026-09-30	ASENA: Self-evolving Agents for Embodied Navigation	https://arxiv.org/abs/2609.39207	2609.39207	否	否	
+2026-09-30	NavHarness: Adaptive Goals for Agentic Vision-Language Navigation	https://arxiv.org/abs/2609.39915	2609.39915	否	否	
+2026-09-30	Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools	https://arxiv.org/abs/2609.39018	2609.39018	否	否	
+2026-09-30	SimEX: Simulation-Integrated Robotics AutoResearch	https://arxiv.org/abs/2609.38982	2609.38982	是	否	
+2026-09-30	Scale and Selection: What Makes Automatic Harness Evolution Work for Visual-Interface Robot Agents	https://arxiv.org/abs/2609.39304	2609.39304	否	否	
+2026-09-30	LIBERO-Agent: Evaluating General-Purpose Agents for Direct Embodied Manipulation	https://arxiv.org/abs/2609.39507	2609.39507	否	否	https://github.com/dzj441/Libero-Agent
+2026-09-29	Explore, Execute, Evolve: A Skill Acquisition and Reuse Loop for Embodied Agents (RoboSkill)	https://arxiv.org/abs/2609.37810	2609.37810	否	否	
+2026-09-29	RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation	https://arxiv.org/abs/2609.37583	2609.37583	否	否	https://github.com/RUCKBReasoning/RoboHarn-Evo
+2026-09-29	MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation	https://arxiv.org/abs/2609.38078	2609.38078	否	否	https://github.com/Motor-Mind/MotorMind-Code
+2026-09-29	RoboHarness: A Simple Harness Outperforms VLA and World Actions Models	https://arxiv.org/abs/2610.14018	2610.14018	是	否	https://github.com/BinceQu/RoboHarness
+2026-09-29	Encore: Few-Shot Agentic Discovery of Manipulation Strategies	https://arxiv.org/abs/2609.37359	2609.37359	否	否	https://github.com/YIFANK/encore
+2026-09-29	Spotter: Let the Embodied Model Lead, and the VLM Reflect for It	https://arxiv.org/abs/2609.36808	2609.36808	否	否	https://github.com/zqc3117/Spotter
+2026-09-28	Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence (Physical Coding)	https://arxiv.org/abs/2609.35432	2609.35432	否	否	https://github.com/HexaFuture/PhysicalCoding
+2026-09-28	DexAgent: An Agentic Human2Sim2Robot Framework for Dexterous Manipulation with Self-Evolving Tool Library	https://arxiv.org/abs/2609.35318	2609.35318	否	否	
+2026-09-27	Recursive Harness Distillation across Agents for Robot Manipulation	https://arxiv.org/abs/2609.33378	2609.33378	否	否	
+2026-09-27	CodeActionBench: Evaluating Agentic Code-as-Policy for Embodied Manipulation	https://arxiv.org/abs/2609.33807	2609.33807	是	否	https://github.com/lyhkk/CodeActionBench
+2026-09-26	RoboFoundry: System-as-Policy Evolution for Self-Learning Embodied Agents	https://arxiv.org/abs/2609.32862	2609.32862	否	否	https://github.com/robofoundry2026/RoboFoundry
+2026-09-25	Find Something You Can't Do: Agentic Real-World Reinforcement Learning for Self-Improving VLA Models (FIND)	https://arxiv.org/abs/2609.32069	2609.32069	否	否	https://github.com/FangYzzz/FIND
+2026-09-24	RAPID: Robot Agentic Programming from Demonstrations	https://arxiv.org/abs/2609.30249	2609.30249	否	否	https://github.com/nature21/RAPID
+2026-09-24	World Action Agent: Harnessing VLMs for Robot Manipulation via World Action Rehearsal (WAA)	https://arxiv.org/abs/2609.29964	2609.29964	否	否	
+2026-09-24	HarnessPAI: An Evolving Harness for Physical AI	https://arxiv.org/abs/2609.29166	2609.29166	否	否	https://github.com/Darwin-Agent/HarnessPAI
+2026-09-24	Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation	https://arxiv.org/abs/2609.29389	2609.29389	是	否	https://github.com/Robo-Harness/k1
+2026-09-24	RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning	https://arxiv.org/abs/2609.29394	2609.29394	否	否	https://github.com/Robo-Harness/racap
+2026-09-24	Coding Agents for Generalized Task and Motion Planning Problems	https://arxiv.org/abs/2609.30233	2609.30233	否	否	https://github.com/tomsilver/robocode
+2026-09-23	What Stops Recursive Self-Improvement in Robotics? Lessons from 123 Rounds of Agentic Skill Discovery	https://arxiv.org/abs/2609.31760	2609.31760	是	否	
+2026-09-23	RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement	https://arxiv.org/abs/2609.27612	2609.27612	否	否	
+2026-09-23	EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics	https://arxiv.org/abs/2609.27308	2609.27308	是	否	https://github.com/EmbodiedSWE/EmbodiedSWE
+2026-09-21	ARSTAG: An Agentic Real2Sim2Real System for Task-Specific Robot Data Generation	https://arxiv.org/abs/2609.24563	2609.24563	否	否	https://github.com/boweili666/ARSTAG
+2026-09-17	Coding Agents with Harness for Safe Robot Control (SafeHarness)	https://arxiv.org/abs/2609.20822	2609.20822	否	否	
+2026-09-16	GAVEL: Graph World Models for Verified and Efficient Long-Horizon LLM Task Planning	https://arxiv.org/abs/2609.19315	2609.19315	否	否	
+2026-09-11	Agent as Policy for Robotic Manipulation (AGP)	https://arxiv.org/abs/2609.12541	2609.12541	是	否	https://github.com/agent-as-policy-2026/agent-as-policy
+2026-09-10	2AM: Grounding Agent-Side Memory as Guidance for Steerable Action Models in Long-Horizon Manipulation	https://arxiv.org/abs/2609.11308	2609.11308	否	否	
+2026-09-09	Show-Harness: Just a VLM Agent Can Play Robots	https://arxiv.org/abs/2609.10522	2609.10522	是	否	https://github.com/showlab/Show-Harness
+2026-09-02	HINT: Human-Intent Inception for Agentic Robot Manipulation	https://arxiv.org/abs/2609.02653	2609.02653	否	否	https://github.com/robot-hint/HINT
+2026-09-01	EmbodiedSkills: World Action Model-augmented Cascaded Skills for Vision-Language-Action Agent	https://arxiv.org/abs/2609.01281	2609.01281	否	否	https://github.com/ZJU4EmbodiedAI/EmbodiedSkills
+2026-09	PhysicalRSI 1.0: Recursive Self-Harness for Scaling Embodied Skills	https://mmlab.hk/research/PhysicalRSI		否	否	
+2026-08-31	Lucida: Parse, Generate, and Place for Composable Real-to-Sim Scene Modeling	https://arxiv.org/abs/2608.30821	2608.30821	否	否	
+2026-08-31	PRACTICE: From Experience to Expertise in Self-Evolving Embodied Agents	https://arxiv.org/abs/2608.30760	2608.30760	否	否	
+2026-08-30	AGM: Achievement-Grounded Memory for Closed-Loop Agents with Frozen VLA Policies	https://arxiv.org/abs/2608.29537	2608.29537	否	否	
+2026-08-17	Teach and Grow: An Agent-Centered Architecture for General Robot Learning (TGL)	https://arxiv.org/abs/2608.17209	2608.17209	否	否	https://github.com/IRMVLab/TGL
+2026-08-17	VLCP: Vision Language Control Policy Closed-Loop Code Replanning for Robot Manipulation	https://arxiv.org/abs/2608.16978	2608.16978	否	否	
+2026-08-17	Don't Drop the BATON: Long-Horizon Robot Manipulation via Agentic Subtask Exploration and Transition-aware Memory (BATON)	https://arxiv.org/abs/2608.16889	2608.16889	否	否	
+2026-08-17	Zetta ζ: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence	https://arxiv.org/abs/2608.16590	2608.16590	否	否	https://github.com/air-embodied-brain/Zetta-Embodiment
+2026-08-11	SHAPER: Self-Evolving Embodied Agents via Skill-Harness Evolution	https://arxiv.org/abs/2608.11350	2608.11350	否	否	
+2026-08-05	Mimir: A Neuro-Symbolic Memory System with Dynamic Grounding for Embodied Agents in Interactive Environments	https://arxiv.org/abs/2608.04933	2608.04933	否	否	
+2026-08-04	ETA: A New Agentic Paradigm for Embodied Tasks	https://arxiv.org/abs/2608.03924	2608.03924	否	否	https://github.com/OpenMOSS/OpenETA
+2026-08-03	Thea — Towards the Harness of Embodied Agents	https://arxiv.org/abs/2608.11246	2608.11246	否	否	https://github.com/EIT-HAI/Thea
+2026-08-02	You Don't Need To Stay in The Loop: An Agentic Robotics Loop for Robot-Policy Improvement (AgenticRobotics)	https://arxiv.org/abs/2608.07555	2608.07555	否	否	
+2026-07-23	Addressing the Orchestration Gap in Generalist Robots via Physical Agency	https://arxiv.org/abs/2607.21725	2607.21725	否	否	https://github.com/lianegalanti/Pigey
+2026-07-21	Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents	https://arxiv.org/abs/2607.19190	2607.19190	是	否	https://github.com/agentic-real2sim/agentic_real2sim
+2026-07-20	RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning	https://arxiv.org/abs/2607.18060	2607.18060	是	否	
+2026-07-18	PhyAgentOS: A Self-Evolving Operating System for Embodied Agents with Decoupled Cognitive Planning and Physical Execution	https://arxiv.org/abs/2607.16636	2607.16636	否	否	https://github.com/PhyAgentOS/PhyAgentOS-core
+2026-07-16	RoboTTT: Context Scaling for Robot Policies	https://arxiv.org/abs/2607.15275	2607.15275	是	否	
+2026-07-15	Exploratory, Communicative, and Deployable: Vision-Driven Embodied Agents for Open-World Mobile Manipulation (REAL)	https://arxiv.org/abs/2607.13653	2607.13653	否	否	https://github.com/InternRobotics/REAL
+2026-07-14	Hy-Embodied-VLM-1.0: Efficient Physical-World Agents	https://arxiv.org/abs/2607.12894	2607.12894	否	否	https://github.com/Tencent-Hunyuan/HY-Embodied
+2026-07-13	VIA: Visual Interface Agent for Robot Control	https://arxiv.org/abs/2607.11119	2607.11119	否	否	
+2026-07-11	ABot-AgentOS: A General Robotic Agent OS with Lifelong Multi-modal Memory	https://arxiv.org/abs/2607.10350	2607.10350	否	否	
+2026-07-09	Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents	https://arxiv.org/abs/2607.08448	2607.08448	否	否	https://github.com/RLinf/RPent
+2026-07-08	A Closed-Loop Multi-Agent Framework for Robust Multi-Robot Manipulation	https://arxiv.org/abs/2607.06990	2607.06990	否	否	
+2026-07-07	Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition	https://arxiv.org/abs/2607.06256	2607.06256	否	否	
+2026-07-06	Cortex: A Bidirectionally Aligned Embodied Agent Framework for Long-horizon Manipulation	https://arxiv.org/abs/2607.05377	2607.05377	否	否	https://github.com/Sage-PhysicalAI/Cortex
+2026-07-06	GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks	https://arxiv.org/abs/2607.05369	2607.05369	否	否	https://github.com/graph-robots/graph-as-policy
+2026-06-30	ASPIRE: Agentic /Skills Discovery for Robotics	https://arxiv.org/abs/2607.00272	2607.00272	是	否	https://github.com/NVlabs/ASPIRE
+2026-06-22	HoloAgent-0: A Unified Embodied Agent Framework with 3D Spatial Memory	https://arxiv.org/abs/2606.23565	2606.23565	否	否	
+2026-06-18	ENPIRE: Agentic Robot Policy Self-Improvement in the Real World	https://arxiv.org/abs/2606.19980	2606.19980	是	否	https://github.com/NVlabs/ENPIRE
+2026-06-17	Playful Agentic Robot Learning	https://arxiv.org/abs/2606.19419	2606.19419	是	否	https://github.com/Playful-RATs/RATs
+2026-06-17	WorldLines: Benchmarking and Modeling Long-Horizon Stateful Embodied Agents	https://arxiv.org/abs/2606.18847	2606.18847	否	否	
+2026-06-16	Guava: An Effective and Universal Harness for Embodied Manipulation	https://arxiv.org/abs/2606.18363	2606.18363	是	否	
+2026-06-15	RHO: Your Coding Agent is Secretly a Roboticist	https://arxiv.org/abs/2606.16458	2606.16458	否	否	https://github.com/KE7/helix
+2026-06-11	SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning	https://arxiv.org/abs/2606.13673	2606.13673	否	否	https://github.com/NVlabs/SpatialClaw
+2026-06-09	What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents	https://arxiv.org/abs/2606.10267	2606.10267	否	否	
+2026-06-08	Harness Engineering for Physical AI: Robot Middleware Is the Harness Layer	https://arxiv.org/abs/2606.09416	2606.09416	否	否	
+2026-06-07	HARBOR: A Harness Framework for Agentic Robot Reinforcement Learning	https://arxiv.org/abs/2606.08610	2606.08610	否	否	https://github.com/supersglzc/harbor-rl
+2026-06-03	VASO: Formally Verifiable Self-Evolving Skills for Physical AI Agents	https://arxiv.org/abs/2606.05395	2606.05395	否	否	
+2026-06-02	PerceptTwin: Semantic Scene Reconstruction for Iterative LLM Planning and Verification	https://arxiv.org/abs/2606.04226	2606.04226	否	否	https://github.com/Velythyl/PerceptTwin
+2026-05-26	Enabling Extensible Embodied Capabilities with Tools	https://arxiv.org/abs/2605.26637	2605.26637	否	否	
+2026-05-19	The Yes-Man Syndrome: Benchmarking Abstention in Embodied Robotic Agents (RoboAbstention)	https://arxiv.org/abs/2605.20544	2605.20544	否	否	https://github.com/purseclab/RoboAbstention
+2026-05-12	From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation (AgentChord)	https://arxiv.org/abs/2605.11951	2605.11951	否	否	https://github.com/EDEM-AI/AgentChord
+2026-05-11	EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents	https://arxiv.org/abs/2605.10332	2605.10332	否	否	https://github.com/air-embodied-brain/EmbodiSkill
+2026-05-01	Learning while Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies (LWD)	https://arxiv.org/abs/2605.00416	2605.00416	否	否	
+2026-04-28	Robot Planning and Situation Handling with Active Perception	https://arxiv.org/abs/2604.26988	2604.26988	否	否	
+2026-04-20	HELM: Harness-Enhanced Long-horizon Memory for Vision-Language-Action Manipulation	https://arxiv.org/abs/2604.18791	2604.18791	否	否	
+2026-04-20	Using large language models for embodied planning introduces systematic safety risks (DESPITE)	https://arxiv.org/abs/2604.18463	2604.18463	否	否	https://github.com/taozhang1004/DESPITE
+2026-04-15	SpaceMind: A Modular and Self-Evolving Embodied Vision-Language Agent Framework for Autonomous On-orbit Servicing	https://arxiv.org/abs/2604.14399	2604.14399	否	否	https://github.com/wuaodi/SpaceMind
+2026-04-11	ABot-Claw: A Foundation for Persistent, Cooperative, and Self-Evolving Robotic Agents	https://arxiv.org/abs/2604.10096	2604.10096	否	否	https://github.com/amap-cvlab/ABot-Claw
+2026-04-07	Pre-Execution Safety Gate & Task Safety Contracts for LLM-Controlled Robot Systems (SafeGate)	https://arxiv.org/abs/2604.05427	2604.05427	否	否	
+2026-03-27	ROSClaw: An OpenClaw ROS 2 Framework for Agentic Robot Control and Interaction	https://arxiv.org/abs/2603.26997	2603.26997	否	否	
+2026-03-25	RoboHarness: A Memory-Augmented Policy Harness for Vision-Language-Action Model Robustness via In-Context Adaptation	https://arxiv.org/abs/2603.24060	2603.24060	否	否	https://github.com/LZY-1021/RoboHarness
+2026-03-23	CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation	https://arxiv.org/abs/2603.22435	2603.22435	是	否	https://github.com/capgym/cap-x
+2026-03-12	RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks	https://arxiv.org/abs/2603.11558	2603.11558	是	否	https://github.com/RoboClaw-Robotics/RoboClaw
+2026-03-12	HomeSafe-Bench: Evaluating Vision-Language Models on Unsafe Action Detection for Embodied Agents in Household Scenarios	https://arxiv.org/abs/2603.11975	2603.11975	否	否	https://github.com/pujiayue/HomeSafe-Bench
+2026-03-03	Act-Observe-Rewrite: Multimodal Coding Agents as In-Context Policy Learners for Robot Manipulation (AOR)	https://arxiv.org/abs/2603.04466	2603.04466	否	否	
+2026-03-03	From Language to Action: Can LLM-Based Agents Be Used for Embodied Robot Cognition?	https://arxiv.org/abs/2603.03148	2603.03148	否	否	https://github.com/ShinasShaji/llm-robot-cognition
+2026-03-03	Agentic Self-Evolutionary Replanning for Embodied Navigation (SERP)	https://arxiv.org/abs/2603.02772	2603.02772	否	否	
+2026-02-24	Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs	https://arxiv.org/abs/2602.21198	2602.21198	否	否	https://github.com/Reflective-Test-Time-Planning/Reflective-Test-Time-Planning
+2026-02-13	Agentic AI for Robot Control: Flexible but still Fragile	https://arxiv.org/abs/2602.13081	2602.13081	否	否	https://github.com/DFKI-NI/symbolic_fact_generation
+2026-02-12	VLAW: Iterative Co-Improvement of Vision-Language-Action Policy and World Model	https://arxiv.org/abs/2602.12063	2602.12063	否	否	https://github.com/Robert-gyj/Ctrl-World
+2026-02-02	PLanAR: Planning-Language-Grounded Agentic Reasoning for Robot Manipulation	https://arxiv.org/abs/2602.01662	2602.01662	否	否	
+2026-01-28	Demonstration-Free Robotic Control via LLM Agents (FAEA)	https://arxiv.org/abs/2601.20334	2601.20334	否	否	https://github.com/robiemusketeer/faea-sim
+2026-01-27	ALRM: Agentic LLM for Robotic Manipulation	https://arxiv.org/abs/2601.19510	2601.19510	否	否	
+2026	SceneAgent: 3D Capture-Derived Scenes with Predictive Physics for Policy Evaluation and Training Environments	https://computationalrobotics.seas.harvard.edu/SceneAgent/		否	否	
+2025-10-13	A Survey on Agentic Multimodal Large Language Models	https://arxiv.org/abs/2510.10991	2510.10991	否	否	https://github.com/HJYao00/Awesome-Agentic-MLLMs
+2025-09-18	Self-Improving Embodied Foundation Models	https://arxiv.org/abs/2509.15155	2509.15155	否	否	
+2025-08-07	Towards Embodied Agentic AI: Review and Classification of LLM- and VLM-Driven Robot Autonomy and Interaction	https://arxiv.org/abs/2508.05294	2508.05294	否	否	
+2025-06-07	RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation	https://arxiv.org/abs/2506.06677	2506.06677	否	否	https://github.com/qiuboxiang/RoboCerebra
+2025-05-29	Agentic Robot: A Brain-Inspired Framework for Vision-Language-Action Models in Embodied Agents	https://arxiv.org/abs/2505.23450	2505.23450	否	否	https://github.com/Agentic-Robot/agentic-robot
+2025-02-26	Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models	https://arxiv.org/abs/2502.19417	2502.19417	否	否	
+2025-02-13	EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents	https://arxiv.org/abs/2502.09560	2502.09560	否	否	https://github.com/EmbodiedBench/EmbodiedBench
+2025-02-03	VR-Robo: A Real-to-Sim-to-Real Framework for Visual Robot Navigation and Locomotion	https://arxiv.org/abs/2502.01536	2502.01536	否	否	https://github.com/zst1406217/VR-Robo
+2024-12-05	Code-as-Monitor: Constraint-aware Visual Programming for Reactive and Proactive Robotic Failure Detection	https://arxiv.org/abs/2412.04455	2412.04455	否	否	
+2024-10-30	EMOS: Embodiment-aware Heterogeneous Multi-robot Operating System with LLM Agents	https://arxiv.org/abs/2410.22662	2410.22662	否	否	https://github.com/SgtVincent/EMOS
+2024-10-09	Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making	https://arxiv.org/abs/2410.07166	2410.07166	否	否	https://github.com/embodied-agent-interface/embodied-agent-interface
+2024-10-01	AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation	https://arxiv.org/abs/2410.00371	2410.00371	否	否	https://github.com/NVlabs/AHA
+2024-09-03	ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation	https://arxiv.org/abs/2409.01652	2409.01652	是	否	https://github.com/huangwl18/ReKep
+2024-04-14	A Survey on Integration of Large Language Models with Intelligent Robots	https://arxiv.org/abs/2404.09228	2404.09228	否	否	
+2024-03-06	RialTo: Reconciling Reality through Simulation: A Real-to-Sim-to-Real Approach for Robust Manipulation	https://arxiv.org/abs/2403.03949	2403.03949	否	否	https://github.com/real-to-sim-to-real/RialToGUI
+2023-10-19	Eureka: Human-Level Reward Design via Coding Large Language Models	https://arxiv.org/abs/2310.12931	2310.12931	是	否	https://github.com/eureka-research/Eureka
+2023-07-12	VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models	https://arxiv.org/abs/2307.05973	2307.05973	是	否	https://github.com/huangwl18/VoxPoser
+2023-07-12	SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Robot Task Planning	https://arxiv.org/abs/2307.06135	2307.06135	是	否	
+2023-07-10	RoCo: Dialectic Multi-Robot Collaboration with Large Language Models	https://arxiv.org/abs/2307.04738	2307.04738	否	否	https://github.com/MandiZhao/robot-collab
+2023-07-04	Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners	https://arxiv.org/abs/2307.01928	2307.01928	否	否	
+2023-07-01	DoReMi: Grounding Language Model by Detecting and Recovering from Plan-Execution Misalignment	https://arxiv.org/abs/2307.00329	2307.00329	否	否	
+2023-06-27	REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction	https://arxiv.org/abs/2306.15724	2306.15724	否	否	https://github.com/real-stanford/reflect
+2023-06-20	RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation	https://arxiv.org/abs/2306.11706	2306.11706	否	否	
+2022-09-22	ProgPrompt: Generating Situated Robot Task Plans Using Large Language Models	https://arxiv.org/abs/2209.11302	2209.11302	是	否	https://github.com/NVlabs/progprompt-vh
+2022-09-16	Code as Policies: Language Model Programs for Embodied Control	https://arxiv.org/abs/2209.07753	2209.07753	是	否	
+2022-07-12	Inner Monologue: Embodied Reasoning through Planning with Language Models	https://arxiv.org/abs/2207.05608	2207.05608	是	否	
+2022-04-04	SayCan — Do As I Can, Not As I Say: Grounding Language in Robotic Affordances	https://arxiv.org/abs/2204.01691	2204.01691	是	否	

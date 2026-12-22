@@ -1,0 +1,67 @@
+﻿source	query_or_category	pulled	notes
+GitHub	skydive robot in:readme	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=137
+GitHub	"""Robot-Use"" in:readme"	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=384
+GitHub	"""RoboDojo"" in:readme"	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=101
+GitHub	"""RUA"" robot in:readme"	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=160
+GitHub	"""RUABench"" in:readme"	13	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=13
+GitHub	"""Real2Sim"" in:readme"	55	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=55
+GitHub	"""robot-use agent"" in:readme"	97	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=97
+GitHub	"""robot use agent"" in:readme"	97	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=97
+GitHub	"""robot"" ""coding agent"" in:readme"	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=1511
+GitHub	"""robotics"" ""self-improvement"" in:readme"	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=250
+GitHub	"""robot"" ""agentic"" in:name,description"	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=189
+GitHub	"""RoboLab"" ""agent"" in:readme"	44	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=44
+GitHub	"""robot"" ""harness"" in:name,description"	25	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=25
+GitHub	"""skydive"" in:name,description"	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=329
+GitHub	"""embodied"" ""agent"" in:name,description"	61	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=61
+GitHub	"""PyRUA"" in:readme"	34	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=34
+GitHub	"""Embodied RSI"" in:readme"	6	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=6
+GitHub	"""agentic robotics"" in:readme"	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=217
+GitHub	"""robotics"" ""RLE-Bench"" in:readme"	3	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=3
+GitHub	"""robotics"" ""claude code"" in:readme"	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=2375
+GitHub	"""Robot-Dev"" in:readme"	21	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=21
+GitHub	"""robot"" ""HexaShell"" in:readme"	30	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=30
+GitHub	"""Agentic"" ""Isaac"" in:readme"	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=473
+GitHub	"""RoboSimReady"" in:readme"	10	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=10
+GitHub	"""robot"" ""code-as-policies"" in:readme"	56	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=56
+GitHub	"""robot"" ""Skill library"" in:readme"	100	pushed:2026-12-19T05:13:00Z..2026-12-20T12:49:00Z; public, non-fork; total=144
+HF	robodojo	395	per category limit 200, keyword scope not date-filtered yet
+HF	RUA	593	per category limit 200, keyword scope not date-filtered yet
+HF	Robot-Use	16	per category limit 200, keyword scope not date-filtered yet
+HF	RoboLab	80	per category limit 200, keyword scope not date-filtered yet
+HF	Skydive	12	per category limit 200, keyword scope not date-filtered yet
+HF	robota-rsi	0	per category limit 200, keyword scope not date-filtered yet
+HF	RobotAgent	10	per category limit 200, keyword scope not date-filtered yet
+HF	HexaRUA	0	per category limit 200, keyword scope not date-filtered yet
+HF	robotharness	1	per category limit 200, keyword scope not date-filtered yet
+HF	robodaily	0	per category limit 200, keyword scope not date-filtered yet
+HF	real2sim	55	per category limit 200, keyword scope not date-filtered yet
+HF	HexaShell	5	per category limit 200, keyword scope not date-filtered yet
+HF	RUAbench	1	per category limit 200, keyword scope not date-filtered yet
+HF	robota	332	per category limit 200, keyword scope not date-filtered yet
+HF	Agentic-Robotics	27	per category limit 200, keyword scope not date-filtered yet
+HF	RLE-bench	18	per category limit 200, keyword scope not date-filtered yet
+HF	PhysicalRSI	2	per category limit 200, keyword scope not date-filtered yet
+HF	RobotUse	2	per category limit 200, keyword scope not date-filtered yet
+HF	robowild	3	per category limit 200, keyword scope not date-filtered yet
+HF	Embodied-RSI	2	per category limit 200, keyword scope not date-filtered yet
+HF	Robot-Agent	54	per category limit 200, keyword scope not date-filtered yet
+HF	embodied-agent	22	per category limit 200, keyword scope not date-filtered yet
+HF	robot-skill	9	per category limit 200, keyword scope not date-filtered yet
+HF	robot-use-agent	2	per category limit 200, keyword scope not date-filtered yet
+HF	robotics-agent	30	per category limit 200, keyword scope not date-filtered yet
+HF	agentic-robot	39	per category limit 200, keyword scope not date-filtered yet
+HF	RUAInfer	0	per category limit 200, keyword scope not date-filtered yet
+HF	robot-rsi	1	per category limit 200, keyword scope not date-filtered yet
+HF	roboarena	13	per category limit 200, keyword scope not date-filtered yet
+HF	PyRUA	88	per category limit 200, keyword scope not date-filtered yet
+arXiv	cs.AI	480	2026-12-18 8706b50405d607ef3f3c08d2f3abba9c28a3c08f61438b944e713e28a588f7ea
+arXiv	cs.CL	192	2026-12-18 644a94ac9c389b28ac6a1de68a62571a4b6fb1e2fc43627adbc6a8e749872061
+arXiv	cs.CV	321	2026-12-18 ac779b256552aaf0a40b03f984efc2e99ea531d990b4cb1c43a2fb87b03b39f8
+arXiv	cs.ET	12	2026-12-18 6d5862046bc43808a4a452923e6a21c5847e3914e591a315046396a74383242e
+arXiv	cs.HC	42	2026-12-18 06886dec47df3ad0cd71187907970e5f66d6c66d57cde5e4f8660d2c41164c20
+arXiv	cs.LG	480	2026-12-18 1a78bd9f91621ec4d9facac890aa2915f522e4a07e5ddbd17ca9c1cc2ad4a3e9
+arXiv	cs.MA	24	2026-12-18 fe3050497a3b1b6fb19f0a2c75af7f98d1226538cd35619400699ff0caeb0f0f
+arXiv	cs.RO	150	2026-12-18 a71568455ebbcfc714d7868f01316c0a5b3a9355368dec13e81bbc24abd9e42a
+arXiv	cs.SE	68	2026-12-18 bb490ea879dc75a9f47717781b517940865ebc84dde2fb7a66b5c252b975a193
+arXiv	cs.SY	55	2026-12-18 afc335edd282bb65fb2238d92a8d921b0dfaf27950fe21c7269161fb53a42fc0

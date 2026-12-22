@@ -1,0 +1,8 @@
+Node v24.23.0 synthetic results only
+Preserved accepted libero: candidate 100.0% vs parent 50.0%, at least the margin +50.0%; libero-pro (regressions): candidate 50.0% vs parent 50.0%, no regression
+Swapped accepted libero: candidate 100.0% vs parent 50.0%, at least the margin +50.0%; libero-pro (regressions): candidate 50.0% vs parent 50.0%, no regression
+Lost rejected libero: candidate 100.0% vs parent 50.0%, at least the margin +50.0%; libero-pro (regressions): candidate 50.0% vs parent 100.0%, a regression
+Other seeds pending different episodes
+Other model pending different compositions
+Incomplete pending invalid episodes.*env_error
+Same cell paths, changed seed field accepted libero: candidate 100.0% vs parent 50.0%, at least the margin +50.0%; libero-pro (regressions): candidate 100.0% vs parent 100.0%, no regression

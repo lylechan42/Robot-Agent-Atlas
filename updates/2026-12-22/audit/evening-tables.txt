@@ -1,0 +1,11 @@
+RoboNemesis I, tested 794 perfect 490 no failure found 124
+Programs with a failure found by tester A, B, either: 324 341 366 (74.69% for either)
+Hidden Solver II DLS drawer native, swapped, losses, gains: 265 152 126 13
+Hidden Solver II TRF drawer native, swapped, losses, gains: 245 237 34 26
+Hidden Solver II plugin drawer native, swapped, losses, gains: 261 237 57 33
+Hidden Solver II cups native, swapped, losses, gains: 240 238 2 0
+LiveRUA 10 shift all/seen/unseen (binary, live, gains, losses): [(45, 65, 27, 7), (35, 55, 24, 4), (10, 10, 3, 3)]
+LiveRUA 10 switch all/seen/unseen (binary, live, gains, losses): [(46, 67, 26, 5), (34, 51, 21, 4), (12, 16, 5, 1)]
+AsyncRUA 6a LIBERO total, both, sync only, async only, neither: 2000 1977 12 9 2
+AsyncRUA 6a LIBERO-Plus total, both, sync only, async only, neither: 10030 8819 223 258 730
+AsyncRUA 6a LIBERO-PRO total, both, sync only, async only, neither: 8000 5930 298 422 1350

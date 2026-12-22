@@ -1,0 +1,27 @@
+data/batches/2026-10-06-autodl-runtime/rd-runtime.jsonl.gz 85
+data/batches/2026-10-06-autodl/rd-autodl.jsonl.gz 18
+data/batches/2026-10-06/rd-local.jsonl.gz 2286
+data/batches/2026-10-06/rd-relay.jsonl.gz 7
+Archive IDs and declared provenance hashes matched: 2396
+Rows by source: {'claude_autodl': 11, 'claude_local': 1920, 'codex_autodl': 7, 'codex_local': 366, 'pi_agent_autodl': 85, 'relay_sg_ai_gateway': 7}
+outcome {'unknown': 2396}
+lerobot_status {'requires_aligned_execution_stream': 2396}
+tools_status {'not_recorded': 2396}
+trajectory_unit {'selected_turn': 2396}
+Null structured fields: {'repository_url': 2396, 'base_commit': 2396, 'patch': 2396, 'test_result_json': 2396}
+Rows with recorded tool definitions: 0
+Declared LeRobot episodes: 0
+Media rows, references, unique paths, inline bytes-bearing entries: 184 399 388 0
+Media status: {'no_recorded_media': 2204, 'not_recovered': 3, 'partially_withheld_for_review': 8, 'recovered': 181}
+Images checked by reference against manifest only. Image bytes were not fetched.
+Distinct nonempty session IDs, unassigned rows, rows and calls in largest session ID: 155 7 1918 28645
+Exact messages_json unique strings, repeated groups, affected rows, user-only affected rows: 2225 9 180 174
+Repeat groups and rows across different nonempty session IDs: 3 48
+Empty, no assistant, multiple user rows: 1 233 111
+Calls, matched returns, missing returns, orphan returns: 42870 42767 103 0
+Rows with calls, at least one match, every call matched: 1448 1446 1397
+edit events and rows: 1093 182
+test_marker_after_edit events and rows: 495 76
+test_marker_return events and rows: 495 76
+Test markers in later command arguments after an edit-tool return are only textual cues.
+Matching returns do not establish execution success, patch acceptance or robot behavior.

@@ -1,0 +1,74 @@
+﻿source	cites	location	match	title
+2612.30173	2609.40306	2612.30173v1#bib.bib13	id	DynaHarness: A Dynamic Physical Harness for Self-Evolving Robot Agents
+2612.30173	2608.16590	2612.30173v1#bib.bib14	id	Zetta $ζ$: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence
+2612.30173	2611.18359	2612.30173v1#bib.bib20	id	Envisioning Agentic Robotics: A New Era of Robotic Systems
+2612.30173	2610.16238	2612.30173v1#bib.bib24	id	Embodied Skill Bench: Benchmarking How Well Agents with Embodied Skills Perform on Physical Tasks
+2612.30173	2607.18060	2612.30173v1#bib.bib26	id	RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning
+2612.30173	2611.34778	2612.30173v1#bib.bib32	id	Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents
+2612.30173	2607.00272	2612.30173v1#bib.bib38	id	ASPIRE: Agentic /Skills Discovery for Robotics
+2612.30173	2610.20442	2612.30173v1#bib.bib50	id	Towards Agentic Robots: Model, Data, Environment, and Harness
+2612.30173	2502.19417	2612.30173v1#bib.bib52	title	Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models
+2612.30173	2609.27612	2612.30173v1#bib.bib57	id	RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement
+2612.30173	2606.19980	2612.30173v1#bib.bib61	id	ENPIRE: Agentic Robot Policy Self-Improvement in the Real World
+2612.30173	2608.04933	2612.30173v1#bib.bib62	id	DIME: A Dynamically Grounded Interactive-Environment Memory System for Embodied Agents
+2612.30173	2502.09560	2612.30173v1#bib.bib65	title	EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents
+2612.30173	2610.10409	2612.30173v1#bib.bib67	id	RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments
+2612.30173	2607.08448	2612.30173v1#bib.bib74	id	Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents
+2612.30215	2609.39207	2612.30215v1#bib.bib9	id	ASENA: Self-evolving Agents for Embodied Navigation
+2612.30215	2610.39446	2612.30215v1#bib.bib48	id	Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory
+rua-arena	2603.22435	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=11	id	CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation
+rua-arena	2610.23479	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=11	id	HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
+rua-arena	2607.00272	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=12	id	ASPIRE: Agentic /Skills Discovery for Robotics
+rua-arena	2610.18867	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=12	id	EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence
+rua-arena	2610.26848	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=12	id	Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-policy
+rua-arena	2610.34649	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=12	id	RobotAgentBench: Towards Open-world Robot Autonomy
+rua-arena	2611.33915	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=12	id	SEEK: Self-Evolution through Execution Knowledge for Robot-Use Agents
+rua-arena	2611.37041	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=12	id	RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies
+rua-arena	2612.04362	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=12	id	EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments
+rua-arena	2612.06021	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=12	id	Fast-RUA: Post-Training a Real-Time Robot-Use Agent
+rua-arena	2606.19980	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=13	id	ENPIRE: Agentic Robot Policy Self-Improvement in the Real World
+rua-arena	2607.08448	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=13	id	Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents
+rua-arena	2609.27308	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=13	id	EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics
+rua-arena	2610.01939	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=13	id	Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens
+rua-arena	2610.18792	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=13	id	SEAR: Self-Evolving Agentic Robotics
+rua-arena	2611.01560	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=13	id	Democratizing Robot-Use Agents: A Unified Harness with Open Models
+rua-arena	2611.12177	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=13	id	Embodied First Exam
+rua-arena	2611.18562	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=13	id	Training Reasoning Models in Simulation to Natively Use Real Robots
+rua-arena	2612.02930	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=13	id	What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment
+rua-arena	2612.17172	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf#page=13	id	PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
+2612.29497	2607.05369	2612.29497v1#bib.bib9	id	GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks
+2612.29497	2603.22435	2612.29497v1#bib.bib3	title	CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation
+2612.29497	2607.00272	2612.29497v1#bib.bib2	id	ASPIRE: Agentic /Skills Discovery for Robotics
+2612.29497	2609.30233	2612.29497v1#bib.bib18	id	Coding Agents for Generalized Task and Motion Planning Problems
+2612.29497	2606.19980	2612.29497v1#bib.bib13	id	ENPIRE: Agentic Robot Policy Self-Improvement in the Real World
+2612.29980	2609.12541	2612.29980v1#bib.bib16	id	Agent as Policy for Robotic Manipulation
+2612.29980	2607.00272	2612.29980v1#bib.bib25	id	ASPIRE: Agentic /Skills Discovery for Robotics
+2612.29980	2609.27308	2612.29980v1#bib.bib32	id	EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics
+2612.29980	2612.06252	2612.29980v1#bib.bib51	id	Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates
+2612.30328	2609.10522	2612.30328v1#bib.bib17	id	Show-Harness: Just a VLM Agent Can Play Robots
+2612.30328	2603.22435	2612.30328v1#bib.bib14	title	CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation
+2612.30328	2607.00272	2612.30328v1#bib.bib36	id	ASPIRE: Agentic /Skills Discovery for Robotics
+2612.30328	2607.08448	2612.30328v1#bib.bib16	id	Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents
+uni-memrsi	2609.39018	https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf#page=15	id	Make Code as Policy Great Again: Frontier Agents Write, Call, and Evolve Robot Tools
+uni-memrsi	2610.02459	https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf#page=15	id	OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies
+uni-memrsi	2610.23479	https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf#page=15	id	HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World
+uni-memrsi	2609.12541	https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf#page=16	id	Agent as Policy for Robotic Manipulation
+uni-memrsi	2609.24170	https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf#page=16	id	An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond
+uni-memrsi	2610.01939	https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf#page=16	id	Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens
+uni-memrsi	2611.34750	https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf#page=16	id	SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator
+uni-memrsi	2612.07080	https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf#page=16	id	BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies
+uni-memrsi	2612.11024	https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf#page=16	id	R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents
+uni-memrsi	2607.08448	https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf#page=17	id	Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents
+2611.04226	2609.37359	2611.04226v2#bib.bib2	id	Encore: Few-Shot Agentic Discovery of Manipulation Strategies
+2611.04226	2610.01939	2611.04226v2#bib.bib12	id	Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens
+2611.04226	2603.22435	2611.04226v2#bib.bib13	title	CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation
+2611.04226	2607.08448	2611.04226v2#bib.bib14	id	Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents
+2611.04226	2607.06990	2611.04226v2#bib.bib22	title	A Closed-Loop Multi-Agent Framework for Robust Multi-Robot Manipulation
+2611.04226	2605.11951	2611.04226v2#bib.bib24	title	From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation
+2612.30218	2609.39915	2612.30218v1#bib.bib42	id	NavHarness: Adaptive Goals for Agentic Vision-Language Navigation
+2612.30218	2502.09560	2612.30218v1#bib.bib43	title	EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents
+2612.30258	2603.22435	2612.30258v1#bib.bib12	id	CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation
+2612.30258	2502.19417	2612.30258v1#bib.bib36	id	Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models
+2612.30179	2609.38982	2612.30179v1#bib.bib65	id	SimEX: Simulation-Integrated Robotics AutoResearch
+2612.30179	2607.00272	2612.30179v1#bib.bib66	id	ASPIRE: Agentic /Skills Discovery for Robotics
+2612.30380	2502.19417	2612.30380v1#bib.bib14	title	Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models

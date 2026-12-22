@@ -1,0 +1,5 @@
+Box Packing only. Counts are grip-command transitions, not confirmed grasps or accepted boxes.
+episode	steps	left_nonpositive_to_positive	right_nonpositive_to_positive
+0	5741	24	24
+45	5705	24	24
+90	5746	24	24

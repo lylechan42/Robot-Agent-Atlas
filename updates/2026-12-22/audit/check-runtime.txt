@@ -1,0 +1,9 @@
+SmolVLA fixed input, request to host action chunk. Separate LIBERO-Object rollouts, one action used per call.
+python: n=100, mean 490.755 ms/request, 9.815 ms/generated step at horizon 50, success 172/200, by task [17, 18, 17, 19, 17, 10, 18, 20, 20, 16]
+cpp_q8_0: n=100, mean 308.030 ms/request, 6.161 ms/generated step at horizon 50, success 166/200, by task [12, 16, 19, 19, 19, 16, 20, 9, 17, 19]
+RosVLA cached inputs, batch 1, four steps. Triton + graph median 0.4402 ms
+pytorch: median 3.4994 ms, gain 7.9496x
+pytorch + cuda graph: median 0.4967 ms, gain 1.1284x
+Offline discrete predictions across 10 scenarios: 211/211 agree
+pytorch: 160/211 correct, micro 75.83%, macro 77.08%
+triton: 160/211 correct, micro 75.83%, macro 77.08%

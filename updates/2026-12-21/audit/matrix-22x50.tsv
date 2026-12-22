@@ -1,0 +1,10 @@
+left	right	full_full	full_other	full_missing	other_full	other_other	other_missing	missing_full	missing_other	missing_missing
+only	only	553	0	0	0	292	0	0	0	255
+only	walloss_fixed	417	70	66	64	128	100	48	107	100
+only	era0	405	90	58	78	136	78	55	124	76
+only	gigabrain	405	86	62	63	133	96	56	123	76
+only	worldscape	417	87	49	60	133	99	47	115	93
+only	atom_v5_mc3000	426	64	63	57	104	131	55	87	113
+only	selector5	467	54	32	42	189	61	36	69	150
+only	selector6	467	54	32	50	163	79	47	78	130
+selector5	selector6	527	12	6	24	267	21	13	16	214

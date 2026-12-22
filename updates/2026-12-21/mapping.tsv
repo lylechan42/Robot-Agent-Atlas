@@ -1,0 +1,36 @@
+﻿intake	id	node	action	type	source
+AstraBrain-Agent	2612.30173	AstraBrain-Agent	added	paper	https://arxiv.org/abs/2612.30173v1
+WorldWalker	2612.30215	WorldWalker	added	paper	https://arxiv.org/abs/2612.30215v1
+RUA-Arena	rua-arena	RUA-Arena	added	paper	https://raw.githubusercontent.com/xwzhang221/rua-arena/6ba58a1675845f50b779a43875fb84935953bed5/website/static/paper/RUA-Arena_ICML2027.pdf
+Metamorphysics	2612.29337	Metamorphysics	added	paper	https://arxiv.org/abs/2612.29337v1
+EdgeRunner	2612.29497	EdgeRunner	added	paper	https://arxiv.org/abs/2612.29497v1
+InterHarness	2612.29980	InterHarness	added	paper	https://arxiv.org/abs/2612.29980v1
+DexSkydive	2612.30130	DexSkydive	added	paper	https://arxiv.org/abs/2612.30130v1
+RelVerify	2612.30140	RelVerify	added	paper	https://arxiv.org/abs/2612.30140v1
+RDUA	2612.30328	RDUA	added	paper	https://arxiv.org/abs/2612.30328v1
+Uni-MemRSI	uni-memrsi	Uni-MemRSI	added	paper	https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf
+Diagnosis-Guided Adaptive Recovery	2611.04226	Diagnosis-Guided Adaptive Recovery	added	paper	https://arxiv.org/abs/2611.04226v2
+Etak	2612.30218	Etak	added	paper	https://arxiv.org/abs/2612.30218v1
+LOGIC	2612.30258	LOGIC	added	paper	https://arxiv.org/abs/2612.30258v1
+Near-miss judges	2612.30279	Near-miss judges	added	paper	https://arxiv.org/abs/2612.30279v1
+CyberStudio	2612.30179	CyberStudio	added	paper	https://arxiv.org/abs/2612.30179v1
+Executable but Not Composable	2612.30380	Executable but Not Composable	added	paper	https://arxiv.org/abs/2612.30380v1
+RoboDojo 22×50	robodojo-22x50	RoboDojo 22×50	revised	data	https://huggingface.co/datasets/YuhengSSS/robodojo-22x50-sys2-sys1-eval/tree/ee4950e09edbb24f1bf42d3ae5dfdff02028d5d1
+RUABench · HF	ruabench-hf	RUABench · HF	revised	data	https://huggingface.co/datasets/RLinf/RUABench/tree/9e2ee2ae2046d79d08cd3eb7724f62dfe2aee7cc
+OAR · EP-100 & Robocurve	oar-21	OAR · EP-100 & Robocurve	added	data	https://huggingface.co/datasets/open-agentic-robotics/OpenAgenticRobotics/tree/9024f111918759f084ad50ce4c9ed4db1d4f92ac
+Duplex C2	duplex-c2	Duplex C2	added	data	https://huggingface.co/datasets/gavinlaw/robot-duplex-agent-c2-data/blob/7bbfaf6f50f68b1887f9eaf90eb1ea181b377f32/20261219T211500Z/rda/libero-events/episodes.json
+Fast-RUA · FR3 replays	fast-replays	Fast-RUA · FR3 replays	added	data	https://huggingface.co/datasets/HarrisonPENG/Fast-RUA-replays/tree/b0a53db49deafdf052086894853e2e56b6a02ba6
+Fast-RUA · TRON2	fast-tron2	Fast-RUA · TRON2	added	code	https://github.com/zengxiong111/Fast-RUA-Duplex-TRON2/tree/a567d64e00ec72e64e3ced2e6900d31834d4d634
+VLA Praxis	vla-praxis	VLA Praxis	added	code	https://github.com/ZIYUEZHANG0731/VLA-Praxis/tree/70d9501d7414bd5e8f599f3cfcc410e433b2127d
+SimCheck	simcheck	SimCheck	added	code	https://github.com/kennyxiexie/simcheck/tree/9758528412e7d67edc8560a3879048b163ecd176
+RoboAide	roboaide	RoboAide	added	benchmark	https://github.com/changxuanfan/RoboAide/tree/04dfcfb99e9d97cad213bf2a76bf17a84995556b
+RUA Research · Qwen4	qwen4-order	RUA Research · Qwen4	added	code	https://github.com/siddhartha-yz/RUA-research/tree/d8fc438e18abe65bc8c4e42f3bb92a149b1b2f8f/results/qwen4-rolling/decision
+AirDive · RGB-D	repo-airdive	AirDive · RGB-D	revised	code	https://github.com/modaxiansheng/AirDive/tree/9d578b06dc71a34140c32081778974a01845eb3c
+LIBERO-Safety RSI	libero-safety-rsi	LIBERO-Safety RSI	revised	code	https://github.com/Kitty051201/aspire-rsi/tree/7c6e3678e2f79123e7fb0c4219d4aa02d1944464
+Embodive	github-anaqwq-embodive	Embodive	revised	code	https://github.com/AnAQwQ/Embodive/tree/25d35b15d09f569854653fb6b7432ac92171c84b
+Hebbian RUA	github-hebbian-robotics-rua	Hebbian RUA	revised	code	https://github.com/Hebbian-Robotics/rua/tree/da048a4be8542035a8313bea4bb62776ade89970
+AgentDexter	agentdexter	AgentDexter	revised	blog	https://github.com/AgentDexter-Robotics/agentdexter-robotics.github.io/tree/31b739654e88cc17a56df626e0d9c4dd9df7a8a1
+RoboSimReady / code	github-robosimready-code	RoboSimReady / code	revised	code	https://github.com/RoboSimReady/code/tree/0bed78405df933d52824a90ab04bec4c5bea15d6
+Embodied Bench · Timing	embodied-bench-calibration	Embodied Bench · Timing	added	code	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/tree/b4d43ef397face98e6df2a878b9828d5a8d92ec1/docs/physics/calibration
+World-RUA-4B	world-rua-4b	World-RUA-4B	added	code	https://huggingface.co/TuWaveGod/World-RUA-4B/tree/6b42ab618f405bbfe5dc9d9f741d18ad6ad47c2b/models
+Loop-RUA	loop-rua	Loop-RUA	revised	data	https://huggingface.co/datasets/Zephyr271828/loop-rua-robodojo-rollouts/blob/42ae8a9661519a8e35facf8d56b2a72a48d9ae05/pilot-146-fn-006/validation/summary.json

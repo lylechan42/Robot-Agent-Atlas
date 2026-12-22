@@ -1,0 +1,6 @@
+﻿configuration	N	score_missing	success	rate_pct	only_failed_variant_passed	only_passed_variant_failed	both_scored_vs_only	only_wins_if_both_scored	variant_wins_if_both_scored	all_scored_N	all_scored_success	all_scored_rate_pct
+S2 only	1100	255	553	50.273	0	0	845	0	0	452	377	83.407
+WALL-OSS	1100	266	529	48.091	112	136	679	70	64	452	369	81.637
+Era-0	1100	212	538	48.909	133	148	709	90	78	452	360	79.646
+GigaBrain	1100	234	524	47.636	119	148	687	86	63	452	367	81.195
+WorldScape	1100	241	524	47.636	107	136	697	87	60	452	370	81.858

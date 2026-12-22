@@ -1,0 +1,28 @@
+﻿collection	split	unit	denominator	numerator	additional_field	value
+RoboLumine	native	episode pairs	1500	1098	OpenVLA	1127
+RoboLumine	yaw_m30	episode pairs	1500	1056	OpenVLA	45
+RoboLumine	yaw_p30	episode pairs	1500	1069	OpenVLA	77
+RoboLumine	gain	episode pairs	300	176	OpenVLA	217
+RoboLumine	combined	episode pairs	300	186	OpenVLA	15
+RoboLumine	recovery	episode pairs	100	72	OpenVLA	41
+RoboLumine	timed	episode pairs	300	139	OpenVLA	8
+LIBERO-Safety RSI	L0	valid states	179	132	violation	7
+LIBERO-Safety RSI	L2	valid states	200	158	violation	4
+Uni-MapX	astra	scored episodes	230	227	turns	3459
+Uni-MapX	neon	scored episodes	230	198	turns	2198
+DataEngine-X5-9547	align_blocks	episode IDs	3161	3161	total frames	542903
+DataEngine-X5-9547	swap_blocks	episode IDs	3187	3187	total frames	1776343
+DataEngine-X5-9547	cover_blocks	episode IDs	3199	3199	total frames	2192967
+IEEF	IEEF	tasks	8		mean score	76.875
+IEEF	official_baseline	tasks	8		mean score	21.875
+IEEF	IEEF	observation pairs	784	73	opening with full execution	66
+RT-AgentBench	delay_ms=50	scripted episode	20	20	median reaction ms	50
+RT-AgentBench	delay_ms=100	scripted episode	20	20	median reaction ms	150
+RT-AgentBench	delay_ms=150	scripted episode	20	20	median reaction ms	150
+RT-AgentBench	delay_ms=250	scripted episode	20	20	median reaction ms	300
+RT-AgentBench	delay_ms=350	scripted episode	20	6	median reaction ms	600
+RT-AgentBench	delay_ms=500	scripted episode	20	11	median reaction ms	550
+RT-AgentBench	delay_ms=750	scripted episode	20	0	median reaction ms	800
+RT-AgentBench	delay_ms=1000	scripted episode	20	0	median reaction ms	800
+RUABench	.hdf5	lossless paths	6264	6264	light paths	6264
+RUABench	.mp4	lossless paths	14088	14088	light paths	14088

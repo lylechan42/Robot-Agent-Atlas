@@ -1,0 +1,38 @@
+source	query_or_url	matches	returned	scope_or_evidence
+GitHub search	"""ultrafast-bench"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	5	5	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""GR00T"" ""coding agent"" ""inference"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	374	100	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""VLA"" ""agent-built"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	104	100	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""VLA"" ""agentic"" ""kernels"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	949	100	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""VLA"" ""CUDA"" ""Codex"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	212	100	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""VLA"" ""Triton"" ""claude code"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	58	58	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""Lento"" ""inference"" ""GPU"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	471	100	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""Ultrafast-Embodied"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	2	2	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""FlashRT"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	81	81	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""robot"" ""agent-built"" ""inference engine"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	140	100	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""robot"" ""inference engine"" ""coding agent"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	459	100	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""VLA"" ""code agent"" ""inference"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	962	100	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""VLA"" ""auto-tuning"" ""kernels"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	21	21	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""VLA"" ""agentic"" ""inference engine"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	355	100	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""VLA inference"" in:name,description is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	66	66	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""VLA acceleration"" in:name,description is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	1	1	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""VLA"" ""agent optimization"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	263	100	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""robotics"" ""ultrafast"" ""kernel"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	208	100	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""pi0"" ""Triton"" ""Codex"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	14	14	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""vla"" ""autoresearch"" ""kernel"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	83	81	Sorted by updated, cap 100. Repo discovery only.
+GitHub search	"""Kernel agent"" ""robotics"" in:readme is:public fork:false created:2025-01-01..2026-12-22T08:01:00Z"	72	72	Sorted by updated, cap 100. Repo discovery only.
+arXiv API	"arXiv Query: search_query=(all:""vision-language-action"" OR all:""VLA"" OR all:""GR00T"") AND (all:""CUDA"" OR all:""Triton"" OR all:""kernel optimization"" OR all:""inference engine"" OR all:""coding agent"")&id_list=&start=0&max_results=200"	63	63	Sorted by latest revision, cap 200. First submission from 2025 to 2026-12-22 08:01 UTC for screening.
+arXiv API	"arXiv Query: search_query=(all:""robotics"" OR all:""VLA"" OR all:""embodied"") AND (all:""automatic kernel"" OR all:""kernel generation"" OR all:""kernel agent"" OR all:""GPU kernel"" OR all:""agent-built"" OR all:""ultrafast"")&id_list=&start=0&max_results=200"	94	94	Sorted by latest revision, cap 200. First submission from 2025 to 2026-12-22 08:01 UTC for screening.
+arXiv API	"arXiv Query: search_query=all:""ultrafast-bench"" OR all:""ultrafast-embodied"" OR all:""FlashRT""&id_list=&start=0&max_results=200"	6	6	Sorted by latest revision, cap 200. First submission from 2025 to 2026-12-22 08:01 UTC for screening.
+arXiv API	"arXiv Query: search_query=(all:""coding agents"" OR all:""agentic"" OR all:""coding agent"") AND (all:""inference engines"" OR all:""kernel optimization"" OR all:""GPU kernels"")&id_list=&start=0&max_results=200"	226	200	Sorted by latest revision, cap 200. First submission from 2025 to 2026-12-22 08:01 UTC for screening.
+arXiv API	"arXiv Query: search_query=(all:""robot"" OR all:""VLA"") AND (all:""kernel"" OR all:""hardware"" OR all:""speedup"") AND all:""inference""&id_list=&start=0&max_results=200"	652	200	Sorted by latest revision, cap 200. First submission from 2025 to 2026-12-22 08:01 UTC for screening.
+GitHub reference	https://github.com/ultrafast-bench/ultrafast-bench/tree/386cc8265c97b4a910caaf94bc313f7ede6aea7a			Method comparison only. The 8 h agent rewrites DeepSeek-V4.1-Flash internals. A separate offline verifier tests locked files, numerical output and CUDA event timing. No robot outcome.
+GitHub reference	https://github.com/ultrafast-bench/ultrafast-zoo/tree/493102c5b770bd7dc09ed57dd263bad7b8563492			Method comparison only. Repository lists 24 compressed solve logs and 14 eight-hour leaderboard configurations. The archived Astra endpoint at 39.21 h differs from the 24 h snapshot. These are LLM jobs, not GR00T or Lento development logs.
+GitHub reference	https://github.com/rocPAI-Forge/vla-hip/tree/ae1b5c829d9ff41ecd95abf5b03be680cb555ad1			Supports 2612.13120. AGENTS.md and a numerical gate do not by themselves establish authorship by an agent.
+GitHub reference	https://github.com/rafiqul713/smolvla-libero-onnx/tree/11f9afad003d3888320df5cea811be5ca6041ae2			Supports 2609.14146. Recounted the public main and paired suites from 17 JSON files. No model execution or independent export of the ONNX graphs.
+GitHub reference	https://github.com/KittenML/inferencekit/tree/6352d43dc5dc3ded6342582dc4bca559d7c1d126			General optimization tooling. No robot-specific comparison identified in the README.
+GitHub reference	https://github.com/crit-labs/crit/tree/8a7b833842a4579d3a15dc7ee03565ef6129033f			LLM engine generation. No robot-specific evaluation identified in the README.
+GitHub reference	https://github.com/RLinf/RUAInfer/tree/9ce3a5c019e31e929b23b445cf0327cb09f309a6			Inference and control decoupling for planners and observers. No credit assigned to a coding agent from a workflow guide alone.
+Blog	https://anydevice.ai/blogs/anydev-auto/			Linked to 2612.10445v2. Sections 1, 3 and 4 specify the split between 19 human revisions and the later agent replay audit.
+Paper	https://arxiv.org/abs/2612.15505v1			AMMO reports vLLM results, excluded as a standalone robot study.
+Paper	https://arxiv.org/abs/2612.22083v1			Optimizer agent for VLA post-training. Lead for a future RDA training review, outside this inference-engine pass.
+Catalogue	https://ultrafast-bench.github.io/			Index for decoding experiments. Verified repository data separately.

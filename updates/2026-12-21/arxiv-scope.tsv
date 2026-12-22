@@ -1,0 +1,24 @@
+﻿source	query_or_category	pulled	notes
+arXiv	https://arxiv.org/list/cs.AI/new	480	2026-12-18 unchanged vs 12-20, 8706b50405d607ef3f3c08d2f3abba9c28a3c08f61438b944e713e28a588f7ea
+arXiv	https://arxiv.org/list/cs.CL/new	192	2026-12-18 unchanged vs 12-20, 644a94ac9c389b28ac6a1de68a62571a4b6fb1e2fc43627adbc6a8e749872061
+arXiv	https://arxiv.org/list/cs.CV/new	321	2026-12-18 unchanged vs 12-20, ac779b256552aaf0a40b03f984efc2e99ea531d990b4cb1c43a2fb87b03b39f8
+arXiv	https://arxiv.org/list/cs.ET/new	12	2026-12-18 unchanged vs 12-20, 6d5862046bc43808a4a452923e6a21c5847e3914e591a315046396a74383242e
+arXiv	https://arxiv.org/list/cs.HC/new	42	2026-12-18 unchanged vs 12-20, 06886dec47df3ad0cd71187907970e5f66d6c66d57cde5e4f8660d2c41164c20
+arXiv	https://arxiv.org/list/cs.LG/new	480	2026-12-18 unchanged vs 12-20, 1a78bd9f91621ec4d9facac890aa2915f522e4a07e5ddbd17ca9c1cc2ad4a3e9
+arXiv	https://arxiv.org/list/cs.MA/new	24	2026-12-18 unchanged vs 12-20, fe3050497a3b1b6fb19f0a2c75af7f98d1226538cd35619400699ff0caeb0f0f
+arXiv	https://arxiv.org/list/cs.RO/new	150	2026-12-18 unchanged vs 12-20, a71568455ebbcfc714d7868f01316c0a5b3a9355368dec13e81bbc24abd9e42a
+arXiv	https://arxiv.org/list/cs.SE/new	68	2026-12-18 unchanged vs 12-20, bb490ea879dc75a9f47717781b517940865ebc84dde2fb7a66b5c252b975a193
+arXiv	https://arxiv.org/list/cs.SY/new	55	2026-12-18 unchanged vs 12-20, afc335edd282bb65fb2238d92a8d921b0dfaf27950fe21c7269161fb53a42fc0
+arXiv	https://arxiv.org/list/cs.RO/recent	50	latest date shown 2026-12-18, first visible page
+arXiv	https://rss.arxiv.org/rss/cs.RO	0	RSS built Sunday, Dec 20 05:00 UTC. Empty weekend channel.
+arXiv	https://info.arxiv.org/help/availability.html#announcement-schedule	-	Thursday 14:00–Friday 14:00 US Eastern usually announced Sunday 20:00 ET, corresponding to Monday 09:00 Singapore in December. No per-item release timestamp claimed.
+arXiv API	arXiv Query: search_query=cat:cs.RO&id_list=&start=0&max_results=180, sortBy=lastUpdatedDate, descending	180	current.xml fetched 2026-12-21T03:17:05Z, updated 12-17 19:00 UTC inclusive to 12-21 03:15 UTC: 84 in band, 84 distinct additional versions (61 v1), 0 also in Dec 20 metadata of 1901, ids already among 461 reviews: 2612.25045
+arXiv API	"arXiv Query: search_query=cat:cs.RO AND submittedDate:""202612171901 TO 202612210315""&id_list=&start=0&max_results=300, sortBy=submittedDate, descending"	58	recent2.xml fetched 2026-12-21T03:17:57Z, updated 12-17 19:00 UTC inclusive to 12-21 03:15 UTC: 58 in band, 0 distinct additional versions (0 v1), 0 also in Dec 20 metadata of 1901, ids already among 461 reviews: none
+arXiv API	"arXiv Query: search_query=(all:robot OR all:robotics OR all:embodied OR all:robotic OR all:manipulation OR all:humanoid) AND submittedDate:""202612171900 TO 202612210315""&id_list=&start=0&max_results=500, sortBy=submittedDate, descending"	74	cross-2.xml fetched 2026-12-21T03:19:16Z, updated 12-17 19:00 UTC inclusive to 12-21 03:15 UTC: 74 in band, 13 distinct additional versions (13 v1), 0 also in Dec 20 metadata of 1901, ids already among 461 reviews: none
+arXiv API	"arXiv Query: search_query=cat:cs.RO AND submittedDate:""202612181117 TO 202612210315""&id_list=&start=0&max_results=200, sortBy=submittedDate, descending"	1	increment-retry.xml fetched 2026-12-21T03:26:32Z, updated 12-17 19:00 UTC inclusive to 12-21 03:15 UTC: 1 in band, 0 distinct additional versions (0 v1), 0 also in Dec 20 metadata of 1901, ids already among 461 reviews: none
+Awesome-RUA	https://hushuguo.github.io/Awesome-RUA/	230	Latest displayed date 12-17. 27 links in scope not matching a known id as a substring, before alias review. Used only for discovery.
+Web	"""robot-use agent"" ""december"" after:2026-12-18"	-	Date filter also returned earlier work, no publication dates inferred from crawl dates.
+Web	"""robotics"" ""coding agent"" ""self-improvement"" after:2026-12-18"	-	Same date caveat. Berkeley toolkit announcement dated 12-17.
+arXiv IDs	2612.30258v1 2612.30279v1 2612.30218v1 2611.04226v2	4	Read HTML methods, results and limitations. 2611.04226v2 already reported as a Dec 18 repository PDF, not a new experiment. Compared with v1.
+arXiv revisions	2612.25045v1 vs v2	2	NavMoments only changes acknowledgements in extracted body text. Keep baseline version for evidence.
+arXiv API follow-up	cat:cs.RO sorted by lastUpdatedDate, 255 records, and submittedDate:[202612181117 TO 202612210315]	0	Broader recheck timed out and incremental check initially hit a rate limit. A bounded retry succeeded with the single previously known last record. Counts refer to the saved snapshots only.

@@ -1,0 +1,32 @@
+Synthetic 49 -> 16: mean, covariance, orthogonality and trace checks passed
+Synthetic only: relative change in K_psi under reversed pose weights 0.08362
+Groups G1..G5: driver and geometry draws agree, runtime base/zero/mount checks passed
+Bundled config: head and dynamics at point estimates
+Synthetic optional 30x30 dynamics: positive scales and 4 ms delay grid passed
+left workspace samples 100 K (16, 33) kappa 1.37
+K mu, camera covariance, geometry SD and gamma checks passed
+non-matching psi entries {'link': 18, 'gravity': 2, 'intrinsics': 4} models diagnostic/runtime M5G M4
+If using psi_hat minus psi_s literally: largest shift change base_ry -4.3541 mrad or mm
+shift in mrad/mm ordered base, zero J2..5, wrist [0.0, 0.0, 0.0, 0.0, -0.0, -0.0, -0.0, 0.0, 0.0, -0.0, -0.2469, 0.154, 0.0026, -0.228, -0.3858, 3.4866]
+G5 marginal SD in mrad/mm [6.8466, 3.2395, 2.2373, 1.5566, 2.2963, 3.9599, 5.2515, 5.7236, 3.4363, 4.5222, 2.4734, 2.6117, 2.0824, 1.3534, 1.4568, 2.0317]
+G2 J2 SD mrad 0.4744
+G4 J2 SD mrad 7.3861
+G5 J2 SD mrad 5.2515
+geometry max standardized mean error 0.00949 relative covariance error 0.01266
+wrist residual max standardized mean error 0.01529 relative covariance error 0.01446
+cam_ry vs cam_tx correlation target/draw -0.75861 -0.7558
+Illustrative mount-only x SD (mm), joint vs independent margins 0.9249 1.8807
+right workspace samples 100 K (16, 33) kappa 1.0
+K mu, camera covariance, geometry SD and gamma checks passed
+non-matching psi entries {'link': 18, 'intrinsics': 4} models diagnostic/runtime M5 M5B
+If using psi_hat minus psi_s literally: largest shift change base_ry -7.5519 mrad or mm
+shift in mrad/mm ordered base, zero J2..5, wrist [1.3006, 2.4497, -0.6019, 0.624, -0.6819, 0.681, 1.7448, -1.5497, 1.725, -0.2284, -0.0693, -0.7116, 0.6052, -0.0854, -0.3075, 2.7717]
+G5 marginal SD in mrad/mm [5.1668, 4.1721, 2.2095, 1.1816, 1.5904, 3.4096, 6.9992, 5.7557, 1.8796, 3.8119, 3.0087, 2.8475, 2.6287, 1.1501, 1.4633, 1.7637]
+G2 J2 SD mrad 0.8539
+G4 J2 SD mrad 9.0288
+G5 J2 SD mrad 6.9992
+geometry max standardized mean error 0.00987 relative covariance error 0.01673
+wrist residual max standardized mean error 0.00484 relative covariance error 0.00881
+cam_ry vs cam_tx correlation target/draw -0.82714 -0.82471
+Illustrative mount-only x SD (mm), joint vs independent margins 0.8006 1.8303
+G5 seed count per arm: 20000

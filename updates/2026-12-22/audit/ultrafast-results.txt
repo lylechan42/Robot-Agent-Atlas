@@ -1,0 +1,18 @@
+5090 cpu (mean of two length summaries, ms) 11.6412 -> 4.7207, 2.466x
+5090 model (mean of two length summaries, ms) 7.8968 -> 4.6281, 1.706x
+5090 action thresholds 15/20 pass, overall False
+4090 -> 5090 archived runs, same logical IDs, different systems: 448 -> 447 / 500
+fail to pass 31 pass to fail 32
+Planner per interval, prefill + decode 884.868 -> 248.415 ms, 3.562x
+vllm ten tasks n=2202 intervals, weighted mean 1594.461641 ms, website p90 2591.877 ms
+vllm task 0 step-v1 only, 3 x 5 replan mean 1769.10 ms, mean episode elapsed 107.36 s
+rua ten tasks n=1985 intervals, weighted mean 778.060060 ms, website p90 1173.035 ms
+rua task 0 step-v1 only, 3 x 5 replan mean 731.24 ms, mean episode elapsed 60.31 s
+all gaps 2.049x
+step-v1 first five 2.419x
+step-v1 elapsed 1.780x
+RPent 120 episodes by step limit [600, 1000, 2000] [9, 19, 37]
+rpent_async_opt_003 40 starts, reported counts [7, 13, 19]
+rpent_sync_opt_003 40 starts, reported counts [5, 12, 16]
+Lento-Async (RUAInfer NVFP4, T=0.8) 59 / 120
+PEAR-Native (NVFP4) 44 / 120

@@ -1,0 +1,6 @@
+all phases, held after initial success Counter({'retained': 208, 'lost': 30, 'censored': 3})
+held-out step commands, sustained, hold outcomes 754 70 Counter({'retained': 60, 'failed': 14, 'lost': 8, 'censored': 2})
+held-out point commands, sustained, hold outcomes 645 74 Counter({'retained': 64, 'failed': 10, 'lost': 9, 'censored': 1})
+matching digests 84
+sustained point only, step only, both, neither, exact McNemar p 7 3 67 7 0.34375
+retained, censoring counted as failure point only, step only, both, neither, exact McNemar p 11 7 53 13 0.48068

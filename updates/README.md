@@ -1,0 +1,23 @@
+# Research notes
+
+[Robot Agent Atlas](../README.md) · [Reading list](../data/reading.md) · [Review history](../data/rating-history.tsv)
+
+These notes follow the questions that changed during each review. Each English entry links to the evidence and to a longer Chinese account. Counts and grades describe what was known on the listed date. The [current reviews](../data/paper-reviews.tsv) incorporate later reassessments.
+
+| Date | Research question | Chinese edition |
+| --- | --- | --- |
+| 23 Dec 2026 | [How does RoboRAS turn calibration into domain randomization?](2026-12-23/roboras.md) | [真机标定与域随机化](2026-12-23/roboras-zh.md) |
+| 23 Dec 2026 | [What counts as a completed order in DeployBench?](2026-12-23/brief.md) | [工业工单评测](2026-12-23/brief-zh.md) |
+| 22 Dec 2026 | [Can an agent pass a regression check and lose a skill?](2026-12-22/roboagentlab.md) | [RoboAgentLab 版本验收](2026-12-22/roboagentlab-zh.md) |
+| 22 Dec 2026 | [How much of a practice gain survives a new test?](2026-12-22/evening.md) | [练习与独立验收](2026-12-22/evening-zh.md) |
+| 22 Dec 2026 | [When does faster inference change the next action?](2026-12-22/runtime.md) | [推理速度与动作时机](2026-12-22/runtime-zh.md) |
+| 22 Dec 2026 | [Does a better simulator make the next learner better?](2026-12-22/brief.md) | [智能体与仿真改进](2026-12-22/brief-zh.md) |
+| 21 Dec 2026 | [Where should a robot developer spend its training budget?](2026-12-21/brief.md) | [技能训练预算](2026-12-21/brief-zh.md) |
+| 20 Dec 2026 | [Can a robot pick the right controller before it acts?](2026-12-20/brief.md) | [控制器选择与技能复用](2026-12-20/brief-zh.md) |
+| 18 Dec 2026 | [What should a simulator save from a successful run?](2026-12-18/evening/brief.md) | [仿真的新需求](2026-12-18/evening/brief-zh.md) |
+
+## How to follow the evidence
+
+Start with a paper ID in the [review table](../data/paper-reviews.tsv). Find the corresponding row in a dated `edition.tsv` for the version, source digest and locator. A batch's `mapping.tsv` lists additions and revisions. Its `impact.tsv` explains which earlier papers came back into scope. The `reassessments.tsv` rows give both the original and updated grades, even when a grade stayed the same.
+
+The 18 and 19 December folders contain early screening material. The first complete set of grades is the [20 December baseline](2026-12-20/paper-reviews.tsv). Earlier search notes and editorial records retain their original language. English findings, limits and reassessment reasons are available in the bilingual exports.

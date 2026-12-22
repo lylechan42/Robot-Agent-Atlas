@@ -1,0 +1,7 @@
+Shared (source, session) keys, affected Policy and RD turns: 7 11 10
+id unique in each, shared: 904 2396 0
+session_id unique in each, shared: 877 155 7
+turn_id unique in each, shared: 901 2389 0
+Shared provenance content hashes and image basenames: 0 4
+Policy diagnostic test rows, missing session, session also in train: 181 0 8
+RD diagnostic test rows, missing session, session also in train: 479 1 450

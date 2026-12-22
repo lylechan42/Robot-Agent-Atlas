@@ -1,0 +1,22 @@
+type	name	url
+video	AutoBio · 仿真双臂协作旋下离心管盖	https://github.com/HaochengWang23/SkydivetoLab/blob/f4937529365d27c362297c5eaa0838c41f837fc0/dist/media/skydive-cap-removal-seed101-1x.mp4
+video	单臂真机从蓝盘夹起物体后，Skydive 询问烤盘位置	https://www.xiaohongshu.com/explore/6b22ac84000000001203804c
+video	双臂真机将彩色玩具夹进锅中	https://www.xiaohongshu.com/explore/6b25a017000000001b02b94d
+project	Skydive RoboDojo Trials · 三视角控制双 ARX X5 机械臂	https://github.com/zk-yue/skydive-robodojo-trials
+guide	Robot AGENTS.md · 仿真与真机调试指南	https://github.com/XiaohanLei/robot-agents.md
+video	rua · 六轴机械臂抓起黑板擦	https://www.xiaohongshu.com/explore/6b25622c000000000c00d5e5
+video	AutoBio · 在两个试管架之间转移试管	https://github.com/HaochengWang23/SkydivetoLab/blob/6abc93064e3c3a7a6766dc2a067d76d2f99d442a/dist/media/skydive-tube-transfer-seed101-1x.mp4
+failure	SO-ARM101 敲木鱼第 10 号任务	https://github.com/oopslink/so-arm101/blob/main/docs/08-skydive-log.md
+project	Solved-Dive · 双视角点击控制仿真机械臂	https://github.com/RoboXYZ/Solved-Dive
+video	Solved-Dive · 重试拉开抽屉，放入奶油奶酪	https://github.com/RoboXYZ/Solved-Dive/releases/download/v0.1.0/skydive-drawer.mp4
+project	SuperServo · 跟踪与回放 Skydive 运动轨迹	https://github.com/JIAjindou/SuperServo
+video	SuperServo 真机移花、叠积木与复位	https://www.xiaohongshu.com/explore/6b25e483000000000202df40
+video	双臂按指定颜色顺序叠放四只盘子	https://www.xiaohongshu.com/explore/6b25c6df00000000130049b6
+video	真机叠杯提前松爪，充电头插接也未完成	https://www.xiaohongshu.com/explore/6b22c4040000000013023129
+video	RoboDojo · 在传送带上抓取与首件匹配的物体	https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/match-and-pick-from-conveyor.mp4
+video	RoboDojo · 把四个数字排成最大数	https://github.com/zk-yue/skydive-robodojo-trials/releases/download/demo/arrange-largest-number.mp4
+video	G2 真机抓杯时碰倒水杯	https://www.xiaohongshu.com/explore/6b2539bc000000000d030c9c
+video	OpenArm 2.0 · 仿真圆柱插孔与真机抓罐入箱	https://www.xiaohongshu.com/explore/6b2545b9000000000e00228c
+project	TacDive · 用机械臂按重量分拣，对比两种触觉反馈	https://github.com/flyingc2004/tacdive
+prompt	试提方块判断轻重	https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/docs/skydive-weight-classify.txt
+video	X500 无人机仿真穿越树林	https://www.xiaohongshu.com/explore/6b254247000000000f02a17f

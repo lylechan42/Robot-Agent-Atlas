@@ -1,0 +1,9 @@
+label	saved_step	control_hz	action_horizon	execute_steps	action_dim	files	bytes	paths_in_hf_listing
+panda_gripper/pi05	60000	20	50	50	8	29	12295905850	29
+panda_gripper/gr00t	100000	20	16	16	8	7	6914956869	7
+panda_gripper/fastwam	65877	20	32	32	8	3	12042027216	3
+dual_arx5_gripper/pi05	60000	20	50	50	14	30	12430220364	30
+dual_arx5_gripper/gr00t	40000	20	16	16	14	7	6914978753	7
+dual_arx5_gripper/fastwam	17500	20	32	32	14	3	12042141353	3
+fr3_sharpa/pi05	12000	20	25	8	29	2	13413825619	2
+fr3_sharpa/gr00t	42000	20	25	8	29	8	6914940522	8

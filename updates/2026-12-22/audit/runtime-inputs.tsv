@@ -1,0 +1,5 @@
+key	sha256	url
+smol-latency	db53513cfdc52a03c3a4f2f1a2bfbab7a1eed45a9995873ac3bf34b7e9d7019d	https://raw.githubusercontent.com/SEU-PAISys/Embodied.cpp/156bed151826780e2ce0132f8d0e3540889ae8cd/eval/smolvla_q8_fixed_boundary_20261002.json
+smol-tasks	db8691f6e745424e2466d98e7611b50c7080ff95d782d2ee8fdb78d0537862fd	https://raw.githubusercontent.com/SEU-PAISys/Embodied.cpp/156bed151826780e2ce0132f8d0e3540889ae8cd/eval/smolvla_q8_object_followup_20260930.md
+flow-latency	1113bbd6a45ba5cbf7b6e6073fe655f757f789bd6fa255e87ac364b5f32e75dd	https://raw.githubusercontent.com/ell-hosse/flashflow-vla/4bb657698bf46f195f863068a227c76edde71060/results/bench.csv
+flow-eval	0951beb526db0e246c9c7633a52b0859639d505760c9912e5f142cddd831dd1c	https://raw.githubusercontent.com/ell-hosse/flashflow-vla/4bb657698bf46f195f863068a227c76edde71060/results/eval.json

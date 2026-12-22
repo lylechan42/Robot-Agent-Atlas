@@ -1,0 +1,195 @@
+[
+  {
+    "path": "2026-12-23/brief",
+    "node": "deploybench",
+    "section": "DeployBench",
+    "en": [
+      "What counts as a finished order?",
+      "Across 165 trials, no robot finished a full order. DeployBench shows what we can learn by counting the parts that stayed in place."
+    ],
+    "zh": [
+      "一张工单，怎样才算完成？",
+      "在 165 次试验中，没有机器人完成整张工单。逐件清点最后留下的合格件，才能看出不同系统各自走到了哪一步。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 10,
+      "values": [
+        9.26,
+        7.41,
+        0.74,
+        0
+      ],
+      "en": {
+        "title": "Mean completion",
+        "caption": "15 orders per system",
+        "lead": "Across 165 trials, nine left some accepted parts in place. No system completed an entire order. Counting accepted parts reveals what a binary success score misses.",
+        "labels": [
+          "Gemini 4 Neon",
+          "GPT-6.3 Astra",
+          "Opus 5.5",
+          "8 other systems"
+        ]
+      },
+      "zh": {
+        "title": "平均完成度",
+        "caption": "每系统 15 单",
+        "lead": "165 次试验中只有 9 次留下部分合格件，没有系统交付完整工单。逐件验收能看出整单成功率掩盖的进度差异。",
+        "labels": [
+          "Gemini 4 Neon",
+          "GPT-6.3 Astra",
+          "Opus 5.5",
+          "其余 8 套系统"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-23/roboras",
+    "node": "2612.12589",
+    "section": "RoboRAS",
+    "en": [
+      "How calibration shapes a simulated world"
+    ],
+    "zh": [
+      "从真机标定到仿真训练"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        88,
+        76,
+        74,
+        59
+      ],
+      "en": {
+        "title": "Pick-and-place success",
+        "caption": "100 trials per setup",
+        "lead": "On the Piper robot, the calibrated sampler reached 88% success. The next best configuration reached 76%. Several parameters changed together, so the gain cannot be attributed to correlation alone.",
+        "labels": [
+          "SAEP projection",
+          "Direct covariance",
+          "No randomization",
+          "Hand-tuned"
+        ]
+      },
+      "zh": {
+        "title": "抓放成功率",
+        "caption": "每组 100 次测试",
+        "lead": "Piper 机器人使用标定后的采样器时，抓放成功率达到 88%，次优配置为 76%。两组同时改变了多项参数，无法把增益单独归因于相关性。",
+        "labels": [
+          "等效投影",
+          "直接协方差",
+          "无随机化",
+          "手动设定"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-22/roboagentlab",
+    "node": "2611.39431",
+    "section": "RoboAgentLab",
+    "en": [
+      "The skill that slipped past a regression test"
+    ],
+    "zh": [
+      "验收通过，旧技能却丢了"
+    ]
+  },
+  {
+    "path": "2026-12-22/evening",
+    "node": "rua-arena",
+    "section": "RUA-Arena",
+    "comparison": {
+      "unit": "count",
+      "scale": 36,
+      "values": [
+        23,
+        14,
+        22,
+        16
+      ],
+      "en": {
+        "title": "Held-out tasks passed",
+        "caption": "36 test conditions",
+        "lead": "After practice, RPent solved nine more held-out cases. EmbodiedEvo gained six overall, with eight gains on dual-arm tasks and two fewer successes on single-arm tasks.",
+        "labels": [
+          "RPent · practiced",
+          "RPent · baseline",
+          "Evo · practiced",
+          "Evo · baseline"
+        ]
+      },
+      "zh": {
+        "title": "留出任务通过数",
+        "caption": "36 个测试条件",
+        "lead": "练习后，RPent 多通过了 9 项留出测试，EmbodiedEvo 净增 6 项。后者在双臂场景净增 8 项，在单臂场景少通过 2 项。",
+        "labels": [
+          "RPent 练习后",
+          "RPent 初始",
+          "Evo 练习后",
+          "Evo 初始"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-22/runtime",
+    "node": "ultrafast-embodied",
+    "section": "Ultrafast-Embodied"
+  },
+  {
+    "path": "2026-12-22/brief",
+    "node": "2612.33800",
+    "section": "PRIME",
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        56.5,
+        41.5,
+        30.7
+      ],
+      "en": {
+        "title": "LIBERO success",
+        "caption": "100 RL updates",
+        "lead": "With the number of training updates held fixed, success on LIBERO rose as PRIME increased the variety of simulated environments. The number of attempted trials varied.",
+        "labels": [
+          "512 environments",
+          "128 environments",
+          "32 environments"
+        ]
+      },
+      "zh": {
+        "title": "LIBERO 成功率",
+        "caption": "100 次强化学习更新",
+        "lead": "固定训练更新步数后，PRIME 在 LIBERO 上的成功率随仿真环境种类增加而提高。各组实际尝试次数有所差异。",
+        "labels": [
+          "512 个环境",
+          "128 个环境",
+          "32 个环境"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-21/brief",
+    "node": "2612.29497",
+    "section": "EdgeRunner",
+    "zh": [
+      "如何分配机器人的技能训练预算？"
+    ]
+  },
+  {
+    "path": "2026-12-20/brief",
+    "node": "robodojo-22x50",
+    "section": "RoboDojo"
+  },
+  {
+    "path": "2026-12-18/evening/brief",
+    "node": "2610.23479",
+    "section": "HexaShell"
+  }
+]

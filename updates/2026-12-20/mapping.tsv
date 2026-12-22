@@ -1,0 +1,43 @@
+﻿intake	id	node	action	type	source
+RoboDojo 22×50	robodojo-22x50	RoboDojo 22×50	added	data	https://huggingface.co/datasets/YuhengSSS/robodojo-22x50-sys2-sys1-eval/tree/71d0f77bb8d87a3032620d667f01a0d6b3d358cf
+RoboLumine	robolumine	RoboLumine	added	code	https://github.com/eniac-xi-wang/RoboLumine/tree/eaaa93729f78b98b0bce27c4f6002d9d12ac1d3a
+AgentDexter	agentdexter	AgentDexter	added	blog	https://github.com/AgentDexter-Robotics/agentdexter-robotics.github.io/tree/3bf4917a2aa97b8fdeafd5b921641c0c2993b211
+RT-AgentBench	rt-agentbench	RT-AgentBench	added	benchmark	https://github.com/ErinYu/rt-agentbench/tree/3b6c6c0774ac30f968a008495e15d6d389c18a81
+IEEF	ieef	IEEF	added	code	https://github.com/oj-afraid-student/Temporal-Feedback-for-Robot-Use-Agents/tree/b0c591db8a3181fcc62546384348bec56dcdd4b1
+LiveRUA	liverua	LiveRUA	added	code	https://github.com/boss-server-ops/LiveRUA/tree/2c30b55b4c561b5e10037a4daabda9763d2a33a2
+COHERE	github-physicalrsi-cohere	COHERE · GitHub	revised	code	https://github.com/PhysicalRSI/COHERE/tree/db17252c420b034796827eb0845368c1184c7d36
+LIBERO-Safety RSI	libero-safety-rsi	LIBERO-Safety RSI	added	code	https://github.com/Kitty051201/aspire-rsi/tree/2727ff79f5d5b7d3959228c9299f6d031fb50a0f
+Real2Sim Solver	real2sim-solver	Real2Sim Solver	added	code	https://github.com/SamdianJ/real2sim-solver/tree/3f572c5acdf67f043b05f663963bf7934c5e443b
+RUABench lossless	ruabench-hf	RUABench · HF	revised	data	https://huggingface.co/datasets/RLinf/RUABench/tree/76b58f8572b501aac42a611b1ba93d55ed8096f6
+Uni-MapX	uni-mapx-data	Uni-MapX · Data	added	data	https://huggingface.co/datasets/linsedsd/Uni-MapX-RoboDojo/tree/06b78ce1043e063d728eb7b17779bb5e9ab4c0c1
+DataEngine X5	dataengine-x5-9547	DataEngine X5	added	data	https://huggingface.co/datasets/pufanyi/DataEngine-X5-RoboDojo-9547/tree/8f8e4e04d5484931c4807fb50b4c9c775878ddb5
+FineAct archive	fineact-archive	FineAct archive	added	data	https://huggingface.co/datasets/jungwook2358/pyrualean-fineact-archive-20261220/tree/071da4d58e2d0acb5fdc0c6b6ae626a8f3be7ff4
+RoboWild	robowild-hf	RoboWild · HF	added	data	https://huggingface.co/datasets/xlangai/RoboWild/tree/74aa6fa7fc511c3185667d04cca3ca1ab41fc868
+SPAR	github-manyuan97-spar	SPAR · GitHub	revised	code	https://github.com/manyuan97/spar/tree/1beeabecbd701b15431e3da9e3a0fb98577b5cd48630de252ec67a0f51111c52
+X-as-Policies	x-as-policies-code	X-as-Policies · GitHub	added	code	https://github.com/google-research/x-as-policies/tree/97e7184b02879677e237b8d65578761034dd680f
+EFE	efe-code	EFE · GitHub	added	code	https://github.com/mll-lab-nu/embodied-first-exam/tree/d468b209b7fce65e05e0c1665705ee5472aec618
+RoboHarness	roboharness-code	RoboHarness · GitHub	added	code	https://github.com/BinceQu/RoboHarness/tree/932a6b11c04e432518743d6cabb0488d68804829
+AnyDive	github-jd-opensource-anydive	AnyDive	revised	code	https://github.com/jd-opensource/AnyDive/tree/44fe1c760fad07b3e48c0b0b768cfa19ba70ccc4
+SimpleRUA	github-ctbfl-simplerua	SimpleRUA · Junshan-Huang	revised	code	https://github.com/Junshan-Huang/SimpleRUA/tree/885fbf53ffb9ca8bda2da0ab821441867248b10d
+Fast-RUA	fast-rua-code	Fast-RUA · GitHub	added	code	https://github.com/roboterax/Fast-RUA/tree/76cde4285fe89b47512dc12028fde914704b1dfa
+ToyBlocks	toyblocks-code	ToyBlocks · GitHub	added	code	https://github.com/allenai/ToyBlocks/tree/b07a60605672bffb387293e4536d2f64875cf86c
+Embo-Harness	embo-harness-code	Embo-Harness · GitHub	added	code	https://github.com/DravenALG/Embo-Harness/tree/fdfccb2807787945f77b3daebfd156f417c4b85e
+RUA-Flow	repo-rua-flow	RUA-Flow	revised	code	https://github.com/RoboSova-Team/RUA-Flow/tree/2a52effbb6dd68d1132d7822f915bdb9c725a551
+AirDive	repo-airdive	AirDive · RGB-D	revised	code	https://github.com/modaxiansheng/AirDive/tree/171202d10383ad1a0b21bcd45999bbae59728682
+Embodive	github-anaqwq-embodive	Embodive	revised	code	https://github.com/AnAQwQ/Embodive/tree/2abbee952060d0abf1c8c403dd52c2510c178490
+SkydivetoLab	skydivetolab	SkydivetoLab	revised	code	https://github.com/HaochengWang23/SkydivetoLab/tree/61322502a3d1b498b5aaa2c3d1dd6835c7a9e1ff
+Demo2Eval	demo2eval	Demo2Eval	added	code	https://github.com/SII-LiuLab/Demo2Eval/tree/2dbbb901a17457b0b17d9a1526d2f21a28dac6c7
+Harbor RUA harnesses	harbor-rua-harnesses	Harbor RUA harnesses	added	code	https://github.com/songshuguifish/harbor-rua-harnesses/tree/67e21fc94740067a7dc4c1406009c7316907b969
+Real2Sim Agent Harness	github-alanlinyu-real2sim-agent-harness	Real2Sim Agent Harness	revised	code	https://github.com/AlanLinYu/real2sim-agent-harness/tree/9fb2034129b8c17990f03d2c46ec89c749edf158
+Hebbian RUA	github-hebbian-robotics-rua	Hebbian RUA	revised	code	https://github.com/Hebbian-Robotics/rua/tree/e1a87e8ef918ec005b903aa75c1e837e0c3a9900
+RoboUse-RSI	robouse-rsi	RoboUse-RSI	added	code	https://github.com/DeePhys/RoboUse-RSI/tree/45e1c7750115c5ed518af0e97cc919a176855c55
+ReSoccer	2612.28589	ReSoccer	added	paper	https://arxiv.org/html/2612.28589v1
+3DSceneBench	2612.25847	3DSceneBench	added	paper	https://arxiv.org/html/2612.25847v1
+StED	2612.12927	StED	added	paper	https://arxiv.org/html/2612.12927v1
+Ego2Robot	2612.28251	Ego2Robot	added	paper	https://arxiv.org/html/2612.28251v1
+RUIBench	2611.31115	RUIBench	added	paper	https://arxiv.org/html/2611.31115v1
+SuperSONIC	supersonic-2026	SuperSONIC	added	paper	https://nvlabs.github.io/SuperSONIC/#agentic
+Robot Simulation RSI	robot-simulation-rsi	Robot Simulation RSI	added	course	https://wangjingbo1219.github.io/robot_simulation_rsi_lecture/
+Agents for Dexterous Hands	agents-for-dexterous-hands	Agents for Dexterous Hands	added	blog	https://yliangwu.github.io/agents-for-dexterous-hands/en.html
+Grid agentic robotics	2611.18359	Grid · Agentic Robotics	revised	paper	https://arxiv.org/html/2611.18359v3
+Emelia	2612.16207	Emelia	added	paper	https://arxiv.org/html/2612.16207v1

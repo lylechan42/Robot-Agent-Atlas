@@ -1,0 +1,5 @@
+MuJoCo 3.3.1 NumPy 2.2.5
+4 N | final x [m] 0.031287 -0.031287 0.031287 | max abs replay delta 0 | changed friction x [m] 0.000366
+6 N | final x [m] 0.071661 -0.071661 0.071661 | max abs replay delta 0 | changed friction x [m] 0.000839
+8 N | final x [m] 0.112033 -0.112033 0.112033 | max abs replay delta 0 | changed friction x [m] 0.012996
+10 N | final x [m] 0.152440 -0.152440 0.152440 | max abs replay delta 0 | changed friction x [m] 0.053122

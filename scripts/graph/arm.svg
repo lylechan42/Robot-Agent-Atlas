@@ -1,0 +1,95 @@
+<svg class="ra-machine" viewBox="0 0 480 342" role="img" aria-label="[[Robot gripping a carton over a work surface|机械臂在工作台上方抓取纸箱]]">
+  <defs>
+    <pattern id="raa-grid" patternUnits="userSpaceOnUse" width="64" height="30">
+      <path stroke="var(--etch)" stroke-width=".7" fill="none" d="M0 0 64 30M0 30 64 0"/>
+    </pattern>
+    <pattern id="raa-shade" patternUnits="userSpaceOnUse" width="5" height="5"><path d="m-1 1 2-2M0 5 5 0m-1 6 2-2" stroke="var(--mech)" stroke-width=".65" opacity=".65"/></pattern>
+    <radialGradient id="raa-fade"><stop offset=".58" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="raa-matte"><ellipse cx="240" cy="263" rx="256" ry="83" fill="url(#raa-fade)"/></mask>
+    <g id="raa-bolt"><circle r="3.2" fill="var(--mech)"/><path d="M-1.7 0h3.4" stroke="var(--paper)" stroke-width=".7"/></g>
+    <g id="raa-joint">
+      <circle r="34" fill="var(--lin)"/>
+      <circle r="29" fill="var(--face)" stroke-width="1"/>
+      <circle r="22.8" fill="var(--metal)" stroke-width="1"/>
+      <circle r="20.4" fill="var(--lin)"/>
+      <circle r="13.2" fill="var(--mech)" stroke-width=".8"/>
+      <circle r="9" fill="var(--metal)" stroke="var(--paper)" stroke-width="1"/>
+      <path d="m-3 -4 5 -1 3 4-2 5-5 1-3-5Z" fill="var(--mech)" stroke-width=".6"/>
+      <g fill="var(--mech)" stroke="none"><circle cy="-26" r="1.7"/><circle cy="26" r="1.7"/><circle cx="-22.5" cy="-13" r="1.7"/><circle cx="22.5" cy="-13" r="1.7"/><circle cx="-22.5" cy="13" r="1.7"/><circle cx="22.5" cy="13" r="1.7"/></g>
+      <path d="M-13-11A17 17 0 0 1 7-15M-7 15A17 17 0 0 0 17-3" fill="none" stroke-width=".9"/>
+    </g>
+  </defs>
+  <g class="ra-grid-art">
+    <rect y="145" width="480" height="196" fill="url(#raa-grid)" mask="url(#raa-matte)"/>
+    <g fill="none" stroke="var(--etch)" stroke-width=".85" stroke-dasharray="4 4">
+      <path d="M15 133H452M106 29V309M285 12V319M44 69H447M342 94V316"/>
+      <ellipse cx="335" cy="273" rx="119" ry="49"/>
+    </g>
+    <path d="M51 107A199 199 0 0 1 427 194" fill="none" stroke="var(--ac)" stroke-dasharray="3 5" stroke-width="1.1" opacity=".7"/>
+    <path d="M391 76A152 152 0 0 1 414 124" fill="none" stroke="var(--ac)" stroke-width="1.3"/>
+    <path d="m407 119 7 7 2-9M397 79 390 74l1 9" stroke="var(--ac)" stroke-width="1.3" fill="none"/>
+    <path d="M10 133h10m-5-5v10M45 69h10m-5-5v10M443 69h10m-5-5v10M285 299v12m-6-6h12M43 256v12m-6-6h12M432 214v12m-6-6h12" stroke="var(--mech)" stroke-width="1"/>
+  </g>
+  <g stroke="var(--mech)" stroke-width="1.65" fill="var(--face)" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M225 272 321 225 468 271 365 329Z" fill="url(#raa-shade)" stroke="none" opacity=".66"/>
+    <path d="M245 269 330 230 434 263 348 307Z" fill="var(--lin)"/>
+    <path d="M245 269v10l103 39v-11Z" fill="var(--face)"/>
+    <path d="M348 307v11l86-45v-10Z" fill="var(--metal)"/>
+    <g transform="translate(268 269) scale(1 .55)"><use href="#raa-bolt"/><use href="#raa-bolt" x="78" y="50"/><use href="#raa-bolt" x="143" y="-8"/></g>
+    <path d="M276 258v9c1 28 125 27 125-1v-10" fill="var(--mech)"/>
+    <ellipse cx="338" cy="257" rx="62" ry="21" fill="var(--metal)"/>
+    <path d="M285 243v14c0 22 106 23 106-1v-13" fill="var(--face)"/>
+    <path d="M285 246c0 22 106 23 106-1v7c0 25-106 24-106 1Z" fill="var(--ac)" stroke-width="1"/>
+    <ellipse cx="338" cy="242" rx="53" ry="19" fill="var(--lin)"/>
+    <path d="m294 238 9-39 29-22 29 5 15 17 6 40c-8 19-77 20-88-1Z" fill="var(--face)"/>
+    <path d="M348 191l27 7 7 41c-3 8-16 11-27 12l-5-27Z" fill="var(--metal)" stroke-width="1.1"/>
+    <path d="M346 236c47-4 42-56 18-94L323 63c-3-6-8-13-15-16l-25 4 1 40Z" fill="var(--metal)"/>
+    <g fill="none">
+      <path d="M337 234C426 250 425 139 320 65" stroke-width="8.5"/>
+      <path d="M337 233C426 249 425 138 320 64" stroke="var(--face)" stroke-width="1.45"/>
+      <path d="M349 232C443 236 418 116 314 55" stroke-width="3.8"/>
+    </g>
+    <path d="m315 79 52 111-54 25-49-124Z" fill="var(--face)"/>
+    <path d="m307 82 50 112-17 4-47-109Z" fill="var(--lin)" stroke-width="1"/>
+    <path d="m290 103 33 80m-23-86 33 80" fill="none" stroke-width="1"/>
+    <path d="M308 122l12 29m-7-31 12 29m-8-30 12 29" fill="none" stroke-width="1.7"/>
+    <path d="m324 89 14-7 37 89-11 6Z" fill="url(#raa-shade)" stroke-width=".9"/>
+    <g transform="translate(328 209) scale(1.02 1.035)"><use href="#raa-joint"/></g>
+    <path d="m292 183 14-6 3 7-14 6Z" fill="var(--mech)"/>
+    <path d="M89 122Q83 97 113 85L264 28q39-14 59 15l8 18q5 30-28 43l-167 47-39-13Z" fill="var(--metal)"/>
+    <path d="M102 101 268 29q37-13 53 16L153 113Z" fill="var(--lin)"/>
+    <path d="M102 104 266 39c41-15 65 47 24 64l-168 50Z" fill="var(--face)"/>
+    <path d="m140 100 111-42 2 18-111 39Z" fill="var(--lin)" stroke-width=".95"/>
+    <path d="m138 120 118-42 8 14-123 39Z" fill="var(--metal)" stroke-width="1.1"/>
+    <path d="m149 121 84-30m-81 34 101-35" fill="none" stroke-width=".8"/>
+    <path d="m164 89 10-4 9 23-11 4Z" fill="var(--ac)" stroke-width="1"/>
+    <path d="M103 99C113 66 140 85 166 65L252 31C303 2 342 29 343 85" stroke-width="5.2" fill="none"/>
+    <path d="M103 98C113 65 140 84 166 64L252 30C303 1 342 28 343 84" stroke-width="1.1" stroke="var(--face)" fill="none"/>
+    <path d="M151 69 158 82m64-42 7 14" stroke-width="5"/>
+    <g transform="translate(281 71) scale(1.08)"><use href="#raa-joint"/></g>
+    <path d="M88 122c0-22 9-29 34-31 22-2 32 45 8 59l-16 8-21-9Z" fill="var(--metal)"/>
+    <path d="M83 140v23c0 13 50 16 50-2v-32Z" fill="var(--face)"/>
+    <path d="M117 150v21q12-1 16-9v-27Z" fill="var(--metal)" stroke-width="1"/>
+    <g transform="translate(101 127) scale(.81)"><use href="#raa-joint"/></g>
+    <path d="M85 165v10c5 10 39 12 45-1v-10c-5 9-39 10-45 1Z" fill="var(--ac)"/>
+    <path d="M92 179v10c1 8 29 10 32-1v-9Z" fill="var(--metal)"/>
+    <path d="m65 188 19-10 66 9-14 14-65-4Z" fill="var(--lin)"/>
+    <path d="M65 188v13l70 8v-13Z" fill="var(--face)"/>
+    <path d="m135 196 15-9v11l-15 11Z" fill="var(--metal)"/>
+    <path d="m80 197 39 5" stroke-width="3.1"/>
+    <path d="M67 199 54 211v22l9 6 5-8-4-3v-12l15-14Z" fill="var(--mech)"/>
+    <path d="m138 208 14 14v22l-9 5-6-5 6-7v-12l-16-16Z" fill="var(--metal)"/>
+    <g stroke-width="1.15">
+      <path d="M64 274 104 254 147 271 108 294Z" fill="url(#raa-shade)" stroke="none"/>
+      <path d="M65 225 104 205 146 221 107 243Z" fill="var(--lit)"/>
+      <path d="m65 225 42 18v35l-42-19Z" fill="var(--ac)"/>
+      <path d="M107 243 146 221v35l-39 22Z" fill="var(--rust)"/>
+      <path d="m81 216 7-3 42 17-7 4Z" fill="var(--paper)" opacity=".69"/>
+      <path d="M123 234v13l7-4v-13Z" fill="var(--paper)" opacity=".58"/>
+      <path d="m68 244 15 7v9l-15-7Z" fill="var(--lin)"/>
+      <path d="M71 248v4m3-3v4m2-3v4m3-3v4" fill="none" stroke-width="1"/>
+    </g>
+    <path d="M126 205v6l9 10v17l6 3v-22l-10-13Z" fill="var(--mech)"/>
+    <path d="M71 202v4l-12 9v17l5 3v-15l14-13v-4Z" fill="var(--face)"/>
+  </g>
+</svg>

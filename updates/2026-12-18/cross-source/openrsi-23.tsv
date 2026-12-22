@@ -1,0 +1,24 @@
+﻿task_id	dev_outcome	judge_success	judge_failure	judge_unknown	action_provenance
+AGI-BED	unknown	0	0	10	recorded control channel
+AGI-TABLE	unknown	0	0	10	recorded control channel
+D001	unknown	0	0	10	recorded control channel
+D027	unknown	0	0	10	recorded control channel
+D029	unknown	0	0	10	recorded control channel
+D042	unknown	0	0	10	recorded control channel
+D050	unknown	0	0	10	recorded control channel
+G004	unknown	0	0	10	recorded control channel
+G006	unknown	0	0	10	recorded control channel
+G011	unknown	0	0	10	recorded control channel
+G518	success	10	0	0	recorded leader-arm trajectory
+GM100-BM008	unknown	0	0	10	recorded control channel
+N001	unknown	0	0	10	recorded control channel
+N005	unknown	0	0	10	recorded control channel
+R04062	success	10	0	0	recorded control channel
+R38025	success	10	0	0	recorded control channel
+R44530	success	10	0	0	recorded control channel
+fr3-06	success	5	5	0	recorded control channel
+fr3-duo-01	unknown	0	0	10	recorded control channel
+panda-02	success	10	0	0	recorded control channel
+panda-09	unknown	0	0	10	recorded control channel
+vega-02	unknown	0	0	10	recorded control channel
+vega-06	unknown	0	0	10	recorded control channel

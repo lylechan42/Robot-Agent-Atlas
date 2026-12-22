@@ -1,0 +1,6 @@
+RoboBuilder-Long assemblies: 15
+All joins, all parts within 1, 2, 5, 10 mm: [7, 0, 0, 0, 1]
+Joined, required, parts within 1, 2, 5, 10 mm
+Sum of rows: (31, 65, 0, 1, 6, 12)
+Overall row: (31, 65, 0, 1, 6, 11)
+10 mm counts: [1, 4, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 3]

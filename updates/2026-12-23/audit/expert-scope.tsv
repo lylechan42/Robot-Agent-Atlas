@@ -1,0 +1,5 @@
+file	url	sha256	location
+src/deploybench/tasks/box_packing/README.md	https://raw.githubusercontent.com/robotdeploybench/deploybench/ec655214f80273fed32f7e6d9e24009c2787bba3/deploybench/tasks/box_packing/README.md	e9d38f09477e96ca5bbcb01747a8b46936fe8e6affab42e0b04e8e7b1c2f5417	L3-L8, L45-L50
+src/deploybench/tasks/screw_sorting/README.md	https://raw.githubusercontent.com/robotdeploybench/deploybench/ec655214f80273fed32f7e6d9e24009c2787bba3/deploybench/tasks/screw_sorting/README.md	940c530077d1fdb0d605e514a0bf7157e9069009e67b2261e5a08cbf152d7ac8	L3-L5
+src/deploybench/evaluation/orders.py	https://raw.githubusercontent.com/robotdeploybench/deploybench/ec655214f80273fed32f7e6d9e24009c2787bba3/deploybench/evaluation/orders.py	a87a885d29f697b46e0ced2d414dd7a887dffd593ac41a0db40a505add043440	L39-L55
+src/deploybench/demonstrations/__init__.py	https://raw.githubusercontent.com/robotdeploybench/deploybench/ec655214f80273fed32f7e6d9e24009c2787bba3/deploybench/demonstrations/__init__.py	3bf630de877a8d1f9c5d697c241fecf4b9cdde08b9c715bc8244aca263ba4494	L31-L40

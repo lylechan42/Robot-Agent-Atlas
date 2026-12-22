@@ -1,0 +1,29 @@
+Inputs 34 bytes 281018920
+Inputs with a different hash in the author manifest: ['README.md']
+Unique ids, session ids, (session, turn) keys, provenance hashes: 904 877 904 904
+source [('pi_agent_autodl', 877), ('codex_local', 23), ('codex_autodl', 4)]
+trajectory_unit [('selected_turn', 904)]
+outcome [('unknown', 904)]
+media_status [('recovered', 848), ('no_recorded_media', 56)]
+lerobot_status [('requires_aligned_execution_stream', 904)]
+tools_status [('not_recorded', 904)]
+Message date range, UTC 2026-09-24 2026-10-06 roles [('tool', 33760), ('assistant', 33056), ('user', 921)]
+Rows by distinct task_language strings in JSON tool responses [(0, 63), (1, 801), (2, 38), (3, 2)] distinct strings 84
+Model field distinct incl. null 18 top raw tags [('muse-glimmer-30b', 369), ('gpt-6-astra', 141), ('qwen3.8-27b', 92), ('selfhost/muse-glimmer-30b', 82), ('replay', 69), ('local', 57), ('session', 38), ('codex-auto-review', 14), ('calls', 12)]
+Image references, unique paths, declared bytes 47972 44135 15149798326
+Tool calls 33766 tool messages 33760 most used [('act', 22674), ('move_delta', 2530), ('run_code', 1642), ('move_to', 1028), ('back_project', 844), ('plan', 828), ('read', 628), ('finish', 524), ('segment', 437), ('write', 416), ('view_env_state', 413), ('set_gripper', 324)]
+Calls without matching tool reply in same turn [('act', 4), ('policy_goal', 1), ('finish', 1)]
+Field counts and case-insensitive message text mentions [('908d969e8', 0), ('empty tool schema', 904), ('missing base_commit', 904), ('missing model', 3), ('missing patch', 904), ('missing repository_url', 904), ('missing test_result_json', 904), ('missing turn_id', 3), ('pickcube-v1', 22), ('pushcube-v1', 0), ('stackcube-v1', 0), ('turns with calls', 890), ('turns with finish', 493), ('turns with unpaired calls', 6), ('unnamed tool reply', 64)]
+Rows covering all six figure 13 message clock seconds, A2/A3 [0, 0]
+finish argument counts across all calls [('done', 19), ('failure', 280), ('stuck', 4), ('success', 221)]
+finish with requested_success and episode_status.eval_success 37
+Structured subset (requested status, returned eval_success) counts [(('done', False), 13), (('done', True), 5), (('failure', False), 6), (('success', False), 6), (('success', True), 7)]
+Agent links 0 ['interaction_id', 'export_name', 'link_kind', 'frame_start', 'frame_end']
+xpolicy_joint frames 118 Hz 25 action/state dims [14, 14] not_independently_certified
+xpolicy_eef frames 118 Hz 25 action/state dims [16, 16] not_independently_certified
+l2_a8_lerobot_20260928t230608z frames 85 Hz 20 action/state dims [4, 8] not_independently_certified
+l2_e3_lerobot_20260928t223633z frames 82 Hz 5 action/state dims [7, 8] not_independently_certified
+l1_exports_lerobot_20260928t215416z frames 162 Hz 20 action/state dims [7, 8] not_independently_certified
+l3_lerobot_robosuite_20260928t185449z frames 103 Hz 20 action/state dims [7, 9] not_independently_certified
+l4_fly_robocasa-od-lerobot_20260929t025339z frames 1031 Hz 20 action/state dims [12, 16] not_independently_certified
+Export frames incl. two views of XPolicy 1699 excluding second XPolicy view 1581

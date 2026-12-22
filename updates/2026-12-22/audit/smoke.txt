@@ -1,0 +1,4 @@
+Native 155 of 200
+Hide-and-Seek success 144 saved 17 lost 28 calls 124 two-sided McNemar p vs native 0.135156
+SAFE-MLP success 159 saved 18 lost 14 calls 79 two-sided McNemar p vs native 0.596615
+ReSET-RUA success 165 saved 12 lost 2 calls 37 two-sided McNemar p vs native 0.012939

@@ -1,0 +1,98 @@
+﻿version_id	submitted_utc	updated_utc	first_seen_response	title	seen_in_previous_1901	previous_grade	source
+2612.30529v1	2026-12-18T11:17:46Z	2026-12-18T11:17:46Z	current.xml	PolicyProbe: Using Robot Policies to Prioritize and Evaluate Explanations of Embodied Skill	0		https://arxiv.org/abs/2612.30529v1
+2612.30528v1	2026-12-18T11:16:09Z	2026-12-18T11:16:09Z	current.xml	ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning	0		https://arxiv.org/abs/2612.30528v1
+2612.28101v2	2026-12-17T07:34:58Z	2026-12-18T10:30:12Z	current.xml	The Bend Is in the Data: Apparent Beam Elevation Offsets in Six Public LiDAR Datasets, Estimated from Gravity	0		https://arxiv.org/abs/2612.28101v2
+2612.30436v1	2026-12-18T10:09:32Z	2026-12-18T10:09:32Z	current.xml	HeyCine: Language-Directed Embodied Cinematography via Progress-Grounded Relational Control	0		https://arxiv.org/abs/2612.30436v1
+2612.30428v1	2026-12-18T10:06:32Z	2026-12-18T10:06:32Z	current.xml	Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing	0		https://arxiv.org/abs/2612.30428v1
+2612.30418v1	2026-12-18T09:57:38Z	2026-12-18T09:57:38Z	current.xml	Beyond Physical Feasibility: Choquet-Calibrated Behavioral Admissibility for Constrained Diffusion Planning	0		https://arxiv.org/abs/2612.30418v1
+2602.07776v2	2026-02-08T02:21:47Z	2026-12-18T09:55:27Z	current.xml	CoLF: Learning Consistent Leader-Follower Policies for Vision-Language-Guided Multi-Robot Cooperative Transport	0		https://arxiv.org/abs/2602.07776v2
+2612.30380v1	2026-12-18T09:27:55Z	2026-12-18T09:27:55Z	current.xml	Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models	0		https://arxiv.org/abs/2612.30380v1
+2612.30378v1	2026-12-18T09:27:01Z	2026-12-18T09:27:01Z	current.xml	PTZ Camera-Based UAV Localisation Using Pretrained Siamese Visual Networks and Geometric Modelling	0		https://arxiv.org/abs/2612.30378v1
+2612.30370v1	2026-12-18T09:23:40Z	2026-12-18T09:23:40Z	current.xml	Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation	0		https://arxiv.org/abs/2612.30370v1
+2612.30369v1	2026-12-18T09:20:48Z	2026-12-18T09:20:48Z	current.xml	Learning Occlusion-Aware Driving with Self-Play: Seeing Less Does Not Teach More	0		https://arxiv.org/abs/2612.30369v1
+2612.30343v1	2026-12-18T09:10:31Z	2026-12-18T09:10:31Z	current.xml	Factored Q-Chunking	0		https://arxiv.org/abs/2612.30343v1
+2610.28166v3	2026-10-20T13:08:37Z	2026-12-18T09:09:34Z	current.xml	Reasoning as a Distribution: Generative Plan Latents for Vision-Language-Action Models	0		https://arxiv.org/abs/2610.28166v3
+2612.27786v2	2026-12-17T02:39:56Z	2026-12-18T09:09:03Z	current.xml	CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture	0		https://arxiv.org/abs/2612.27786v2
+2610.08653v2	2026-10-06T16:38:19Z	2026-12-18T09:08:17Z	current.xml	Magnet-Aware Control of Legged Robots	0		https://arxiv.org/abs/2610.08653v2
+2612.30334v1	2026-12-18T09:05:15Z	2026-12-18T09:05:15Z	current.xml	ForceWorld: A Force World Simulator with Visual and Force Feedback	0		https://arxiv.org/abs/2612.30334v1
+2612.30328v1	2026-12-18T08:59:17Z	2026-12-18T08:59:17Z	current.xml	Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators	0		https://arxiv.org/abs/2612.30328v1
+2612.30320v1	2026-12-18T08:53:33Z	2026-12-18T08:53:33Z	current.xml	The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models	0		https://arxiv.org/abs/2612.30320v1
+2612.30298v1	2026-12-18T08:31:23Z	2026-12-18T08:31:23Z	current.xml	Multi-Agent Tsallis Actor-Critic for Autonomous Vehicle Fleet Coordination on Road Graph Networks	0		https://arxiv.org/abs/2612.30298v1
+2612.30283v1	2026-12-18T08:22:02Z	2026-12-18T08:22:02Z	current.xml	CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models	0		https://arxiv.org/abs/2612.30283v1
+2612.30279v1	2026-12-18T08:17:18Z	2026-12-18T08:17:18Z	current.xml	Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation	0		https://arxiv.org/abs/2612.30279v1
+2612.30271v1	2026-12-18T08:10:15Z	2026-12-18T08:10:15Z	current.xml	CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies	0		https://arxiv.org/abs/2612.30271v1
+2612.30258v1	2026-12-18T08:00:56Z	2026-12-18T08:00:56Z	current.xml	Code as Policies via Geometry-Conditioned Branching and Evolution	0		https://arxiv.org/abs/2612.30258v1
+2612.30257v1	2026-12-18T08:00:49Z	2026-12-18T08:00:49Z	current.xml	STANCE: Contact-Routed World Models for Differentiable Humanoid Control	0		https://arxiv.org/abs/2612.30257v1
+2607.28415v2	2026-07-30T16:00:39Z	2026-12-18T07:59:29Z	current.xml	QQWorld: Quantile-Quantile Matching for World Model Regularization	0		https://arxiv.org/abs/2607.28415v2
+2609.24507v2	2026-09-21T12:47:16Z	2026-12-18T07:54:11Z	current.xml	TACIT: Tactile Contact Supervision for Spatial Attention in Dexterous Manipulation	0		https://arxiv.org/abs/2609.24507v2
+2611.04226v2	2026-11-03T03:05:25Z	2026-12-18T07:45:37Z	current.xml	Diagnosis-Guided Adaptive Recovery for Robot-Use Agents	0		https://arxiv.org/abs/2611.04226v2
+2612.30218v1	2026-12-18T07:32:18Z	2026-12-18T07:32:18Z	current.xml	Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness	0		https://arxiv.org/abs/2612.30218v1
+2612.30215v1	2026-12-18T07:31:42Z	2026-12-18T07:31:42Z	current.xml	WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents	0		https://arxiv.org/abs/2612.30215v1
+2612.30212v1	2026-12-18T07:26:56Z	2026-12-18T07:26:56Z	current.xml	UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation	0		https://arxiv.org/abs/2612.30212v1
+2612.30207v1	2026-12-18T07:23:49Z	2026-12-18T07:23:49Z	current.xml	Dexterous In-Hand Reorientation via Proprioceptive World Action Model	0		https://arxiv.org/abs/2612.30207v1
+2612.30189v1	2026-12-18T07:12:09Z	2026-12-18T07:12:09Z	current.xml	CareDrive-V2: Single-Trajectory Refinement Across Driving Planners	0		https://arxiv.org/abs/2612.30189v1
+2612.30179v1	2026-12-18T07:03:38Z	2026-12-18T07:03:38Z	current.xml	CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence	0		https://arxiv.org/abs/2612.30179v1
+2612.30173v1	2026-12-18T07:00:35Z	2026-12-18T07:00:35Z	current.xml	AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles	0		https://arxiv.org/abs/2612.30173v1
+2612.06836v2	2026-12-04T04:13:08Z	2026-12-18T06:59:17Z	current.xml	$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation	0		https://arxiv.org/abs/2612.06836v2
+2612.30171v1	2026-12-18T06:58:56Z	2026-12-18T06:58:56Z	current.xml	D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes	0		https://arxiv.org/abs/2612.30171v1
+2609.19666v2	2026-09-17T04:12:21Z	2026-12-18T06:53:24Z	current.xml	Towards High-DoF Dexterous Manipulation through VLA Post-Training	0		https://arxiv.org/abs/2609.19666v2
+2612.30158v1	2026-12-18T06:47:07Z	2026-12-18T06:47:07Z	current.xml	Harnessing Frontier Models for Closed-Loop Driving	0		https://arxiv.org/abs/2612.30158v1
+2606.05143v2	2026-06-03T17:50:02Z	2026-12-18T06:44:02Z	current.xml	HORIZON: Recoverable Physical-Domain Expansion for Policy Generalization	0		https://arxiv.org/abs/2606.05143v2
+2612.30140v1	2026-12-18T06:33:01Z	2026-12-18T06:33:01Z	current.xml	RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications	0		https://arxiv.org/abs/2612.30140v1
+2603.05117v5	2026-03-05T12:42:53Z	2026-12-18T06:24:58Z	current.xml	SeedPolicy: Horizon Scaling via Self-Evolving Diffusion Policy for Robot Manipulation	0		https://arxiv.org/abs/2603.05117v5
+2612.30130v1	2026-12-18T06:23:17Z	2026-12-18T06:23:17Z	current.xml	DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model	0		https://arxiv.org/abs/2612.30130v1
+2606.14048v4	2026-06-12T02:49:34Z	2026-12-18T06:06:40Z	current.xml	WAM4D: Fast 4D World Action Model via Spatial Register Tokens	0		https://arxiv.org/abs/2606.14048v4
+2612.30083v1	2026-12-18T05:35:32Z	2026-12-18T05:35:32Z	current.xml	One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning	0		https://arxiv.org/abs/2612.30083v1
+2612.30082v1	2026-12-18T05:34:48Z	2026-12-18T05:34:48Z	current.xml	RoLT: Robot Learning with Text	0		https://arxiv.org/abs/2612.30082v1
+2612.30069v1	2026-12-18T05:26:15Z	2026-12-18T05:26:15Z	current.xml	Beyond Physical Harm: Towards a Conceptual Framework for Holistic Safety for Robots in Dementia Care	0		https://arxiv.org/abs/2612.30069v1
+2612.30051v1	2026-12-18T05:15:13Z	2026-12-18T05:15:13Z	current.xml	LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation	0		https://arxiv.org/abs/2612.30051v1
+2611.34569v2	2026-11-25T15:36:13Z	2026-12-18T05:08:30Z	current.xml	Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain	0		https://arxiv.org/abs/2611.34569v2
+2612.30045v1	2026-12-18T05:00:21Z	2026-12-18T05:00:21Z	current.xml	TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models	0		https://arxiv.org/abs/2612.30045v1
+2609.25363v2	2026-09-21T20:01:04Z	2026-12-18T04:19:24Z	current.xml	HOTICE: Whole-Body Humanoid Object Transportation in Cluttered Environments	0		https://arxiv.org/abs/2609.25363v2
+2612.30001v1	2026-12-18T04:05:59Z	2026-12-18T04:05:59Z	current.xml	Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry	0		https://arxiv.org/abs/2612.30001v1
+2612.14455v4	2026-12-09T06:56:34Z	2026-12-18T03:57:24Z	current.xml	PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning	0		https://arxiv.org/abs/2612.14455v4
+2612.29980v1	2026-12-18T03:40:57Z	2026-12-18T03:40:57Z	current.xml	InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation	0		https://arxiv.org/abs/2612.29980v1
+2612.29962v1	2026-12-18T03:21:05Z	2026-12-18T03:21:05Z	current.xml	Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space	0		https://arxiv.org/abs/2612.29962v1
+2612.29957v1	2026-12-18T03:18:37Z	2026-12-18T03:18:37Z	current.xml	Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation	0		https://arxiv.org/abs/2612.29957v1
+2612.29910v1	2026-12-18T02:35:17Z	2026-12-18T02:35:17Z	current.xml	EventVLA: Where Actions Meet the World	0		https://arxiv.org/abs/2612.29910v1
+2612.29900v1	2026-12-18T02:26:24Z	2026-12-18T02:26:24Z	current.xml	ViRaD: Learning 4D Radar Semantics from Vision Foundation Model with Geometric Consistency	0		https://arxiv.org/abs/2612.29900v1
+2612.29886v1	2026-12-18T02:13:26Z	2026-12-18T02:13:26Z	current.xml	GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation	0		https://arxiv.org/abs/2612.29886v1
+2605.22018v3	2026-05-21T05:37:07Z	2026-12-18T02:00:55Z	current.xml	FRED: A Multi-Modal Autonomous Driving Dataset for Flooded Road Environments	0		https://arxiv.org/abs/2605.22018v3
+2612.29877v1	2026-12-18T01:59:55Z	2026-12-18T01:59:55Z	current.xml	PrefNBV: Learning Next-Best-View Policy from Vision-Language Model Preferences for Robotic Grasping	0		https://arxiv.org/abs/2612.29877v1
+2612.29875v1	2026-12-18T01:59:04Z	2026-12-18T01:59:04Z	current.xml	Memento: Separating the Object from the Moment in Deformable Digital Twins	0		https://arxiv.org/abs/2612.29875v1
+2612.29869v1	2026-12-18T01:48:24Z	2026-12-18T01:48:24Z	current.xml	DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs	0		https://arxiv.org/abs/2612.29869v1
+2612.29867v1	2026-12-18T01:45:15Z	2026-12-18T01:45:15Z	current.xml	Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models	0		https://arxiv.org/abs/2612.29867v1
+2612.29864v1	2026-12-18T01:40:40Z	2026-12-18T01:40:40Z	current.xml	KDDM:Kuramoto Decision Diffusion Models	0		https://arxiv.org/abs/2612.29864v1
+2612.29852v1	2026-12-18T01:21:46Z	2026-12-18T01:21:46Z	current.xml	From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids	0		https://arxiv.org/abs/2612.29852v1
+2612.29779v1	2026-12-17T23:35:27Z	2026-12-17T23:35:27Z	current.xml	Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation	0		https://arxiv.org/abs/2612.29779v1
+2609.19463v2	2026-09-16T22:05:05Z	2026-12-17T23:34:03Z	current.xml	ParticleSplat: Self-supervised Object-centric Latent Particle Splatting	0		https://arxiv.org/abs/2609.19463v2
+2612.29766v1	2026-12-17T23:05:05Z	2026-12-17T23:05:05Z	current.xml	Robomorphic by Design: Measuring and Decomposing Robot-like Design from Rankings Across 201 Robots	0		https://arxiv.org/abs/2612.29766v1
+2612.09237v2	2026-12-05T23:15:53Z	2026-12-17T23:01:16Z	current.xml	Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter	0		https://arxiv.org/abs/2612.09237v2
+2608.02365v3	2026-08-03T15:11:21Z	2026-12-17T22:52:50Z	current.xml	Faster-WAM: Do World Action Models Need Deep Action Modules?	0		https://arxiv.org/abs/2608.02365v3
+2612.25045v2	2026-12-15T18:25:14Z	2026-12-17T22:21:06Z	current.xml	NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models	0	C	https://arxiv.org/abs/2612.25045v2
+2612.29731v1	2026-12-17T22:12:39Z	2026-12-17T22:12:39Z	current.xml	GCSL from Pixels: Geometric Regularization for Navigable Visual Goal Spaces	0		https://arxiv.org/abs/2612.29731v1
+2608.02304v4	2026-08-03T14:30:20Z	2026-12-17T22:06:56Z	current.xml	Ergodic Trajectory Optimization for Active Scene Reconstruction	0		https://arxiv.org/abs/2608.02304v4
+2612.29704v1	2026-12-17T21:42:44Z	2026-12-17T21:42:44Z	current.xml	SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving	0		https://arxiv.org/abs/2612.29704v1
+2612.29641v1	2026-12-17T20:32:58Z	2026-12-17T20:32:58Z	current.xml	Admissible Over Winning: Rational Reactive Synthesis in Robotics	0		https://arxiv.org/abs/2612.29641v1
+2612.29622v1	2026-12-17T20:19:56Z	2026-12-17T20:19:56Z	current.xml	SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation	0		https://arxiv.org/abs/2612.29622v1
+2612.29612v1	2026-12-17T20:12:36Z	2026-12-17T20:12:36Z	current.xml	Action-coordinate world models for precise control from offline data	0		https://arxiv.org/abs/2612.29612v1
+2611.37674v4	2026-11-27T16:09:44Z	2026-12-17T19:59:32Z	current.xml	M-WAM: Motion-Centric World Action Model	0		https://arxiv.org/abs/2611.37674v4
+2612.29589v1	2026-12-17T19:46:10Z	2026-12-17T19:46:10Z	current.xml	ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation	0		https://arxiv.org/abs/2612.29589v1
+2612.29585v1	2026-12-17T19:42:08Z	2026-12-17T19:42:08Z	current.xml	Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?	0		https://arxiv.org/abs/2612.29585v1
+2612.29549v1	2026-12-17T19:02:13Z	2026-12-17T19:02:13Z	current.xml	Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation	0		https://arxiv.org/abs/2612.29549v1
+2612.29539v1	2026-12-17T19:00:53Z	2026-12-17T19:00:53Z	current.xml	STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models	0		https://arxiv.org/abs/2612.29539v1
+2612.29536v1	2026-12-17T19:00:29Z	2026-12-17T19:00:29Z	current.xml	Hyper-Dynamic Robot Manipulation	0		https://arxiv.org/abs/2612.29536v1
+2612.29497v1	2026-12-17T19:00:00Z	2026-12-17T19:00:00Z	current.xml	Targeted Reinforcement Learning via Agentic Programmatic Exploration	0		https://arxiv.org/abs/2612.29497v1
+2612.29451v1	2026-12-18T14:12:53Z	2026-12-18T14:12:53Z	cross-2.xml	Workshop on Efficiency, Longevity, and Circularity for more sustainable cOMputing (WELCom) 2027	0		https://arxiv.org/abs/2612.29451v1
+2612.30463v1	2026-12-18T10:28:04Z	2026-12-18T10:28:04Z	cross-2.xml	Dynamics of hopping-based spin manipulation in germanium heterostructures	0		https://arxiv.org/abs/2612.30463v1
+2612.30404v1	2026-12-18T09:48:28Z	2026-12-18T09:48:28Z	cross-2.xml	CueKernel: Ahead-of-Time Scheduling for Real-Time Action-Conditioned World Models	0		https://arxiv.org/abs/2612.30404v1
+2612.30367v1	2026-12-18T09:20:12Z	2026-12-18T09:20:12Z	cross-2.xml	Can Multi-Agent Systems Synthesize Knowledge through Discussions? Analyzing Argumentative Reasoning in Distributed Knowledge Settings	0		https://arxiv.org/abs/2612.30367v1
+2612.30154v1	2026-12-18T06:42:12Z	2026-12-18T06:42:12Z	cross-2.xml	Exact Multi-Robot Patrol Scheduling on Trees via a Linear-Time Feasibility Algorithm	0		https://arxiv.org/abs/2612.30154v1
+2612.30118v1	2026-12-18T06:12:00Z	2026-12-18T06:12:00Z	cross-2.xml	SHARP: Stealthy Adversarial Road Patch Attack on Monocular Depth Estimation	0		https://arxiv.org/abs/2612.30118v1
+2612.30012v1	2026-12-18T04:19:03Z	2026-12-18T04:19:03Z	cross-2.xml	Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning	0		https://arxiv.org/abs/2612.30012v1
+2612.30000v1	2026-12-18T04:05:20Z	2026-12-18T04:05:20Z	cross-2.xml	Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction	0		https://arxiv.org/abs/2612.30000v1
+2612.29963v1	2026-12-18T03:22:05Z	2026-12-18T03:22:05Z	cross-2.xml	Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection	0		https://arxiv.org/abs/2612.29963v1
+2612.29797v1	2026-12-17T23:59:04Z	2026-12-17T23:59:04Z	cross-2.xml	Soft Wearable Robots for Trunk Postural Control: A Review Linking Robot Design to Wearer Benefit	0		https://arxiv.org/abs/2612.29797v1
+2612.29789v1	2026-12-17T23:44:36Z	2026-12-17T23:44:36Z	cross-2.xml	DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling	0		https://arxiv.org/abs/2612.29789v1
+2612.29769v1	2026-12-17T23:07:47Z	2026-12-17T23:07:47Z	cross-2.xml	BOP-Active: Where to look and what to trust in active 6D pose estimation	0		https://arxiv.org/abs/2612.29769v1
+2612.29683v1	2026-12-17T21:21:42Z	2026-12-17T21:21:42Z	cross-2.xml	When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving	0		https://arxiv.org/abs/2612.29683v1

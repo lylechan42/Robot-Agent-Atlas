@@ -1,0 +1,32 @@
+Astra, extra ablation tests incl. Dev, excluding reference rows: 546 passes: 321
+Held-out passes out of 36. Single and dual arms each contribute 18.
+zero_shot 4 single 4 dual 0
+k0_cold 16 single 13 dual 3
+k2_budget 17 single 12 dual 5
+k4_budget 20 single 11 dual 9
+standard_ee 22 single 11 dual 11
+k10_budget 19 single 11 dual 8
+unfrozen 28 single 13 dual 15
+retries_3x 29 single 14 dual 15
+rpent_k0 14 single 10 dual 4
+standard_rpent 23 single 14 dual 9
+Actual K=10 practice rollouts: 41
+astra passes 674 vetoes 41 passes without continuous monitor 0
+neon passes 501 vetoes 55 passes without continuous monitor 0
+luna passes 13 vetoes 0 passes without continuous monitor 13
+PRIORA on RoboColiseum II. Latest scored attempts: 297 task and robot pairs: 50
+Equal dimension stage score: 58.37 complete: 96 replays: 199
+Failures with positive stage credit: 167
+Full stage credit without completion: ['agilex-open-short-trash-can-and-throw-garbage-4', 'g2crsb90d-clean-the-blackboard-5']
+AnyRUA published gallery only: [('libero', 5), ('robodojo', 5), ('robotwin', 5)]
+Robota-SD training curves in thousands of H100-equivalent hours, teacher, student2 axis, PEAR: [0.93575, 4.11191, 4.02158]
+Lite teacher plus student and reproduced PEAR totals (thousands): 5.0477 4.02158
+Evaluation PEAR Stage 1, reproduced Black-box 3.5k+ mean 18.84 reported 18.95
+Evaluation PEAR Stage 1 Black-box 13k+ mean 73.6 reported 73.60
+Evaluation Stage 2 Explicit-self ~5k mean 72.73 reported 72.73
+Robota-SD training curves in thousands of H100-equivalent hours, teacher, student2 axis, PEAR: [0.6, 4.11191, 4.02158]
+Lite teacher plus student and reproduced PEAR totals (thousands): 4.7119 4.02158
+Evaluation PEAR Stage 1, reproduced Black-box 4k+ mean 17.53 reported 17.53
+Evaluation PEAR Stage 1 Black-box 13k+ mean 73.6 reported 73.60
+Evaluation Stage 2 Explicit-self 4k+ mean 72.73 reported 72.73
+Ultrafast 5090 web results unchanged. Different HTML lines: [3251]

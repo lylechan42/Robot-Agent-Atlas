@@ -1,0 +1,17 @@
+source	n_returned	n_screened	index_time	url_or_query
+combo	120	49	2026-12-22T07:34:26Z	"arXiv Query: search_query=(all:""robot-use"" OR all:""robot use agents"" OR all:""agentic robotics"" OR all:""robot-dev"" OR all:""robot harness"" OR all:""robotic agent"" OR all:""robotics agent"" OR all:""robodojo"" OR all:""robot-use agent"" OR all:""skydive"")&id_list=&start=0&max_results=120"
+other	180	56	2026-12-22T07:36:08Z	"arXiv Query: search_query=(all:robotics OR all:robot OR all:embodied) AND (all:""sandbox"" OR all:""sim ready"" OR all:""sim2real"" OR all:""code generation"" OR all:""robot use"" OR all:""skill library"" OR all:""robot learning"" OR all:""task generation"" OR all:""skill acquisition"")&id_list=&start=0&max_results=180"
+ro	260	260	2026-12-22T07:34:18Z	arXiv Query: search_query=cat:cs.RO&id_list=&start=0&max_results=260
+ro2	180	180	2026-12-22T07:35:51Z	arXiv Query: search_query=cat:cs.RO&id_list=&start=260&max_results=180
+sim	150	142	2026-12-22T07:34:33Z	"arXiv Query: search_query=(all:robot OR all:robotics OR all:embodied) AND (all:""recursive self-improvement"" OR all:""sim-ready"" OR all:""self-evolving"" OR all:""skill discovery"" OR all:""code as policies"" OR all:""agentic"" OR all:""real-to-sim"")&id_list=&start=0&max_results=150"
+sim2	130	0	2026-12-22T07:35:58Z	"arXiv Query: search_query=(all:robot OR all:robotics OR all:embodied) AND (all:""recursive self-improvement"" OR all:""sim-ready"" OR all:""self-evolving"" OR all:""skill discovery"" OR all:""code as policies"" OR all:""agentic"" OR all:""real-to-sim"")&id_list=&start=150&max_results=130"
+cs.AI	399	39	Showing new listings for Monday, 21 December 2026	https://arxiv.org/list/cs.AI/new
+cs.CL	161	4	Showing new listings for Monday, 21 December 2026	https://arxiv.org/list/cs.CL/new
+cs.CV	304	31	Showing new listings for Monday, 21 December 2026	https://arxiv.org/list/cs.CV/new
+cs.ET	12	0	Showing new listings for Monday, 21 December 2026	https://arxiv.org/list/cs.ET/new
+cs.HC	32	5	Showing new listings for Monday, 21 December 2026	https://arxiv.org/list/cs.HC/new
+cs.LG	422	15	Showing new listings for Monday, 21 December 2026	https://arxiv.org/list/cs.LG/new
+cs.MA	26	2	Showing new listings for Monday, 21 December 2026	https://arxiv.org/list/cs.MA/new
+cs.RO	129	129	Showing new listings for Monday, 21 December 2026	https://arxiv.org/list/cs.RO/new
+cs.SE	50	1	Showing new listings for Monday, 21 December 2026	https://arxiv.org/list/cs.SE/new
+cs.SY	47	8	Showing new listings for Monday, 21 December 2026	https://arxiv.org/list/cs.SY/new

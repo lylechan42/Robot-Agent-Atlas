@@ -1,0 +1,13 @@
+RF-DROPO table 7. Inferred counts / 25 at tolerances in mm: 10.0 15.25† 20.0 21.57‡ 25.0 30.0
+No-DR 0 0 1 1 1 1
+UDR 0 0 0 0 0 0
+BayesSim 1 3 4 4 5 5
+NPDR 0 0 1 1 2 9
+RF-DROPO 2 8 13 14 15 15
+Swim2Real v2 table II. Relative to Vid2Sid, 15 starts, 40 simulator evaluations each.
+Fewer proposals based on rounded means: 58.7%
+Final error difference: +7.8 mm
+Genie Sim table B2. All 14 G2/Arx pairs. Score differences, not task success.
+MAE from displayed two-decimal scores only: 0.0557 -> 0.0443
+Author MAEs from full precision in II-E: 0.0554 -> 0.0443
+Smaller / tied / larger from the reported change column: 8 5 1

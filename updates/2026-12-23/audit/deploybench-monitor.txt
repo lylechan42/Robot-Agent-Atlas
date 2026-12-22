@@ -1,0 +1,9 @@
+Hold one [[20, 1]] no_progress seconds actual/charged 139.9 463 units/min 0.12959
+Lose it [[20, 1], [200, 0]] no_progress seconds actual/charged 139.9 463 units/min 0.0
+Regain one [[20, 1], [200, 0], [400, 1]] no_progress seconds actual/charged 139.9 463 units/min 0.12959
+Set new best [[20, 1], [200, 0], [400, 1], [600, 2]] no_progress seconds actual/charged 168.9 463 units/min 0.25918
+Idle [] stall seconds actual/charged 30.0 463 units/min 0.0
+Machine wait [] deadline seconds actual/charged 463.0 463 units/min 0.0
+Finish [[20, 1], [40, 2], [60, 3], [80, 4], [100, 5], [120, 6], [140, 7], [160, 8], [180, 9], [200, 10], [220, 11], [240, 12]] complete seconds actual/charged 12.0 12.0 units/min 60.0
+Folding diagnostic vs production: 31.25 vs 0 units
+Matched endpoint calculations: 165

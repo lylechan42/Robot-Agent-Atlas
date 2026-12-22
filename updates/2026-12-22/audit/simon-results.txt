@@ -1,0 +1,14 @@
+book: 4/9, 10 listed trials incl. other stages, operator credits []
+flower: 4/9, 16 listed trials incl. other stages, operator credits []
+fridge: 4/10, 21 listed trials incl. other stages, operator credits []
+snack: 9/10, 11 listed trials incl. other stages, operator credits []
+sweep: 5/10, 11 listed trials incl. other stages, operator credits []
+with_prior: 9/10, 10 listed trials incl. other stages, operator credits [3]
+  excluding operator credits 8 of 10
+  input tokens per credited success 573366
+without_prior: 5/10, 10 listed trials incl. other stages, operator credits []
+  excluding operator credits 5 of 10
+  input tokens per credited success 1038116
+Same recorded can and tray coordinates at equal trial index 0 of 10
+Pose estimates cannot establish exact physical initial-state matching.
+Table IV uses ten slots per task. Book has nine full attempts. Flower adds an unfilmed tenth attempt. See Appendix H.

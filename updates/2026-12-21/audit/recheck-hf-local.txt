@@ -1,0 +1,13 @@
+EP-100 records, tasks, runs, native IDs, (run, native ID) pairs: 7298 100 12 855 7298
+Robocurve previous, current, added: 2703 8300 5597
+New outcomes: Counter({'unknown': 3246, 'partial': 1306, 'failure': 782, 'success': 263})
+New scopes: Counter({'complete_episode': 5538, 'episode_prefix': 59})
+single-arm-panda episodes and frames: 3840 5913044
+dual-arm-arx5 episodes and frames: 1560 1634582
+single-arm-sharpa episodes and frames: 864 795597
+Total episodes and frames: 6264 8343223
+Duplex originals, generated, generated case IDs: 1693 5593 1588
+Generated event names: Counter({'illumination_switch': 1131, 'visual_theme_switch': 1116, 'camera_shift': 964, 'sensor_noise_onset': 882, 'obstacle_insertion': 476, 'target_relocation': 408, 'distractor_burst': 335, 'receptacle_relocation': 281})
+Generated event frames: Counter({'interior': 2681, 'null': 1642, 'zero': 1270})
+Fast-RUA records, video entries, null success: 22 20 22
+Statuses among entries with video: Counter({'done': 10, 'episode_over': 4, 'operator_stop': 3, 'error': 2, 'missing': 1})

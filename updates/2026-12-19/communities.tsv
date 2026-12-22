@@ -1,0 +1,581 @@
+﻿id	name	type	date_or_record	community	reading	roles	evolution	sim_tags	evidence_url	update_20261219
+2501.04268	Robotic Programmer	paper	2025.01.08	Skill development & simulation	技能开发与仿真实验	RUA	0	SDG	https://arxiv.org/abs/2501.04268v1	
+2603.11558	RoboClaw	paper	2026.03.12	Long-horizon control & policy selection	长程操作与策略调度	RUA,RDA	1	SDG	https://arxiv.org/abs/2603.11558v3	
+2603.22435	CaP-X	paper	2026.03.23	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2603.22435v2	
+2605.10921	RoboMemArena	paper	2026.05.11	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	SDG,Evaluation	https://arxiv.org/abs/2605.10921v2	
+2606.18363	Guava	paper	2026.06.16	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2606.18363v3	
+2606.19419	RATs	paper	2026.06.17	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1	SDG	https://arxiv.org/abs/2606.19419v1	
+2606.19980	ENPIRE	paper	2026.06.18	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation	https://arxiv.org/abs/2606.19980v2	
+2607.00272	ASPIRE	paper	2026.06.30	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2607.00272v2	
+2607.18060	RoboHarness memory	paper	2026.07.20	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2607.18060v3	
+2607.19190	Agentic Real2Sim	paper	2026.07.21	Skill development & simulation	技能开发与仿真实验	RDA	0	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2607.19190v5	
+2609.10522	Show-Harness	paper	2026.09.09	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2609.10522v1	
+2609.12541	Agent as Policy	paper	2026.09.11	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2609.12541v4	
+2609.22966	RoboDawn	paper	2026.09.19	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2609.22966v1	
+2609.23841	World state	paper	2026.09.20	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2609.23841v2	
+2609.24170	Astra trials	paper	2026.09.21	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Evaluation	https://arxiv.org/abs/2609.24170v3	
+2609.27308	EmbodiedSWE	paper	2026.09.23	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2609.27308v2	
+2609.29389	Robo-Harness K1	paper	2026.09.24	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2609.29389v2	
+2609.31760	123 rounds	paper	2026.09.23	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation	https://arxiv.org/abs/2609.31760v1	
+2609.33807	CodeActionBench	paper	2026.09.27	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2609.33807v1	
+2609.38537	Astra transfer	paper	2026.09.29	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Evaluation	https://arxiv.org/abs/2609.38537v1	
+2609.38982	SimEX	paper	2026.09.30	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra	https://arxiv.org/abs/2609.38982v1	
+2610.02459	OpenRUA	paper	2026.10.01	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2610.02459v1	
+2610.10409	RobotWorld	paper	2026.10.07	Agent benchmarks	智能体能力评测	RUA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2610.10409v1	
+2610.14018	RoboHarness code	paper	2026.09.29	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2610.14018v3	
+2610.18867	EmbodiedEvo	paper	2026.10.13	Agent benchmarks	智能体能力评测	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2610.18867v2	
+2610.20442	Agent survey	paper	2026.10.14	Long-horizon control & policy selection	长程操作与策略调度		0		https://arxiv.org/abs/2610.20442v2	
+2610.22496	RAX	paper	2026.10.15	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1		https://arxiv.org/abs/2610.22496v1	
+2610.23479	HexaShell v4	paper	2026.10.16	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Sim Infra,SDG	https://arxiv.org/abs/2610.23479v4	
+2610.28259	Direct control	paper	2026.10.20	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Evaluation	https://arxiv.org/abs/2610.28259v1	
+2610.35817	ZAP	paper	2026.10.26	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2610.35817v3	
+2610.40565	Gym-Anything	paper	2026.10.29	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2610.40565v1	
+2610.40799	CaPtain	paper	2026.10.29	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2610.40799v3	
+2610.42141	RoboArchitect	paper	2026.10.30	Skill development & simulation	技能开发与仿真实验	RDA	1		https://arxiv.org/abs/2610.42141v1	
+2611.01560	Uni-Robot-Agent	paper	2026.11.01	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2611.01560v2	
+2611.02691	CUE	paper	2026.11.02	Skill development & simulation	技能开发与仿真实验	RDA	0	Sim Infra	https://arxiv.org/abs/2611.02691v1	
+2611.03268	VerifLM	paper	2026.11.02	Long-horizon control & policy selection	长程操作与策略调度		0	Sim Infra,Evaluation	https://arxiv.org/abs/2611.03268v1	
+2611.05320	PyRUA-DataFarm	paper	2026.11.03	Skill development & simulation	技能开发与仿真实验	RUA	0	SDG,Evaluation	https://arxiv.org/abs/2611.05320v1	
+2611.08318	RSIJudge	paper	2026.11.05	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation	https://arxiv.org/abs/2611.08318v1	
+2611.09892	AMP1	paper	2026.11.06	Long-horizon control & policy selection	长程操作与策略调度	RUA	1	Evaluation	https://arxiv.org/abs/2611.09892v4	
+2611.14115	LEASH	paper	2026.11.10	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Evaluation	https://arxiv.org/abs/2611.14115v1	
+2611.16009	JustRUA	paper	2026.11.11	RUA interfaces & post-training	RUA 接口与后训练	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2611.16009v1	
+2611.16872	ACE-CaP-0	paper	2026.11.12	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,Evaluation	https://arxiv.org/abs/2611.16872v1	
+2611.18562	PEAR	paper	2026.11.13	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2611.18562v2	
+2611.26196	EmbodyAgent	paper	2026.11.19	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2611.26196v1	
+2611.27182	Tripwire	paper	2026.11.20	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Evaluation	https://arxiv.org/abs/2611.27182v4	
+2611.29377	Contact Harness	paper	2026.11.22	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2611.29377v1	
+2611.31002	RoboUniverse-10K	paper	2026.11.23	Skill development & simulation	技能开发与仿真实验	RUA	0	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2611.31002v1	
+2611.31098	Real2Worlds2Real	paper	2026.11.23	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2611.31098v2	
+2611.31201	Embo-Harness	paper	2026.11.23	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2611.31201v1	
+2611.32016	RoboHarness-RL	paper	2026.11.24	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2611.32016v1	
+2611.33915	SEEK	paper	2026.11.25	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1		https://arxiv.org/abs/2611.33915v2	
+2611.34778	X-Harness	paper	2026.11.25	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Evaluation	https://arxiv.org/abs/2611.34778v2	
+2611.35981	Stage by Stage	paper	2026.11.26	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2611.35981v2	
+2611.36564	LEAP	paper	2026.11.26	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://arxiv.org/abs/2611.36564v1	
+2611.36808	PCW	paper	2026.11.27	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,Evaluation	https://arxiv.org/abs/2611.36808v1	
+2611.37041	RoboMite	paper	2026.11.27	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	SDG,Evaluation	https://arxiv.org/abs/2611.37041v1	
+2611.38632	Tactile oversight	paper	2026.11.28	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2611.38632v1	
+2611.39431	RoboAgentLab	paper	2026.11.29	Skill improvement & verification	技能迭代与执行验证		0		https://arxiv.org/abs/2611.39431v1	
+2611.39572	Agent functions	paper	2026.11.29	Long-horizon control & policy selection	长程操作与策略调度		0		https://arxiv.org/abs/2611.39572v3	
+2611.40563	CaAP	paper	2026.11.30	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1		https://arxiv.org/abs/2611.40563v1	
+2611.40769	RoboVerify	paper	2026.11.30	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://arxiv.org/abs/2611.40769v3	
+2611.41846	Harness²	paper	2026.11.30	RUA interfaces & post-training	RUA 接口与后训练	RUA,RDA	0	SDG,Evaluation	https://arxiv.org/abs/2611.41846v2	
+2612.00957	RoboSimReady	paper	2026.12.01	Skill development & simulation	技能开发与仿真实验	RDA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2612.00957v1	
+2612.01109	TouchMem	paper	2026.12.01	Agent benchmarks	智能体能力评测	RUA	1	Evaluation	https://arxiv.org/abs/2612.01109v1	
+2612.02012	RoboEscape tasks	paper	2026.12.01	Agent benchmarks	智能体能力评测	RUA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2612.02012v1	
+2612.02290	GigaEvo	paper	2026.12.01	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2612.02290v2	
+2612.02557	Neso	paper	2026.12.01	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2612.02557v1	
+2612.02930	Policy audit	paper	2026.12.02	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://arxiv.org/abs/2612.02930v1	
+2612.02981	ANCHOR	paper	2026.12.02	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.02981v1	
+2612.03077	Online distillation	paper	2026.12.02	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2612.03077v1	
+2612.03276	EmbodiEvo	paper	2026.12.02	Agent benchmarks	智能体能力评测	RUA	1		https://arxiv.org/abs/2612.03276v1	
+2612.03729	ActiveMoMa	paper	2026.12.02	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2612.03729v1	
+2612.04162	DexScale	paper	2026.12.02	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra	https://arxiv.org/abs/2612.04162v2	
+2612.04330	Rehearsal	paper	2026.12.02	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Sim Infra	https://arxiv.org/abs/2612.04330v1	
+2612.04362	EmbodiVerse	paper	2026.12.02	Agent benchmarks	智能体能力评测		0	Sim Infra,Evaluation	https://arxiv.org/abs/2612.04362v1	
+2612.04415	InSync	paper	2026.12.01	Skill development & simulation	技能开发与仿真实验	RUA	0	Evaluation	https://arxiv.org/abs/2612.04415v1	
+2612.04581	OrganizeIt	paper	2026.12.02	Long-horizon control & policy selection	长程操作与策略调度		0	Evaluation	https://arxiv.org/abs/2612.04581v2	
+2612.05002	ManipISA	paper	2026.12.03	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.05002v1	
+2612.05022	CADRE	paper	2026.12.03	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation	https://arxiv.org/abs/2612.05022v1	
+2612.05107	HandoffSelect	paper	2026.12.03	Skill development & simulation	技能开发与仿真实验	RUA	0		https://arxiv.org/abs/2612.05107v1	
+2612.05148	CARE-VLA	paper	2026.12.03	Skill development & simulation	技能开发与仿真实验	RUA	0		https://arxiv.org/abs/2612.05148v1	
+2612.05163	EviPilot	paper	2026.12.03	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.05163v1	
+2612.05284	SnowBall	paper	2026.12.03	Skill improvement & verification	技能迭代与执行验证	RUA	1		https://arxiv.org/abs/2612.05284v1	
+2612.05579	Hill climbing	paper	2026.12.03	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2612.05579v1	
+2612.05648	Trajectory diagnosis	paper	2026.12.03	Skill improvement & verification	技能迭代与执行验证		0	Evaluation	https://arxiv.org/abs/2612.05648v1	
+2612.05833	ADLIB	paper	2026.12.03	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.05833v1	
+2612.06021	Fast-RUA	paper	2026.12.03	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2612.06021v3	
+2612.06252	Data curation	paper	2026.12.03	Skill development & simulation	技能开发与仿真实验	RDA	1	SDG	https://arxiv.org/abs/2612.06252v2	
+2612.06301	Agentic Policies	paper	2026.12.03	Long-horizon control & policy selection	长程操作与策略调度		0		https://arxiv.org/abs/2612.06301v1	
+2612.06597	Task recovery	paper	2026.12.03	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.06597v1	
+2612.06775	RSI survey	paper	2026.12.04	Skill development & simulation	技能开发与仿真实验		1		https://arxiv.org/abs/2612.06775v1	
+2612.06860	SpecMotion	paper	2026.12.04	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.06860v1	
+2612.06920	Thinking Faster	paper	2026.12.04	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2612.06920v1	
+2612.06958	Genie	paper	2026.12.04	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2612.06958v1	
+2612.07435	AgentHOI	paper	2026.12.04	Navigation & spatial reasoning	导航与空间推理	RDA	1		https://arxiv.org/abs/2612.07435v1	
+2612.07934	Cléo	paper	2026.12.04	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,SDG	https://arxiv.org/abs/2612.07934v1	
+2612.08560	RoboMetriX	paper	2026.12.05	Long-horizon control & policy selection	长程操作与策略调度		0	Evaluation	https://arxiv.org/abs/2612.08560v1	
+2612.08756	SteeringRSI	paper	2026.12.05	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation	https://arxiv.org/abs/2612.08756v1	
+2612.08766	Social Harness	paper	2026.12.05	Skill improvement & verification	技能迭代与执行验证	RUA	1	Evaluation	https://arxiv.org/abs/2612.08766v2	
+2612.08837	RoboEden	paper	2026.12.05	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,SDG	https://arxiv.org/abs/2612.08837v2	
+2612.08956	LoopVLN	paper	2026.12.05	Navigation & spatial reasoning	导航与空间推理	RUA	0	SDG	https://arxiv.org/abs/2612.08956v1	
+2612.09158	SEER	paper	2026.12.05	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.09158v1	
+2612.09980	RoboShadow	paper	2026.12.06	RUA interfaces & post-training	RUA 接口与后训练		0	Sim Infra,Evaluation	https://arxiv.org/abs/2612.09980v1	
+2612.10332	Code as DAgger	paper	2026.12.07	Skill development & simulation	技能开发与仿真实验	RDA	0	SDG	https://arxiv.org/abs/2612.10332v1	
+2612.10357	CARIO	paper	2026.12.07	Skill improvement & verification	技能迭代与执行验证	RUA	0		https://arxiv.org/abs/2612.10357v1	
+2612.10501	e2RUA	paper	2026.12.07	RUA interfaces & post-training	RUA 接口与后训练	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2612.10501v1	
+2612.10533	ToaSt	paper	2026.12.07	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.10533v2	
+2612.10561	RoboDeliberator	paper	2026.12.07	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2612.10561v1	
+2612.10606	DexRUA-Zero	paper	2026.12.07	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1	Sim Infra	https://arxiv.org/abs/2612.10606v2	
+2612.11024	R²SI	paper	2026.12.07	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2612.11024v1	
+2612.11103	RUAcc-3D	paper	2026.12.07	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.11103v1	
+2612.11226	ELLSA-Bench	paper	2026.12.07	Agent benchmarks	智能体能力评测		0	Evaluation	https://arxiv.org/abs/2612.11226v1	
+2612.12095	Digital twin	paper	2026.12.07	Skill development & simulation	技能开发与仿真实验	RUA	0	Sim Infra	https://arxiv.org/abs/2612.12095v1	
+2612.12448	Kinex	paper	2026.12.08	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1	Sim Infra	https://arxiv.org/abs/2612.12448v1	
+2612.12633	Geometry and VLA	paper	2026.12.08	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.12633v1	
+2612.12919	PreFlight	paper	2026.12.08	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.12919v1	
+2612.13193	Robota-RSI	paper	2026.12.08	RUA interfaces & post-training	RUA 接口与后训练	RUA,RDA	1	Sim Infra,Evaluation	https://arxiv.org/abs/2612.13193v1	
+2612.13474	CoEvoDAgger	paper	2026.12.08	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2612.13474v1	
+2612.13580	FlashRUA	paper	2026.12.08	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.13580v4	
+2612.13810	Apexio	paper	2026.12.08	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2612.13810v1	
+2612.13848	Progress estimates	paper	2026.12.08	RUA interfaces & post-training	RUA 接口与后训练		0	SDG,Evaluation	https://arxiv.org/abs/2612.13848v1	
+2612.14377	MobileRUA	paper	2026.12.09	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.14377v2	
+2612.14378	Dataset as Policy	paper	2026.12.09	Skill development & simulation	技能开发与仿真实验	RUA	0		https://arxiv.org/abs/2612.14378v1	
+2612.14417	EDIT v2	paper	2026.12.09	RUA interfaces & post-training	RUA 接口与后训练	RDA	0	Evaluation	https://arxiv.org/abs/2612.14417v2	
+2612.14496	PRUDENT-Nav	paper	2026.12.09	Navigation & spatial reasoning	导航与空间推理	RUA	1		https://arxiv.org/abs/2612.14496v1	
+2612.14646	RoboEscape test	paper	2026.12.09	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2612.14646v1	
+2612.14682	PACE	paper	2026.12.09	Agent benchmarks	智能体能力评测	RDA	1	Evaluation	https://arxiv.org/abs/2612.14682v1	
+2612.14929	SpecRUA	paper	2026.12.09	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.14929v1	
+2612.15093	RoboLive	paper	2026.12.09	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2612.15093v1	
+2612.15228	RoboExam	paper	2026.12.09	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2612.15228v1	
+2612.15277	Steer-S1	paper	2026.12.09	RUA interfaces & post-training	RUA 接口与后训练		0		https://arxiv.org/abs/2612.15277v2	
+2612.15352	Robot Daily Exam	paper	2026.12.09	Agent benchmarks	智能体能力评测	RUA	1	Sim Infra,Evaluation	https://arxiv.org/abs/2612.15352v1	
+2612.15470	Phycoder	paper	2026.12.09	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Sim Infra,SDG	https://arxiv.org/abs/2612.15470v1	
+2612.15907	Prompt2Fly	paper	2026.12.09	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.15907v2	
+2612.16041	BodyHarness	paper	2026.12.10	Navigation & spatial reasoning	导航与空间推理	RUA	0	Sim Infra,SDG	https://arxiv.org/abs/2612.16041v2	
+2612.16165	Safety memory	paper	2026.12.10	Agent benchmarks	智能体能力评测	RUA	1		https://arxiv.org/abs/2612.16165v1	
+2612.16223	LabFixer	paper	2026.12.10	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2612.16223v1	
+2612.16356	Unified-RUA	paper	2026.12.10	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.16356v2	
+2612.16436	ReasonGrasp	paper	2026.12.10	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.16436v1	
+2612.16633	PhAIL	paper	2026.12.10	Skill development & simulation	技能开发与仿真实验		0	Evaluation	https://arxiv.org/abs/2612.16633v1	
+2612.16642	LoopROS	paper	2026.12.10	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1		https://arxiv.org/abs/2612.16642v1	
+2612.16866	REVEAL	paper	2026.12.10	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2612.16866v1	
+2612.16912	CodeScaff	paper	2026.12.10	Skill development & simulation	技能开发与仿真实验	RDA	0	SDG	https://arxiv.org/abs/2612.16912v2	
+2612.17072	OpenSauce	paper	2026.12.10	RUA interfaces & post-training	RUA 接口与后训练	RDA	1		https://arxiv.org/abs/2612.17072v2	
+2612.17172	PyRUA-Coder 1.0	paper	2026.12.10	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2612.17172v1	
+2612.17223	The Vase Test	paper	2026.12.10	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://arxiv.org/abs/2612.17223v1	
+2612.17522	Astra baseline	paper	2026.12.10	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2612.17522v1	
+2612.17670	UruBots	paper	2026.12.10	RUA interfaces & post-training	RUA 接口与后训练		0		https://arxiv.org/abs/2612.17670v1	
+2612.17806	Weight repair	paper	2026.12.11	Skill development & simulation	技能开发与仿真实验	RDA	0		https://arxiv.org/abs/2612.17806v1	
+2612.17848	ReCaP	paper	2026.12.11	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://arxiv.org/abs/2612.17848v1	
+2612.18043	Recovery practice	paper	2026.12.11	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,SDG	https://arxiv.org/abs/2612.18043v1	
+2612.18131	VENOM	paper	2026.12.11	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2612.18131v1	
+2612.18192	CoGrow	paper	2026.12.11	RUA interfaces & post-training	RUA 接口与后训练	RUA,RDA	1		https://arxiv.org/abs/2612.18192v2	
+2612.18237	SAFARI	paper	2026.12.11	Navigation & spatial reasoning	导航与空间推理		0		https://arxiv.org/abs/2612.18237v1	
+2612.18240	Observation timing	paper	2026.12.11	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://arxiv.org/abs/2612.18240v2	
+2612.18284	TERN	paper	2026.12.11	Navigation & spatial reasoning	导航与空间推理	RUA	0		https://arxiv.org/abs/2612.18284v2	
+2612.18627	Lento 1.0	paper	2026.12.11	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2612.18627v2	
+2612.18632	Bimanual costs	paper	2026.12.11	Skill development & simulation	技能开发与仿真实验	RDA	1		https://arxiv.org/abs/2612.18632v1	
+2612.18668	Thinker-RSI	paper	2026.12.11	RUA interfaces & post-training	RUA 接口与后训练	RUA,RDA	1		https://arxiv.org/abs/2612.18668v3	
+2612.19032	Visual Thought	paper	2026.12.11	Long-horizon control & policy selection	长程操作与策略调度		0	SDG	https://arxiv.org/abs/2612.19032v1	
+2612.19034	PLAMI	paper	2026.12.11	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.19034v1	
+2612.19475	Bri4Dge	paper	2026.12.11	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.19475v1	
+2612.19531	CurrentDojo	paper	2026.12.12	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Evaluation	https://arxiv.org/abs/2612.19531v1	
+2612.19550	DemoEvo	paper	2026.12.12	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra	https://arxiv.org/abs/2612.19550v2	
+2612.19615	SHAPE	paper	2026.12.12	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.19615v1	
+2612.20074	Self-demonstration	paper	2026.12.12	Skill improvement & verification	技能迭代与执行验证	RUA	1	SDG	https://arxiv.org/abs/2612.20074v1	
+2612.20083	Active perception	paper	2026.12.12	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.20083v1	
+2612.20497	Nav-RUA	paper	2026.12.13	Navigation & spatial reasoning	导航与空间推理	RUA	1	Evaluation	https://arxiv.org/abs/2612.20497v1	
+2612.20788	APXInf-RACE	paper	2026.12.13	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.20788v1	
+2612.20904	RTGR	paper	2026.12.13	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1		https://arxiv.org/abs/2612.20904v1	
+2612.20951	AGenCode	paper	2026.12.13	Skill development & simulation	技能开发与仿真实验	RDA	1		https://arxiv.org/abs/2612.20951v1	
+2612.21440	WorldEdit	paper	2026.12.14	Skill development & simulation	技能开发与仿真实验	RDA	0	Evaluation	https://arxiv.org/abs/2612.21440v1	
+2612.21549	Memory evaluation	paper	2026.12.14	Agent benchmarks	智能体能力评测	RUA	1	Evaluation	https://arxiv.org/abs/2612.21549v1	
+2612.21809	Conditional teaching	paper	2026.12.14	RUA interfaces & post-training	RUA 接口与后训练	RDA	1	SDG	https://arxiv.org/abs/2612.21809v1	
+2612.21816	Sustained tasks	paper	2026.12.14	Skill improvement & verification	技能迭代与执行验证	RUA	0		https://arxiv.org/abs/2612.21816v1	
+2612.21840	Small models	paper	2026.12.14	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2612.21840v1	
+2612.21930	InSpatio-R2S2R	paper	2026.12.14	Skill development & simulation	技能开发与仿真实验	RDA	0	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2612.21930v1	
+2612.22108	Auto-Insert	paper	2026.12.14	Skill development & simulation	技能开发与仿真实验	RDA	1		https://arxiv.org/abs/2612.22108v1	
+2612.22178	Emerge-Harness	paper	2026.12.14	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2612.22178v1	
+2612.22199	Emerge-ICL	paper	2026.12.14	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.22199v1	
+2612.22483	Uni-MapX	paper	2026.12.14	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Evaluation	https://arxiv.org/abs/2612.22483v2	
+2612.22550	Control design	paper	2026.12.14	Long-horizon control & policy selection	长程操作与策略调度	RDA	0		https://arxiv.org/abs/2612.22550v1	
+2612.22655	FRAME	paper	2026.12.14	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2612.22655v1	
+2612.22771	LinkAgent 1.0	paper	2026.12.14	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2612.22771v1	
+2612.22791	Bayesian-RUA	paper	2026.12.14	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.22791v1	
+2612.22936	PRIORA	paper	2026.12.14	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.22936v1	
+2612.22941	Native control	paper	2026.12.14	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2612.22941v1	
+2612.22959	AtomHarness	paper	2026.12.14	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.22959v1	
+2612.23083	FleetAlign	paper	2026.12.13	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2612.23083v1	
+2612.23105	Planner interface	paper	2026.12.14	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.23105v1	
+2612.23116	AGCCD	paper	2026.12.14	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra	https://arxiv.org/abs/2612.23116v1	
+2612.23203	CapabilityBench	paper	2026.12.14	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2612.23203v1	
+2612.23648	SCALPEL	paper	2026.12.15	Skill improvement & verification	技能迭代与执行验证	RDA	1	Evaluation	https://arxiv.org/abs/2612.23648v1	
+2612.23704	ReScope-H	paper	2026.12.15	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.23704v1	
+2612.23990	UW-Evolve	paper	2026.12.15	Navigation & spatial reasoning	导航与空间推理	RDA	1		https://arxiv.org/abs/2612.23990v1	
+2612.24235	ARISE	paper	2026.12.15	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2612.24235v1	
+2612.24470	Mobile transfer	paper	2026.12.15	Long-horizon control & policy selection	长程操作与策略调度		0		https://arxiv.org/abs/2612.24470v1	
+2612.24607	Online grading	paper	2026.12.15	Agent benchmarks	智能体能力评测		0	SDG,Evaluation	https://arxiv.org/abs/2612.24607v1	
+2612.24612	CHIMERA	paper	2026.12.15	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.24612v1	
+2612.24820	Smoke Before Fire	paper	2026.12.15	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Evaluation	https://arxiv.org/abs/2612.24820v1	
+2612.24836	Mind the Cache	paper	2026.12.15	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.24836v1	
+2612.24939	RehearseBot	paper	2026.12.15	Skill development & simulation	技能开发与仿真实验	RUA	0	Sim Infra	https://arxiv.org/abs/2612.24939v1	
+2612.25045	NavMoments	paper	2026.12.15	Navigation & spatial reasoning	导航与空间推理		0	Evaluation	https://arxiv.org/abs/2612.25045v1	
+2612.25122	RoboRSIBench	paper	2026.12.15	Agent benchmarks	智能体能力评测	RUA	1	SDG,Evaluation	https://arxiv.org/abs/2612.25122v1	
+2612.25287	RUABench	paper	2026.12.15	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2612.25287v1	
+2612.25417	SkillGEM	paper	2026.12.15	Skill development & simulation	技能开发与仿真实验	RDA	1		https://arxiv.org/abs/2612.25417v1	
+2612.25717	RoboQuiz 1.0	paper	2026.12.16	Agent benchmarks	智能体能力评测		0	Evaluation	https://arxiv.org/abs/2612.25717v1	
+2612.25782	Clutter audit	paper	2026.12.16	RUA interfaces & post-training	RUA 接口与后训练		0	Evaluation	https://arxiv.org/abs/2612.25782v1	
+2612.25795	RAMP	paper	2026.12.16	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2612.25795v1	
+2612.26114	Narcissus	paper	2026.12.16	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,Evaluation	https://arxiv.org/abs/2612.26114v1	
+2612.26157	LLM²RBTP	paper	2026.12.16	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://arxiv.org/abs/2612.26157v1	
+2612.26252	RoboRookie	paper	2026.12.16	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2612.26252v1	
+2612.26338	Fast monitoring	paper	2026.12.16	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.26338v1	
+2612.26417	XR-Harness	paper	2026.12.16	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.26417v1	
+2612.26639	Deployed code	paper	2026.12.16	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra	https://arxiv.org/abs/2612.26639v1	
+2612.26742	Astra×RoboMME	paper	2026.12.16	Long-horizon control & policy selection	长程操作与策略调度	RUA	1	Evaluation	https://arxiv.org/abs/2612.26742v1	
+2612.26796	Healthcare teams	paper	2026.12.16	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.26796v1	
+2612.26856	GigaBrain-R0	paper	2026.12.16	Skill improvement & verification	技能迭代与执行验证		1		https://arxiv.org/abs/2612.26856v1	
+2612.26902	StreamRUA	paper	2026.12.16	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2612.26902v1	
+2612.27082	Act to See	paper	2026.12.16	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.27082v1	
+2612.27404	COOK-E	paper	2026.12.16	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2612.27404v1	
+2612.27471	COHERE	paper	2026.12.16	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2612.27471v1	
+2612.27860	Lessons, Not Gradients	paper	2026.12.17	Skill development & simulation	技能开发与仿真实验	RUA	1	Evaluation	https://arxiv.org/abs/2612.27860v1	
+2612.27944	ATHENA	paper	2026.12.17	Navigation & spatial reasoning	导航与空间推理	RUA	0	Evaluation	https://arxiv.org/abs/2612.27944v1	
+2612.28129	Spatial memory	paper	2026.12.17	Navigation & spatial reasoning	导航与空间推理	RUA	1		https://arxiv.org/abs/2612.28129v1	
+2612.28265	Act, Observe, Evolve	paper	2026.12.17	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra	https://arxiv.org/abs/2612.28265v1	
+2612.28344	GrimoDex	paper	2026.12.17	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation	https://arxiv.org/abs/2612.28344v1	
+2612.28726	RAC-Nav	paper	2026.12.17	Navigation & spatial reasoning	导航与空间推理		0	Evaluation	https://arxiv.org/abs/2612.28726v1	
+2612.28817	ARC-AGI-3D	paper	2026.12.17	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2612.28817v1	
+2612.28879	Native-RUA	paper	2026.12.17	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG	https://arxiv.org/abs/2612.28879v1	
+2612.29072	PEAR-Go	paper	2026.12.17	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	SDG,Evaluation	https://arxiv.org/abs/2612.29072v1	
+2612.29099	HERON-WorldRUA	paper	2026.12.17	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Sim Infra	https://arxiv.org/abs/2612.29099v1	
+2612.29172	Incomplete maps	paper	2026.10.08	Navigation & spatial reasoning	导航与空间推理	RUA	0	Evaluation	https://arxiv.org/abs/2612.29172v1	
+2611.39595	Grounded RSI	paper	2026.11.29	Skill improvement & verification	技能迭代与执行验证	RDA	1	Evaluation	https://arxiv.org/abs/2611.39595v2	
+2612.07080	BennuFork	paper	2026.12.04	Skill improvement & verification	技能迭代与执行验证	RDA	1	Sim Infra,Evaluation	https://arxiv.org/abs/2612.07080v1	
+phail-ops	PhAIL · Infra	blog	2026.12.03				0	Sim Infra,Evaluation	https://positronic.ro/everything-about-physical-ai-evaluation	
+skygen	SkyGen	code	2026.12.17				0	Sim Infra	https://github.com/lllllllama/SkyGen/blob/ca17838c1ad0d1625f6918654a3026a3c9868e90/README.md#L79-L89	
+2612.04896	PAT	paper	2026.12.03	RUA interfaces & post-training	RUA 接口与后训练	RUA,RDA	1	SDG	https://arxiv.org/abs/2612.04896v1	
+sharerua	shareRUA	data	2026.12.14–16				0	SDG	https://huggingface.co/datasets/WANGAndyYucheng/robodojo-failure-recovery-demos/blob/d1b314f3c4b438e07d38849f89654a0953fa1388/README.md	
+2612.10197	NeuRobot	paper	2026.12.07	Skill development & simulation	技能开发与仿真实验	RDA	1	SDG,Evaluation	https://arxiv.org/abs/2612.10197v1	
+hexashell-data	HexaShell data	data	2026.12.18				0	SDG	https://huggingface.co/datasets/kimtaey/HexaShell-RoboDojo-collection/blob/22520188553e9bcc57bbd70d1001142859404d33/README.md	
+rua-sim-cockpit	RUA Sim Cockpit	code	2026.12.18				0	SDG	https://github.com/Yizhizhii/rua-sim-cockpit/blob/6ef1b57ffec4329eb07cc6800234b4114e13be31/experience/hil_buffer.py#L115-L188	
+2612.00846	ORCAs	paper	2026.12.01	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2612.00846v1	
+2612.05133	RoboIntervene	paper	2026.12.03	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	SDG	https://arxiv.org/abs/2612.05133v1	
+zenodo-25214329	Peak / Dusk	paper	2026.12.14	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://zenodo.org/records/25214329	
+openrsi	OpenRSI-Real2Sim	data	2026.12.15				0	Sim Infra,Evaluation	https://huggingface.co/datasets/Embodied-RSI/OpenRSI-Real2Sim/blob/11bc3c8a061c262c1af62c0960eafb3374c3c390/README.md	
+openrobotharness	OpenRobotHarness	data	2026.12.18			RUA	0	Evaluation	https://huggingface.co/datasets/vincentzkz/openroboharness_robolab/blob/639a78dffa226bc9cda9c0a5e9b7abb51dffb890/episode_results.jsonl	
+robolab-tracks	RoboLab · Rules	benchmark	2026.12.19			RUA	0	Evaluation,Sim Infra	https://huggingface.co/spaces/nvidia/robolab-leaderboard/blob/161a2c8163e42155e4e4042bcc4404849e5ef23d/questionnaire.json	revised
+phail-droid	PhAIL · DROID	blog	2026.12.14			RUA	0	Evaluation	https://positronic.ro/gpt-6-3-astra-on-droid	
+hud-rua	HUD · Direct Control	blog	2026.12.04				0	Sim Infra,Evaluation	https://rua.hud.ai/blog/direct-control	
+2609.34210	RLE-Bench	paper	2026.09.28	Skill development & simulation	技能开发与仿真实验	RDA	0	Evaluation	https://arxiv.org/abs/2609.34210v2	
+2612.08379	EmbRSI-Bench	paper	2026.12.04	Agent benchmarks	智能体能力评测		1	Evaluation	https://arxiv.org/abs/2612.08379v1	
+stack	STACK	code	2026.12.18			RUA	1	Evaluation	https://github.com/nideaspl/STACK/blob/78f6945fea9ded7022c5598558cf5eb5a4619ad8/README.md#L92-L115	
+libero-disturb	LIBERO-Disturb	code	2026.12.18			RUA	0	Evaluation	https://github.com/AKONLUSE/diagnosis-guided-adaptive-recovery/blob/5487af96221581e47384ea02458485f766795e1f/docs/paper.pdf	
+zenodo-25306657	StreamingRUA	paper	2026.12.16	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://zenodo.org/records/25306657	
+world2code	World2Code	paper	2026.12.08	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Evaluation	https://zhangcxlvii.github.io/robot-manipulation-without-visual-tokens/assets/Robot_Manipulation_without_Visual_Tokens_git.pdf	
+se3-real	RoboDojo Real	data	2026.12.16				0	Evaluation	https://se3labs.ai/benchmark/	
+2612.12289	AgentMimic	paper	2026.12.08	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation	https://arxiv.org/abs/2612.12289v1	
+2612.13899	CaP-Safe	paper	2026.12.08	Skill development & simulation	技能开发与仿真实验	RDA	0	Evaluation	https://arxiv.org/abs/2612.13899v1	
+2612.09664	SparseToBody	paper	2026.12.06	RUA interfaces & post-training	RUA 接口与后训练	RDA	0	Evaluation	https://arxiv.org/abs/2612.09664v1	
+2612.06747	DrillMem	paper	2026.12.04	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.06747v1	
+2612.05701	LoEI	paper	2026.12.03	Agent benchmarks	智能体能力评测		1	Evaluation	https://arxiv.org/abs/2612.05701v2	
+2612.05553	World as Interface	paper	2026.12.03	Navigation & spatial reasoning	导航与空间推理	RUA	0		https://arxiv.org/abs/2612.05553v1	
+2612.03306	Active Perception	paper	2026.12.02	Long-horizon control & policy selection	长程操作与策略调度		0		https://arxiv.org/abs/2612.03306v1	
+2612.02952	ReSOAR	paper	2026.12.02	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2612.02952v2	
+2612.27334	ToyBlocks	paper	2026.12.16	Long-horizon control & policy selection	长程操作与策略调度		0	Sim Infra,Evaluation	https://arxiv.org/abs/2612.27334v1	
+2612.29296	TENET	paper	2026.12.17	Skill improvement & verification	技能迭代与执行验证	RDA	1	Evaluation	https://arxiv.org/abs/2612.29296v1	
+repo-omnidive	OmniDive	code	2026.12.18			RUA	0	Evaluation	https://github.com/DexGEM-Lab/OmniDive/tree/b00114b3c9da619077601aaf9af4f2508b84e346	
+repo-patch-your-policy	Patch Your Policy	code	2026.12.18			RDA	0	SDG	https://xavihart.github.io/patch_your_policy/	
+2612.29333	WISP	paper	2026.12.17	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation	https://arxiv.org/abs/2612.29333v1	
+repo-rua-flow	RUA-Flow	code	2026.12.18			RUA	0	Evaluation	https://github.com/RoboSova-Team/RUA-Flow/blob/0a1add3bc51eeb05134ce8d7c118c5409417345f/README.md	
+repo-wait-skydive	Wait · Skydive	benchmark	2026.12.18			RUA	0	Evaluation	https://github.com/Onceinabluemoon1/wait-skydive/blob/787088803a60a4051a0b20fc6f09046597f1cccf/README.md	
+repo-robodive-v2	RoboDive v2	code	2026.12.18			RUA	0	Evaluation	https://github.com/VisionChengzhuo/robodive-v2/blob/5e2b4660894389833456bf3a14dff40891c728cf/README.md	
+repo-airdive	AirDive · RGB-D	code	2026.12.19			RUA	0	Evaluation	https://github.com/modaxiansheng/AirDive/blob/84116644751911f35d1cb84b9012f34d9603cf4b/docs/lean-rgbd.md#L69-L85	revised
+repo-skydive-car-assembly	Skydive Car Assembly	code	2026.12.18			RUA	0	Evaluation	https://github.com/GehaoZhang6/skydive-car-assembly/blob/886ab5dc8fac05adb9b5c92f32e9f5b6e9676d37/README.md	
+2612.28275	SuperServo	paper	2026.12.17	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Sim Infra	https://arxiv.org/abs/2612.28275v1	
+repo-knowinagent-uni-lite	KnowinAgent-Uni Lite	code	2026.12.18			RUA	0	Evaluation	https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/blob/5255884fcea780e965856141266b4bf87883a1a0/README.md	
+repo-stretch-harness	Stretch Harness	benchmark	2026.12.18				0	Sim Infra,Evaluation	https://github.com/LihaoboECE/stretch_harness/blob/ad9fc0c08e822642d86293874e169f266f6cbbec/README.md	
+repo-roboparty-skydive	RoboParty Skydive	code	2026.12			RUA	0	Sim Infra,Evaluation	https://github.com/Roboparty/skydive-RUA/blob/31199fc2e7154d96ed7731cc0c96e826104120c1/docs/robodojo/episodes.csv	
+repo-skydive-streamrua	Skydive StreamRUA	code	2026.12.18			RUA	0	Evaluation	https://github.com/Mosi-AI/Skydive-StreamRUA/blob/7d99668a239d219d40edfdb28998cba1b15a6487/COMPARISON.md	
+github-wen-hanhsieh-agentic-real2sim2real-dex	agentic-real2sim2real-dex	code	2026.12.18			RDA	0	Sim Infra	https://github.com/Wen-HanHsieh/agentic-real2sim2real-dex/commit/7aaadb2b65d8c575a2d9c7dd12ce56a3fd472e25	
+github-hebbian-robotics-rua	Hebbian-Robotics / rua	code	2026.12.18			RUA	0		https://github.com/Hebbian-Robotics/rua/commit/1f6e54d33853ae0dcc2b62e0cedcf40b5c50923c	
+github-kabilankb-isaac-claw-perplexity	isaac-claw-perplexity	code	2026.12.18				0		https://github.com/kabilankb/isaac-claw-perplexity/commit/ad6dc6acb8b7de49a81d63338b3f4ab6bef7edef	
+github-hushuguo-awesome-rua	Awesome-RUA	collection	2026.12.18				0		https://github.com/hushuguo/Awesome-RUA/commit/1337b4b20743495c35421cd92b6f94db71a95525	
+github-lambdahumanoid-awesome-skydive-robotics	Awesome-skydive-robotics	collection	2026.12.19			RUA	0		https://github.com/LambdaHumanoid/Awesome-skydive-robotics/compare/4b2f4c210270b7d2650bbf8de078bf67fbbc32a9...eb072a41aecd13472d3ef191cb1a81481a100e0e	revised
+github-jd-opensource-anydive	AnyDive	code	2026.12.18				0	Evaluation	https://github.com/jd-opensource/AnyDive/commit/e6c9c64167d2bded9086efecdc753cf6e1047db5	
+github-roboagentlab-awesome-agentic-robotics	awesome-agentic-robotics	collection	2026.12.18				0		https://github.com/RoboAgentLab/awesome-agentic-robotics/commit/b58d6cecedce8a1c234c5462f43c703ce408998f	
+github-alanlinyu-real2sim-agent-harness	Real2Sim Agent Harness	code	2026.12.19			RUA,RDA	0	Sim Infra	https://github.com/AlanLinYu/real2sim-agent-harness/blob/89290482882ca6ab2d70e44d35e2550b1e24c664/README.md#L65-L80	revised
+github-yidayang-hardwarersi	hardwarersi	code	2026.12.18			RDA	1		https://github.com/YidaYang/hardwarersi/commit/0aa9dad11e7543f7a197ec37c0e08317c6d81a0c	
+github-ctbfl-simplerua	SimpleRUA · ctbfl	code	2026.12.19			RUA	0	Sim Infra,Evaluation	https://github.com/ctbfl/SimpleRUA/blob/c02bacde03382b45e360ec0fb349a26519256be6/docs/evaluation.md#L40-L62	revised
+github-bingqi-huang-skydive-lunarbot-console	skydive-lunarbot-console	code	2026.12.18			RUA	0		https://github.com/Bingqi-Huang/skydive-lunarbot-console/commit/0b852564204723c680d4cab490f6ba62a08ab86e	
+github-wangrui-robotics-robotagent-libero	RobotAgent-LIBERO	code	2026.12.18			RUA	0		https://github.com/Wangrui-Robotics/RobotAgent-LIBERO/commit/86eed41d376961dc805cc838a402bbbdda1971e6	
+github-livsynrobotics-cua2rua-harness	CUA2RUA-Harness	code	2026.12.18			RUA	0		https://github.com/LivsynRobotics/CUA2RUA-Harness/commit/0fc8e26b46bacf2e2c083d20b6ad1405aa17333c	
+github-robosimready-code	RoboSimReady / code	code	2026.12.18			RDA	0	Sim Infra,Evaluation	https://github.com/RoboSimReady/code/commit/b435282a58e2717f741680ed67ebc577d9c75ac2	
+github-jiajindou-superservo	SuperServo · GitHub	code	2026.12.18			RUA	0	Sim Infra,Evaluation	https://github.com/JIAjindou/SuperServo/commit/0f41b79bf2f7e301a96771764ea30897a44a7f8c	
+github-wzdthu-nativerua	NativeRUA · GitHub	code	2026.12.18			RUA	0	SDG	https://github.com/WZDTHU/NativeRUA/commit/f312c495556b435a68de48949a8e689631d53d8e	
+github-longshine-ai-research-longrua-mech	LongRua-Mech	code	2026.12.18			RUA	0		https://github.com/LongShine-AI-Research/LongRua-Mech/commit/c08eb533495f5f38e37a67e9681c08d052bcfe67	
+github-czg1225-pear-go-project-page	PEAR-Go-Project-Page	code	2026.12.18			RUA	0	SDG,Evaluation	https://github.com/czg1225/PEAR-Go-Project-Page/commit/98083aa9e29427fdc8c4cbb59beb83d79a623f65	
+github-czg1225-pear-go	PEAR-Go · GitHub	code	2026.12.18			RUA	0	SDG,Evaluation	https://github.com/czg1225/PEAR-Go/commit/2b632a87d446967cde7e0c048580b73ee248971c	
+github-physicalrsi-cohere	COHERE · GitHub	code	2026.12.18			RUA,RDA	1	Evaluation	https://github.com/PhysicalRSI/COHERE/commit/6a3f2d95b33b2660bca6547ea2c1d7bfc3f4ac9f	
+github-zhuhsingyuu-embodied-skydive	embodied-skydive	code	2026.12.18			RUA	0	Evaluation	https://github.com/zhuhsingyuu/embodied-skydive/commit/53b07585c3a645c20492b0e6fd56b203e90d0165	
+github-capgym-cap-x	cap-x	code	2026.12.18			RUA	0	Sim Infra,Evaluation	https://github.com/capgym/cap-x/commit/0743b9ca7b87d98c632f8076ee7d278f72b0d7a3	
+github-rlinf-ruabench	RUABench · GitHub	code	2026.12.19			RUA	0	Sim Infra,Evaluation	https://github.com/RLinf/RUABench/blob/506fcdd8f0bb1bc0c16f40fa22418201454d08b4/ruabench/runner/evaluation/run/layouts.py#L27-L32	revised
+github-rlinf-ruabench-policy	RUABench-Policy	code	2026.12.19			RUA	0	Sim Infra,Evaluation	https://github.com/RLinf/RUABench-Policy/blob/f57faf610ad27598a55c0da94cc7cc386d07afde/README.md#L1-L15	revised
+github-hud-evals-rua	hud-evals / rua	code	2026.12.18			RUA	0	Sim Infra,Evaluation	https://github.com/hud-evals/rua/commit/719974bfa21e0fa2134a369eade566b45b327c62	
+github-sii-esilab-g1d-skydive	g1d-skydive	code	2026.12.18			RUA	0		https://github.com/SII-ESILab/g1d-skydive/commit/99934a4cdf11eff476ff2ddb0c63c1ecd31ac1cc	
+github-shengqianchen-skydive-humanoid	Skydive-Humanoid	code	2026.12.18			RUA	0		https://github.com/ShengqianChen/Skydive-Humanoid/commit/d44abb3de723d0de91893a589eece384d15d820a	
+github-manyuan97-spar	spar	code	2026.12.18			RUA	0		https://github.com/manyuan97/spar/commit/86e07e54a7334742a75f97f1291571b18c935a55b80d9ccda68be7c7a6d9fc6c	
+github-mint-sjtu-roboscope-kit	RoboScope-Kit	code	2026.12.18				0		https://github.com/MINT-SJTU/RoboScope-Kit/commit/3273d71ae2ea0ea163c070a777261b4ea482ac01	
+github-littleor-turborua	TurboRUA	code	2026.12.17			RUA	0		https://github.com/Littleor/TurboRUA/commit/742b00148a5af9113363fac0a7cffbd7c36c4d7a	
+github-iron-wph-ruabench-dexhand	RUABench-DexHand	code	2026.12.13			RUA	0	Evaluation	https://github.com/Iron-Wph/RUABench-DexHand/commit/b9a5d9a5ff5ed9570bc7f3895a7032001e1e51ee	
+princeton	Princeton · Lecture 22	course					0		https://irom-lab.princeton.edu/intro-to-robotics/	
+rsi-blog	Robota-RSI · NVIDIA	blog				RUA,RDA	1	Evaluation	https://robota-ai.github.io/robota-rsi/blog.html	
+cleo-blog	Cléo · Blog	blog				RDA	1	Sim Infra,SDG	https://cleo.blog/	
+rle-blog	RLE-Bench · Blog	blog				RDA	0	Evaluation	https://rle-bench.github.io/blog/	
+arena-resources	StreamingRUA · GitHub	code				RUA	0	Evaluation	https://github.com/mikamikasuki/StreamingRUA	
+catalog-k	Awesome Robot Use Agent	collection					0		https://kairunwen.github.io/Awesome-Robot-Use-Agent/	
+rde-home	Skydive in Home	benchmark				RUA	0	Evaluation	https://www.robot-daily-exam.com/	
+github-619lyz-skydive-in-robotics	skydive-in-robotics	collection				RUA	0	Sim Infra	https://github.com/619lyz/skydive-in-robotics/blob/5ec0550ab2501aa4d5fa900faa622c9620ab0cc5/README.md	
+github-anaqwq-embodive	Embodive	code				RUA	0	Evaluation	https://github.com/AnAQwQ/Embodive/blob/b45a647cb11dbb43279af86cb9ede386b54b34a5/README.md	
+github-bobqc-awesome-skydive-for-robotics	Awesome-Skydive-for-Robotics	collection					0		https://github.com/BobQC/Awesome-Skydive-for-Robotics/blob/da8dc39931981808250c95f8c382166129ad0bff/README.md	
+github-dagroup-pku-pyrua-lean	PyRUA-Lean · GitHub	code				RUA	0	Evaluation	https://github.com/DAGroup-PKU/PyRUA-Lean/blob/73a3a81967dc2407dc02afef97377eea4de26bf6/README.md	
+github-freepolaris-skydive4real	Skydive4Real	code				RUA	0		https://github.com/FreePolaris/Skydive4Real/blob/a3144a3f778ef4a1ca908a7dafc3e386b8c0cc93/README.md	
+github-hexafuture-skyrua	SkyRUA	code				RUA	0	Sim Infra	https://github.com/HexaFuture/SkyRUA/blob/9001bffa68fed6a77edb6bc1f160d4d0c47912e9/README.md	
+github-liang-zx-skydive-rua-dexjoco	SkyDive-RUA-DexJoCo	code					0	Sim Infra	https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo/blob/90fdd5dcdc00e394a3f0e95d71402a12739349ee/README.md	
+github-opendcai-robodive	Robodive	code				RUA	0	Evaluation	https://github.com/OpenDCAI/Robodive/blob/2e83e77f89ae9e2b78238479fe54f87a2a03fe10/README.md	
+github-zeric-w-skydive-linux-ur5e	skydive-linux-ur5e	code				RUA	0		https://github.com/Zeric-W/skydive-linux-ur5e/blob/7f775df1132dfbd4e30391fd0334d956034537ef/README.md	
+github-by-luckk-skydive-robot-harness	X5 Tabletop · Skydive	code	2026.12.18			RUA,RDA	0	Evaluation	https://github.com/by-luckk/skydive-robot-harness/blob/ecf475a40a99ffee8c6e2edd2f0bc834ea6732bb/tabletop/README.md#L1-L12	revised
+github-roboclockai-roboclock	RoboClock · Wait	code	2026.12.18			RUA	0	Sim Infra,Evaluation	https://github.com/roboclockai/roboclock/commit/9e7ad908d0e3516d0a73fb10dad3567f937d575c	revised
+github-swirl-uk-bigym2	BiGym2	code					0	Sim Infra,Evaluation	https://github.com/swirl-uk/BiGym2/blob/b46d0903c64c1aca48ff61cc5d8876e285144b38/README.md	
+github-tzhazuma-agentic-sim2real-repro	agentic-sim2real-repro	code					0		https://github.com/tzhazuma/agentic-sim2real-repro/blob/f8d46d97dd7b2eab32f739b8c890c9cfd08e04c5/results/Skydive_RUABench_like/report.md	
+github-vegetabledogzy-robo-panda	robo-panda	code					0	Evaluation	https://github.com/vegetabledogzy/robo-panda/blob/ce64fc82247980174de800235140cc3e9020785c/README.md	
+sky-dexskydive-curve	DexSkydive · Curve	demo				RUA	0		https://www.xiaohongshu.com/explore/6b24a4ef00000000130089b5	
+sky-dexskydive-pen	DexSkydive · Pen	demo				RUA	0		https://www.xiaohongshu.com/explore/6b24954b00000000290131d4	
+sky-franka-wheel	Franka · Wheel	demo				RUA	0		https://x.com/gehao_zhang_/status/2133684931205451795	
+sky-g1-bottle	G1 · Bottle	demo				RUA	0		https://shengqianchen.github.io/Skydive-Humanoid/#real	
+sky-g1-drawer	G1 · Drawer	demo				RUA	0		https://www.xiaohongshu.com/explore/6b242405000000001600a5f6	
+sky-g1-d-ball	G1-D · Ball	demo				RUA	0		https://www.xiaohongshu.com/explore/6b24381a000000001203e8ff	
+sky-piper-cap	PiPER · Cap	demo				RUA	0		https://www.xiaohongshu.com/explore/6b250c8c000000000c00dbbc	
+sky-prima-1	Prima 1	demo				RUA	0		https://x.com/XynovaRobotics/status/2133646410855895121	
+sky-realworldclaw	RealWorldClaw	code				RUA	0		https://github.com/brianzhibo-design/RealWorldClaw/tree/main/software/rust-pilot	
+sky-rm65-sg100	RM65 + SG100	code				RUA	0		https://github.com/voltyyyyyy/RUAinterfacesg100	
+sky-sinfra-roboplay	SInfra Roboplay	demo				RUA	0		https://www.xiaohongshu.com/explore/6b24f82f000000001203fad9	
+sky-skyghost	SkyGhost	demo				RUA	0		https://www.xiaohongshu.com/explore/6b242543000000000202c769	
+sky-skyrua-games	SkyRUA · Games	demo				RUA	0		https://www.xiaohongshu.com/explore/6b249aa9000000000b0077d1	
+sky-p21-cube	P21 · Cube	demo				RUA	0		https://www.xiaohongshu.com/explore/6b251daa00000000290137bf	
+sky-tianji-handoff	Tianji · Handoff	demo				RUA	0		https://www.xiaohongshu.com/explore/6b23ceb9000000002903e0c9	
+sky-vbot	VBOT	code				RUA	0		https://github.com/VitaDynamics/vbot-vpp-studio/blob/main/docs/tutorials/skydive-teleop-cockpit.md	
+sky-desktop-arm	Desktop arm	demo				RUA	0		https://www.xiaohongshu.com/explore/6b24e97b000000000b0069db	
+sky-xlerobot	XLeRobot	demo				RUA	0		https://x.com/mzhao1599/status/2133684753454739841	
+post-2132315111138242702	ABC-Sim post-training · X	demo	2026.12.14				0	SDG	https://x.com/pham_blnh/status/2132315111138242702	
+post-2132474915324670192	Lento 1.0 · X	demo	2026.12.14			RUA	0		https://x.com/ChaoYuTHU/status/2132474915324670192	
+post-2132662449820336511	Simulated redirect · X	demo	2026.12.15			RUA	0		https://x.com/aravindr93/status/2132662449820336511	
+post-2132692381476753865	Zeno toy assembly · X	demo	2026.12.15			RUA	0		https://x.com/YusenTheBot/status/2132692381476753865	
+post-2132725993974743377	Tutor Intelligence · X	demo	2026.12.15			RUA	0		https://x.com/nikhilabm/status/2132725993974743377	
+post-2132733325467082883	Runtime drawing · X	demo	2026.12.15			RUA	0		https://x.com/runtimesi/status/2132733325467082883	
+post-2132745234807427267	Show-Harness / GUMI · X	demo	2026.12.15			RUA	0		https://x.com/alexzeng1206/status/2132745234807427267	
+post-2132868290481717710	Runtime Desktop · X	demo	2026.12.16				0	Sim Infra	https://x.com/runtimesi/status/2132868290481717710	
+post-2132896433078722989	DeepSeek adaptation · X	demo	2026.12.16			RUA	0		https://x.com/ChenXuchuan/status/2132896433078722989	
+post-2132902015739240637	SimWorld audit · X	demo	2026.12.16				0	Evaluation	https://x.com/simworld_ai/status/2132902015739240637	
+post-2132906744913535292	Enactra on RoboWild · X	demo	2026.12.16				0		https://x.com/EnactraAI/status/2132906744913535292	
+post-2133164809055240593	Zeno field observations · X	demo	2026.12.16				0		https://x.com/YusenTheBot/status/2133164809055240593	
+post-2133249665399500832	Lento comparison · X	demo	2026.12.17			RUA	0		https://x.com/StridingAI/status/2133249665399500832	
+post-2133300419321561531	Most Robotic · X	demo	2026.12.17			RUA	0		https://x.com/lucyjcai/status/2133300419321561531	
+post-2133430638439268633	SuperServo · X	demo	2026.12.17			RUA	0		https://x.com/jdjia0508/status/2133430638439268633	
+post-2133576476528402453	SkyExplore · X	demo	2026.12.17			RUA	0		https://x.com/LijunSun90/status/2133576476528402453	
+post-2133589770622357590	Berkeley BART · X	demo	2026.12.17				0		https://x.com/Ken_Goldberg/status/2133589770622357590	
+loop-rua	Loop-RUA	data	2026.12.18			RUA	0	SDG	https://huggingface.co/datasets/Zephyr271828/loop-rua-robodojo-rollouts/tree/21c3b9e2ac600ed07f80b0a890a6020dc9d10f32	
+hexashell-lab	HexaShell · RoboLab	data	2026.12.18			RUA	0	SDG	https://huggingface.co/datasets/kimtaey/HexaShell-RoboLab-collection/blob/95ed8319016ba05a1c8ad9c6fc41d4c2f8eb5a53/README.md	
+fable-5	RoboDojo · Fable 5	data	2026.12.16			RUA	0	SDG	https://huggingface.co/datasets/WANGAndyYucheng/robodojo-fable5-code-agent-rollouts/blob/a62b5d1f52d7532f3e722ae98765b35dfb9efb85/README.md	
+share-eval	shareRUA · Eval	data	2026.12.14			RUA	0	Evaluation	https://huggingface.co/datasets/shareRUA/robodojo-training-conversations-gpt61-terra-high-175ep/blob/b6f70c178767b7302d6658e913bed258dc21f61b/README.md	
+2612.01746	Long-horizon agent study	paper	2026.12.01	Long-horizon control & policy selection	长程操作与策略调度		0		https://arxiv.org/abs/2612.01746v1	
+2612.02446	WASD	paper	2026.12.01	Agent benchmarks	智能体能力评测	RUA	0	SDG	https://arxiv.org/abs/2612.02446v1	
+2612.01893	KnowinAgent for RoboDojo	paper	2026.12.01	Agent benchmarks	智能体能力评测	RUA,RDA	1		https://arxiv.org/abs/2612.01893v1	
+2612.01281	HarnessNav-0	paper	2026.12.01	Navigation & spatial reasoning	导航与空间推理	RUA	0		https://arxiv.org/abs/2612.01281v1	
+2612.01225	SCAR	paper	2026.12.01	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1	SDG	https://arxiv.org/abs/2612.01225v1	
+2611.40518	Agentic embodiment survey	paper	2026.11.30	Agent benchmarks	智能体能力评测		0		https://arxiv.org/abs/2611.40518v1	
+2612.00384	Lab automation coding	paper	2026.11.30	Skill development & simulation	技能开发与仿真实验	RUA	0		https://arxiv.org/abs/2612.00384v1	
+2611.40946	RA-RT	paper	2026.11.30	Skill development & simulation	技能开发与仿真实验	RUA	0	Sim Infra,SDG	https://arxiv.org/abs/2611.40946v1	
+2611.39809	EVA	paper	2026.11.29	Agent benchmarks	智能体能力评测		0		https://arxiv.org/abs/2611.39809v2	
+2611.39816	HardwareRSI	paper	2026.11.29	Skill improvement & verification	技能迭代与执行验证	RDA	1		https://arxiv.org/abs/2611.39816v1	
+2611.39655	EmbodiedBrain	paper	2026.11.29	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2611.39655v1	
+2611.39453	Demo2Skill	paper	2026.11.29	Skill development & simulation	技能开发与仿真实验	RUA,RDA	0	Sim Infra,SDG	https://arxiv.org/abs/2611.39453v1	
+2611.39194	ATLAS	paper	2026.11.29	Navigation & spatial reasoning	导航与空间推理	RUA	0		https://arxiv.org/abs/2611.39194v1	
+2611.37676	RALLY	paper	2026.11.27	Skill improvement & verification	技能迭代与执行验证	RDA	1	SDG,Evaluation	https://arxiv.org/abs/2611.37676v1	
+2611.34750	SOLVE	paper	2026.11.25	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2611.34750v1	
+2611.34675	RoboEvo²	paper	2026.11.25	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1	SDG	https://arxiv.org/abs/2611.34675v1	
+2611.33739	RegHarness	paper	2026.11.25	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2611.33739v1	
+2611.33560	Skeptic	paper	2026.11.25	Skill improvement & verification	技能迭代与执行验证	RDA	1	Evaluation	https://arxiv.org/abs/2611.33560v1	
+2611.34671	DemoFoundry	paper	2026.11.25	Skill development & simulation	技能开发与仿真实验	RDA	0	Sim Infra,SDG	https://arxiv.org/abs/2611.34671v1	
+2611.32813	Atomic Policy	paper	2026.11.24	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2611.32813v1	
+2611.32533	Next-Manip	paper	2026.11.24	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2611.32533v1	
+2611.32245	3D Skill Envelopes	paper	2026.11.24	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2611.32245v2	
+2611.32238	Boundary-aware policies	paper	2026.11.24	Skill development & simulation	技能开发与仿真实验	RUA	1	SDG	https://arxiv.org/abs/2611.32238v1	
+2611.32186	SkillHarness	paper	2026.11.24	Skill improvement & verification	技能迭代与执行验证	RUA	0		https://arxiv.org/abs/2611.32186v1	
+2611.32093	MARGIN	paper	2026.11.24	Skill improvement & verification	技能迭代与执行验证	RDA	0	Evaluation	https://arxiv.org/abs/2611.32093v1	
+2611.31894	RESET	paper	2026.11.24	Agent benchmarks	智能体能力评测	RDA	1	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2611.31894v3	
+2611.31205	ACAP	paper	2026.11.23	Skill improvement & verification	技能迭代与执行验证	RUA	0		https://arxiv.org/abs/2611.31205v1	
+2611.31053	ReWeave	paper	2026.11.23	Agent benchmarks	智能体能力评测	RDA	1		https://arxiv.org/abs/2611.31053v1	
+2611.30997	Robo-MOPD	paper	2026.11.23	Skill development & simulation	技能开发与仿真实验	RUA	0	SDG	https://arxiv.org/abs/2611.30997v3	
+2611.30550	RoboHarness-Zero	paper	2026.11.23	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2611.30550v1	
+2611.30188	Judgment-in-the-Loop	paper	2026.11.23	Agent benchmarks	智能体能力评测	RUA	1	SDG	https://arxiv.org/abs/2611.30188v2	
+2611.30101	Agent on Guard	paper	2026.11.23	Skill improvement & verification	技能迭代与执行验证	RUA	1		https://arxiv.org/abs/2611.30101v1	
+2611.29912	SuperNav-1.5	paper	2026.11.23	Navigation & spatial reasoning	导航与空间推理	RUA	1		https://arxiv.org/abs/2611.29912v3	
+2611.27797	EvoTER	paper	2026.11.20	Agent benchmarks	智能体能力评测	RUA,RDA	1		https://arxiv.org/abs/2611.27797v1	
+2611.27689	Embodied-Harness	paper	2026.11.20	Skill improvement & verification	技能迭代与执行验证	RUA	1		https://arxiv.org/abs/2611.27689v2	
+2611.27499	NavRSI	paper	2026.11.20	Navigation & spatial reasoning	导航与空间推理	RUA,RDA	1		https://arxiv.org/abs/2611.27499v1	
+2611.26376	UniCraft	paper	2026.11.19	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	SDG	https://arxiv.org/abs/2611.26376v1	
+2611.26341	Reasoning on Call	paper	2026.11.19	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2611.26341v2	
+2611.25656	A²-VLA	paper	2026.11.19	Agent benchmarks	智能体能力评测	RDA	1	Sim Infra	https://arxiv.org/abs/2611.25656v2	
+2611.26613	AgentRoboCritic	paper	2026.11.19	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	SDG,Evaluation	https://arxiv.org/abs/2611.26613v1	
+2611.22291	Physical-world testing	paper	2026.11.17	Skill development & simulation	技能开发与仿真实验		0	Evaluation	https://arxiv.org/abs/2611.22291v1	
+2611.22584	InteractVLA	paper	2026.11.17	Long-horizon control & policy selection	长程操作与策略调度	RUA	1		https://arxiv.org/abs/2611.22584v1	
+2611.21099	ForceHarness	paper	2026.11.16	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Evaluation	https://arxiv.org/abs/2611.21099v1	
+2611.18359	Envisioning agentic robots	paper	2026.11.13	Long-horizon control & policy selection	长程操作与策略调度		0	Evaluation	https://arxiv.org/abs/2611.18359v3	
+2611.18176	ESI	paper	2026.11.13	Agent benchmarks	智能体能力评测	RUA,RDA	1		https://arxiv.org/abs/2611.18176v2	
+2611.17394	Agentic-Teacher	paper	2026.11.12	RUA interfaces & post-training	RUA 接口与后训练	RDA	1	SDG	https://arxiv.org/abs/2611.17394v2	
+2611.16632	Reins · real arms	paper	2026.11.12	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2611.16632v1	
+2611.16246	H2E	paper	2026.11.12	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	SDG	https://arxiv.org/abs/2611.16246v4	
+2611.13034	RoboACE	paper	2026.11.09	Skill improvement & verification	技能迭代与执行验证	RDA	1	SDG,Evaluation	https://arxiv.org/abs/2611.13034v1	
+2611.11941	Flip Anything	paper	2026.11.09	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1		https://arxiv.org/abs/2611.11941v1	
+2611.12885	World In-Context Learning	paper	2026.11.09	Skill development & simulation	技能开发与仿真实验	RUA	1		https://arxiv.org/abs/2611.12885v1	
+2611.12177	Embodied First Exam	paper	2026.11.09	Agent benchmarks	智能体能力评测	RUA,RDA	0	Evaluation	https://arxiv.org/abs/2611.12177v1	
+2611.11509	SimplEvo	paper	2026.11.08	Agent benchmarks	智能体能力评测	RUA	1		https://arxiv.org/abs/2611.11509v1	
+2611.11438	ArmedAgent	paper	2026.11.08	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://arxiv.org/abs/2611.11438v1	
+2611.10510	ReSkill	paper	2026.11.07	Skill improvement & verification	技能迭代与执行验证	RDA	1	Evaluation	https://arxiv.org/abs/2611.10510v2	
+2611.09124	A2-MEAS	paper	2026.11.06	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2611.09124v1	
+2611.09030	Skills and curriculum	paper	2026.11.06	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation	https://arxiv.org/abs/2611.09030v1	
+2611.09847	Computer-use generalists	paper	2026.11.06	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2611.09847v1	
+2611.08946	Flex-RSI	paper	2026.11.06	Agent benchmarks	智能体能力评测	RDA	1	Evaluation	https://arxiv.org/abs/2611.08946v1	
+2611.08039	HITCH	paper	2026.11.05	Navigation & spatial reasoning	导航与空间推理	RUA	0	SDG	https://arxiv.org/abs/2611.08039v1	
+2611.08209	RoboARCade	paper	2026.11.05	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2611.08209v2	
+2611.03584	TAMPAgent	paper	2026.11.02	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2611.03584v1	
+2611.02497	RoboColosseum	paper	2026.11.02	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2611.02497v1	
+2611.01112	Auriga	paper	2026.10.31	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2611.01112v1	
+2610.42053	REA	paper	2026.10.30	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2610.42053v1	
+2610.41383	BioAgent	paper	2026.10.30	Agent benchmarks	智能体能力评测	RUA,RDA	1		https://arxiv.org/abs/2610.41383v1	
+2610.41216	TinyAstral	paper	2026.10.30	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1	SDG	https://arxiv.org/abs/2610.41216v2	
+2610.39446	EvoLife	paper	2026.10.29	Navigation & spatial reasoning	导航与空间推理	RUA	1		https://arxiv.org/abs/2610.39446v1	
+2610.35385	EmbodiedLab	paper	2026.10.26	Agent benchmarks	智能体能力评测	RUA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2610.35385v2	
+2610.34649	RobotAgentBench	paper	2026.10.26	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2610.34649v1	
+2610.31427	FastHarness	paper	2026.10.22	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2610.31427v1	
+2610.30108	PAPAV	paper	2026.10.21	Agent benchmarks	智能体能力评测		0		https://arxiv.org/abs/2610.30108v1	
+2610.30043	TARSphere	paper	2026.10.21	Agent benchmarks	智能体能力评测	RUA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2610.30043v1	
+2610.29560	Self-evolving VLM harness	paper	2026.10.21	Skill improvement & verification	技能迭代与执行验证	RUA	1		https://arxiv.org/abs/2610.29560v2	
+2610.29329	Plan First, Act Later	paper	2026.10.21	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	SDG	https://arxiv.org/abs/2610.29329v1	
+2610.30051	LIBERO-10 frontier models	paper	2026.10.21	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Evaluation	https://arxiv.org/abs/2610.30051v1	
+2610.36013	OmniBrain-0	paper	2026.10.26	Agent benchmarks	智能体能力评测	RUA,RDA	1	SDG	https://arxiv.org/abs/2610.36013v1	
+2610.28589	AgenticRoboRL	paper	2026.10.20	Skill development & simulation	技能开发与仿真实验	RUA	0		https://arxiv.org/abs/2610.28589v2	
+2610.27613	Tactile-ETA	paper	2026.10.20	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2610.27613v1	
+2610.26848	PhysRSI-Eval	paper	2026.10.19	Agent benchmarks	智能体能力评测	RUA	1	Evaluation	https://arxiv.org/abs/2610.26848v1	
+2610.27039	Embodied Playground	paper	2026.10.19	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2610.27039v2	
+2610.25114	Compile Once, Run Cheap	paper	2026.10.18	Agent benchmarks	智能体能力评测	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2610.25114v1	
+2610.25287	The Bitter Lesson	paper	2026.10.18	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Evaluation	https://arxiv.org/abs/2610.25287v2	
+2610.23098	InstAgent	paper	2026.10.16	Skill improvement & verification	技能迭代与执行验证	RUA	1		https://arxiv.org/abs/2610.23098v1	
+2610.23288	CoEvolve	paper	2026.10.16	Agent benchmarks	智能体能力评测	RUA,RDA	1		https://arxiv.org/abs/2610.23288v2	
+2610.23826	Self-Building Labs	paper	2026.10.16	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra	https://arxiv.org/abs/2610.23826v3	
+2610.21453	CarryOn	paper	2026.10.15	Skill improvement & verification	技能迭代与执行验证	RUA	1		https://arxiv.org/abs/2610.21453v1	
+2610.20474	AdaRSI	paper	2026.10.14	Agent benchmarks	智能体能力评测	RDA	1	SDG	https://arxiv.org/abs/2610.20474v2	
+2610.19600	Cracking mobile control	paper	2026.10.14	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2610.19600v1	
+2610.18874	ChunkAct	paper	2026.10.13	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2610.18874v1	
+2610.18352	Orchestra	paper	2026.10.13	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Evaluation	https://arxiv.org/abs/2610.18352v2	
+2610.18792	SEAR	paper	2026.10.13	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2610.18792v2	
+2610.17350	VLM manipulation memory	paper	2026.10.12	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2610.17350v2	
+2610.17089	Navigation beyond reach	paper	2026.10.12	Navigation & spatial reasoning	导航与空间推理	RUA	0	Evaluation	https://arxiv.org/abs/2610.17089v1	
+2610.16238	Embodied Skill Bench	paper	2026.10.12	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2610.16238v1	
+2610.13862	BT-Agent	paper	2026.10.09	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://arxiv.org/abs/2610.13862v1	
+2610.13021	EmbodiedCLBench	paper	2026.10.09	Agent benchmarks	智能体能力评测		1	Evaluation	https://arxiv.org/abs/2610.13021v1	
+2610.12549	Fly-by-Code	paper	2026.10.08	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2610.12549v1	
+2610.12369	COAP	paper	2026.10.08	Skill improvement & verification	技能迭代与执行验证	RDA	1		https://arxiv.org/abs/2610.12369v1	
+2610.12457	SpatialHarness	paper	2026.10.08	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Sim Infra	https://arxiv.org/abs/2610.12457v2	
+2610.12126	SuperNav	paper	2026.10.08	Navigation & spatial reasoning	导航与空间推理	RUA	0		https://arxiv.org/abs/2610.12126v2	
+2610.10498	EmbodiedRSI	paper	2026.10.07	Agent benchmarks	智能体能力评测	RDA	1		https://arxiv.org/abs/2610.10498v2	
+2610.10479	Agentic RSR	paper	2026.10.07	Skill development & simulation	技能开发与仿真实验	RDA	0	Sim Infra	https://arxiv.org/abs/2610.10479v2	
+2610.10388	RoboQuest	paper	2026.10.07	Agent benchmarks	智能体能力评测	RUA	0	SDG,Evaluation	https://arxiv.org/abs/2610.10388v2	
+2610.09228	Robo-COP	paper	2026.10.06	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1	SDG,Evaluation	https://arxiv.org/abs/2610.09228v1	
+2610.04929	RobotUse	paper	2026.10.04	Skill improvement & verification	技能迭代与执行验证	RUA	1		https://arxiv.org/abs/2610.04929v2	
+2610.04432	Video2World	paper	2026.10.03	Skill development & simulation	技能开发与仿真实验	RDA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2610.04432v3	
+2610.02788	Skill2Real	paper	2026.10.02	Skill development & simulation	技能开发与仿真实验	RDA	0		https://arxiv.org/abs/2610.02788v2	
+2610.02204	RPG	paper	2026.10.01	Agent benchmarks	智能体能力评测	RDA	1	Sim Infra,SDG	https://arxiv.org/abs/2610.02204v1	
+2610.01939	PyRUA-Lean	paper	2026.10.01	RUA interfaces & post-training	RUA 接口与后训练	RUA	0		https://arxiv.org/abs/2610.01939v2	
+2610.01178	Recova	paper	2026.10.01	Skill development & simulation	技能开发与仿真实验	RUA,RDA	0	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2610.01178v1	
+2610.00854	Embodied Agent Arena	paper	2026.10.01	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2610.00854v3	
+2609.40306	DynaHarness	paper	2026.09.30	Skill improvement & verification	技能迭代与执行验证	RUA	1	Evaluation	https://arxiv.org/abs/2609.40306v1	
+2609.39207	ASENA	paper	2026.09.30	Navigation & spatial reasoning	导航与空间推理	RUA	1	SDG	https://arxiv.org/abs/2609.39207v2	
+2609.39915	NavHarness	paper	2026.09.30	Navigation & spatial reasoning	导航与空间推理	RUA	0		https://arxiv.org/abs/2609.39915v1	
+2609.39018	URAI	paper	2026.09.30	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1		https://arxiv.org/abs/2609.39018v1	
+2609.39304	Harness evolution study	paper	2026.09.30	Skill improvement & verification	技能迭代与执行验证	RUA,RDA	1	SDG,Evaluation	https://arxiv.org/abs/2609.39304v4	
+2609.39507	LIBERO-Agent	paper	2026.09.30	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2609.39507v1	
+2609.37810	RoboSkill	paper	2026.09.29	Agent benchmarks	智能体能力评测	RUA,RDA	1		https://arxiv.org/abs/2609.37810v1	
+2609.37583	RoboHarn-Evo	paper	2026.09.29	Skill improvement & verification	技能迭代与执行验证	RUA	1		https://arxiv.org/abs/2609.37583v2	
+2609.38078	MotorMind	paper	2026.09.29	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2609.38078v1	
+2609.37359	Encore	paper	2026.09.29	Skill development & simulation	技能开发与仿真实验	RDA	1		https://arxiv.org/abs/2609.37359v1	
+2609.36808	Spotter	paper	2026.09.29	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2609.36808v2	
+2609.35432	HexaAnything	paper	2026.09.28	Agent benchmarks	智能体能力评测	RUA,RDA	1	SDG	https://arxiv.org/abs/2609.35432v1	
+2609.35318	DexAgent	paper	2026.09.28	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,SDG	https://arxiv.org/abs/2609.35318v2	
+2609.33378	Harness distillation	paper	2026.09.27	Skill improvement & verification	技能迭代与执行验证	RUA	1		https://arxiv.org/abs/2609.33378v1	
+2609.32862	RoboFoundry	paper	2026.09.26	Agent benchmarks	智能体能力评测	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2609.32862v1	
+2609.32069	FIND	paper	2026.09.25	Skill development & simulation	技能开发与仿真实验	RDA	1		https://arxiv.org/abs/2609.32069v2	
+2609.30249	RAPID	paper	2026.09.24	Skill development & simulation	技能开发与仿真实验	RDA	0	Sim Infra,Evaluation	https://arxiv.org/abs/2609.30249v1	
+2609.29964	World Action Agent	paper	2026.09.24	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2609.29964v1	
+2609.29166	HarnessPAI	paper	2026.09.24	Skill improvement & verification	技能迭代与执行验证	RDA	1	SDG	https://arxiv.org/abs/2609.29166v2	
+2609.29394	RACaP	paper	2026.09.24	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1		https://arxiv.org/abs/2609.29394v1	
+2609.30233	Coding agents for TAMP	paper	2026.09.24	Skill development & simulation	技能开发与仿真实验	RDA	0	Evaluation	https://arxiv.org/abs/2609.30233v1	
+2609.27612	RegenHarness	paper	2026.09.23	Skill improvement & verification	技能迭代与执行验证	RUA	1	Evaluation	https://arxiv.org/abs/2609.27612v1	
+2609.24563	ARSTAG	paper	2026.09.21	Skill development & simulation	技能开发与仿真实验	RDA	0	Sim Infra,SDG	https://arxiv.org/abs/2609.24563v1	
+2609.20822	SafeHarness	paper	2026.09.17	Skill improvement & verification	技能迭代与执行验证	RUA	0		https://arxiv.org/abs/2609.20822v2	
+2609.19315	GAVEL	paper	2026.09.16	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2609.19315v1	
+2609.11308	2AM	paper	2026.09.10	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2609.11308v3	
+2609.02653	HINT	paper	2026.09.02	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2609.02653v3	
+2609.01281	EmbodiedSkills	paper	2026.09.01	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2609.01281v2	
+source-physicalrsi-1-0-recursive-self-harn	PhysicalRSI 1.0	paper	2026.09	Agent benchmarks	智能体能力评测	RDA	1	Evaluation	https://mmlab.hk/research/PhysicalRSI	
+2608.30760	PRACTICE	paper	2026.08.31	Agent benchmarks	智能体能力评测	RDA	1	SDG	https://arxiv.org/abs/2608.30760v1	
+2608.29537	AGM	paper	2026.08.30	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2608.29537v2	
+2608.17209	Teach and Grow	paper	2026.08.17	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1		https://arxiv.org/abs/2608.17209v3	
+2608.16978	VLCP	paper	2026.08.17	Long-horizon control & policy selection	长程操作与策略调度	RUA,RDA	1		https://arxiv.org/abs/2608.16978v1	
+2608.16889	BATON	paper	2026.08.17	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2608.16889v3	
+2608.16590	Zetta ζ	paper	2026.08.17	Agent benchmarks	智能体能力评测	RUA,RDA	1	Evaluation	https://arxiv.org/abs/2608.16590v1	
+2608.11350	SHAPER	paper	2026.08.11	Agent benchmarks	智能体能力评测	RUA,RDA	1		https://arxiv.org/abs/2608.11350v2	
+2608.04933	Mimir	paper	2026.08.05	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2608.04933v2	
+2608.03924	ETA	paper	2026.08.04	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2608.03924v1	
+2608.11246	Thea	paper	2026.08.03	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2608.11246v1	
+2608.07555	AgenticRobotics	paper	2026.08.02	Skill improvement & verification	技能迭代与执行验证	RDA	1	Evaluation	https://arxiv.org/abs/2608.07555v2	
+2607.21725	Physical Agency	paper	2026.07.23	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2607.21725v1	
+2607.16636	PhyAgentOS	paper	2026.07.18	Agent benchmarks	智能体能力评测	RUA	1	Evaluation	https://arxiv.org/abs/2607.16636v1	
+2607.13653	REAL	paper	2026.07.15	Agent benchmarks	智能体能力评测	RUA	0	Sim Infra,SDG,Evaluation	https://arxiv.org/abs/2607.13653v2	
+2607.11119	VIA	paper	2026.07.13	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2607.11119v2	
+2607.10350	ABot-AgentOS	paper	2026.07.11	Agent benchmarks	智能体能力评测	RUA	1	Evaluation	https://arxiv.org/abs/2607.10350v3	
+2607.08448	Harness VLA	paper	2026.07.09	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2607.08448v5	
+2607.06990	Multi-robot manipulation	paper	2026.07.08	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2607.06990v1	
+2607.06256	Semantic handoff failures	paper	2026.07.07	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Evaluation	https://arxiv.org/abs/2607.06256v2	
+2607.05377	Cortex	paper	2026.07.06	Agent benchmarks	智能体能力评测	RUA	0	SDG	https://arxiv.org/abs/2607.05377v1	
+2607.05369	GaP	paper	2026.07.06	Skill development & simulation	技能开发与仿真实验	RUA,RDA	1	Sim Infra,Evaluation	https://arxiv.org/abs/2607.05369v3	
+2606.23565	HoloAgent-0	paper	2026.06.22	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2606.23565v1	
+2606.16458	RHO	paper	2026.06.15	Skill development & simulation	技能开发与仿真实验	RDA	1		https://arxiv.org/abs/2606.16458v1	
+2606.10267	VLA orchestration study	paper	2026.06.09	RUA interfaces & post-training	RUA 接口与后训练	RUA	0	Evaluation	https://arxiv.org/abs/2606.10267v2	
+2606.09416	Robot middleware	paper	2026.06.08	Skill improvement & verification	技能迭代与执行验证		0		https://arxiv.org/abs/2606.09416v1	
+2606.08610	HARBOR	paper	2026.06.07	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation	https://arxiv.org/abs/2606.08610v1	
+2606.05395	VASO	paper	2026.06.03	Skill improvement & verification	技能迭代与执行验证	RDA	1	Evaluation	https://arxiv.org/abs/2606.05395v1	
+2606.04226	PerceptTwin	paper	2026.06.02	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Sim Infra	https://arxiv.org/abs/2606.04226v1	
+2605.26637	Embodied Tool Protocol	paper	2026.05.26	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2605.26637v1	
+2605.20544	RoboAbstention	paper	2026.05.19	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2605.20544v1	
+2605.11951	AgentChord	paper	2026.05.12	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2605.11951v1	
+2605.10332	EmbodiSkill	paper	2026.05.11	Agent benchmarks	智能体能力评测	RUA,RDA	1		https://arxiv.org/abs/2605.10332v2	
+2604.26988	VAP-TAMP	paper	2026.04.28	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2604.26988v1	
+2604.18463	DESPITE	paper	2026.04.20	Agent benchmarks	智能体能力评测	RUA	0	Evaluation	https://arxiv.org/abs/2604.18463v2	
+2604.14399	SpaceMind	paper	2026.04.15	Agent benchmarks	智能体能力评测	RUA	1		https://arxiv.org/abs/2604.14399v1	
+2604.10096	ABot-Claw	paper	2026.04.11	Agent benchmarks	智能体能力评测	RUA	1		https://arxiv.org/abs/2604.10096v2	
+2604.05427	SafeGate	paper	2026.04.07	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://arxiv.org/abs/2604.05427v1	
+2603.26997	ROSClaw	paper	2026.03.27	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2603.26997v1	
+2603.24060	RoboHarness · frozen VLA	paper	2026.03.25	Long-horizon control & policy selection	长程操作与策略调度	RUA	1	Evaluation	https://arxiv.org/abs/2603.24060v3	
+2603.04466	Act-Observe-Rewrite	paper	2026.03.03	Skill development & simulation	技能开发与仿真实验	RDA	1		https://arxiv.org/abs/2603.04466v1	
+2603.03148	Embodied robot cognition	paper	2026.03.03	Agent benchmarks	智能体能力评测	RUA	0		https://arxiv.org/abs/2603.03148v1	
+2603.02772	SERP	paper	2026.03.03	Navigation & spatial reasoning	导航与空间推理	RUA	0		https://arxiv.org/abs/2603.02772v2	
+2602.21198	Trial-and-error planning	paper	2026.02.24	Agent benchmarks	智能体能力评测	RUA	1	Evaluation	https://arxiv.org/abs/2602.21198v3	
+2602.13081	Agentic robot control	paper	2026.02.13	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2602.13081v1	
+2602.01662	PLanAR	paper	2026.02.02	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2602.01662v4	
+2601.20334	FAEA	paper	2026.01.28	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2601.20334v2	
+2601.19510	ALRM	paper	2026.01.27	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Evaluation	https://arxiv.org/abs/2601.19510v2	
+2508.05294	Robot autonomy review	paper	2025.08.07	Long-horizon control & policy selection	长程操作与策略调度		0		https://arxiv.org/abs/2508.05294v4	
+2506.06677	RoboCerebra	paper	2025.06.07	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	SDG,Evaluation	https://arxiv.org/abs/2506.06677v2	
+2505.23450	Agentic Robot	paper	2025.05.29	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2505.23450v2	
+2502.19417	Hi Robot	paper	2025.02.26	Long-horizon control & policy selection	长程操作与策略调度	RUA	0		https://arxiv.org/abs/2502.19417v2	
+2502.09560	EmbodiedBench	paper	2025.02.13	Agent benchmarks	智能体能力评测		0	Evaluation	https://arxiv.org/abs/2502.09560v3	
+dextutor	DexTutor	blog	2026.12.18			RDA	1	Sim Infra,SDG,Evaluation	https://dextutor.github.io/	added
+real2prim2real	Real2Prim2Real	blog	2026.12.18				0	Sim Infra	https://www.appliedintuition.com/research-blog/primitive-simulation-models-for-contact-rich-rl	added
+holoagent-1	HoloAgent-1	blog	2026.12.16			RUA,RDA	1	Evaluation,Sim Infra	https://horizonrobotics.github.io/robot_lab/holoagent_1/	added
+2612.21781	VGMP	paper	2026.12.14	Long-horizon control & policy selection	长程操作与策略调度	RUA	0	Evaluation	https://arxiv.org/abs/2612.21781v1	added
+2612.16706	ALTER	paper	2026.12.10	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation,Sim Infra	https://arxiv.org/abs/2612.16706v1	added
+2612.10458	Patch, Don’t Retrain	paper	2026.12.07	Skill development & simulation	技能开发与仿真实验	RDA	1	Evaluation,Sim Infra	https://arxiv.org/abs/2612.10458v1	added
+2612.10080	PhysicalHarm	paper	2026.12.06	Skill improvement & verification	技能迭代与执行验证	RUA	0	Evaluation	https://arxiv.org/abs/2612.10080v1	added
+2611.40749	Code2RSI	paper	2026.11.30	Skill development & simulation	技能开发与仿真实验	RDA	1	Sim Infra,Evaluation	https://arxiv.org/abs/2611.40749v1	added
+solved-dive	Solved-Dive	code	2026.12.19			RUA	0	Sim Infra,Evaluation	https://github.com/RoboXYZ/Solved-Dive/blob/89dac820e0a6bf14580a00346c3f86149d2f88a2/README.md#L7-L17	added
+skydive-robodojo-trials	Skydive RoboDojo Trials	code	2026.12.19			RUA	0	Sim Infra,Evaluation	https://github.com/zk-yue/skydive-robodojo-trials/blob/2ee2eab39b9922b31b340a35fcf834eb331d1aea/README.md#L3-L23	added
+skydivetolab	SkydivetoLab	code	2026.12.19			RUA	0	Evaluation	https://github.com/HaochengWang23/SkydivetoLab/blob/8ab1d749c88a0592522d329786263f2c28d5645d/dist/research/results.json	added
+so101-rua	SO-101 RUA	code	2026.12.19			RUA	0	Evaluation	https://github.com/Wangrui-Robotics/so101-rua-agent/blob/aed7e72cbdf8a18ae96fd0eb432d8423bfce47d2/README.md#L27-L48	added
+oar-efe	OAR · EFE	data	2026.12.19			RUA	0	SDG,Evaluation	https://huggingface.co/datasets/open-agentic-robotics/OpenAgenticRobotics-v0.1/blob/e7db44284f8428cf361514014ab86c25e50bed7b/README.md	added
+simple-rua-onetn	Simple-RUA · OneTN	code	2026.12.19			RUA	0	Sim Infra,Evaluation	https://huggingface.co/OneTN/Simple-RUA/blob/70cb0903495604b3a784aab61de3a750d548f7b2/README.md	added
+ruabench-hf	RUABench · HF	data	2026.12.19			RUA	0	Sim Infra,Evaluation,SDG	https://huggingface.co/datasets/RLinf/RUABench/blob/b11ad90726e4516c82d8a19a66727be421f7d787/ckpt/README.md	added
+tacdive	TacDive	code	2026.12.18			RUA	0	Evaluation,Sim Infra	https://github.com/flyingc2004/tacdive/blob/839ccfd06d6f7beb8a6bde6bec5b867cea28108e/README.md	added

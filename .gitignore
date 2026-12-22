@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+.env
+.env.*
+*.tmp
+candidate.json
+candidate.npz
+_site/
+dist/
+playwright-report/
+test-results/
+
+# Keep local archives and signing material outside the public tree.
+*.bundle
+*.zip
+*.pem
+*.key
+*.p12
+*.pfx
+HANDOFF.md
+SHA256SUMS

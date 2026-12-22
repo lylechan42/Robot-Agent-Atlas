@@ -1,0 +1,23 @@
+﻿intake	id	node	action	type	source
+DeployBench (Factory)	deploybench	DeployBench (Factory)	added	paper	https://robotdeploybench.org/
+RoboDeploy-0	robodeploy-0	RoboDeploy-0	added	paper	https://www.midcentury.xyz/blog/robodeploy-0
+Novares packing trial	novares-packing	Novares packing trial	added	paper	https://bleu-robotics.com/blog/novares-packing-1-hour-trial
+RoboClock	2611.32233	RoboClock	added	paper	https://arxiv.org/abs/2611.32233v1
+LIBERO-Industry	2610.16782	LIBERO-Industry	added	paper	https://arxiv.org/abs/2610.16782v2
+LIBERO-Belt	2612.25945	LIBERO-Belt	added	paper	https://arxiv.org/abs/2612.25945v1
+PhAIL · Time to success	2605.29710	PhAIL · Time to success	added	paper	https://arxiv.org/abs/2605.29710v1
+SWEEP-Bench	2611.30637	SWEEP-Bench	added	paper	https://arxiv.org/abs/2611.30637v1
+RoboBuilder	2611.41336	RoboBuilder	added	paper	https://arxiv.org/abs/2611.41336v2
+DeployBench · Scoring	deploybench-code	DeployBench · Scoring	added	code	https://github.com/robotdeploybench/deploybench/tree/ec655214f80273fed32f7e6d9e24009c2787bba3
+DeployBench · Expert Dataset v1	deploybench-expert-v1	DeployBench · Expert Dataset v1	added	data	https://huggingface.co/collections/murobotics/deploybench-expert-dataset-v1-6b22dada06fe4207fd9f5344
+RoboRAS	2612.12589	RoboRAS	added	paper	https://arxiv.org/abs/2612.12589v2
+RF-DROPO	2612.34831	RF-DROPO	added	paper	https://arxiv.org/abs/2612.34831v1
+Neural Fidelity Calibration	2611.28274	Neural Fidelity Calibration	added	paper	https://arxiv.org/abs/2611.28274v1
+ASBI	2510.15331	ASBI	added	paper	https://arxiv.org/abs/2510.15331v1
+Swim2Real	2603.20827	Swim2Real	added	paper	https://arxiv.org/abs/2603.20827v2
+Genie Sim Benchmark	2611.15020	Genie Sim Benchmark	added	paper	https://arxiv.org/abs/2611.15020v1
+Apple Picking · Sys-ID DR	2612.03552	Apple Picking · Sys-ID DR	added	paper	https://arxiv.org/abs/2612.03552v1
+RebarSim	2609.20477	RebarSim	added	paper	https://arxiv.org/abs/2609.20477v1
+X2Real	2609.27449	X2Real	added	paper	https://arxiv.org/abs/2609.27449v3
+RoboRAS · SAEP sampler	roboras-saep	RoboRAS · SAEP sampler	added	code	https://github.com/Roboparty/RoboRAS/tree/af4e386d1d536855fa72247562b06811b9031a9d
+FrankaTwin · Sys-ID	frankatwin-sysid	FrankaTwin · Sys-ID	added	code	https://github.com/tsrobcvai/frankatwin/tree/acf16009c09c99c9a2bb86050b57eb248982ba9f

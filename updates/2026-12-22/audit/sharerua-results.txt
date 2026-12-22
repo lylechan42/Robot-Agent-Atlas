@@ -1,0 +1,14 @@
+robocurve 8300 source outcomes {'failure': 1073, 'success': 489, 'partial': 1408, 'unknown': 5330}
+Verified partial labels 444 tasks 9 grade sources {'extras.catalog_record.grade_explanation': 407, 'result.score': 37}
+Numeric grade only, by task {'Stand Up Bottles': 37}
+Success adapter, declared post-cap count only 360
+agent-as-policy-sim 17399 source outcomes {'success': 10480, 'failure': 6919}
+Success candidates by upstream split before caps, source card {'evaluated': 1141, 'collect': 6240, 'eval': 3099}
+vla_arena/gpt-6-astra vla_arena:eval 1201/1700 70.6% reported cell
+vla_arena/qwen3.6-base-partial vla_arena:eval 11/895 1.2% partial sample
+vla_arena/agp-qwen3.6-sft vla_arena:eval 977/1700 57.5% reported cell
+vla_arena/qwen3.8-flash-next vla_arena:eval 573/1700 33.7% reported cell
+robotwin/gpt-6-astra/seeds0-9 robotwin:collect 825/1000 82.5% reported cell
+robotwin/qwen3.6-base-partial robotwin:eval 6/99 6.1% partial sample
+robotwin/agp-qwen3.6-sft robotwin:eval 187/300 62.3% reported cell
+robotwin/qwen3.8-flash-next robotwin:eval 144/300 48.0% reported cell

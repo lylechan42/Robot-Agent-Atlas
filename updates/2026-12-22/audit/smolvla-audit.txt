@@ -1,0 +1,27 @@
+Main protocol {'n_action_steps': 1, 'num_steps': 10, 'n_episodes_per_task': 10, 'batch_size': 1, 'seed': 42, 'suites': ['libero_spatial', 'libero_object']}
+ONNX-only timing summary 16 warmups 50 iterations 1000 reported p99 ms 583.59
+ONNX-only timing summary 24 warmups 50 iterations 1000 reported p99 ms 587.65
+ONNX-only timing summary 32 warmups 50 iterations 1000 reported p99 ms 591.25
+libero_spatial tasks longer than 16 [0, 1, 4, 5, 6]
+Main: setting, successes/100, successes on >16-token tasks, successes on remaining tasks
+fp32_pytorch 70 38 32
+fp16_trt 41 3 38
+int8_trt 40 4 36
+lang_ablation/w24 75 36 39
+lang_ablation/w32 71 34 37
+Paired settings {'seed': 42, 'max_steps': 220, 'resize_size': 512, 'replan_steps': 5, 'num_steps_wait': 10}
+Paired: group, n, PyTorch, width-16 ONNX, gains, losses, both, neither
+all 300 170 99 33 104 66 97
+>16 150 83 8 4 79 4 63
+<=16 150 87 91 29 25 62 34
+libero_object tasks longer than 16 []
+Main: setting, successes/100, successes on >16-token tasks, successes on remaining tasks
+fp32_pytorch 88 0 88
+fp16_trt 89 0 89
+int8_trt 89 0 89
+lang_ablation/w24 90 0 90
+lang_ablation/w32 87 0 87
+Paired settings {'seed': 42, 'max_steps': 280, 'resize_size': 512, 'replan_steps': 5, 'num_steps_wait': 10}
+Paired: group, n, PyTorch, width-16 ONNX, gains, losses, both, neither
+all 300 220 222 36 34 186 44
+<=16 300 220 222 36 34 186 44

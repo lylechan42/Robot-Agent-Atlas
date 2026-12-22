@@ -1,0 +1,32 @@
+Qwen4 locked success, held for 50 checks, wrong object lifted 171 147 30
+Qwen4 old success, held for 50 checks, wrong object lifted 139 119 30
+Qwen4 wait success, held for 50 checks, wrong object lifted 105 90 18
+Qwen4 locked over old gains, losses, both, median paired time ratio 68 36 103 0.99
+Qwen4 locked over wait gains, losses, both, median paired time ratio 94 28 77 0.889
+AirDive All 90 base, expanded, losses, same commands, expanded closed place 28 51 0 66 7
+AirDive First block 29 base, expanded, losses, same commands, expanded closed place 2 25 0 5 5
+AirDive No extra reads 60 base, expanded, losses, same commands, expanded closed place 11 25 0 46 4
+SkydivetoLab Astra 12 successes, matching clicks, total 11 100 100
+RUA Sim Cockpit no_exp successes, peak force at/above limit, macro calls 5 2 0
+RUA Sim Cockpit with_exp successes, peak force at/above limit, macro calls 6 0 6
+Embodied Bench pro_ requested, accepted, accepted with upstream literal disagreement 24000 23511 8040
+Embodied Bench libero_ requested, accepted, accepted with upstream literal disagreement 6500 6500 650
+Vertical-only rejection categories Counter({'unstable': 254, 'no_bracket': 178, 'placement': 30, 'unsupported': 26, 'goal': 1})
+C17 full sim inclusive-interval versus summary counts (F1, positives), carried frames 0.9632 136 0.9638 140 [25, 31]
+C17 full object inclusive-interval versus summary counts (F1, positives), carried frames 0.9632 136 0.9638 140 [25, 31]
+C17 nocontact sim inclusive-interval versus summary counts (F1, positives), carried frames 0.9701 132 0.9701 132 [0, 0]
+C17 nocontact object inclusive-interval versus summary counts (F1, positives), carried frames 0.0 0 0.0 0 [0, 0]
+C17 fixed control sweep failures 77 of 289
+Meta-World Basketball v3 script any hit, passage, clean passage, final hit 475 0 0 357
+Meta-World Basketball v3 center any hit, passage, clean passage, final hit 476 475 344 0
+Both credited, higher original 500-step return 469 469
+Emulated v2, TD-MPC2 deterministic, N, final step, passages 300 300 0
+GlideRUA 250Hz gliderua_preempt RT1/RT2/RT3, replacements, stops 5 5 4 7 3
+GlideRUA 250Hz specrua RT1/RT2/RT3, replacements, stops 0 0 0 0 0
+GlideRUA 250Hz strong_only RT1/RT2/RT3, replacements, stops 0 0 0 0 0
+GlideRUA 250Hz weak_only RT1/RT2/RT3, replacements, stops 0 0 0 0 0
+Robota-SD Fast, average of the first and last five step means 840.484 316.748
+Robota-SD case 6 15 pear_xhigh reasoning tokens, control steps, success 17348 153 True
+Robota-SD case 6 15 pear_low reasoning tokens, control steps, success 13379 220 False
+Robota-SD case 6 15 robota_fast reasoning tokens, control steps, success 2103 154 True
+Robota-SD Lite, teacher and student end coordinates, sum in H100 GPU hours 0.93575 4.11191 5047.66

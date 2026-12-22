@@ -1,0 +1,13 @@
+Inputs checked 72 bytes 136159101
+config	episodes	steps	hours	min_steps	median_steps	max_steps	steps_eq_18000_episodes	sampled_steps	decoded_images
+artichoke-loading	191	542686	5.024870	497	2873	3334	0	8352	8022
+box-folding	389	540182	5.001685	1290	1391	1490	0	4218	4191
+box-folding-jig	517	540408	5.003778	993	1010	2701	0	3241	3015
+box-packing	91	544609	5.042676	5557	5696	18000	1	17192	17223
+camshaft-tending	100	540000	5.000000	5400	5400	5400	0	16200	16200
+screw-sorting	147	540355	5.003287	2725	3446	18000	1	10334	10662
+Episodes 1435 control steps 3248240 hours 30.076296
+Numeric samples (first, middle, last episode per config): 59537 steps
+Video samples (first episode per config, three views): 59313 decoded images
+Collector revision from cards only: 7a8be93986f4fde83572f384d48a393df3be3f46
+No outcomes inferred. Decoded timestamps do not prove correct action-to-image alignment.

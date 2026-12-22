@@ -1,0 +1,39 @@
+cutoff	catalogue	arxiv	title	catalogue_change	already_in_graph	paper_url
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.34244	A Recursive Self-Improving Harness for Training-Free Generalist Navigation	added	1	https://arxiv.org/abs/2612.34244
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.34071	CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation	added	1	https://arxiv.org/abs/2612.34071
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35449	DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation	added	0	https://arxiv.org/abs/2612.35449
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.34237	Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction	added	1	https://arxiv.org/abs/2612.34237
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.34891	FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents	added	0	https://arxiv.org/abs/2612.34891
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.34800	FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation	added	0	https://arxiv.org/abs/2612.34800
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35204	HoloAgent-1 Technical Report	added	0	https://arxiv.org/abs/2612.35204
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35234	Keep Moving, Robot	added	0	https://arxiv.org/abs/2612.35234
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.34811	LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents	added	0	https://arxiv.org/abs/2612.34811
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35226	STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models	added	0	https://arxiv.org/abs/2612.35226
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35284	Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration	added	0	https://arxiv.org/abs/2612.35284
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35146	Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents	added	0	https://arxiv.org/abs/2612.35146
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35514	Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots	added	0	https://arxiv.org/abs/2612.35514
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.33875	EmbodiMind: Advancing Physical Intelligence with Dense Learning through Bidirectional Self-Improvement	added	1	https://arxiv.org/abs/2612.33875
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.34830	PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation	added	0	https://arxiv.org/abs/2612.34830
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.33800	Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds	added	1	https://arxiv.org/abs/2612.33800
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.34417	TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement	added	1	https://arxiv.org/abs/2612.34417
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35138	A Cross-Embodiment Agent for Humanoid Loco-Manipulation	added	0	https://arxiv.org/abs/2612.35138
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35217	Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming	added	0	https://arxiv.org/abs/2612.35217
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.34004	EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works	added	1	https://arxiv.org/abs/2612.34004
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35038	Measuring progress in embodied AI for autonomous scientific experimentation	added	0	https://arxiv.org/abs/2612.35038
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35350	Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents	added	0	https://arxiv.org/abs/2612.35350
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35259	RoboNemesis: Active Testing of Agentic Robotics	added	0	https://arxiv.org/abs/2612.35259
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.35352	RoboVIF: Do Robots Follow What They Are Shown?	added	0	https://arxiv.org/abs/2612.35352
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.33998	Where Thought Meets the World: Anatomy of Embodied Agent Harnesses	added	0	https://arxiv.org/abs/2612.33998
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.33665	Embodied Hygiene Inspection: Zero-Shot Mobile Swabbing in Poultry Processing Facilities with Vision-Language Foundation Models	added	0	https://arxiv.org/abs/2612.33665
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.32974	Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding	added	1	https://arxiv.org/abs/2612.32974
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.32891	InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use	added	1	https://arxiv.org/abs/2612.32891
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.32773	NeSyKC: Neurosymbolic Knowledge Compilation For Lifelong Learning Embodied Agents	added	0	https://arxiv.org/abs/2612.32773
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.32909	Think Slow, Act Fast: Distilling Slow Frontier Agents for Dynamic Manipulation	added	1	https://arxiv.org/abs/2612.32909
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.32725	WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control	added	1	https://arxiv.org/abs/2612.32725
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.33569	Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation	added	1	https://arxiv.org/abs/2612.33569
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.32655	A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies	added	0	https://arxiv.org/abs/2612.32655
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.31854	MXI-RoboICL: Geometry-Aware Embodied In-Context Learning	added	0	https://arxiv.org/abs/2612.31854
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.32134	CodeMotion: Agentic, Teleop-Free Humanoid Loco-Manipulation Data Generation with Human Motion Priors	added	1	https://arxiv.org/abs/2612.32134
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.32395	EvoDex: Unlocking Complex Dexterous Manipulation with Self-Evolving Agents	added	1	https://arxiv.org/abs/2612.32395
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.32182	Hidden Solver Dependencies in LLM-Generated Manipulation Controllers	added	0	https://arxiv.org/abs/2612.32182
+2026-12-22T20:40:29+08:00	https://hushuguo.github.io/Awesome-RUA/	2612.31692	FLaME: Grounding Large Language Models for Embodied Reasoning of Spatial Processes	added	0	https://arxiv.org/abs/2612.31692

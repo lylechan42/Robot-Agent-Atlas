@@ -1,0 +1,7 @@
+36 min packed parts: 90/97 = 92.784%, two-sided 95% Clopper-Pearson [85.695%, 97.049%]
+65 min grasp attempts: 207/213 = 97.183%, two-sided 95% Clopper-Pearson [93.970%, 98.959%]
+65 min packed parts: 206/207 = 99.517%, two-sided 95% Clopper-Pearson [97.338%, 99.988%]
+97 min grasp attempts: 252/258 = 97.674%, two-sided 95% Clopper-Pearson [95.007%, 99.142%]
+97 min packed parts: 252/253 = 99.605%, two-sided 95% Clopper-Pearson [97.818%, 99.990%]
+95% 1-sided lower bound at least 99% with zero misses: n >= 299
+95% 2-sided lower bound at least 99% with zero misses: n >= 368

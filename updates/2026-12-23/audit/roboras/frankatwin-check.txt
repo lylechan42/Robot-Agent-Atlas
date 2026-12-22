@@ -1,0 +1,8 @@
+new waveform and gains, EE position RMSE (3-D): 20.02 -> 5.27 mm, baseline/fitted 3.80x
+new gains only, EE position RMSE (3-D): 19.52 -> 3.59 mm, baseline/fitted 5.44x
+new waveform and gains, joint position RMSE (all joints): 288.42 -> 54.34 mrad, baseline/fitted 5.31x
+new gains only, joint position RMSE (all joints): 470.76 -> 28.47 mrad, baseline/fitted 16.54x
+Low + high vs low-band fitting at the same budget. Negative means error decreased.
+high-band joint RMSE change -55.4%
+held-out joint RMSE change -37.2%
+held-out end-effector RMSE change +9.1%

@@ -1,0 +1,14 @@
+SHA256 of the five public tables ad2531b9e7191cab6c16bfb14a71d55067f16757615360ae0ac8cff78f172721
+Model selection sensitivity excluding agents with all three tables at zero: 6
+Task order Conveyor, Bolts, Rotating table, Ethernet, Unpacking
+Sync rates in percent, errors in percentage points
+n=8 real=18.75 sim=25.75 signed=+7.00 cell_MAE=22.50 model_rank_rho=0.7758
+n=6 real=25.00 sim=34.33 signed=+9.33 cell_MAE=30.00 model_rank_rho=0.4638
+Task mean gaps [15.0, 40.0, -16.25, 7.5, -11.25]
+Async rates in percent, errors in percentage points
+n=8 real=18.75 sim=22.00 signed=+3.25 cell_MAE=20.25 model_rank_rho=0.8963
+n=6 real=25.00 sim=29.33 signed=+4.33 cell_MAE=27.00 model_rank_rho=0.7500
+Task mean gaps [0.0, 40.0, -20.0, 7.5, -11.25]
+Cell absolute error decreased, unchanged, increased: 4 34 2
+Fable 5.2 Rotating table real, sync, async: [100, 30, 0]
+Gemini 4 Hydrogen Bolts real, sync, async: [0, 100, 100]

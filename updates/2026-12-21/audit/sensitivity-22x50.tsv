@@ -1,0 +1,3 @@
+arms	default	min	median	max	below_direct	equal_direct	above_direct	oracle_by_task	oracle_by_case
+5	545	527	539.0	552	120	0	0	599	799
+6	564	545	558.0	570	154	30	536	609	815

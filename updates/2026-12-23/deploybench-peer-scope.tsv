@@ -1,0 +1,21 @@
+query_id	cutoff_utc_plus_8	source	query	visible_2025_26_arxiv_ids
+web-01	2026-12-23 00:38:42	web search	site:arxiv.org industrial benchmark robotic manipulation sustained productivity throughput factory tasks simulation 2026 VLA	2610.16782 2606.18097 2603.15469 2607.14021 2506.08296 2509.17057
+web-02	2026-12-23 00:38:42	web search	"site:arxiv.org sim benchmark conveyor belt manipulation deadline dynamic robots dual arm ""benchmark"" VLA 2026"	2609.39198 2612.25945 2606.11901 2611.30637 2506.08296 2609.18119
+web-03	2026-12-23 00:38:42	web search	"site:arxiv.org ""industrial"" robot manipulation benchmark simulation 2026 bimanual long-horizon assembly"	2610.16398 2610.16782 2611.02629 2603.15469 2601.12116 2609.13234 2508.21063 2506.08296 2609.19194
+web-04	2026-12-23 00:38:42	web search	site:arxiv.org benchmark long-running VLA robot throughput items per hour evaluation tasks packing open-world robotics agents 2026	2601.18692 2605.29710 2610.34649 2611.03103 2506.17639 2506.08296 2511.07820 2606.26183
+web-05	2026-12-23 00:38:42	web search	"site:arxiv.org ""benchmark"" ""throughput"" ""long-horizon"" robot-policy factory manipulation orders sorting 2026"	2609.22803
+web-06	2026-12-23 00:38:42	web search	"site:arxiv.org agent evaluation ""work order"" industrial robotics benchmark simulation manipulation long horizon workcell"	2609.32226
+web-07	2026-12-23 00:38:42	web search	"site:arxiv.org robotics ""productivity"" benchmark ""manipulation"" agents human speed work throughput"	2601.12116 2508.09438
+web-08	2026-12-23 00:38:42	web search	"site:arxiv.org ""items per hour"" benchmark robot policy manipulation imitation learning 2026"	—
+web-09	2026-12-23 00:38:42	web search	"site:arxiv.org evaluation of agents for persistent industrial robotics tasks ""throughput"" productivity 2026"	2506.07332 2611.26046 2602.14117 2508.09003 2606.01015
+web-10	2026-12-23 00:38:42	web search	"site:arxiv.org robot ""per hour"" throughput manipulation bimanual benchmark simulation tasks VLA 2026"	2506.07332 2609.10400
+web-11	2026-12-23 00:38:42	web search	"site:arxiv.org robot use agent ""assembly"" factory production benchmark LLM embodied industrial long horizon machining 2026"	2606.31252 2611.41336 2610.16398 2610.16782 2607.24000 2609.13234 2609.17714 2508.21063
+web-12	2026-12-23 00:38:42	web search	"site:arxiv.org robotic policies throughput industrial arm ""time-to-success"" units per hour performance evaluation throughput benchmark"	—
+web-13	2026-12-23 00:38:42	web search	"site:arxiv.org ""throughput"" ""deadline"" embodied robots ""benchmark"" ""manipulation"" robot agents RoboClock 2026"	—
+web-14	2026-12-23 00:38:42	web search	"site:arxiv.org ""factory"" task simulation agents ""evaluation"" industrial work order benchmark robot use bimanual manipulation time productivity 2026"	2611.15974 2506.07332 2509.17057 2601.00271 2606.01015
+web-15	2026-12-23 00:38:42	web search	"site:arxiv.org ""conveyor"" VLA latency manipulation 2026 speed real time SWEEP-Bench LIBERO-Belt sorting industrial"	2612.25945 2610.06089 2507.19914 2601.12116
+web-16	2026-12-23 00:38:42	web search	"site:arxiv.org automated manipulation ""work orders"" throughput bimanual production robotic arms VLA simulation tasks benchmark"	—
+web-17	2026-12-23 00:38:42	web search	"site:arxiv.org RoboClock time-aware manipulation throughput ""Time-Aware Robotic Intelligence"""	2611.32233
+web-18	2026-12-23 00:38:42	web search	"site:arxiv.org ""workcell"" industrial LLM agents cycle times ""benchmark"" assembly automation manipulation bimanual 2026"	2609.13234
+web-19	2026-12-23 00:38:42	web search	"site:arxiv.org ""productive"" agent robotic manipulation ""throughput"" units output speed assembly simulation evaluation 2026 deploybench"	2609.10400
+web-20	2026-12-23 00:38:42	web search	"site:arxiv.org ""DeployBench"" ""robots"" factory productivity benchmark manufacturing task orders"	—

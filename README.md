@@ -1,0 +1,86 @@
+[![Robot Agent Atlas. Explore research on robot agents, self-evolution and simulation.](docs/social.png)](https://lylechan42.github.io/Robot-Agent-Atlas/)
+
+# Robot Agent Atlas
+
+**[Explore the map](https://lylechan42.github.io/Robot-Agent-Atlas/)** · [Library](https://lylechan42.github.io/Robot-Agent-Atlas/?section=library) · [Journal](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal) · [中文图谱](https://lylechan42.github.io/Robot-Agent-Atlas/research-graph-zh.html) · [Download for offline use](https://github.com/lylechan42/Robot-Agent-Atlas/archive/refs/heads/main.zip)
+
+Follow a robot learning result from a point on the map to its experimental setup, its closest comparisons and the evidence that might change its rating. Each paper has a short review in English and Chinese.
+
+**23 December 2026** · 565 papers and technical reports · 200 related resources · 1,770 citations within the collection · 203 reassessments
+
+## Explore the Atlas
+
+Try [RoboRAS in the reader](https://lylechan42.github.io/Robot-Agent-Atlas/?section=library&paper=2612.12589) or [the DeployBench field note](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-23%2Fbrief). The [desktop map](docs/atlas.png) groups papers into eight research communities. The [reading list](data/reading.md) is also available as plain Markdown.
+
+For offline use, extract the ZIP and open `research-graph.html` in a browser. Each page contains the map, the paper library and nine [field notes](updates/README.md). Keep `research-graph-zh.html` beside it to switch languages without losing the current selection or filters. Keep the repository folders to open local audit files. External sources need an internet connection.
+
+- **Map** opens with 132 papers in the **S + A** view. Choose **Full library** for all 765 entries, including code and datasets. Rings mark S papers. Select a node to explore its references or open the paper in **Library**. **Original layout** restores the saved graph coordinates.
+- **Library** lists 565 papers and reports. Switch between **Overview**, **Evidence** and **Related** to compare results, inspect limitations and follow changes in priority. On a phone, use **All papers** to open the list.
+- **Journal** connects each field note to its sources and its place on the map. Select a title in the date index or search for a project.
+
+Press `/` to search the current view. When the map has keyboard focus, use the arrow keys to move between nodes and Enter to open one. The browser address records your selection. Existing links such as `?node=2612.12589` still open the named node.
+
+![The map, reader and journal on phone screens](docs/mobile.png)
+
+| If you want to know… | Start here | What to compare |
+| --- | --- | --- |
+| How does hardware calibration change simulated training? | [RoboRAS](updates/2026-12-23/roboras.md) | Keep the variances fixed and inspect what correlations change. |
+| What counts as progress when no robot finishes an order? | [DeployBench](updates/2026-12-23/brief.md) | Compare retained parts, complete orders and throughput. |
+| Can a program pass a regression check and lose a skill? | [RoboAgentLab](updates/2026-12-22/roboagentlab.md) | Follow the change from B to A and inspect the individual test cases. |
+
+Search for any of these projects by name. Switch from **Clusters** to **Agent role** to separate agents that use robots at run time (RUA) from agents that develop reusable skills (RDA). **Self-evolution** tracks changes that survive across runs. The simulation tags cover infrastructure, synthetic data generation (SDG) and evaluation.
+
+## How to read the ratings
+
+Reading priority reflects how much a paper changes the evidence for a research question. Review depth records what a reviewer actually checked. The two measures are independent.
+
+| Priority | When to read it | Papers |
+| --- | --- | ---: |
+| S | The result could change a research direction. | 27 |
+| A | The work offers a key method, independent check or counterexample. | 105 |
+| B | The work answers a narrower technical question. | 203 |
+| C | The work provides background or a related example. | 230 |
+
+Depth ranges from **L0** (discovered) and **L1** (abstract or project overview) through **L2** (paper and experimental conditions), **L3** (implementation or data checked) and **L4** (independent verification of a specific claim).
+
+The [paper reviews](data/paper-reviews.tsv) and [rating history](data/rating-history.tsv) include English fields ending in `_en`. The [review guide](AGENTS.md) explains how new evidence triggers a reassessment. The [Chinese reading list](data/reading-zh.md) uses the same decisions.
+
+## Trace a result
+
+Each review links to a source passage. The dated [research notes](updates/README.md) distinguish author results, independent calculations and proposed experiments. For example, the [DeployBench audit](updates/2026-12-23/audit/README.md) includes the counts and script behind its completion rates.
+
+Some checks use separately obtained third-party code or data. See the relevant source manifest and upstream terms, including the [RoboRAS license](https://github.com/Roboparty/RoboRAS/blob/af4e386d1d536855fa72247562b06811b9031a9d/LICENSE), before running or redistributing those materials.
+
+## Build and verify
+
+Run these commands from the repository root with Python 3.10 or later. The standard library is sufficient.
+
+```sh
+python3 scripts/review.py --check
+python3 scripts/build.py --check
+python3 -m unittest discover -s scripts
+```
+
+To regenerate both pages, reading lists and tabular exports after editing the sources, run `python3 scripts/build.py`, then repeat the checks. The build uses the saved layout. See [recomputing clusters](scripts/clustering/README.md) when the underlying text or network changes.
+
+For browser checks, install Node.js 24 and use the locked Playwright dependencies. Set `PLAYWRIGHT_MODULE` and `CHROMIUM_PATH` to use existing installations instead of the two setup commands.
+
+```sh
+npm ci --prefix scripts/graph --ignore-scripts --no-audit --no-fund
+scripts/graph/node_modules/.bin/playwright install --only-shell chromium
+node scripts/graph/test.cjs .
+node scripts/graph/test-views.cjs .
+```
+
+The first suite checks graph filters, paper cards and rating histories. The second checks the shared interface, language switching, keyboard navigation, direct links, article content and narrow screens. Both run offline. See the [interface guide](scripts/graph/DESIGN.md) for the templates and design conventions.
+
+## Contribute
+
+Read the [contribution guide](CONTRIBUTING.md) and [source and reuse notes](docs/sources.md). Maintainers can follow the [release guide](docs/publishing.md) to verify the download and publish the bilingual site.
+
+- **[Recommend a paper](https://github.com/lylechan42/Robot-Agent-Atlas/issues/new?template=paper.md).** Include a public link and the question it helps answer. Add a comparable paper if you have one.
+- **[Correct a review](https://github.com/lylechan42/Robot-Agent-Atlas/issues/new?template=correction.md).** Give the node ID, the passage that needs correction and a versioned source with a section, table or figure.
+- **[Share a reproduction](https://github.com/lylechan42/Robot-Agent-Atlas/issues/new?template=reproduction.md).** State the versions, tasks, sample size, trial budget, held-out conditions and success criteria. Include failures and explain what you could verify independently.
+- **Submit a change.** Open a pull request with the affected entries, any ratings that changed, unresolved questions and the checks you ran. Edit the source data or templates and regenerate the outputs.
+
+Please keep unpublished material, credentials, raw sessions and local caches out of submissions. Link to the original work for papers, models and datasets.

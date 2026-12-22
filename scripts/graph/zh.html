@@ -1,0 +1,9 @@
+<div class="rn-breakdown" id="rn-breakdown" lang="zh-CN"><h3>各社区的研究主题 · 全库</h3><p>统计范围为 @@PAPERS@@ 篇论文及报告，每篇可有多个标签。颜色越深，该主题在社区中的占比越高。选择社区查看相关仿真应用。</p><div><table id="rn-table" aria-label="各社区的研究主题"></table></div></div>
+<details class="rn-about" id="rn-method"><summary class="cursor-interaction">聚类方法、稳定性与资料来源</summary>
+<div class="rn-meta"><div>论文按首次公开日期筛选，从 2025 年 1 月 1 日起收录。修订日期不改变归属。图谱聚焦 Agent 使用机器人、开发和改进技能，以及这些能力的评测。增补批次包含旧作补录和修订稿。SuperSONIC 以技术报告计入论文，AgentDexter 以项目页收录。日期视图按原始发布或资料更新日期着色。Real2Prim2Real 是 Applied Intuition 技术文章的检索别名，作为 Sim Infra 专题资料收录。DexTutor 为作者研究博客。两项均未纳入论文聚类。标有“编者对照”的关系仅供比较，不计入论文引用。</div>
+<div>截至 @@DATE@@，聚类使用 @@PAPERS@@ 项研究的标题和摘要或项目介绍。<a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2" target="_blank" rel="noopener">MiniLM</a> 分别编码标题和正文，按 4∶6 合并。用于计算的摘要版本可在节点详情中查看。</div>
+<div>文本相似度占 55%，直接引用占 25%，共同参考文献占 20%。各层先按总权重归一化。文本层为每篇保留最相近的 12 篇，取余弦相似度的四次方。文献层至少共享两篇库内文献，按逆文档频率降低常见文献权重，再取余弦相似度最高的 12 篇。各层按无向边合并。</div>
+<div><a href="https://python.igraph.org/en/latest/api/igraph.Graph.html#community_leiden" target="_blank" rel="noopener">Leiden</a> @@CLUSTERS@@ 簇数和边界受参数、样本与引用覆盖影响。对每个社区，在各次结果中找与它共有论文最多的簇，统计每篇论文落入该簇的次数。此数只反映对随机种子的敏感性。</div>
+<div>节点位置由加权网络的引力与排斥力计算。社区名称在聚类后根据代表论文概括。原来的六类、角色、仿真用途、日期和来源均未用于分簇。@@RESOURCES@@ 项其他资料按已有项目关联或文本相似度定位，不分配社区。</div>
+<div>角色、自演化和仿真价值是根据题录、摘要及研读笔记整理的阅读标签，允许重叠。未标注表示不适用或证据不足。评测标签包括真机评测。自演化涵盖跨轮保留经验或修订技能、研发方法，单次重试不计。</div>
+<div>图上只画部分强关联，圆点大小反映库内引用关联数。箭头表示引用方向。长虚线表示共同参考文献，点线表示文本相似，点划线表示项目或目录关联。点开节点可查看引用和相近论文。</div><div id="rn-coverage"></div>    <div>两份目录　<a href="https://hushuguo.github.io/Awesome-RUA/" target="_blank" rel="noopener noreferrer">Awesome-RUA ↗</a>　<a href="https://kairunwen.github.io/Awesome-Robot-Use-Agent/" target="_blank" rel="noopener noreferrer">Awesome Robot Use Agent ↗</a></div></div></details>

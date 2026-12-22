@@ -1,0 +1,129 @@
+﻿intake	id	node	action	type	source
+TSAF	2612.32909	TSAF	added	paper	https://arxiv.org/abs/2612.32909v1
+TreeHarness	2612.34417	TreeHarness	added	paper	https://arxiv.org/abs/2612.34417v1
+ExecWorld	2612.31059	ExecWorld	added	paper	https://arxiv.org/abs/2612.31059v1
+ResetBot	2612.31359	ResetBot	added	paper	https://arxiv.org/abs/2612.31359v1
+CodeMotion	2612.32134	CodeMotion	added	paper	https://arxiv.org/abs/2612.32134v1
+WBC-Agent	2612.32725	WBC-Agent	added	paper	https://arxiv.org/abs/2612.32725v1
+EvoDex	2612.32395	EvoDex	added	paper	https://arxiv.org/abs/2612.32395v1
+AuroRUA	2612.31345	AuroRUA	added	paper	https://arxiv.org/abs/2612.31345v1
+Continual RUA	2612.31068	Continual RUA	added	paper	https://arxiv.org/abs/2612.31068v1
+InfiniRUA	2612.32891	InfiniRUA	added	paper	https://arxiv.org/abs/2612.32891v1
+Demo2Eval	2612.33436	Demo2Eval	added	paper	https://arxiv.org/abs/2612.33436v1
+CoSiT	2612.34071	CoSiT	added	paper	https://arxiv.org/abs/2612.34071v1
+ManiCycle	2612.30834	ManiCycle	added	paper	https://arxiv.org/abs/2612.30834v1
+Free-RUA	2612.32974	Free-RUA	added	paper	https://arxiv.org/abs/2612.32974v1
+AeroDive	2612.30655	AeroDive	added	paper	https://arxiv.org/abs/2612.30655v1
+VLM reward judges	2612.33811	VLM reward judges	added	paper	https://arxiv.org/abs/2612.33811v1
+EndoNav-RSI	2612.33033	EndoNav-RSI	added	paper	https://arxiv.org/abs/2612.33033v1
+EIH	2612.34237	EIH	added	paper	https://arxiv.org/abs/2612.34237v1
+EmbodiGrade	2612.34004	EmbodiGrade	added	paper	https://arxiv.org/abs/2612.34004v1
+DRIBench	2612.34176	DRIBench	added	paper	https://arxiv.org/abs/2612.34176v1
+ScenePress	2612.33100	ScenePress	added	paper	https://arxiv.org/abs/2612.33100v1
+EmbodiedSmith	2610.07969	EmbodiedSmith	added	paper	https://arxiv.org/abs/2610.07969v1
+Embodied refusal	2612.31228	Embodied refusal	added	paper	https://arxiv.org/abs/2612.31228v1
+FleetAlign	2612.23083	FleetAlign	revised	paper	https://arxiv.org/abs/2612.23083v2
+Who Improves the Robot?	2610.18842	Who Improves the Robot?	added	paper	https://arxiv.org/abs/2610.18842v1
+VibeArena	2612.32424	VibeArena	added	paper	https://arxiv.org/abs/2612.32424v1
+Embodied Studio	2612.33569	Embodied Studio	added	paper	https://arxiv.org/abs/2612.33569v1
+PRIME	2612.33800	PRIME	added	paper	https://arxiv.org/abs/2612.33800v1
+CHEF	2612.33472	CHEF	added	paper	https://arxiv.org/abs/2612.33472v1
+Unisis	2612.34431	Unisis	added	paper	https://arxiv.org/abs/2612.34431v1
+RING-Nav	2612.34244	RING-Nav	added	paper	https://arxiv.org/abs/2612.34244v1
+EmbodiMind	2612.33875	EmbodiMind	added	paper	https://arxiv.org/abs/2612.33875v1
+Smoke Before Fire	2612.24820	Smoke Before Fire	revised	paper	https://arxiv.org/abs/2612.24820v2
+RUABench	2612.25287	RUABench	revised	paper	https://arxiv.org/abs/2612.25287v2
+Native control	2612.22941	Native control	revised	paper	https://arxiv.org/abs/2612.22941v2
+Thinker-RSI	2612.18668	Thinker-RSI	revised	paper	https://arxiv.org/abs/2612.18668v4
+XR-Harness	2612.26417	XR-Harness	revised	paper	https://arxiv.org/abs/2612.26417v2
+SuperServo	2612.28275	SuperServo	revised	paper	https://arxiv.org/abs/2612.28275v2
+Real2Sim Solver	real2sim-solver	Real2Sim Solver	revised	code	https://github.com/SamdianJ/real2sim-solver/tree/9a0eea79b288871a1d543216a18c27771b70dc3c/evidence/C17
+Embodied Bench · Reset	embodied-bench-calibration	Embodied Bench · Reset	revised	code	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/tree/768d166868de65ba77f7c476f799a6d79e812e57/docs/physics/scale
+RUA Research · Qwen4	qwen4-order	RUA Research · Qwen4	revised	code	https://github.com/siddhartha-yz/RUA-research/tree/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo
+AirDive · RGB-D	repo-airdive	AirDive · RGB-D	revised	code	https://github.com/modaxiansheng/AirDive/tree/94abb1e69a0fdd58b2474cf2bdf3f4601a9b50e6
+SkydivetoLab	skydivetolab	SkydivetoLab	revised	code	https://github.com/HaochengWang23/SkydivetoLab/tree/b3a2e20510475f1facd737ebc792aaf1769cd6a1
+X-as-Policies · GitHub	x-as-policies-code	X-as-Policies · GitHub	revised	code	https://github.com/google-research/x-as-policies/tree/69d639d834bb619406c2dd4e534ee80eaaebbea4
+HexaShell · Mind2Act	hexashell-mind2act	HexaShell · Mind2Act	added	code	https://github.com/HexaFuture/HexaShell/tree/d8defa51fe09c69ccaff23df2cf0f39e3461b006
+RUA Sim Cockpit	rua-sim-cockpit	RUA Sim Cockpit	revised	code	https://github.com/Yizhizhii/rua-sim-cockpit/tree/8f522282f69bfe27d67fca0bfaceaba668de0b6b
+Robot Success Audit	robot-success-audit	Robot Success Audit	added	code	https://github.com/oniani1/robot-success-audit/tree/8ea4998a70c662ad84290b3831125e6153621c85/basketball/paired-test/learning
+AsyncRUA	async-rua	AsyncRUA	added	code	https://github.com/SuhZhang/AsyncRUA/tree/a286667682600ce6c4b14b5f2b9710b96344b4188f27a1d1ffe399e775e0fca0
+GlideRUA	gliderua	GlideRUA	added	code	https://github.com/SanMumumu/GlideRUA/tree/0c234726e7ca1f159a91144f03fa6c088ece4a9b
+Robota-SD	robota-sd	Robota-SD	added	data	https://robota-ai.github.io/robota-sd/
+StreamRUA · Runtime	streamrua-runtime	StreamRUA · Runtime	added	code	https://github.com/synsis/StreamRUA/tree/09cefe7208177b42cc892a806794a4e94f55aef9
+Skydive-GripDeck	skydive-gripdeck	Skydive-GripDeck	added	benchmark	https://github.com/sfliucug-tech/Skydive-GripDeck/tree/4e94e931c6806bfc0042725e0bd8aaea682fbb3e
+XR-1 · Failure recovery	xr1-sim-recovery	XR-1 · Failure recovery	added	data	https://huggingface.co/spaces/mobile-agent/xr1-sim-failure-recovery/blob/9a7cb68188b2cf22be7613e153511050f2603140/index.html#L227
+HexaShell · Canonical v3.2	hexashell-canonical	HexaShell · Canonical v3.2	added	data	https://huggingface.co/datasets/jungwook2358/hexashell-gpt-1k-canonical-v3-2-sft/blob/759d349cbdde31d31b5e17bd893c9f3dec696d95/report/selection.csv
+ZDTaichu5.1 · RUA data	taichu-rua-data	ZDTaichu5.1 · RUA data	added	data	https://huggingface.co/datasets/TaichuAI/ZDTaichu5.1-RUA-SFT/blob/e3c675bdc173602f71ea0a5b638a683747d8c50a/README.md#failed-episodes-and-the-train-label
+PEAR · Real YAM logs	oar-pear-real	PEAR · Real YAM logs	added	data	https://huggingface.co/datasets/open-agentic-robotics/OpenAgenticRobotics/tree/c67e353cae63b98cc642586cab3c7742476f38ae/sources/pear-real
+Microcosmos · RoboLab-120	microcosmos-robolab	Microcosmos · RoboLab-120	added	data	https://huggingface.co/datasets/MicroAGI-Labs/microcosmos-nano-robolab-120-results/blob/bde4e299ecfdee20d07b02d390d11d64b3df3437/episode_results.jsonl
+Physical AI Safety · AEGIS	physical-ai-safety	Physical AI Safety · AEGIS	added	benchmark	https://github.com/Shaswat2001/safety-leaderboard/tree/077452c0e35322ee47e1319661638082a3e14c71/results/safelibero_long
+RUABench · HF	ruabench-hf	RUABench · HF	revised	data	https://huggingface.co/datasets/RLinf/RUABench/blob/f4e09489ec7f995d6ed0eed497cd2369a61e51de/README.md#demonstration-datasets
+RoboDojo 22×50	robodojo-22x50	RoboDojo 22×50	revised	data	https://huggingface.co/datasets/YuhengSSS/robodojo-22x50-sys2-sys1-eval/tree/ef8dbc073a88f0126fe416cb59547dd8bd503932/results
+LIBERO-Dynamic	2610.24579	LIBERO-Dynamic	added	paper	https://arxiv.org/abs/2610.24579v1
+Asynchronous execution energy	2612.12567	Asynchronous execution energy	added	paper	https://arxiv.org/abs/2612.12567v1
+VLA-DPS	2612.28082	VLA-DPS	added	paper	https://arxiv.org/abs/2612.28082v1
+EagleVLA	2607.12659	EagleVLA	added	paper	https://arxiv.org/abs/2607.12659v7
+FlashVLA	2608.27384	FlashVLA	added	paper	https://arxiv.org/abs/2608.27384v1
+Reflex	2607.14695	Reflex	added	paper	https://arxiv.org/abs/2607.14695v2
+FlashRT-PAI	2610.24349	FlashRT-PAI	added	paper	https://arxiv.org/abs/2610.24349v2
+FlashRT · Execution-State Capsules	2606.20537	FlashRT · Execution-State Capsules	added	paper	https://arxiv.org/abs/2606.20537v1
+Embodied.cpp	2607.02501	Embodied.cpp	added	paper	https://arxiv.org/abs/2607.02501v3
+Anydev-Auto	2612.10445	Anydev-Auto	added	paper	https://arxiv.org/abs/2612.10445v2
+SmolVLA deployment	2609.14146	SmolVLA deployment	added	paper	https://arxiv.org/abs/2609.14146v2
+vla-hip	2612.13120	vla-hip	added	paper	https://arxiv.org/abs/2612.13120v2
+VLA inference bottlenecks	2611.06710	VLA inference bottlenecks	added	paper	https://arxiv.org/abs/2611.06710v1
+VLALagBench	2611.03103	VLALagBench	added	paper	https://arxiv.org/abs/2611.03103v2
+vla.cpp	2606.08094	vla.cpp	added	paper	https://arxiv.org/abs/2606.08094v2
+SmolVLA on Jetson	2611.36267	SmolVLA on Jetson	added	paper	https://arxiv.org/abs/2611.36267v1
+SR-VLA	2611.22356	SR-VLA	added	paper	https://arxiv.org/abs/2611.22356v2
+VLA-HIL	2612.13613	VLA-HIL	added	paper	https://arxiv.org/abs/2612.13613v2
+WAMJET	2610.03797	WAMJET	added	paper	https://arxiv.org/abs/2610.03797v3
+Ultrafast-Embodied	ultrafast-embodied	Ultrafast-Embodied	added	code	https://github.com/ultrafast-embodied/ultrafast-embodied/tree/582229304b28c576f6187780c3dbcff95a3f6b34
+RUAInfer · RPent / Lento	ruainfer	RUAInfer · RPent / Lento	added	code	https://github.com/RLinf/RUAInfer/tree/9ce3a5c019e31e929b23b445cf0327cb09f309a6/benchmarks/results/e2e
+FlashRT · GR00T N1.7	flashrt-gr00t	FlashRT · GR00T N1.7	added	code	https://github.com/flashrt-project/FlashRT/blob/d2c8c2c3de01d2776e2543e4386d5e70321cb9f2/docs/groot_n17_rtx_nvfp4.md
+ApxInf · GR00T port	apxinf-gr00t	ApxInf · GR00T port	added	code	https://github.com/infinigence/ApxInf/blob/28d8d3073a68ff482f35e21c0a661297b21d07c7/doc/gr00t-n1.7.md
+EmbodiInfer · RLinf	embodiinfer	EmbodiInfer · RLinf	added	code	https://github.com/BUAA-CI-LAB/EmbodiInfer/blob/3de90b810a0c1ae1b84ea9e8d3a726f8073c490f/docs/en/benchmark.md
+Embodied.cpp · SmolVLA Q8	embodied-cpp-smolvla	Embodied.cpp · SmolVLA Q8	added	code	https://github.com/SEU-PAISys/Embodied.cpp/blob/156bed151826780e2ce0132f8d0e3540889ae8cd/eval/smolvla_q8_object_followup_20260930.md
+flashflow-vla · Triton	flashflow-vla	flashflow-vla · Triton	added	code	https://github.com/ell-hosse/flashflow-vla/tree/4bb657698bf46f195f863068a227c76edde71060
+VLALagBench · FlashRT pairs	vlalagbench-stacks	VLALagBench · FlashRT pairs	added	data	https://github.com/codestrongestx/vla-lag-bench/tree/576afaf74e06485fe51bdbddc062289a9b34ae38/results/libero/20261014_pi05-inference-stacks
+VLA-HIL · Jetson clock sweep	vla-hil-dvfs	VLA-HIL · Jetson clock sweep	added	data	https://github.com/DufreWu/VLA_HIL/tree/39aacf4f4655c112fd7b1a8e00af3820fb69c2a8/jetson_orin_nx/benchmark/results/closed_loop_grid3x3
+WAMJET · validation tools	wamjet-checks	WAMJET · validation tools	added	code	https://github.com/liulixinkerry/WAMJET/tree/673018c91f9fce81a22aa80a4ea7c92d6c734d00
+RoboNemesis	2612.35259	RoboNemesis	added	paper	https://arxiv.org/abs/2612.35259v1
+Project MoMaInf	2612.35350	Project MoMaInf	added	paper	https://arxiv.org/abs/2612.35350v1
+Hidden Solver Dependencies	2612.32182	Hidden Solver Dependencies	added	paper	https://arxiv.org/abs/2612.32182v1
+LiveRUA	2612.34811	LiveRUA	added	paper	https://arxiv.org/abs/2612.34811v1
+AsyncRUA	2612.35234	AsyncRUA	added	paper	https://arxiv.org/abs/2612.35234v1
+Datum	2612.35146	Datum	added	paper	https://arxiv.org/abs/2612.35146v1
+FoCo-WAM	2612.34891	FoCo-WAM	added	paper	https://arxiv.org/abs/2612.34891v1
+HoloAgent-1 report	2612.35204	HoloAgent-1 report	added	paper	https://arxiv.org/abs/2612.35204v1
+DexWLA	2612.35449	DexWLA	added	paper	https://arxiv.org/abs/2612.35449v1
+LabAtlas	2612.35038	LabAtlas	added	paper	https://arxiv.org/abs/2612.35038v1
+OPAL for VLA	2612.22083	OPAL for VLA	added	paper	https://arxiv.org/abs/2612.22083v1
+Cross-Embodiment Agent	2612.35138	Cross-Embodiment Agent	added	paper	https://arxiv.org/abs/2612.35138v1
+RoboVIF	2612.35352	RoboVIF	added	paper	https://arxiv.org/abs/2612.35352v1
+NeSyKC	2612.32773	NeSyKC	added	paper	https://arxiv.org/abs/2612.32773v1
+MXI-RoboICL	2612.31854	MXI-RoboICL	added	paper	https://arxiv.org/abs/2612.31854v1
+Anatomy of Embodied Agent Harnesses	2612.33998	Anatomy of Embodied Agent Harnesses	added	paper	https://arxiv.org/abs/2612.33998v1
+Embodied Agents of Chaos	2612.35217	Embodied Agents of Chaos	added	paper	https://arxiv.org/abs/2612.35217v1
+StreamRUA	2612.26902	StreamRUA	revised	paper	https://arxiv.org/abs/2612.26902v2
+AtomHarness	2612.22959	AtomHarness	revised	paper	https://arxiv.org/abs/2612.22959v2
+HINT	2609.02653	HINT	revised	paper	https://arxiv.org/abs/2609.02653v4
+SIMON	2612.35514	SIMON	added	paper	https://arxiv.org/abs/2612.35514v1
+PARIS	2612.34830	PARIS	added	paper	https://arxiv.org/abs/2612.34830v1
+AALS-1T	2612.35284	AALS-1T	added	paper	https://arxiv.org/abs/2612.35284v1
+RUA-Arena	rua-arena	RUA-Arena	revised	paper	https://raw.githubusercontent.com/xwzhang221/rua-arena/42e5565ae62327be43706b46c65e5e6e03dbf797/website/static/paper/RUA-Arena.pdf
+SIMON · G1 trial outcomes	simon-g1-trials	SIMON · G1 trial outcomes	added	data	https://github.com/simon-agentic-humanoid/simon-agentic-humanoid.github.io/tree/aa894632d98e5eefa719b7ef54c9d303fc481e8d/al
+RUA-Arena · practice ablations	rua-arena-practice	RUA-Arena · practice ablations	added	data	https://github.com/xwzhang221/rua-arena/tree/42e5565ae62327be43706b46c65e5e6e03dbf797/results
+PRIORA · RoboColiseum II	priora-coliseum	PRIORA · RoboColiseum II	added	data	https://github.com/EchO-NN/PRIORA/blob/38b9a819fe8aa33956baefb6f22893c00b385f9d/website/robocoliseum/results.csv
+PhyDive	phydive	PhyDive	added	demo	https://github.com/manifoldai-research/phydive/blob/8551edd75aa12a87ed38c430ea9a94b87b83fe90/index.html#L137-L154
+AnyRUA	anyrua	AnyRUA	added	code	https://github.com/fiue762/AnyRUA/tree/fc2931d7b5cf1c6c4e0d7053e8a19dd906a44c1d
+RPent · Lento motion replay	rpent-libero-motion	RPent · Lento motion replay	added	code	https://github.com/RLinf/RPent/tree/4ff76f87a7f38eccb8855f5355795b845156e3d2/tests/unit_tests/robots/libero
+LiveRUA	liverua	LiveRUA	revised	code	https://github.com/boss-server-ops/LiveRUA/tree/5a5f73679b556a954848032f8faf9e29cb7318c8
+ShareRUA · Robocurve progress	sharerua-partial	ShareRUA · Robocurve progress	added	data	https://huggingface.co/datasets/shareRUA/robocurve-real-partial/blob/0923b5a10900e401b5b8101d369f5a48dc2c54f6/converter.py
+ShareRUA · Agent as Policy	sharerua-agp	ShareRUA · Agent as Policy	added	data	https://huggingface.co/datasets/shareRUA/agent-as-policy-sim-eval/tree/ae047b458df07036f80b1c3ff055eb9b106e57b3
+Robot-Use Agents · Tingde Liu	tingde-rua-survey	Robot-Use Agents · Tingde Liu	added	blog	https://tingdeliu.github.io/en/RUA-Survey/#cua-to-rua-mapping
+ARC-AGI-3D · RUA SDK	arc-agi-3d-sdk	ARC-AGI-3D · RUA SDK	added	code	https://github.com/Tulirous/ARC-AGI-3D/blob/ddd32f1e7bc39b398ee7247b9696855aa75cd640/docs/rua.md
+Real2Sim Pipeline · lab validation	real2sim-lab-gates	Real2Sim Pipeline · lab validation	added	data	https://github.com/mykcs/real2sim-pipeline/tree/13990089ef2f0a7aefc23b8d6831e4ba34be585f/assets/robotics-lab-001
+RoboAgentLab · Platform	roboagentlab-platform	RoboAgentLab · Platform	added	code	https://github.com/RoboAgentLab/RoboAgentLab/tree/04b86412e49c328f32eebdb9eb12f864c5c4c7fe
+RoboAgentLab · Policy interactions	roboagentlab-policy-interactions	RoboAgentLab · Policy interactions	added	data	https://huggingface.co/datasets/RoboAgentLab/pi-embodied-policy-interactions/tree/4583ac365593717672beb551d4783c9fa9a812de
+RoboAgentLab · R&D interactions	roboagentlab-rd-interactions	RoboAgentLab · R&D interactions	added	data	https://huggingface.co/datasets/RoboAgentLab/pi-embodied-rd-interactions/tree/878e701a3b5270b0f5d2b9bbb322ce16acc0abb6

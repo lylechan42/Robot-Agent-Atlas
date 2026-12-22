@@ -1,0 +1,12 @@
+VLALagBench 0.125_synchronous_0: 103/200 (51.5%)
+VLALagBench 0.125_continuous_50: 140/200 (70.0%)
+bw:flashrt_bf16: median model 38.0 ms
+bw:flashrt_nvfp4: median model 20.8 ms
+FlashRT sync: BF16 1768/2400 (73.67%), NVFP4 1637/2400 (68.21%), delta -5.46 pp, published CI [-7.49, -3.43]
+FlashRT async: BF16 3066/4800 (63.88%), NVFP4 3008/4800 (62.67%), delta -1.21 pp, published CI [-2.64, 0.22]
+VLA-HIL grasping GPU 306 MHz: 12/15, inference 885.2 ms, observation to action 1146.9 ms
+VLA-HIL grasping GPU 612 MHz: 12/15, inference 810.9 ms, observation to action 1080.5 ms
+VLA-HIL grasping GPU 918 MHz: 9/15, inference 787.4 ms, observation to action 1076.1 ms
+VLA-HIL pushing GPU 306 MHz: 2/15, inference 881.0 ms, observation to action 1142.6 ms
+VLA-HIL pushing GPU 612 MHz: 4/15, inference 808.7 ms, observation to action 1077.4 ms
+VLA-HIL pushing GPU 918 MHz: 4/15, inference 788.4 ms, observation to action 1059.1 ms

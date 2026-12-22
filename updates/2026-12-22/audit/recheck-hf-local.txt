@@ -1,0 +1,24 @@
+XR-1 tasks, episodes, attempts, retries: 9 11 17 6
+Recovered episodes, code-only completions, handovers, XR-1 completions: 7 5 7 6
+Steps completed after successful handover: [1, 8, 21, 33, 374, 1563]
+HexaShell seeds, replayed, success, motion pass, accepted: 1000 170 150 135 98
+Replayed candidate outcomes: {'accepted': 98, 'action_sequence': 4, 'more_coordinates': 20, 'more_numbers': 17, 'no_success': 20, 'orientation': 1, 'position': 10}
+Taichu subsets, episodes, failures, train turns, from failures, share: 4 24607 15000 612671 402301 65.7%
+Task outcome and stop reason: {(False, 'call_budget'): 7327, (False, 'completed'): 1046, (False, 'timeout'): 6627, (True, 'completed'): 9593, (True, 'timeout'): 14}
+RL starts by split: {'train': 11711, 'validation': 180}
+PEAR matched trials, training eligible: 148 148
+Outcome and stop reason: {('failure', 'invalid_model_output'): 1, ('failure', 'model_output_reached_length_limit'): 11, ('failure', 'station_fault'): 5, ('failure', 'stopped_by_operator'): 78, ('success', 'stopped_by_operator'): 53}
+Pickup: Qwen3.8-27B 3 / 26
+Pickup: Qwen3.8-27B-PEAR 19 / 26
+Pickup: Qwen3.8-27B-PEAR-LIBERO_only 9 / 26
+Microcosmos tasks, trials per task, success, scored, duration and wall medians: 120 [10] 499 1196 60.0 335.59
+Full score and success: {(False, False): 654, (False, True): 17, (True, False): 43, (True, True): 482}
+AEGIS policies excluding random: 13
+all 312 pairs. Success, unsafe and safe success by arm: [(54, 294, 5), (43, 261, 10)]
+Safe success gains, losses: 9 4
+explicit equal horizon 96 pairs. Success, unsafe and safe success by arm: [(22, 95, 1), (22, 82, 4)]
+Safe success gains, losses: 4 1
+RUABench episodes and total index length: 6264 8343223
+RoboDojo direct IDs, Atom IDs and non-empty Atom scores: 1100 735 506
+Both scored: False n, Atom full, direct full, gains, losses: 735 336 364 78 106
+Both scored: True n, Atom full, direct full, gains, losses: 424 303 310 45 52

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="[[en|zh-CN]]">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" media="(prefers-color-scheme:light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme:dark)" content="#14171f">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,@@ICON@@">
+<title>[[Robot Agent Atlas|Robot Agent Atlas · 机器人智能体研究图谱]]</title>
+<meta name="description" content="[[Explore the evidence behind robot agents, self-evolution and simulation across @@PAPERS@@ research entries.|浏览 @@PAPERS@@ 篇机器人智能体、自演化与仿真研究的证据、对照和复评记录。]]">
+<style>@@STYLES@@</style>
+</head>
+<body>
+<div id="ra-network-18" lang="[[en|zh-CN]]" data-section="map">
+  <a class="skip" href="#main">[[Skip to content|跳到主要内容]]</a>
+  <header class="atlas-header">
+    <div class="mast">
+      <h1><a href="#map" data-go="map" class="wordmark">
+        <svg width="31" height="31" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+          <path fill="none" stroke="currentColor" stroke-width="2.5" d="M5 23 14 6l13 11-22 6m9-17 4 21 9-10"/>
+          <circle cx="14" cy="6" r="4.6"/><circle cx="5.5" cy="23" r="4.5"/><circle cx="26.5" cy="17" r="4"/><circle cx="18" cy="26.5" r="3.2"/>
+        </svg>Robot Agent Atlas
+      </a></h1>
+      <nav aria-label="[[Main navigation|主导航]]" class="atlas-tabs">
+        <a href="#map" data-go="map" aria-current="page"><span data-icon="map"></span>[[Map|图谱]]</a>
+        <a href="#library" data-go="library"><span data-icon="library"></span>[[Library|论文研读]]</a>
+        <a href="#journal" data-go="journal"><span data-icon="journal"></span>[[Journal|专题期刊]]</a>
+      </nav>
+      <div class="mast-end">
+        <div class="view-search map-search" data-search="map">
+          <label class="search-field"><span data-icon="search"></span>
+            <input type="search" id="rn-query" name="map-query" spellcheck="false" autocomplete="off" placeholder="[[Search papers, IDs or projects…|搜索论文、编号或项目…]]" aria-label="[[Search the graph|搜索图谱]]" aria-controls="rn-matches">
+            <kbd>/</kbd>
+          </label>
+          <div class="matches" id="rn-matches" aria-live="polite" hidden></div>
+        </div>
+        <div class="view-search" data-search="library" hidden>
+          <label class="search-field"><span data-icon="search"></span>
+            <input type="search" id="rn-lib-query" name="library-query" autocomplete="off" spellcheck="false" placeholder="[[Search papers by title or ID…|按标题或编号检索论文…]]" aria-label="[[Find a paper|检索论文]]">
+            <kbd>/</kbd>
+          </label>
+        </div>
+        <div class="view-search" data-search="journal" hidden>
+          <label class="search-field"><span data-icon="search"></span>
+            <input type="search" id="rn-note-query" name="journal-query" autocomplete="off" spellcheck="false" placeholder="[[Search field notes…|搜索研究手记…]]" aria-label="[[Search field notes|搜索研究手记]]" aria-controls="rn-note-results">
+            <kbd>/</kbd>
+          </label>
+          <div id="rn-note-results" class="matches" aria-live="polite" hidden></div>
+        </div>
+        <a id="rn-lang" href="[[research-graph-zh.html|research-graph.html]]" lang="[[zh-CN|en]]" hreflang="[[zh-CN|en]]"><span data-icon="globe"></span>[[中文|English]]</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="rn-map" aria-label="[[Research map|研究图谱]]">
+      <div class="rn-panel workspace">
+        <aside class="rail side-panel" id="rn-rail" aria-label="[[Map filters|图谱筛选]]">
+          <div class="rail-title"><h2>[[Research map|研究图谱]]</h2><button type="button" id="rn-reset">[[Reset|重置]]</button></div>
+          <div class="rn-controls">
+            <select id="rn-scope" aria-label="[[Source collection|资料范围]]"></select>
+            <select id="rn-type" aria-label="[[Source type|来源类型]]"></select>
+          </div>
+          <div class="rail-heading"><span id="rn-legend-title">[[Communities|研究社区]]</span><button id="rn-summary" type="button">[[Table|统计表]]<span data-icon="down"></span></button></div>
+          <div class="rn-cats" id="rn-legend"></div>
+          <div class="rail-end">
+            <div id="rn-update"></div>
+            <button type="button" id="rn-done">[[Show map|查看图谱]]</button>
+          </div>
+        </aside>
+        <div class="map-space">
+          <select id="rn-view" hidden aria-label="[[Map coloring|着色方式]]"></select><input type="hidden" id="rn-spot">
+          <div id="rn-tabs" class="rn-switch" role="group" aria-label="[[Color by|着色方式]]"></div>
+          <div class="board">
+            <div class="map-top">
+              <button type="button" id="rn-filters" aria-controls="rn-rail" aria-expanded="false"><span data-icon="filter"></span>[[Filters|筛选]]</button>
+              <button type="button" id="rn-back" hidden><span data-icon="back"></span>[[Back|返回]]</button>
+              <span id="rn-caption" aria-live="polite"></span>
+              <div class="node-select"><select id="rn-origin" aria-label="[[Select an entry or return to overview|选择节点或返回全图]]"></select></div>
+            </div>
+            <div class="map-tags"><span id="rn-active"></span><button id="rn-clear" type="button" hidden>[[Clear|清除]]</button></div>
+            <div class="rn-art" id="rn-plot"></div>
+            <div class="map-foot">
+              <span id="rn-size"></span>
+              <div class="map-tools">
+                <button type="button" id="rn-layout" aria-pressed="false" title="[[Toggle the saved network layout|切换到原始网络布局]]"><span data-icon="layout"></span><span id="rn-layout-text">[[Original layout|原始布局]]</span></button>
+                <span id="rn-zoom">
+                  <button id="rn-out" type="button" aria-label="[[Zoom out|缩小]]"><span data-icon="minus"></span></button>
+                  <button id="rn-fit" type="button" aria-label="[[Reset zoom|复位缩放]]">100%</button>
+                  <button id="rn-in" type="button" aria-label="[[Zoom in|放大]]"><span data-icon="plus"></span></button>
+                </span>
+              </div>
+            </div>
+            <div id="rn-peek" hidden></div>
+          </div>
+          <div class="rn-keys">
+            <span><svg width="28" height="10" aria-hidden="true"><path d="M0 5H24" stroke="currentColor" stroke-width="1.35"/><path d="M21 1L28 5L21 9Z" fill="currentColor"/></svg>[[Cites|引用方向]]</span>
+            <span><svg width="28" height="10" aria-hidden="true"><path d="M0 5H28" stroke="currentColor" stroke-width="1.4" stroke-dasharray="5 3"/></svg>[[Shared references|共同参考文献]]</span>
+            <span><svg width="28" height="10" aria-hidden="true"><path d="M1 5H28" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="0.5 4"/></svg>[[Text similarity|文本相似]]</span>
+            <span><svg width="28" height="10" aria-hidden="true"><path d="M0 5H28" stroke="currentColor" stroke-width="1.4" stroke-dasharray="9 3 2 3"/></svg>[[Project links|项目关联]]</span>
+          </div>
+          <div class="rn-picks" id="rn-picks" aria-live="polite"></div>
+          <div id="rn-hint"></div>
+        </div>
+      </div>
+      <div class="map-details">
+        <div id="rn-info" class="rn-info" aria-live="polite" hidden></div>
+        <div id="rn-line" class="rn-source"></div>
+        <div class="rn-range" id="rn-metrics"></div>
+        @@METHOD@@
+      </div>
+    </section>
+    <section id="rn-library" class="ra-desk workspace" aria-label="[[Research library|论文研读]]" hidden>
+      <aside class="ra-index side-panel index-list">
+        <div class="rail-title"><h2>[[Papers|论文及报告]]</h2><span id="rn-lib-count"></span></div>
+        <div class="rn-tiers" id="rn-lib-grade" role="group" aria-label="[[Reading priority|阅读优先级]]"></div>
+        <div class="ra-results" id="rn-lib-list" aria-live="polite"></div>
+        <div class="ra-pager" id="rn-lib-pager"></div>
+      </aside>
+      <article id="rn-paper" class="ra-paper"></article>
+    </section>
+    <section id="rn-journal" class="ra-journal workspace" aria-label="[[Research journal|专题期刊]]" hidden>
+      <aside class="note-index side-panel index-list" aria-label="[[Journal index|专题目录]]">
+        <div class="rail-title"><h2>[[Field notes|研究手记]]</h2><span id="rn-note-count"></span></div>
+        <div id="rn-toc"></div>
+      </aside>
+      <div class="journal-main">
+      <div id="rn-cover">
+        <div class="ra-feature">
+          <div class="ra-story"></div>
+          <div class="ra-art">@@ARM@@</div>
+        </div>
+        <div class="ra-below"></div>
+        <section class="archive">
+          <h2>[[More field notes|更多研究手记]]</h2>
+          <div id="rn-archive"></div>
+        </section>
+      </div>
+      <article id="rn-article" class="ra-long" hidden></article>
+      </div>
+<template id="rn-stamp-0"><svg aria-hidden="true" viewBox="0 0 102 74" fill="none" stroke="var(--fg)" stroke-linejoin="round" stroke-width="1.35"><g transform="translate(51 37) rotate(-24)"><ellipse rx="44" ry="15"/><ellipse rx="38" ry="23"/><ellipse rx="22" ry="31"/><path d="M-45 0H45M0-34V34" stroke-dasharray="3 3"/><ellipse rx="10" ry="23" transform="rotate(64)" fill="var(--ac)" stroke="none" opacity=".27"/><g fill="var(--ac)" stroke="none"><circle r="4"/><circle cx="30" cy="11" r="3"/><circle cx="-21" cy="-18" r="3"/><circle cx="2" cy="-21" r="2.4"/></g></g></svg></template>
+<template id="rn-stamp-1"><svg aria-hidden="true" viewBox="0 0 102 74" fill="none" stroke="var(--fg)" stroke-linejoin="round" stroke-width="1.35"><path d="M10 37H25C42 37 28 16 46 16H85M25 37C42 37 28 58 46 58H85M10 37H90"/><g fill="var(--paper)"><circle cx="11" cy="37" r="6"/><circle cx="50" cy="16" r="6"/><circle cx="50" cy="37" r="6"/><circle cx="50" cy="58" r="6"/><circle cx="87" cy="16" r="6"/><circle cx="87" cy="58" r="6"/></g><path d="M50 58Q69 58 87 37" stroke="var(--ac)" stroke-dasharray="3 3"/><circle cx="87" cy="37" r="7" fill="var(--ac)" stroke="none"/><path d="m84 37 2 2 4-5" stroke="var(--paper)"/></svg></template>
+      @@ARTICLES@@
+    </section>
+  </main>
+  @@GRAPH_DATA@@
+  <script>@@SCRIPTS@@</script>
+</div>
+</body>
+</html>

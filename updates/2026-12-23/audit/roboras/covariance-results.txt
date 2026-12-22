@@ -1,0 +1,17 @@
+Table 2, nominal 90% coverage. Implied counts given the denominators and one-decimal rounding.
+Piper 10 arms (137): 0/137 -> 125/137
+Luna (59 views): 1/59 -> 58/59
+RP1, camera (33): 0/33 -> 32/33
+RP1, dynamics (24): 0/24 -> 21/24
+Pooled: 1/253 (0.395%) -> 236/253 (93.281%)
+Pooling mixes platforms and measurements. No original case-level outcomes were used.
+Table 3, relative decrease vs direct truncation from displayed entries (position, orientation)
+Piper left (73→16): 50.5% 61.8%, captured variance 70.5%
+Piper right (73→16): 12.7% 67.0%, captured variance 62.5%
+Luna (213→52): 25.2% 78.6%, captured variance 70.8%
+RP1 (140→22): 60.5% 71.4%, captured variance 95.2%
+Synthetic linear model only. Independent poses x repeats per axis: variance assuming independence vs pose-aware variance
+12 x 4: 0.020833 vs 0.104167
+12 x 64: 0.001302 vs 0.084635
+192 x 4: 0.001302 vs 0.006510
+Projected upper scale, shift 0 vs shared shift: 2.1884 2.1884

@@ -1,0 +1,8 @@
+{
+  "name": "robot-agent-atlas-ui-checks",
+  "private": true,
+  "description": "Browser checks and cover rendering for the two offline editions",
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
