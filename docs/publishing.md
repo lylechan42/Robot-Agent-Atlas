@@ -1,6 +1,12 @@
 # Publishing an Atlas snapshot
 
-The repository stores the two standalone readers and the data used to generate them. A separate, manually started workflow deploys the site. Neither workflow commits to the repository.
+The repository stores the two standalone readers and the data used to generate them. Only a manually started workflow deploys the site. Workflows never commit to the repository.
+
+## Review the weekly queue
+
+The [screening workflow](../.github/workflows/screen.yml) runs on Tuesdays at 02:17 UTC and on manual request. Open its run summary to see new versions first, followed by papers outside the review table. It sends one public [arXiv API](https://info.arxiv.org/help/api/user-manual.html) request for up to 100 recently updated cs.RO records matching selected terms. It excludes pre-2025 submissions, pending decisions and previously excluded IDs. Older work, unusual titles and results outside this sample require additional searches.
+
+Run `python3 scripts/screen.py` for a local report, or `python3 scripts/screen.py --feed response.xml` to replay a saved Atom response offline. Observe the [arXiv API terms](https://info.arxiv.org/help/api/tou.html) and allow at least three seconds between requests. A failed request or malformed response produces an error. Review the paper and compare versions before recording a decision. The report never edits the ledger or triggers a deployment.
 
 ## Check a candidate
 

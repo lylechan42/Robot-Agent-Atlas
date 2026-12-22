@@ -45,6 +45,8 @@ Depth ranges from **L0** (discovered) and **L1** (abstract or project overview) 
 
 The [paper reviews](data/paper-reviews.tsv) and [rating history](data/rating-history.tsv) include English fields ending in `_en`. The [review guide](AGENTS.md) explains how new evidence triggers a reassessment. The [Chinese reading list](data/reading-zh.md) uses the same decisions.
 
+The [weekly reading queue](https://github.com/lylechan42/Robot-Agent-Atlas/actions/workflows/screen.yml) flags recent arXiv results and newer versions of reviewed papers. It has read-only access. A maintainer checks sources and affected conclusions before adding a dated snapshot.
+
 ## Trace a result
 
 Each review links to a source passage. The dated [research notes](updates/README.md) distinguish author results, independent calculations and proposed experiments. For example, the [DeployBench audit](updates/2026-12-23/audit/README.md) includes the counts and script behind its completion rates.
