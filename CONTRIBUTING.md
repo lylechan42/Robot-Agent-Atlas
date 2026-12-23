@@ -16,4 +16,4 @@ Include the stable paper ID, the source version, the closest comparison and an e
 4. Run the [build and checks](README.md#build-and-verify). Regenerate outputs with `python3 scripts/build.py` after changing an input. For interface changes, run both browser suites and include a desktop and a phone screenshot.
 5. Review the diff for personal information and [third-party material](docs/sources.md). Include the checks you ran and any unresolved limitations. Use public source links in place of private files or full papers.
 
-The automated checks verify structure, reproducibility and navigation. A reviewer still evaluates the evidence and the reading priority. Publication is a separate maintainer action.
+The automated checks verify structure, reproducibility and navigation. A reviewer still evaluates the evidence and the reading priority. Pull requests run checks only. Once a change reaches `main`, [Publish Atlas](docs/publishing.md) deploys it to GitHub Pages after all checks pass.

@@ -51,7 +51,7 @@ Only enable this clone-local setting with the owner's explicit authorization for
 - Run `git push origin HEAD:refs/heads/main`. Never force-push. If checks fail, the target differs or the histories conflict, leave the changes intact and report the blocker.
 - Compare `git ls-remote --exit-code origin refs/heads/main` with `git rev-parse HEAD`. Report the verified commit link and check results, or explain what remains unverified.
 
-Keep lookups, discussions and screening read-only. Changing remotes, deploying GitHub Pages and other publication actions require a separate explicit request.
+Each push to `main` automatically runs [Publish Atlas](.github/workflows/pages.yml). Follow the [release guide](docs/publishing.md) to verify the checks and the deployed revision. Keep lookups, discussions and screening read-only. Changing remotes, manually deploying Pages and other publication actions require a separate explicit request.
 
 ## Data and rendering
 

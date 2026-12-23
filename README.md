@@ -78,7 +78,7 @@ The first suite checks graph filters, paper cards and rating histories. The seco
 
 ## Contribute
 
-Read the [contribution guide](CONTRIBUTING.md) and [source and reuse notes](docs/sources.md). Maintainers can follow the [release guide](docs/publishing.md) to verify the download and publish the bilingual site.
+Read the [contribution guide](CONTRIBUTING.md) and [source and reuse notes](docs/sources.md). Every push to `main` runs the Python and browser checks before [Publish Atlas](https://github.com/lylechan42/Robot-Agent-Atlas/actions/workflows/pages.yml) automatically deploys both editions. See the [release guide](docs/publishing.md) for verification and recovery.
 
 - **[Recommend a paper](https://github.com/lylechan42/Robot-Agent-Atlas/issues/new?template=paper.md).** Include a public link and the question it helps answer. Add a comparable paper if you have one.
 - **[Correct a review](https://github.com/lylechan42/Robot-Agent-Atlas/issues/new?template=correction.md).** Give the node ID, the passage that needs correction and a versioned source with a section, table or figure.

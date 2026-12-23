@@ -1,6 +1,6 @@
 # Publishing an Atlas snapshot
 
-The repository stores the two standalone readers and the data used to generate them. Only a manually started workflow deploys the site. Workflows never commit to the repository.
+Every push to `main` starts [Publish Atlas](../.github/workflows/pages.yml). It runs [Check Atlas](../.github/workflows/check.yml) on the pushed commit, then stages and deploys that same revision to GitHub Pages. Pull requests and standalone checks only run CI. Workflows never commit to the repository.
 
 ## Review the weekly queue
 
@@ -13,7 +13,7 @@ Run `python3 scripts/screen.py` for a local report, or `python3 scripts/screen.p
 1. Follow the [data review process](../AGENTS.md) and the [build and browser checks](../README.md#build-and-verify). Review title, date, counts, source rights and both translations. The audit includes older findings that still need a comparison.
 2. Refresh the README screenshots when the layout changes. Use the English map and phone overview from the browser suite. Run `node scripts/graph/cover.cjs` from the repository root when the counts or branding change. Check the result at 1280 × 640.
 3. Inspect the exact diff, including generated pages. Keep private references, credentials, downloaded source archives and local configuration out of the repository. Confirm the [source and reuse notes](sources.md) describe the candidate.
-4. Submit the reviewed change. The [checks](../.github/workflows/check.yml) run on pull requests and updates to main. Review both Python jobs and the English and Chinese browser job.
+4. Review the check results on the pull request. After a merge or direct push to `main`, follow the new [Publish Atlas run](https://github.com/lylechan42/Robot-Agent-Atlas/actions/workflows/pages.yml). Both Python jobs and the bilingual Chromium job must pass before the build starts.
 
 ## Preview the site locally
 
@@ -28,7 +28,9 @@ The English reader is served at the root and at its original filename. Check a m
 
 ## Deploy and verify
 
-With GitHub Pages set to GitHub Actions, run [Publish Atlas](https://github.com/lylechan42/Robot-Agent-Atlas/actions/workflows/pages.yml) on the reviewed main branch. Verify the deployed commit and the [English](https://lylechan42.github.io/Robot-Agent-Atlas/) and [Chinese](https://lylechan42.github.io/Robot-Agent-Atlas/research-graph-zh.html) URLs. A failed build leaves the previous deployment in place. To restore a previous edition, revert the affected changes through normal review, check the result and deploy the corrected main branch.
+Keep the Pages source set to GitHub Actions. Publish runs queue one at a time. If a check fails or is cancelled, the workflow skips staging and deployment. Only the deployment job has Pages write and OIDC permissions.
+
+After deployment, compare the revision in the [English](https://lylechan42.github.io/Robot-Agent-Atlas/) and [Chinese](https://lylechan42.github.io/Robot-Agent-Atlas/research-graph-zh.html) audit links with the commit on the run. To republish the current revision, manually run **Publish Atlas** on `main`. This repeats the same checks. To restore an earlier edition, revert the affected changes through normal review and push the correction to `main`.
 
 ## Package a reviewed commit
 
