@@ -6,3 +6,5 @@ snapshot	node_id	significance	significance_en
 2026-12-20	2612.26114	Narcissus 把视频重建、接触校准和冻结程序后的真机验收连在一起，记录了仿真成功却无法迁移的对照结果。	Narcissus connected video reconstruction and contact calibration to hardware tests of a frozen program. Its controls documented cases where success in simulation failed to transfer.
 2026-12-23	rua-rsi	RUA-RSI 分开测试单场预演和跨场复用，生成的世界、可执行技能与会话交接都可核查。	RUA-RSI tests scene-specific rehearsal and cross-scene reuse separately. It makes the generated world, the executable skills and the handoff between agents inspectable.
 2026-12-23	2612.36361	Raiden 在真机与仿真配对初态上比较编程 Agent 和学习策略，再用仿真示范训练学生并进行真机验证。	Raiden evaluates a coding agent and learned policies on matched physical and simulated starts, then tests a student on hardware after adding simulated agent demonstrations.
+2026-12-23	2612.23888	INVAR 用同一仿真状态的配对渲染，训练可复用的视觉编码器忽略无关外观差异。	INVAR uses paired renders of the same simulated state to teach a reusable encoder which appearance differences to ignore.
+2026-12-23	2612.31577	CORES 成套生成仿真机械臂，并显式告诉策略每条动作对应的动力学与控制频率。	CORES combines simulated arm generation with explicit descriptions of the dynamics and control rate that each action must respect.

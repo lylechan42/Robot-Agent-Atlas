@@ -1,0 +1,19 @@
+INVAR episodes / pairs 13962 6295988
+INVAR hardware / randomized / nominal 0.83 0.54 0.94
+CAIP with DR hardware / randomized / nominal 0.46 0.54 0.92
+Drawer opening unseen in simulation, CORES / unconditioned 61 46
+Pick-and-place unseen in simulation, CORES / unconditioned 77 38
+Co-training successes of 90 at 0.016 / 0.1 / 0.3 41 33 30
+With OT successes of 90 at 0.016 / 0.1 / 0.3 34 41 30
+RoboRender Table III Sim successes of 80 8
+RoboRender Table III Sim + DR successes of 80 16
+RoboRender Table III RoboRender successes of 80 57
+CORES reference / sampled before validation 50 8000
+CORES simulated drawer opening, count / unseen percent [(49, 10), (99, 19), (198, 32), (395, 38), (790, 50), (1581, 61)]
+Hardware TidyBot++ Kinova Pick-place CORES / RAX 68 20
+Hardware TidyBot++ xArm7 Whole-arm drawer closing CORES / RAX 74 0
+Hardware YAM Pick-place CORES / RAX 72 64
+ABC tasks / train / val / frames 24 51352 2703 44555909
+SynREACH raw shards / object-robot pairs 3021 1540
+Objects per robot [('anymal_c', 385), ('h1', 385), ('jackal_basic', 385), ('ridgeback_franka', 385)]
+OmniAct library rows / distinct paths / shared prefixes 1247339 1247339 2800

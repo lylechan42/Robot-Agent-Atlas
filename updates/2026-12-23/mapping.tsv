@@ -62,3 +62,22 @@ Duplex C2 · Attempts	duplex-c2-attempts	Duplex C2 · Attempts	added	data	https:
 World-RUA-4B	world-rua-4b	World-RUA-4B	revised	code	https://huggingface.co/TuWaveGod/World-RUA-4B/tree/bb22ceaef3c10172b9ca3c75ae0edb3dd0655f10/models/formal-v1/World-RUA-4B/checkpoint-1816
 RoboAide	roboaide	RoboAide	revised	benchmark	https://github.com/changxuanfan/RoboAide/tree/68ad307133a84bb83980bc9fb0348bcd8ef88a2a
 SkyRUA	github-hexafuture-skyrua	SkyRUA	revised	code	https://github.com/HexaFuture/SkyRUA/tree/4d86621b3f9a926e8e60eb4e565ba274573aae50
+INVAR	2612.23888	INVAR	added	paper	https://arxiv.org/abs/2612.23888v1
+CORES	2612.31577	CORES	added	paper	https://arxiv.org/abs/2612.31577v1
+OmniAct	2611.33158	OmniAct	added	paper	https://arxiv.org/abs/2611.33158v2
+EmbodiX	2612.07456	EmbodiX	added	paper	https://arxiv.org/abs/2612.07456v2
+SynREACH	2612.24500	SynREACH	added	paper	https://arxiv.org/abs/2612.24500v1
+RoboRender	2610.09254	RoboRender	added	paper	https://arxiv.org/abs/2610.09254v1
+BIFROST	2607.01410	BIFROST	added	paper	https://arxiv.org/abs/2607.01410v1
+Sim–real co-training	2604.13645	Sim–real co-training	added	paper	https://arxiv.org/abs/2604.13645v1
+ABC-Sim	2606.27375	ABC-Sim	added	paper	https://arxiv.org/abs/2606.27375v1
+VLK	2606.30645	VLK	added	paper	https://arxiv.org/abs/2606.30645v1
+MolmoB0T	2603.16861	MolmoB0T	added	paper	https://arxiv.org/abs/2603.16861v3
+CORES · Parameter distributions	cores-distribution	CORES · Parameter distributions	added	data	https://github.com/BoAi01/embodiment-scaling/blob/b46cb8546f7034bcd651fa00f577280f320f4788/media/v7/dist.json
+OmniAct · Arm generator	omniact-generator	OmniAct · Arm generator	added	code	https://github.com/worldio/omniact-molmospaces/blob/8503ffe82c2825e423f6692ef63338eb2340e626/scripts/embodiments/generate_embodiment_dataset.py#L427-L505
+OmniAct · Action encoding	omniact-policy	OmniAct · Action encoding	added	code	https://github.com/worldio/omniact/blob/52f73b0c8538d6f9fcfd80de761ddd1759232a8a/src/omniact/dataset.py#L364-L375
+OmniAct · Release index	omniact-bench-data	OmniAct · Release index	added	data	https://huggingface.co/datasets/xiangfan00/omniact-bench/blob/28f00929c798624c7eca3ddd755af636cfc7c2a9/library/ids.txt
+EmbodiVerse-110K	embodiverse-110k	EmbodiVerse-110K	added	data	https://huggingface.co/datasets/embodix-project/EmbodiVerse-110k/blob/5508ad925f0a79a8e2125bf163ab2f02c5137520/README.md
+SynREACH · Contact data	synreach-contact	SynREACH · Contact data	added	data	https://huggingface.co/datasets/ntnu-arl/synreach/tree/d5311f5078b6e509e560eb6ba9d2415b4ac441ea
+ABC-Sim · Replay renderer	abc-replay	ABC-Sim · Replay renderer	added	code	https://github.com/amazon-far/abc/blob/365761dea4834f081b1a5362751855738c606133/abc_sim/rendering/replay/renderer.py#L134-L147
+ABC-Sim · sim_224 manifest	abc-sim-224	ABC-Sim · sim_224 manifest	added	data	https://abc-data.timehorizons.org/dataset/sim_224/manifest.json

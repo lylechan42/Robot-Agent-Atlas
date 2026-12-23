@@ -6,6 +6,7 @@ These notes follow the questions that changed during each review. Each English e
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 23 Dec 2026 | [When can a simulator reuse an action?](2026-12-23/variation.md) | [仿真里改了什么，动作就得重算？](2026-12-23/variation-zh.md) |
 | 23 Dec 2026 | [What survives rehearsal?](2026-12-23/rehearsal.md) | [预演之后，机器人带走了什么？](2026-12-23/rehearsal-zh.md) |
 | 23 Dec 2026 | [How does RoboRAS turn calibration into domain randomization?](2026-12-23/roboras.md) | [真机标定与域随机化](2026-12-23/roboras-zh.md) |
 | 23 Dec 2026 | [What counts as a completed order in DeployBench?](2026-12-23/brief.md) | [工业工单评测](2026-12-23/brief-zh.md) |

@@ -1,5 +1,50 @@
 [
   {
+    "path": "2026-12-23/variation",
+    "node": "2612.23888",
+    "section": "INVAR · CORES",
+    "en": [
+      "When can a simulator reuse an action?",
+      "INVAR teaches a policy which visual changes to ignore. CORES tests when the policy needs to know what changed."
+    ],
+    "zh": [
+      "仿真里改了什么，动作就得重算？",
+      "INVAR 教策略忽略无关的外观变化。CORES 研究哪些本体差异必须告诉策略。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        54,
+        54,
+        83,
+        46
+      ],
+      "en": {
+        "title": "Bottle placement success",
+        "caption": "50 simulated and 24 physical trials per method",
+        "lead": "Both policies scored 54% under visual randomization. Physical trials separated them by 37 percentage points.",
+        "labels": [
+          "Sim · INVAR",
+          "Sim · CAIP",
+          "Real · INVAR",
+          "Real · CAIP"
+        ]
+      },
+      "zh": {
+        "title": "放瓶入箱成功率",
+        "caption": "每种方法 50 次仿真、24 次真机试验",
+        "lead": "在随机化外观的仿真中两种方法都得了 54%，真机成功率相差 37 个百分点。",
+        "labels": [
+          "仿真 · INVAR",
+          "仿真 · CAIP",
+          "真机 · INVAR",
+          "真机 · CAIP"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-23/rehearsal",
     "node": "rua-rsi",
     "section": "RUA-RSI · Raiden",
