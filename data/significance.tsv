@@ -8,3 +8,7 @@ snapshot	node_id	significance	significance_en
 2026-12-23	2612.36361	Raiden 在真机与仿真配对初态上比较编程 Agent 和学习策略，再用仿真示范训练学生并进行真机验证。	Raiden evaluates a coding agent and learned policies on matched physical and simulated starts, then tests a student on hardware after adding simulated agent demonstrations.
 2026-12-23	2612.23888	INVAR 用同一仿真状态的配对渲染，训练可复用的视觉编码器忽略无关外观差异。	INVAR uses paired renders of the same simulated state to teach a reusable encoder which appearance differences to ignore.
 2026-12-23	2612.31577	CORES 成套生成仿真机械臂，并显式告诉策略每条动作对应的动力学与控制频率。	CORES combines simulated arm generation with explicit descriptions of the dynamics and control rate that each action must respect.
+2026-12-23	flashcua	桌面操作提速后，画面更新慢容易被误判为失败。客户端把每帧与此前执行的动作对应起来。	A fast desktop loop can mistake a late visual effect for failure. The client tracks which actions preceded each frame.
+2026-12-23	asyncrobosim	推理时物理继续推进，两个任务里的仿真排序都更接近真机排序。	Running physics during inference improved the ranking of policies against real robots on two tasks.
+2026-12-23	2612.08593	软件、游戏和仿真机器人共用时钟，可以按事件窗口核对输入是否及时生效。	A common clock puts screen actions in the same event windows across software, games and simulated robot consoles.
+2026-12-23	2612.08038	仿真可以用推理进程的实测记录模拟连续慢请求。保留时间相关性的价值随任务而变。	A simulator can model bursts of slow inference using measured worker histories. The value of this extra structure varies by task.

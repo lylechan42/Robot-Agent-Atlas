@@ -241,6 +241,16 @@ for(const fileName of ['research-graph.html','research-graph-zh.html']){
  console.log(lang,inspected,'review cards checked');
  assert.equal(inspected.count,total);
  assert.equal(inspected.reassessments,Object.values(reviews).reduce((n,r)=>n+(r.history?.length||0),0));
+ const runtime=data.flatMap((item,i)=>item.sets.includes('realtime')?[i]:[]);
+ if(runtime.length){
+  await set('SA');
+  await loc('scope').selectOption('realtime');await ready();
+  const shown=await loc('plot').locator('.rn-node').evaluateAll(nn=>nn.map(n=>Number(n.dataset.n)));
+  assert.deepEqual(shown.sort((a,b)=>a-b),runtime);
+  assert.ok(shown.some(i=>data[i].id==='flashcua'));
+  assert.equal(new URL(await loc('lang').getAttribute('href'),p.url()).searchParams.get('rn-scope'),'realtime');
+  assert.match(await loc('picks').innerText(),/FlashCUA/);
+ }
  await checkHistoryFilters(reviews,data);
  await set('SA');
  const sample=papers.find(item=>['S','A'].includes(reviews[item.id].priority));

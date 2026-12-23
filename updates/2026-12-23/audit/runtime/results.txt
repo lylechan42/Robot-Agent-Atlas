@@ -1,0 +1,22 @@
+Can Spearman vs arm, paused / async 9 0.484853 0.66398
+Square Spearman vs arm, paused / async 9 0.78154 0.974824
+LAGEN paired rows 750
+Return error (points) fixed normal iid temporal
+all 30 8.926164 6.551695 4.583568 3.814788
+flappy 10 15.457268 9.186814 6.474274 4.888552
+inverted_pendulum 10 6.1388 5.9696 3.3196 2.5892
+mikasa_intercept_grab_fast 10 5.182425 4.49867 3.956829 3.966613
+Temporal vs IID, better / tied / worse 12 9 9
+LiveWorldBench closed robot 8 216 total 38 456
+LiveWorldBench open robot 0 270 total 0 570
+LiveWorldBench all robot 8 486 total 38 1026
+Tempo paused 66 288 22.9
+Tempo 0.5 35 288 12.2
+Tempo 1 22 288 7.6
+Tempo 2 1 288 0.3
+GPT-6 Astra standard {'software': [6, 18], 'game': [2, 12], 'robot': [2, 27]} 10 57
+GPT-6 Astra Ultrafast {'software': [6, 18], 'game': [1, 12], 'robot': [3, 27]} 10 57
+CUA-Speedrun fastest 88.29 13.03
+CUA-Speedrun default 87.62 20.66
+FlashCUA full pass % 74.0
+Orin matched reduction % 6.17

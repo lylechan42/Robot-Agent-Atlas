@@ -1,5 +1,50 @@
 [
   {
+    "path": "2026-12-23/runtime",
+    "node": "2612.08593",
+    "section": "FlashCUA · Real-time evaluation",
+    "en": [
+      "When does a faster agent complete more tasks?",
+      "A faster model helps when its command can still change the outcome. Three experiments show how to measure that window."
+    ],
+    "zh": [
+      "智能体反应更快，什么时候能多完成任务？",
+      "指令要赶在局面改变之前生效。三组实验分别测了画面更新、动作时限和真机表现。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        22.9,
+        12.2,
+        7.6,
+        0.3
+      ],
+      "en": {
+        "title": "LiveWorldBench pass rate",
+        "caption": "288 trials per speed",
+        "lead": "The same 12 tasks span software, games and simulated robots. Eight closed configurations ran each task three times per speed.",
+        "labels": [
+          "Paused",
+          "Half speed",
+          "Real time",
+          "Double speed"
+        ]
+      },
+      "zh": {
+        "title": "LiveWorldBench 通过率",
+        "caption": "各档 288 次",
+        "lead": "同一批 12 项任务覆盖软件、游戏和仿真机器人。8 个闭源配置在每档速度下各试三次。",
+        "labels": [
+          "暂停",
+          "半速",
+          "原速",
+          "双倍速"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-23/variation",
     "node": "2612.23888",
     "section": "INVAR · CORES",

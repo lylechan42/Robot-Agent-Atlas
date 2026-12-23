@@ -1,0 +1,6 @@
+file	url	sha256
+async.pdf	https://siddancha.github.io/asyncrobosim/paper.pdf	2d53681eeb9f2aadedc40d88dbe6ad33c10609c63ccb2e354cd3a12790f19e33
+case_errors.csv	https://huggingface.co/datasets/MLL-Lab/LAGEN-datasets/resolve/50d8f0aef64749a849760fc580ce3efb3c5c5e76/experiments/sim2real-calibration/report/case_errors.csv	849f47a465707eab2a295ef77c93aa179f46622904c92e73868ccd88cc369daf
+run_returns.csv	https://huggingface.co/datasets/MLL-Lab/LAGEN-datasets/resolve/50d8f0aef64749a849760fc580ce3efb3c5c5e76/experiments/sim2real-calibration/report/run_returns.csv	b0e700b52055d1258d5e0633989c00ff1ab202d35fa361f48529ad6f1208d3d4
+lwb-data.js	https://agentfrontierlab.org/LiveWorldBench/assets/data.js	31f71670a284fa647866b63290fa5455f5c7085426369de5f171fc580ef1785b
+cua	https://cuaspeedrun.com/	e2307383021368a01dd986a67f4a50804c5339e13489a5b13ff0a7a753e0f01a

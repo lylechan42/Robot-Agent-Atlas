@@ -81,3 +81,33 @@ EmbodiVerse-110K	embodiverse-110k	EmbodiVerse-110K	added	data	https://huggingfac
 SynREACH · Contact data	synreach-contact	SynREACH · Contact data	added	data	https://huggingface.co/datasets/ntnu-arl/synreach/tree/d5311f5078b6e509e560eb6ba9d2415b4ac441ea
 ABC-Sim · Replay renderer	abc-replay	ABC-Sim · Replay renderer	added	code	https://github.com/amazon-far/abc/blob/365761dea4834f081b1a5362751855738c606133/abc_sim/rendering/replay/renderer.py#L134-L147
 ABC-Sim · sim_224 manifest	abc-sim-224	ABC-Sim · sim_224 manifest	added	data	https://abc-data.timehorizons.org/dataset/sim_224/manifest.json
+FlashCUA	flashcua	FlashCUA	added	paper	https://cmu-l3.github.io/blog/2026/flashcua/
+CUA-Speedrun	2609.40284	CUA-Speedrun	added	paper	https://arxiv.org/abs/2609.40284v1
+LiveWorldBench	2612.08593	LiveWorldBench	added	paper	https://arxiv.org/abs/2612.08593v1
+MiniSkydive	2612.35593	MiniSkydive	added	paper	https://arxiv.org/abs/2612.35593v1
+Skydive-Neo	2612.36607	Skydive-Neo	added	paper	https://arxiv.org/abs/2612.36607v1
+DuplexCUA-Bench	2612.32416	DuplexCUA-Bench	added	paper	https://arxiv.org/abs/2612.32416v1
+ChronotopeGym	2611.31522	ChronotopeGym	added	paper	https://arxiv.org/abs/2611.31522v1
+NightWatch	2611.28947	NightWatch	added	paper	https://arxiv.org/abs/2611.28947v1
+Realtime-Bench	2610.22155	Realtime-Bench	added	paper	https://arxiv.org/abs/2610.22155v5
+AsyncRoboSim	asyncrobosim	AsyncRoboSim	added	paper	https://siddancha.github.io/asyncrobosim/paper.pdf
+LAGEN	2612.08038	LAGEN	added	paper	https://arxiv.org/abs/2612.08038v1
+ARP-Agent	2611.05155	ARP-Agent	added	paper	https://arxiv.org/abs/2611.05155v2
+SocialVLA	2610.02360	SocialVLA	added	paper	https://arxiv.org/abs/2610.02360v1
+Counterfactual recoverability	2612.32650	Counterfactual recoverability	added	paper	https://arxiv.org/abs/2612.32650v1
+ReflexBench	2608.14379	ReflexBench	added	paper	https://arxiv.org/abs/2608.14379v1
+FoosBench	2612.15836	FoosBench	added	paper	https://arxiv.org/abs/2612.15836v1
+PipeKV	2612.37657	PipeKV	added	paper	https://arxiv.org/abs/2612.37657v1
+Premover	2605.12160	Premover	added	paper	https://arxiv.org/abs/2605.12160v2
+EngineTailor	2611.37129	EngineTailor	added	paper	https://arxiv.org/abs/2611.37129v1
+RUA-Arena	rua-arena	RUA-Arena	revised	paper	https://arxiv.org/abs/2612.37516v1
+FlashCUA · Live	flashcua-live	FlashCUA · Live	added	code	https://github.com/Pranjal2041/FlashCUA/blob/98aa3f468634443458114c77ca95f7e33ae1edc1/live/session.py#L521-L554
+CUA-Speedrun · OSWorld-50	cua-speedrun-board	CUA-Speedrun · OSWorld-50	added	benchmark	https://cuaspeedrun.com/
+LiveWorldBench · Results	liveworld-counts	LiveWorldBench · Results	added	data	https://agentfrontierlab.org/LiveWorldBench/assets/data.js
+MiniSkydive · Conveyor	miniskydive-robot	MiniSkydive · Conveyor	added	code	https://github.com/MiG-NJU/MiniSkydive/blob/1d828838ad9a9900a343149898f28bd771608701/skydive-arena/robot/simulation.js#L302-L366
+DuplexCUA · Stop rule	duplex-stop	DuplexCUA · Stop rule	added	code	https://github.com/cybopal/full-duplex-cua-bench/blob/ed0290b673383629ce8f3861b922881f68a6c6a0/duplexcua/scoring/rules/stop.py#L120-L167
+NightWatch · Dispatch check	nightwatch-void	NightWatch · Dispatch check	added	code	https://github.com/SuJQ0722/NightWatch/blob/60e47da9f00d6e4186fd9d6fb8348cd449d3c2dc/src/nightwatch/loop.py#L820-L857
+Realtime-Bench · 1.5	realtime-15	Realtime-Bench · 1.5	added	benchmark	https://github.com/RealtimeAgents/Realtime-Bench/blob/9426e26780687e436397e548488518951aef822e/realtime_tasks/sets/public.yaml#L1-L33
+LAGEN · GPU calibration	lagen-calibration	LAGEN · GPU calibration	added	data	https://huggingface.co/datasets/MLL-Lab/LAGEN-datasets/blob/50d8f0aef64749a849760fc580ce3efb3c5c5e76/experiments/sim2real-calibration/report/run_returns.csv
+LAGEN · Burst model	lagen-profile	LAGEN · Burst model	added	code	https://github.com/mll-lab-nu/latency-aware-agents/blob/2420829e3dc07036d58054565ece08aee35aaff4/latency_bench/latency/burst_profile.py#L319-L380
+EngineTailor · Orin timing	engine-orin	EngineTailor · Orin timing	added	code	https://github.com/qhy991/EngineTailor/blob/a8bfdb7c42573eee6fd30c8d25c6e1ff12eab831/docs/cases/PI05-ORIN.md#L13-L35

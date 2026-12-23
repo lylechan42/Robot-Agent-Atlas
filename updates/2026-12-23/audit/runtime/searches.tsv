@@ -1,0 +1,11 @@
+feed	fetched_utc	http	search	count
+g0	2026-12-23T08:06:22.379499+00:00	200	https://api.github.com/search/repositories?q=FlashCUA&per_page=30&sort=updated	2
+g1	2026-12-23T08:06:23.290670+00:00	200	https://api.github.com/search/repositories?q=skydive+robot&per_page=30&sort=updated	30
+g2	2026-12-23T08:06:23.384861+00:00	200	https://api.github.com/search/repositories?q=%22robot-use%22+realtime&per_page=30&sort=updated	11
+g3	2026-12-23T08:06:24.357390+00:00	200	https://api.github.com/search/repositories?q=%22robot-use%22+latency&per_page=30&sort=updated	13
+g4	2026-12-23T08:06:24.413486+00:00	200	https://api.github.com/search/repositories?q=%22agent%22+skydive+streaming&per_page=30&sort=updated	20
+g6	2026-12-23T08:06:25.174238+00:00	200	https://api.github.com/search/repositories?q=%22FastCUA%22+OR+%22CUA-Speedrun%22&per_page=30&sort=updated	3
+g5	2026-12-23T08:06:25.488796+00:00	200	https://api.github.com/search/repositories?q=%22AsyncRUA%22+OR+%22LiveRUA%22&per_page=30&sort=updated	3
+scope0	2026-12-23T08:06:58.442229+00:00	200	https://export.arxiv.org/api/query?search_query=%28cat%3Acs.RO+OR+cat%3Acs.AI+OR+cat%3Acs.HC+OR+cat%3Acs.SY%29+AND+%28all%3A%22real-time%22+OR+all%3Alatency+OR+all%3A%22real+time%22+OR+all%3Aasynchronous%29+AND+%28all%3A%22robot-use%22+OR+all%3Askydive+OR+all%3A%22computer-use%22+OR+all%3A%22robotic+agent%22+OR+all%3AVLA%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=120	120
+scope1	2026-12-23T08:07:12.964417+00:00	200	https://export.arxiv.org/api/query?search_query=%28all%3A%22robot-use%22+OR+all%3A%22robot+use+agents%22+OR+all%3A%22robot-use+agents%22+OR+all%3ASkydive+OR+all%3Arobodojo%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=120	120
+scope2	2026-12-23T08:07:27.029398+00:00	200	https://export.arxiv.org/api/query?search_query=%28all%3A%22computer+use%22+OR+all%3A%22computer-use%22+OR+all%3A%22GUI+agent%22%29+AND+%28all%3Alatency+OR+all%3Aasynchronous+OR+all%3A%22real+time%22+OR+all%3A%22speedrun%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=120	120
