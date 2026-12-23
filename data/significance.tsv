@@ -12,3 +12,8 @@ snapshot	node_id	significance	significance_en
 2026-12-23	asyncrobosim	推理时物理继续推进，两个任务里的仿真排序都更接近真机排序。	Running physics during inference improved the ranking of policies against real robots on two tasks.
 2026-12-23	2612.08593	软件、游戏和仿真机器人共用时钟，可以按事件窗口核对输入是否及时生效。	A common clock puts screen actions in the same event windows across software, games and simulated robot consoles.
 2026-12-23	2612.08038	仿真可以用推理进程的实测记录模拟连续慢请求。保留时间相关性的价值随任务而变。	A simulator can model bursts of slow inference using measured worker histories. The value of this extra structure varies by task.
+2026-12-23	2612.37035	同一次技能库更新可以修复失败，也会让原先成功的场景退步。公开数据逐版保留了这两类变化。	Skill edits can repair failures and break existing skills at the same time. The release separates both effects at every frozen snapshot.
+2026-12-23	2612.03411	智能体根据交互失败修改资产编译器和检查规则。当验收程序也能改，尤其需要独立判分。	An agent changes a simulator’s asset compiler and its checks after failed interactions. Independent scoring becomes essential when validation can change too.
+2026-12-23	2611.39251	仿真揭示示范里的接触和滑动事件，执行框架再把它们转成相机能核对的条件。	Simulation reveals physical events in a demonstration. The harness translates them into conditions that cameras can check during execution.
+2026-12-23	2612.37610	改令时不重置现场，能采到全新起点无法提供的状态。验收还要核对哪些效果必须保留或撤销。	Changing instructions without resetting creates training states that a fresh start cannot supply. The evaluator checks what must be preserved or undone.
+2026-12-23	2612.15479	开发智能体给每个重建任务编写状态检查，由人复核后冻结。进度和终局成功分别判定。	A coding agent writes state checks for each reconstructed task. A person reviews them before evaluation. Progress and terminal success follow distinct rules.

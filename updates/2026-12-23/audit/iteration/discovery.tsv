@@ -1,0 +1,62 @@
+channel	query	url_or_available	returned
+arXiv list	cs.AI	https://arxiv.org/list/cs.AI/new	494
+arXiv list	cs.CL	https://arxiv.org/list/cs.CL/new	195
+arXiv list	cs.CV	https://arxiv.org/list/cs.CV/new	348
+arXiv list	cs.HC	https://arxiv.org/list/cs.HC/new	56
+arXiv list	cs.LG	https://arxiv.org/list/cs.LG/new	461
+arXiv list	cs.MA	https://arxiv.org/list/cs.MA/new	27
+arXiv list	cs.RO	https://arxiv.org/list/cs.RO/new	161
+arXiv list	cs.SY	https://arxiv.org/list/cs.SY/new	55
+arXiv search	ro	https://export.arxiv.org/api/query?search_query=cat%3Acs.RO&sortBy=lastUpdatedDate&sortOrder=descending&max_results=260	260
+arXiv search	agent	https://export.arxiv.org/api/query?search_query=%28all%3A%22robot-use%22+OR+all%3A%22robot+use+agent%22+OR+all%3A%22robot-dev%22+OR+all%3A%22robot+harness%22+OR+all%3A%22agentic+robotics%22+OR+all%3A%22robodojo%22+OR+all%3A%22robotic+agent%22+OR+all%3A%22skydive%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=130	130
+arXiv search	sim	https://export.arxiv.org/api/query?search_query=%28all%3Arobot+OR+all%3Arobotics+OR+all%3Aembodied%29+AND+%28all%3A%22skill+discovery%22+OR+all%3A%22real-to-sim%22+OR+all%3Aagentic+OR+all%3A%22self-evolving%22+OR+all%3A%22recursive+self-improvement%22+OR+all%3A%22sim-ready%22+OR+all%3A%22code+as+policies%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=160	160
+Awesome-RUA	linked IDs	https://hushuguo.github.io/Awesome-RUA/	278
+GitHub	"""robot-use agent"" in:readme pushed:>=2026-12-23T03:00:00Z fork:false is:public"	44	44
+GitHub	"""robot-dev"" ""agent"" in:readme pushed:>=2026-12-23T03:00:00Z fork:false is:public"	4	4
+GitHub	"""robot development agent"" in:readme pushed:>=2026-12-23T03:00:00Z fork:false is:public"	0	0
+GitHub	"""RoboDojo"" in:readme pushed:>=2026-12-23T03:00:00Z fork:false is:public"	47	47
+GitHub	"""robot"" ""self-improvement"" ""skill"" in:readme pushed:>=2026-12-23T03:00:00Z fork:false is:public"	100	100
+GitHub	"""robot"" ""agent"" ""simulation"" ""manipulation"" in:readme pushed:>=2026-12-23T03:00:00Z fork:false is:public"	288	100
+GitHub	"""robot"" ""evaluation"" ""real2sim"" in:readme pushed:>=2026-12-23T03:00:00Z fork:false is:public"	16	16
+GitHub	"""agent"" ""robotics"" ""sandbox"" in:readme pushed:>=2026-12-23T03:00:00Z fork:false is:public"	679	100
+GitHub	"""robot agent"" in:name,description,topics pushed:>=2026-12-23T03:00:00Z fork:false is:public"	9	9
+GitHub	"""RUA"" ""robot"" in:readme pushed:>=2026-12-23T03:00:00Z fork:false is:public"	62	62
+GitHub	"""skydive"" ""robot"" in:readme pushed:>=2026-12-23T03:00:00Z fork:false is:public"	89	89
+Hugging Face datasets	DeployBench	https://huggingface.co/api/datasets?search=DeployBench&limit=55&sort=lastModified&direction=-1	6
+Hugging Face datasets	RPent	https://huggingface.co/api/datasets?search=RPent&limit=55&sort=lastModified&direction=-1	8
+Hugging Face datasets	RUA	https://huggingface.co/api/datasets?search=RUA&limit=55&sort=lastModified&direction=-1	55
+Hugging Face datasets	RoboAgent	https://huggingface.co/api/datasets?search=RoboAgent&limit=55&sort=lastModified&direction=-1	2
+Hugging Face datasets	RoboDeploy	https://huggingface.co/api/datasets?search=RoboDeploy&limit=55&sort=lastModified&direction=-1	0
+Hugging Face datasets	RoboDojo	https://huggingface.co/api/datasets?search=RoboDojo&limit=55&sort=lastModified&direction=-1	55
+Hugging Face datasets	RoboLab	https://huggingface.co/api/datasets?search=RoboLab&limit=55&sort=lastModified&direction=-1	54
+Hugging Face datasets	RoboNemesis	https://huggingface.co/api/datasets?search=RoboNemesis&limit=55&sort=lastModified&direction=-1	0
+Hugging Face datasets	RoboRAS	https://huggingface.co/api/datasets?search=RoboRAS&limit=55&sort=lastModified&direction=-1	0
+Hugging Face datasets	Robot simulation	https://huggingface.co/api/datasets?search=Robot+simulation&limit=55&sort=lastModified&direction=-1	1
+Hugging Face datasets	agentic robotics	https://huggingface.co/api/datasets?search=agentic+robotics&limit=55&sort=lastModified&direction=-1	13
+Hugging Face datasets	real2sim	https://huggingface.co/api/datasets?search=real2sim&limit=55&sort=lastModified&direction=-1	35
+Hugging Face datasets	robot-agent	https://huggingface.co/api/datasets?search=robot-agent&limit=55&sort=lastModified&direction=-1	18
+Hugging Face datasets	robot development	https://huggingface.co/api/datasets?search=robot+development&limit=55&sort=lastModified&direction=-1	0
+Hugging Face datasets	robot skills	https://huggingface.co/api/datasets?search=robot+skills&limit=55&sort=lastModified&direction=-1	1
+Hugging Face datasets	robot-use	https://huggingface.co/api/datasets?search=robot-use&limit=55&sort=lastModified&direction=-1	13
+Hugging Face datasets	self-evolving robot	https://huggingface.co/api/datasets?search=self-evolving+robot&limit=55&sort=lastModified&direction=-1	0
+Hugging Face datasets	sim2real	https://huggingface.co/api/datasets?search=sim2real&limit=55&sort=lastModified&direction=-1	55
+Hugging Face datasets	skydive	https://huggingface.co/api/datasets?search=skydive&limit=55&sort=lastModified&direction=-1	0
+Hugging Face models	DeployBench	https://huggingface.co/api/models?search=DeployBench&limit=55&sort=lastModified&direction=-1	0
+Hugging Face models	RPent	https://huggingface.co/api/models?search=RPent&limit=55&sort=lastModified&direction=-1	1
+Hugging Face models	RUA	https://huggingface.co/api/models?search=RUA&limit=55&sort=lastModified&direction=-1	55
+Hugging Face models	RoboAgent	https://huggingface.co/api/models?search=RoboAgent&limit=55&sort=lastModified&direction=-1	2
+Hugging Face models	RoboDeploy	https://huggingface.co/api/models?search=RoboDeploy&limit=55&sort=lastModified&direction=-1	0
+Hugging Face models	RoboDojo	https://huggingface.co/api/models?search=RoboDojo&limit=55&sort=lastModified&direction=-1	55
+Hugging Face models	RoboLab	https://huggingface.co/api/models?search=RoboLab&limit=55&sort=lastModified&direction=-1	20
+Hugging Face models	RoboNemesis	https://huggingface.co/api/models?search=RoboNemesis&limit=55&sort=lastModified&direction=-1	0
+Hugging Face models	RoboRAS	https://huggingface.co/api/models?search=RoboRAS&limit=55&sort=lastModified&direction=-1	0
+Hugging Face models	Robot simulation	https://huggingface.co/api/models?search=Robot+simulation&limit=55&sort=lastModified&direction=-1	1
+Hugging Face models	agentic robotics	https://huggingface.co/api/models?search=agentic+robotics&limit=55&sort=lastModified&direction=-1	14
+Hugging Face models	real2sim	https://huggingface.co/api/models?search=real2sim&limit=55&sort=lastModified&direction=-1	12
+Hugging Face models	robot-agent	https://huggingface.co/api/models?search=robot-agent&limit=55&sort=lastModified&direction=-1	33
+Hugging Face models	robot development	https://huggingface.co/api/models?search=robot+development&limit=55&sort=lastModified&direction=-1	0
+Hugging Face models	robot skills	https://huggingface.co/api/models?search=robot+skills&limit=55&sort=lastModified&direction=-1	0
+Hugging Face models	robot-use	https://huggingface.co/api/models?search=robot-use&limit=55&sort=lastModified&direction=-1	2
+Hugging Face models	self-evolving robot	https://huggingface.co/api/models?search=self-evolving+robot&limit=55&sort=lastModified&direction=-1	0
+Hugging Face models	sim2real	https://huggingface.co/api/models?search=sim2real&limit=55&sort=lastModified&direction=-1	55
+Hugging Face models	skydive	https://huggingface.co/api/models?search=skydive&limit=55&sort=lastModified&direction=-1	11

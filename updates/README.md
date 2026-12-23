@@ -6,6 +6,7 @@ These notes follow the questions that changed during each review. Each English e
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 23 Dec 2026 | [Which revisions should a robot keep?](2026-12-23/iteration.md) | [智能体改了四轮，哪一版值得保留？](2026-12-23/iteration-zh.md) |
 | 23 Dec 2026 | [When does a faster agent complete more tasks?](2026-12-23/runtime.md) | [智能体反应更快，什么时候能多完成任务？](2026-12-23/runtime-zh.md) |
 | 23 Dec 2026 | [When can a simulator reuse an action?](2026-12-23/variation.md) | [仿真里改了什么，动作就得重算？](2026-12-23/variation-zh.md) |
 | 23 Dec 2026 | [What survives rehearsal?](2026-12-23/rehearsal.md) | [预演之后，机器人带走了什么？](2026-12-23/rehearsal-zh.md) |

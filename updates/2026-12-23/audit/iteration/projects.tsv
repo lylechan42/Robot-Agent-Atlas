@@ -1,0 +1,178 @@
+repository	prior_ids	status	results_capped_at_30	latest_commit	latest_utc
+619lyz/skydive-in-robotics	github-619lyz-skydive-in-robotics	ok	0	-	-
+9yc/reflex	2607.14695	ok	0	-	-
+admire-ljb/aerodive	2612.30655	ok	0	-	-
+agentdexter-robotics/agentdexter-robotics.github.io	agentdexter	ok	0	-	-
+ai-nuts/self-shot-code	self-shot-window	ok	0	-	-
+aigeeksgroup/code2rsi	2611.40749	ok	0	-	-
+akonluse/diagnosis-guided-adaptive-recovery	libero-disturb	ok	0	-	-
+alanlinyu/real2sim-agent-harness	github-alanlinyu-real2sim-agent-harness	ok	0	-	-
+allenai/toyblocks	2612.27334 toyblocks-code	ok	0	-	-
+amazon-far/abc	2606.27375 abc-replay abc-sim-224	ok	0	-	-
+anaqwq/embodive	github-anaqwq-embodive	ok	0	-	-
+bennidict23/datum-4b	2612.35146 datum-libero	ok	0	-	-
+bincequ/roboharness	roboharness-code	ok	0	-	-
+bingqi-huang/skydive-lunarbot-console	github-bingqi-huang-skydive-lunarbot-console	ok	0	-	-
+boai01/embodiment-scaling	cores-distribution	ok	0	-	-
+bobqc/awesome-skydive-for-robotics	github-bobqc-awesome-skydive-for-robotics	ok	0	-	-
+boss-server-ops/liverua	2612.34811 liverua	ok	0	-	-
+brianzhibo-design/realworldclaw	sky-realworldclaw	ok	13	57fa3dda512b594b34510f35156fac292ea38a00	2026-12-23T09:28:16Z
+buaa-ci-lab/embodiinfer	embodiinfer	ok	0	-	-
+bwr-hhh/atomharness	2612.22959	ok	0	-	-
+by-luckk/skydive-robot-harness	github-by-luckk-skydive-robot-harness	ok	0	-	-
+capgym/cap-x	github-capgym-cap-x	ok	0	-	-
+changxuanfan/roboaide	roboaide	ok	5	754a34317f0ddac5ac052ed1d3bf715dd4a8e18d	2026-12-23T07:03:19Z
+codestrongestx/vla-lag-bench	2611.03103 vlalagbench-stacks	ok	0	-	-
+csu-jpg/labatlas	2612.35038	ok	1	aa0ef224ada9ee465798dd2a5eb64b5f356d1795	2026-12-23T08:12:17Z
+ctbfl/simplerua	github-ctbfl-simplerua	ok	0	-	-
+cua-speedrun/cua-speedrun	2609.40284 cua-speedrun-board	ok	0	-	-
+cybopal/full-duplex-cua-bench	2612.32416 duplex-stop	ok	2	ed0290b673383629ce8f3861b922881f68a6c6a0	2026-12-23T05:20:26Z
+czg1225/pear-go	2612.29072 github-czg1225-pear-go	ok	0	-	-
+czg1225/pear-go-project-page	github-czg1225-pear-go-project-page	ok	0	-	-
+dagroup-pku/pyrua-lean	github-dagroup-pku-pyrua-lean	ok	5	924b4157f7e78f4c54ef61d6fa8e018e58d0052d	2026-12-23T06:12:14Z
+damin3927/sweep-bench	2611.30637	ok	0	-	-
+deephys/robouse-rsi	robouse-rsi	ok	0	-	-
+dexgem-lab/omnidive	repo-omnidive	ok	0	-	-
+dextutor/dextutor.github.io	dextutor	ok	0	-	-
+dravenalg/embo-harness	embo-harness-code	ok	0	-	-
+dufrewu/vla_hil	2612.13613 vla-hil-dvfs	ok	0	-	-
+echo-nn/priora	priora-coliseum	ok	2	569ecdae667296238d2df0dbd94f9b3af722b078	2026-12-23T09:16:48Z
+ell-hosse/flashflow-vla	flashflow-vla	ok	0	-	-
+eniac-xi-wang/robolumine	robolumine	ok	0	-	-
+erinyu/rt-agentbench	rt-agentbench	ok	0	-	-
+fiue762/anyrua	anyrua	ok	0	-	-
+flashrt-project/flashrt	2606.20537 2610.24349 flashrt-gr00t	ok	0	-	-
+flyingc2004/tacdive	tacdive	ok	0	-	-
+freepolaris/skydive4real	github-freepolaris-skydive4real	ok	0	-	-
+gehaozhang6/skydive-car-assembly	repo-skydive-car-assembly	ok	0	-	-
+google-research/x-as-policies	x-as-policies-code	ok	3	b718c9dc634a45c3f607bcd76e4f656842b07f32	2026-12-23T05:18:45Z
+haochengwang23/skydivetolab	skydivetolab	ok	0	-	-
+hbhuiyou/tempoplan	2612.36513 tempoplan-code	ok	0	-	-
+hebbian-robotics/rua	github-hebbian-robotics-rua	ok	2	3435a8997233ae3a54c4119cc7a40e7f10313821	2026-12-23T08:04:29Z
+hexafuture/hexashell	2610.23479 hexashell-mind2act	ok	0	-	-
+hexafuture/skyrua	github-hexafuture-skyrua	ok	0	-	-
+horizonrobotics/holoagent	holoagent-1	ok	1	5ce8063aadb406fa35735139ec246daba83d931c	2026-12-23T09:11:36Z
+hud-evals/rua	github-hud-evals-rua hud-rua	ok	0	-	-
+hushuguo/awesome-rua	github-hushuguo-awesome-rua	ok	0	-	-
+infinigence/apxinf	apxinf-gr00t	ok	4	ca88d2f6c06a8e57290127023601904731db3a11	2026-12-23T08:51:58Z
+iron-wph/ruabench-dexhand	github-iron-wph-ruabench-dexhand	ok	0	-	-
+jd-opensource/anydive	github-jd-opensource-anydive	ok	2	c96d06b6bc5230fae78aefc7b16fbad998f991ba	2026-12-23T07:20:15Z
+jiajindou/superservo	2612.28275 github-jiajindou-superservo	ok	0	-	-
+junshan-huang/simplerua	github-ctbfl-simplerua	ok	0	-	-
+kabilankb/isaac-claw-perplexity	github-kabilankb-isaac-claw-perplexity	ok	0	-	-
+kennyxiexie/simcheck	simcheck	unavailable	-	-	-
+kitty051201/aspire-rsi	libero-safety-rsi	ok	0	-	-
+lambdahumanoid/awesome-skydive-robotics	github-lambdahumanoid-awesome-skydive-robotics sky-desktop-arm sky-dexskydive-curve sky-dexskydive-pen sky-franka-wheel sky-g1-bottle sky-g1-d-ball sky-g1-drawer sky-p21-cube sky-piper-cap sky-prima-1 sky-realworldclaw sky-rm65-sg100 sky-sinfra-roboplay sky-skyghost sky-skyrua-games sky-tianji-handoff sky-vbot sky-xlerobot	ok	4	c4d32d85403aeec3e8e69d31e6cdbe27ce4c781a	2026-12-23T08:33:23Z
+leesangoh/rethinking-active-perception-code	2612.03306	ok	0	-	-
+liang-zx/skydive-rua-dexjoco	github-liang-zx-skydive-rua-dexjoco	ok	0	-	-
+lihaoboece/stretch_harness	repo-stretch-harness	ok	0	-	-
+lin-future/simple-rua	simple-rua-onetn	ok	0	-	-
+littleor/turborua	github-littleor-turborua	ok	0	-	-
+liulixinkerry/wamjet	2610.03797 wamjet-checks	ok	0	-	-
+livioni/fast-rua	fast-replays	ok	0	-	-
+livsynrobotics/cua2rua-harness	github-livsynrobotics-cua2rua-harness	ok	0	-	-
+lllllllama/skygen	skygen	ok	0	-	-
+longshine-ai-research/longrua-mech	2612.36158 github-longshine-ai-research-longrua-mech longrua-code	ok	0	-	-
+lzrbit/chef	2612.33472	ok	0	-	-
+manifoldai-research/phydive	phydive	ok	0	-	-
+manyuan97/spar	github-manyuan97-spar	ok	0	-	-
+mig-nju/miniskydive	2612.35593 miniskydive-robot	ok	9	1d828838ad9a9900a343149898f28bd771608701	2026-12-23T04:20:28Z
+mikamikasuki/streamingrua	arena-resources zenodo-25306657	ok	0	-	-
+mint-sjtu/roboscope-kit	github-mint-sjtu-roboscope-kit	ok	0	-	-
+mll-lab-nu/embodied-first-exam	efe-code	ok	0	-	-
+mll-lab-nu/latency-aware-agents	2612.08038 lagen-profile	ok	0	-	-
+mobilellm/rdua	rdua-code	ok	0	-	-
+modaxiansheng/airdive	repo-airdive	ok	0	-	-
+mosi-ai/skydive-streamrua	repo-skydive-streamrua	ok	0	-	-
+mykcs/real2sim-pipeline	real2sim-lab-gates	ok	0	-	-
+nideaspl/stack	stack	ok	0	-	-
+ntnu-arl/synreach	2612.24500 synreach-contact	ok	0	-	-
+oj-afraid-student/temporal-feedback-for-robot-use-agents	ieef	ok	0	-	-
+onceinabluemoon1/wait-skydive	repo-wait-skydive	ok	0	-	-
+oniani1/robot-success-audit	robot-success-audit	ok	0	-	-
+opendcai/robodive	github-opendcai-robodive	ok	0	-	-
+physicalrsi/cohere	2612.27471 github-physicalrsi-cohere	ok	0	-	-
+pku-sec-lab/eaglevla	2607.12659	ok	0	-	-
+pku-sec-lab/eaglevla-edge	2607.12659	ok	0	-	-
+positronic-robotics/phail-paper	2605.29710	ok	0	-	-
+pranjal2041/flashcua	flashcua flashcua-live	ok	0	-	-
+qhy991/enginetailor	2611.37129 engine-orin	ok	0	-	-
+rafiqul713/smolvla-libero-onnx	2609.14146	ok	0	-	-
+realtimeagents/realtime-bench	2610.22155 realtime-15	ok	0	-	-
+renshaojie233/libero-dynamic	2610.24579	ok	0	-	-
+rlinf/rpent	rpent-libero-motion ruainfer	ok	0	-	-
+rlinf/ruabench	2612.25287 github-rlinf-ruabench	ok	0	-	-
+rlinf/ruabench-policy	2612.25287 github-rlinf-ruabench-policy	ok	0	-	-
+rlinf/ruainfer	ruainfer	ok	0	-	-
+roban-ai/levels-of-embodied-intelligence	2612.05701	ok	0	-	-
+robo-harness/knowinagent-for-robodojo	repo-knowinagent-uni-lite	ok	0	-	-
+roboagentlab/awesome-agentic-robotics	2611.40749 github-roboagentlab-awesome-agentic-robotics	ok	0	-	-
+roboagentlab/roboagentlab	2611.39431 roboagentlab-platform roboagentlab-policy-interactions	ok	6	f12f20246b253b3387a23e4c75d9433acb9632be	2026-12-23T08:41:24Z
+roboclockai/roboclock	2611.32233 github-roboclockai-roboclock	ok	0	-	-
+roboparty/roboras	2612.12589 roboras-saep	ok	0	-	-
+roboparty/skydive-rua	repo-roboparty-skydive	ok	0	-	-
+robosimready/code	2612.00957 github-robosimready-code	ok	0	-	-
+robosova-team/rua-flow	repo-rua-flow	ok	0	-	-
+robota-ai/robota-pd	robota-pd	ok	3	e7aba556728a79a6d2b3c063b8c1cb9a0b149552	2026-12-23T08:56:41Z
+robota-ai/robota-sd	robota-sd	ok	3	e7aba556728a79a6d2b3c063b8c1cb9a0b149552	2026-12-23T08:56:41Z
+robotdeploybench/deploybench	deploybench deploybench-code deploybench-expert-v1	ok	0	-	-
+roboterax/fast-rua	fast-rua-code	ok	0	-	-
+robovif/robovif	2612.35352	ok	0	-	-
+roboxyz/solved-dive	solved-dive	ok	0	-	-
+rocpai-forge/vla-hip	2612.13120	ok	0	-	-
+rua-rsi/rua-rsi	rua-rsi rua-rsi-code	ok	1	07e5c33ca566e1078cfd23cf9a808532e1c3799f	2026-12-23T03:07:49Z
+rua-rsi/rua-rsi.github.io	rua-rsi	ok	2	d2728cecb0683b365755c4995b6067961628a682	2026-12-23T06:16:35Z
+ruili3/auro-rua	auro-rua-code	ok	0	-	-
+samdianj/real2sim-solver	real2sim-solver	ok	0	-	-
+sanmumumu/gliderua	gliderua	ok	0	-	-
+seu-paisys/embodied.cpp	2607.02501 embodied-cpp-smolvla	ok	0	-	-
+sfliucug-tech/skydive-gripdeck	skydive-gripdeck	ok	0	-	-
+shaswat2001/safety-leaderboard	physical-ai-safety	ok	0	-	-
+shengqianchen/skydive-humanoid	github-shengqianchen-skydive-humanoid	ok	9	8f10d5d790b823b305bf6a7dff0668ea49237538	2026-12-23T06:53:55Z
+siddhartha-yz/rua-research	qwen4-order	ok	0	-	-
+sii-esilab/g1d-skydive	github-sii-esilab-g1d-skydive	ok	0	-	-
+sii-liulab/demo2eval	demo2eval	ok	0	-	-
+sii-zhangyifei/embodied-bench-mujoco	embodied-bench-calibration	ok	0	-	-
+simon-agentic-humanoid/simon-agentic-humanoid.github.io	simon-g1-trials	ok	0	-	-
+songshuguifish/harbor-rua-harnesses	harbor-rua-harnesses	unavailable	-	-	-
+suhzhang/asyncrua	2612.35234 async-rua	ok	0	-	-
+sujq0722/nightwatch	2611.28947 nightwatch-void	ok	0	-	-
+swirl-uk/bigym2	github-swirl-uk-bigym2	ok	0	-	-
+synsis/streamrua	2612.26902 streamrua-runtime	ok	0	-	-
+tapeo-ai/robot-daily-exam	2612.15352	ok	0	-	-
+tri-ml/raiden	2612.36361	ok	0	-	-
+tri-ml/raiden-sim	2612.36361 raiden-sim	ok	0	-	-
+tsrobcvai/frankatwin	2609.20477 frankatwin-sysid	ok	0	-	-
+tulirous/arc-agi-3d	arc-agi-3d-sdk	ok	0	-	-
+tzhazuma/agentic-sim2real-repro	github-tzhazuma-agentic-sim2real-repro	ok	0	-	-
+ultrafast-embodied/ultrafast-embodied	ultrafast-embodied	ok	0	-	-
+ultrafast-embodied/ultrafast-embodied.github.io	ultrafast-embodied	ok	0	-	-
+umass-embodied-agi/prime	prime-runtime	ok	0	-	-
+upstream001/uni-memrsi-page	uni-memrsi	ok	0	-	-
+vast-ai-research/scenepress	2612.33100	unavailable	-	-	-
+vegetabledogzy/robo-panda	github-vegetabledogzy-robo-panda	ok	0	-	-
+visionchengzhuo/robodive-v2	repo-robodive-v2	ok	0	-	-
+vitadynamics/vbot-vpp-studio	sky-vbot	ok	0	-	-
+voltyyyyyy/ruainterfacesg100	sky-rm65-sg100	ok	0	-	-
+wangrui-robotics/robotagent-libero	github-wangrui-robotics-robotagent-libero	ok	0	-	-
+wangrui-robotics/so101-rua-agent	so101-rua	ok	0	-	-
+wen-hanhsieh/agentic-real2sim2real-dex	github-wen-hanhsieh-agentic-real2sim2real-dex	ok	30	121023f36e4a1a52ede77af8949206a002952550	2026-12-23T09:35:40Z
+worldio/omniact	2611.33158 omniact-policy	ok	0	-	-
+worldio/omniact-molmospaces	2611.33158 omniact-generator	ok	0	-	-
+wzdthu/nativerua	2612.28879 github-wzdthu-nativerua	ok	0	-	-
+x-square-robot/x2real	2609.27449	ok	0	-	-
+x-square-robot/xr-harness	2612.26417	ok	0	-	-
+xavihart/patch_your_policy	repo-patch-your-policy	ok	0	-	-
+xiyuanyang45/flashrobo	2612.36461 flashrobo-code	ok	0	-	-
+xwzhang221/rua-arena	rua-arena rua-arena-practice	ok	10	584890f13ae267666bf3018e0b3cd89fa7b4870e	2026-12-23T07:11:26Z
+yidayang/hardwarersi	github-yidayang-hardwarersi	ok	0	-	-
+yizhizhii/rua-sim-cockpit	rua-sim-cockpit	ok	0	-	-
+ys-imtech/embodiedstudio	2612.33569	ok	1	d9dfcc1562767613781fc200735e828cfc8573b3	2026-12-23T07:23:35Z
+z-lab/flashvla	2608.27384	ok	0	-	-
+zengxiong111/fast-rua-duplex-tron2	fast-tron2	ok	0	-	-
+zeric-w/skydive-linux-ur5e	github-zeric-w-skydive-linux-ur5e	ok	0	-	-
+zgca-hmi-lab/dribench	2612.34176	ok	0	-	-
+zhaolin-sun-ai/uni-mapx	2612.22483	ok	0	-	-
+zhuhsingyuu/embodied-skydive	github-zhuhsingyuu-embodied-skydive	ok	0	-	-
+ziyuezhang0731/vla-praxis	vla-praxis	ok	0	-	-
+zk-yue/skydive-robodojo-trials	skydive-robodojo-trials	ok	0	-	-

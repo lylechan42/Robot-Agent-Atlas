@@ -111,3 +111,32 @@ Realtime-Bench · 1.5	realtime-15	Realtime-Bench · 1.5	added	benchmark	https://
 LAGEN · GPU calibration	lagen-calibration	LAGEN · GPU calibration	added	data	https://huggingface.co/datasets/MLL-Lab/LAGEN-datasets/blob/50d8f0aef64749a849760fc580ce3efb3c5c5e76/experiments/sim2real-calibration/report/run_returns.csv
 LAGEN · Burst model	lagen-profile	LAGEN · Burst model	added	code	https://github.com/mll-lab-nu/latency-aware-agents/blob/2420829e3dc07036d58054565ece08aee35aaff4/latency_bench/latency/burst_profile.py#L319-L380
 EngineTailor · Orin timing	engine-orin	EngineTailor · Orin timing	added	code	https://github.com/qhy991/EngineTailor/blob/a8bfdb7c42573eee6fd30c8d25c6e1ff12eab831/docs/cases/PI05-ORIN.md#L13-L35
+TouchICL	2612.37035	TouchICL	added	paper	https://arxiv.org/abs/2612.37035v1
+USDCraft v2	2612.03411	USDCraft v2	added	paper	https://arxiv.org/abs/2612.03411v1
+USDCraft	2610.11322	USDCraft	added	paper	https://arxiv.org/abs/2610.11322v1
+STRING	2611.39251	STRING	added	paper	https://arxiv.org/abs/2611.39251v2
+MXI SimWorld	2612.04911	MXI SimWorld	added	paper	https://arxiv.org/abs/2612.04911v3
+BoTBench	2612.37604	BoTBench	added	paper	https://arxiv.org/abs/2612.37604v1
+Talk2Switch	2612.37610	Talk2Switch	added	paper	https://arxiv.org/abs/2612.37610v1
+LoopEngine	2612.06147	LoopEngine	added	paper	https://arxiv.org/abs/2612.06147v1
+RobotArena∞ 360	2612.15479	RobotArena∞ 360	added	paper	https://arxiv.org/abs/2612.15479v1
+SimNet++	2612.13621	SimNet++	added	paper	https://arxiv.org/abs/2612.13621v1
+LLScenes	2612.34577	LLScenes	added	paper	https://arxiv.org/abs/2612.34577v1
+Think SteerACT Verify	2612.24688	Think SteerACT Verify	added	paper	https://arxiv.org/abs/2612.24688v2
+PhysSelf	2612.14455	PhysSelf	added	paper	https://arxiv.org/abs/2612.14455v4
+Belief-grounded reasoning	2612.37187	Belief-grounded reasoning	added	paper	https://arxiv.org/abs/2612.37187v1
+R2S-Eval	2609.03276	R2S-Eval	added	paper	https://arxiv.org/abs/2609.03276v1
+Soft-body Real2Sim-Eval	2511.04665	Soft-body Real2Sim-Eval	added	paper	https://arxiv.org/abs/2511.04665v2
+TouchICL · Paired outcomes	touchicl-pairs	TouchICL · Paired outcomes	added	data	https://github.com/Jeffry-wen/TouchICL-Project-Page/blob/2bcb7e2b7f6e37ecf1bdd6e3d892d09e208de4ba/media/paper/results.csv
+USDCraft · Physical checks	usdcraft-physics	USDCraft · Physical checks	added	code	https://github.com/NVlabs/USDCraft/blob/8522224eb333df7752bd7b8fe291720e3e54e467/usdcraft/simulation/eval/rules.py#L28-L54
+USDCraft · Daily-10K	usdcraft-daily	USDCraft · Daily-10K	added	data	https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K/blob/f798edbf3bbb97f9befe4c0d9fa5fccc799809bf/manifest.csv
+Talk2Switch · Revision scores	talk2switch-results	Talk2Switch · Revision scores	added	data	https://github.com/geyi-fan/Talk2Switch/blob/6fa8dd37f66a44623c57cfe31e9d707f0fb66b0f/results/results-main.js#L16-L42
+RobotArena 360 · State scorer	robotarena360-spec	RobotArena 360 · State scorer	added	code	https://github.com/pcseanlo/RobotArena360/blob/2b1a6e586a524fd1ce83480b08f5ac28de4b5777/robotarena360/scoring/spec.py#L227-L295
+Belief update · Pushing results	ibr-pushing	Belief update · Pushing results	added	data	https://github.com/Soil-L/Physical-intelligence-through-interaction-and-unified-belief-grounded-reasoning/blob/470f2faec1c2c0da834aa48994c4fee55ad3aecd/data/Figure%203/Figure%203g/group_summary.csv
+RUA-Scope · RoboDojo	rua-scope-eval	RUA-Scope · RoboDojo	added	data	https://huggingface.co/datasets/EricsXt/RUA-Scope-RoboDojo/blob/30401d6a88f28a31e4dae7279ec78554efd7653c/README.md#motion-recovery
+Loop-RUA	loop-rua	Loop-RUA	revised	data	https://huggingface.co/datasets/Zephyr271828/loop-rua-robodojo-rollouts/blob/4d1e77535e62cc377cccd1b7239306238eba64bb/rollout-n0of2-gen-20261218-161531/validation/summary.json
+RoboAgentLab · Platform	roboagentlab-platform	RoboAgentLab · Platform	revised	code	https://github.com/RoboAgentLab/RoboAgentLab/blob/f12f20246b253b3387a23e4c75d9433acb9632be/packages/embodied/src/infra/gate.ts#L588-L610
+PyRUA-Lean · GitHub	github-dagroup-pku-pyrua-lean	PyRUA-Lean · GitHub	revised	code	https://github.com/DAGroup-PKU/PyRUA-Lean/blob/924b4157f7e78f4c54ef61d6fa8e018e58d0052d/src/pyrualean/arms.py#L266-L287
+RUA-Arena · Custom harness	arena-adapter	RUA-Arena · Custom harness	added	code	https://github.com/xwzhang221/RUA-Arena/blob/584890f13ae267666bf3018e0b3cd89fa7b4870e/rua_arena/harness/harness_api.py#L45-L79
+Robota-PD · PEAR replication	robota-pd-replay	Robota-PD · PEAR replication	added	data	https://github.com/robota-ai/robota-pd/blob/e7aba556728a79a6d2b3c063b8c1cb9a0b149552/index.html#L309-L324
+PRIORA · Final action	priora-execution	PRIORA · Final action	added	code	https://github.com/EchO-NN/PRIORA/blob/569ecdae667296238d2df0dbd94f9b3af722b078/priora/robocoliseum/finish.py#L1-L25

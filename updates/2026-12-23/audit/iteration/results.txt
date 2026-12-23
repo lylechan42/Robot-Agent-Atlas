@@ -1,0 +1,18 @@
+TouchICL vs original, passes / recovered / lost / one-sided tail
+0 89 0 0 1.0
+1 101 18 6 0.011328
+2 95 16 10 0.16347
+3 91 16 14 0.427768
+4 94 17 12 0.229129
+Goal-Switch direct / SHINE / episodes 150 1133 1540
+SHINE equal category weights % 70.78
+STRING hardware, GPT / Opus / Fable / STRING, each of 200 5 4 2 100
+R2S mean absolute gap (points) 2.131
+Table IV human agreement, eight-row mean / printed 90.9375 91.9
+Daily-10K unique objects / categories / counts per category / families / rigid only 10000 2500 [4] 12 1744
+RUA-Scope cli episodes / decisions / supervised / warnings 132 4275 3823 1960
+RUA-Scope ora episodes / decisions / supervised / warnings 44 2224 2088 1
+RUA-Scope recovery episodes / decisions / supervised / warnings 131 291 131 23
+Loop-RUA complete / completed jobs / valid episodes / valid samples False 990 403 19308
+OAR fastrua unique IDs / labels 3557 [('failure', 800), ('success', 2757)]
+OmniAct shard files [('library', 2800), ('replay', 2800), ('trajectories', 2800)]

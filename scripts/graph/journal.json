@@ -1,5 +1,53 @@
 [
   {
+    "path": "2026-12-23/iteration",
+    "node": "2612.37035",
+    "section": "TouchICL · USDCraft v2",
+    "en": [
+      "Which revisions should a robot keep?",
+      "Track what the agent fixed, which earlier successes it lost and whether a new evaluator changed the score."
+    ],
+    "zh": [
+      "智能体改了四轮，哪一版值得保留？",
+      "每轮都要看修复了哪些失败、丢了哪些原有能力，还要核对验收规则有没有一起变。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        74.17,
+        84.17,
+        79.17,
+        75.83,
+        78.33
+      ],
+      "en": {
+        "title": "TouchICL held-out success",
+        "caption": "Same 120 trials per snapshot",
+        "lead": "The first update fixed 18 failures and broke six earlier successes. The fourth fixed 17 and broke 12, each measured against the original library.",
+        "labels": [
+          "Original",
+          "Update 1",
+          "Update 2",
+          "Update 3",
+          "Update 4"
+        ]
+      },
+      "zh": {
+        "title": "TouchICL 留出集成功率",
+        "caption": "每版相同的 120 个场景",
+        "lead": "都与初版相比。第一轮修复 18 个失败，丢了 6 个原有成功。第四轮修复 17 个，丢了 12 个。",
+        "labels": [
+          "初版",
+          "第一轮",
+          "第二轮",
+          "第三轮",
+          "第四轮"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-23/runtime",
     "node": "2612.08593",
     "section": "FlashCUA · Real-time evaluation",
