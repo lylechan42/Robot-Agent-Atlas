@@ -1,0 +1,15 @@
+Zipper [21, 25, 21, 26] 93 entries, 6 edit labels, ['Grasp missed', 'Grasp missed', 'Grasp missed', 'Success']
+Tissue [29, 35, 45, 47] 156 entries, 8 edit labels, ['Partial', 'Partial', 'Partial', 'Success']
+Physical clips {'zipper': 2, 'tissue': 2}
+Gallery manifest only 408 scenes, 463 rollouts
+t-shirt 6 trajectories
+bottles 6 trajectories
+pens 6 trajectories
+minute-level 3 trajectories
+approved-20261125 10 trajectories
+Display arrays 31 columns [14] rows 11080 sampleRate counts {15: 25, 24: 6}
+30 tasks, 12 domains, 30 strict minima for TensorAxiom
+Median relative L2 [0.074988, 0.062832, 0.048601]
+Median task reduction vs scratch (%) 39.3008
+RoboCFD-4D Volume velocity, first three frames (Val68) [0.11764149031039797, 0.11280568878882766, 0.09489785977575949]
+PET-Grasp Bottle von Mises stress [0.1192, 0.0832, 0.0626]

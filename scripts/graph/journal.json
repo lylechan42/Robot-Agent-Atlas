@@ -1,5 +1,50 @@
 [
   {
+    "path": "2026-12-23/orbit",
+    "node": "tensororbit",
+    "section": "TensorOrbit · TensorAxiom",
+    "en": [
+      "Can an agent debug robot code in a learned world?",
+      "Trace what Astra changes between trials and what the physical tests establish about the resulting program."
+    ],
+    "zh": [
+      "智能体能在世界模型里调好机器人程序吗？",
+      "拆开一次试验中的动作反馈和两次试验之间的代码修改，看看真机结果能验证什么。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        97,
+        47,
+        88,
+        85
+      ],
+      "en": {
+        "title": "Physical task success",
+        "caption": "TensorWorld · 10 tasks × 10 layouts",
+        "lead": "The first system decides online. The other three run programs developed in different environments. All three programs took about three minutes to execute.",
+        "labels": [
+          "Online",
+          "Reconstructed",
+          "Real practice",
+          "TensorOrbit"
+        ]
+      },
+      "zh": {
+        "title": "真机任务成功率",
+        "caption": "TensorWorld · 10 项任务各 10 个布局",
+        "lead": "第一组在真机上边做边决策。另三组先在不同环境中开发程序，再上真机执行，单次执行都约三分钟。",
+        "labels": [
+          "在线决策",
+          "重建仿真",
+          "真机开发",
+          "TensorOrbit"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-23/iteration",
     "node": "2612.37035",
     "section": "TouchICL · USDCraft v2",

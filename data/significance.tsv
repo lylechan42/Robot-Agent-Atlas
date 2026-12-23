@@ -17,3 +17,9 @@ snapshot	node_id	significance	significance_en
 2026-12-23	2611.39251	仿真揭示示范里的接触和滑动事件，执行框架再把它们转成相机能核对的条件。	Simulation reveals physical events in a demonstration. The harness translates them into conditions that cameras can check during execution.
 2026-12-23	2612.37610	改令时不重置现场，能采到全新起点无法提供的状态。验收还要核对哪些效果必须保留或撤销。	Changing instructions without resetting creates training states that a fresh start cannot supply. The evaluator checks what must be preserved or undone.
 2026-12-23	2612.15479	开发智能体给每个重建任务编写状态检查，由人复核后冻结。进度和终局成功分别判定。	A coding agent writes state checks for each reconstructed task. A person reviews them before evaluation. Progress and terminal success follow distinct rules.
+2026-12-23	tensororbit	从一次观测启动学习式仿真，让开发智能体在其中反复改写可部署程序，再用真机比较不同开发环境的价值。	A coding agent can develop a reusable robot program in a learned scene initialized from an observation. The physical comparison makes the value of that development environment testable.
+2026-12-23	tensoraxiom	共享物理模型经逐任务微调后预测物理场。公开分数可以检验场预测精度，机器人仿真的开发价值则需要另一项实验。	A shared model predicts physical fields after task-specific tuning. The released scores let us separate accuracy on a field from the utility of a learned robot simulator.
+2026-12-23	2610.36533	开发智能体能先写一个临时实验，判断正式程序该改在哪里。	The developer can write a temporary test to decide which part of a permanent program to change.
+2026-12-23	2611.06863	固定重试次数，分开检验失败反馈和通用任务提示的价值。	A matched retry experiment separates the value of failure feedback from extra attempts and useful task hints.
+2026-12-23	2612.26425	即使平均策略排名一致，仿真也可能判错开发者想修复的那一次试验。	Matching average policy ranks can hide wrong decisions on the exact trial a developer wants to repair.
+2026-12-23	2612.34257	固定策略更新算法后，预测更准的模型可能训练出更差的控制器。	Holding the policy update fixed reveals that the more accurate predictor can produce the weaker controller.

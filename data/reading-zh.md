@@ -2,24 +2,25 @@
 
 [研究简报](../updates/README.md) · [判断记录](decisions.tsv) · [阅读规则](../AGENTS.md)
 
-共 627 篇论文及报告，241 项关联资料，0 篇论文尚无分级记录。
+共 637 篇论文及报告，245 项关联资料，0 篇论文尚无分级记录。
 
-S 31 · A 131 · B 235 · C 230
+S 32 · A 136 · B 239 · C 230
 
-本轮 141 条增量中，0 条待判断或复核，其中论文 0 篇。
+本轮 155 条增量中，0 条待判断或复核，其中论文 0 篇。
 
-- S 超出建议预算 11 项。复查同题工作是否仍值得独立阅读。
-- A 超出建议预算 71 项。复查同题工作是否仍值得独立阅读。
-- B 超出建议预算 85 项。复查同题工作是否仍值得独立阅读。
+- S 超出建议预算 12 项。复查同题工作是否仍值得独立阅读。
+- A 超出建议预算 76 项。复查同题工作是否仍值得独立阅读。
+- B 超出建议预算 89 项。复查同题工作是否仍值得独立阅读。
 
 ## 关联复评
 
-评级变化 1 篇，复评维持 98 篇，待处理 0 项。
+评级变化 1 篇，复评维持 106 篇，待处理 0 项。
 
 - **StreamingRUA** · B → A · B 升 A。把此前仅摘录的可达性结果扩展到可执行验收。复核六档时钟与接触开关后，可把正确答复、下发时机和障碍几何分别测试。接物数字两稿共有，只计一次。跨领域时间扫描进一步说明需分析机器人单项。原有实验单独控制下发时刻和接触位置，维持 A。 (2026-12-23 · 触发项 2612.08593 zenodo-25306657 · [Table 1, §7, Fig. 5, prior Zenodo 25306657 Fig. 8](https://arxiv.org/html/2612.37232v1#S1.T1))
+- **Act-Observe-Rewrite** · C → C · 仍是用关键帧重写整个控制器的早期对照。新重试实验指出提示和预算也会影响结果，原工作没有隔离这两项。 (2026-12-23 · 触发项 2611.06863 orbit-replays tensororbit · [§§4–5, 6.2–6.3, 8, Tables 2–3](https://arxiv.org/html/2603.04466v1#S6.SS2.SSS0.Px1.p6.1))
 - **CaP-X** · B → B · LOGIC 仍提供等预算的几何分支对照。TempoPlan 冻结首次成功，不能替代 CaP-X 对程序奖励的基线。 (2026-12-23 · 触发项 2612.30258 2612.36513 · [§§2.1, 5, Table 4](https://arxiv.org/html/2603.22435v2#S5.T4.6.1.4))
 - **ENPIRE** · S → S · COHERE 复核无人复位，ENPIRE 测试研发记录能否迁到新项目。两种经验的验收单位不同。 (2026-12-23 · 触发项 2612.27471 · [§§2.1–2.2, 3.1–3.3, 4, Fig. 7](https://arxiv.org/html/2606.19980v2#S3.SS1.SSS0.Px1.p1.1))
-- **ASPIRE** · S → S · Raiden 让 ASPIRE 生成餐具分类训练轨迹并复测真机学生，扩展了技能库本身的价值。单任务不足以替代原跨任务复用证据。 (2026-12-23 · 触发项 2612.36361 raiden-sim · [§§2.2–2.4, 3.5, 5, Tables 8–9](https://arxiv.org/html/2607.00272v2#A3.T8))
+- **ASPIRE** · S → S · Raiden 让 ASPIRE 生成餐具分类训练轨迹并复测真机学生，扩展了技能库本身的价值。单任务不足以替代原跨任务复用证据。RoboAuto 的单任务搜索对照并未覆盖跨任务积累技能后冻结迁移这一问题。 (2026-12-23 · 触发项 2610.36533 2612.36361 raiden-sim · [§§2.2–2.4, 3.5, 5, Tables 8–9](https://arxiv.org/html/2607.00272v2#A3.T8))
 - **Agentic Real2Sim** · B → B · Swim2Real 用反馈提出参数方向，苹果采摘研究合并辨识分布。这里的 500 条 DROID 刚体回放能检查大范围物体重建的通过与失败，仍缺真机留出，保留 B。 (2026-12-23 · 触发项 2603.20827 2612.03552 · [§§III-A, IV-A–B, V](https://arxiv.org/html/2607.19190v5#S4.SS2.SSS0.Px1.p1.1))
 - **HINT** · B → B · TSV 使用固定仿真计划，真机探针也同时改变框架，仍需保留 HINT 的更新频率对照。 (2026-12-23 · 触发项 2612.24688 · [v4 §§III–V, Tables I, V–VI](https://arxiv.org/html/2609.02653v4#S4.T5))
 - **Show-Harness** · C → C · RUA-RSI 在自身预算下重跑该框架，短步工具常耗尽步数。接口粒度的早期对照仍可读，跨框架排名受预算影响。 (2026-12-23 · 触发项 rua-rsi · [§3.2, §5.3.1, §6](https://arxiv.org/html/2609.10522v1#S3.SS2.p1.1))
@@ -29,6 +30,7 @@ S 31 · A 131 · B 235 · C 230
 - **PyRUA-Lean** · B → B · 结束后禁止追加工具提高了记录可信度，原论文的成功率没有重跑。 (2026-12-23 · 触发项 github-dagroup-pku-pyrua-lean rua-scope-eval · [§§3.4–3.5, Table 2, §6](https://arxiv.org/html/2610.01939v2#S3.SS5.p1.1))
 - **RPG** · B → B · v2 相关实验正文未变。RUA-RSI 从首帧自建世界，RPG 的特权诊断和旧任务回归仍提供不同权限下的对照。 (2026-12-23 · 触发项 2610.02204 rua-rsi · [§§III-B–D, IV-E, Table V, Appendix A](https://arxiv.org/html/2610.02204v2#S4.SS5.p4.1))
 - **OpenRUA** · A → A · LongRua-Mech 的外部终止会截断完成声明。OpenRUA 保留原生接口与结束权限的独立对照。 (2026-12-23 · 触发项 2612.36158 longrua-code · [§3, Table 1, §5](https://arxiv.org/html/2610.02459v1#S4.SS2.p2.1))
+- **Video2World** · A → A · 轨迹展示和逐例一致率都无法替代交换场景与动作的实验。该实验仍能发现相互抵消的错误。 (2026-12-23 · 触发项 2612.26425 orbit-trajectories · [§§3.3, 10.1, Tables A13, A15, §13](https://arxiv.org/html/2610.04432v3#S10.T15.4.3))
 - **Agentic RSR** · C → C · 10 项仿真已完成任务有 8 项真机成功，分母不同于 X2Real 的跨任务相关，也未拆出本体标定的贡献。作为迁移口径对照，保留 C。 (2026-12-23 · 触发项 2603.20827 2609.27449 2612.12589 · [§§3.1–3.3, 4.4, Table 4](https://arxiv.org/html/2610.10479v2#S4.SS4.p4.1))
 - **RAX** · A → A · CORES 只允许 RAX 在合成本体上探索。末端动作接口限制了全臂关抽屉，不能据此改判有现场探索权限的程序复用。 (2026-12-23 · 触发项 2611.33158 2612.31577 omniact-bench-data · [§§3.3–3.5, 5.3.1, Table 7](https://arxiv.org/html/2610.22496v1#S5.SS3.SSS1.p1.1))
 - **FlashRT-PAI** · A → A · EngineTailor 的同场请求和 PipeKV 的流水线测量仍未覆盖中途切回旧上下文的代价，保留原级。 (2026-12-23 · 触发项 2611.37129 2612.37657 engine-orin · [§§4.1–4.5, Tables 4, 6–7, App. A.2, Tables 10–12](https://arxiv.org/html/2610.24349v2#S4.T6))
@@ -40,17 +42,19 @@ S 31 · A 131 · B 235 · C 230
 - **RSIJudge** · S → S · 装配连接数、几何公差和工单最终件数说明判据影响结论。RSIJudge 在同批轨迹上重判，读过判据的优势会消失，仍能直接检验开发时暴露判据的偏差，维持 S。LongRua-Mech 补充了声明能否被观测的问题，RSIJudge 仍独立测量更换验收规则能否改变改进结论。 (2026-12-23 · 触发项 2611.41336 2612.36158 deploybench deploybench-code · [§§3.1–3.4, 4.2, 5, Table 1, Fig. 5](https://arxiv.org/html/2611.08318v1#S4.SS2.SSS1.Px2.p1.1))
 - **Embodied First Exam** · S → S · CoMeBench 揭示平均分可掩盖历史依赖，未控制重试和真值读取权限，原权限消融仍不可替代。按配对结果验收仍需未参与修改的正式考试。 (2026-12-23 · 触发项 2612.36576 roboagentlab-platform · [§§2.1, 3.2, Fig. 11(a), Appendix G, Table 5](https://arxiv.org/html/2611.12177v1#S3.SS2.p3.1))
 - **H2E** · B → B · v5 的 3,189 例消融改善了证据覆盖。仅保留末节点结束标签一轮更好、两轮略差，仍缺重复训练与跨域证据来解读差值。 (2026-12-23 · 触发项 2611.16246 · [v5 §§4.1–4.6, Tables 4–8, §5](https://arxiv.org/html/2611.16246v5#S4.T8))
+- **ACE-CaP-0** · A → A · 按需调用仿真与全程在学习式环境开发回答不同问题。充电器的对照有独立价值，但每组只开发一次。 (2026-12-23 · 触发项 2610.36533 2611.06863 orbit-replays tensororbit · [§§2.2, 3.3, Fig. 4](https://arxiv.org/pdf/2611.16872v1#page=5))
 - **Grid · Agentic Robotics** · A → A · RoboAide 改变家庭请求和开局，强化分开判定任务完成与用户意图的理由。框架依然是分类依据，缺直接跨工位验证。 (2026-12-23 · 触发项 roboaide · [§2 Fig. 5, §§3.3, 4.3](https://arxiv.org/html/2611.18359v3#S4.SS3.SSS0.Px5.p1.1))
 - **PEAR** · S → S · FlashRobo 与 Robota-PD 都以 PEAR 为起点。目录复算还分出了未执行动作和中断前缀，原推理策略训练基线仍重要。Robota-PD 的第一阶段复现投入更少，不能用它重写 PEAR 原始迁移结果。 (2026-12-23 · 触发项 2612.36461 flashrobo-code oar-pear-libero robota-pd robota-pd-replay · [§§3–5, Fig. 4b](https://arxiv.org/html/2611.18562v2#S4.SS2.p2.1))
 - **ForceHarness** · B → B · ForceDuplex 新增命令撤销与卡阻恢复对照，原冻结模型接入力反馈的方法仍是较窄的接口参照。 (2026-12-23 · 触发项 2612.36391 · [§§3.2–3.3, 5.1, Table 3](https://arxiv.org/html/2611.21099v1#S5.SS1.SSS0.Px2.p1.1))
-- **X-Harness** · S → S · VSAP 交付固定阶段与伺服器，TempoPlan 冻结首次成功。X-Harness 仍独立改变部署时的模型调用与补救权限。 (2026-12-23 · 触发项 2612.36513 2612.36946 · [§3.2, §5.3, Fig. 8](https://arxiv.org/html/2611.34778v2#S3.SS2.p4.1))
+- **Real2Worlds2Real** · A → A · 固定示范量改变场景多样性，仍能补充 PneuTac 固定增强量改变数据来源的对照。 (2026-12-23 · 触发项 2609.38418 · [§§3.1–3.3, 4.2, Fig. 4](https://arxiv.org/html/2611.31098v2#S4.SS2.SSS0.Px2.p1.1))
+- **X-Harness** · S → S · VSAP 交付固定阶段与伺服器，TempoPlan 冻结首次成功。X-Harness 仍独立改变部署时的模型调用与补救权限。TensorOrbit 没有逐次列出部署时调用，原有调用时机和干预频率的对照仍不可缺。 (2026-12-23 · 触发项 2612.36513 2612.36946 tensororbit · [§3.2, §5.3, Fig. 8](https://arxiv.org/html/2611.34778v2#S3.SS2.p4.1))
 - **PCW** · A → A · 工单监测器对掉出纸箱的物品撤销计分，RoboBuilder 另测连接后公差。PCW 在六项任务中注入故障，检查 Agent 自己能否发现并重做失效步骤，仍是不同的恢复实验，维持 A。 (2026-12-23 · 触发项 2611.41336 deploybench deploybench-code · [§§3.4, 4.3, Figs. 3–5, Table S4](https://arxiv.org/pdf/2611.36808v1#page=8))
 - **Tactile oversight** · C → C · TouchICL 直接比较中断和跨轮退步，原作仍是触觉程序接口的背景对照。 (2026-12-23 · 触发项 2612.37035 · [§§3.2–3.3, 4.1–4.4, Fig. 4, Table 3](https://arxiv.org/html/2611.38632v1#S4.SS2.SSS0.Px1.p1.1))
 - **RoboAgentLab** · A → A · 工单监测器能复算计分，专家训练集仍缺可直接关联的回合验收结果。RoboAgentLab 还连接状态试演与研发版本验收，两库同样提示执行轨迹需要出处，维持 A。RoboRAS 的示例能分别核验分布与写入。RoboAgentLab 还覆盖从试演到候选版本验收，补充了下一步如何比较不同随机化配置的实验方法。HiPhys-RSI 的隐藏集退步提示要记录版本差异。RoboAgentLab 仍提供按用例追溯技能退化的实现证据。新增可选单侧检验和配对计数，有助于筛选技能，但尚未证明独立测试收益提升。 (2026-12-23 · 触发项 2612.35965 deploybench-code deploybench-expert-v1 roboagentlab-platform roboras-saep · [§6 p.34, Fig.13 p.35, App. B.1–B.3 pp.76–77 · 908d969e8 vs 04b86412e · HF 4583ac36 / 878e701a · roboagentlab-zh.md](https://arxiv.org/pdf/2611.39431v1#page=77))
 - **Code2RSI** · B → B · ASBI 按信息增益选倾倒条件，Code2RSI 消融重建技能中的重力、穿透和形状检查。对照的是重建质量，缺少分布覆盖或部署收益，维持 B。 (2026-12-23 · 触发项 2510.15331 · [§§3.2–3.3, 4.3, Tables 2–3](https://arxiv.org/html/2611.40749v1#S4.SS3.p4.1))
 - **RA-RT** · B → B · 新工作规定停机窗口或动作块长度，RA-RT 在已有执行保护下比较串行与并行调度。200 秒内的任务完成率与每小时合格件数不可换算，保留 B。 (2026-12-23 · 触发项 2611.32233 2612.25945 deploybench · [§§3.1, 4.1–4.4, Table 2](https://arxiv.org/html/2611.40946v1#S4.T2.23.1))
 - **Harness²** · S → S · AgenDexGrasp 迭代几何程序，未重新验证自主训练、视觉蒸馏与逐段替换的整条路径。STRING 复用物理关系，BoTBench 修改控制程序，两者均未复现逐阶段替换教师和学生的检验。 (2026-12-23 · 触发项 2611.39251 2612.37328 2612.37604 · [§§3.3–3.4, p.9 Table 4](https://arxiv.org/pdf/2611.41846v2#page=9))
-- **RoboSimReady** · S → S · Genie Sim 校验接触和分数，RoboRAS 核对本体。RoboSimReady 用正常与损坏资产检验判据，能区分加载、导航和实际操作，仍是独立的资产验收证据，维持 S。USDCraft 会更新验收器，SimNet++ 衡量静置，原作的成对破损资产对照仍适合检查误判。 (2026-12-23 · 触发项 2610.11322 2611.15020 2612.03411 2612.13621 2612.34577 roboras-saep usdcraft-daily usdcraft-physics · [§§3.1–3.3, 4.2–4.3, 6.1, 7, Fig. 5 · b435282 / workcell.py](https://arxiv.org/html/2612.00957v1#S6.SS1.p3.1))
+- **RoboSimReady** · S → S · Genie Sim 校验接触和分数，RoboRAS 核对本体。RoboSimReady 用正常与损坏资产检验判据，能区分加载、导航和实际操作，仍是独立的资产验收证据，维持 S。USDCraft 会更新验收器，SimNet++ 衡量静置，原作的成对破损资产对照仍适合检查误判。TwinTrial 检验结果是否与真机一致，资产损坏对照仍是定位判分器漏检的独立手段。 (2026-12-23 · 触发项 2610.11322 2611.15020 2612.03411 2612.13621 2612.26425 2612.34577 roboras-saep usdcraft-daily usdcraft-physics · [§§3.1–3.3, 4.2–4.3, 6.1, 7, Fig. 5 · b435282 / workcell.py](https://arxiv.org/html/2612.00957v1#S6.SS1.p3.1))
 - **TouchMem** · B → B · TouchICL 在仿真里有逐版退步明细，TouchMem 仍提供窄任务上的真机技能修订。 (2026-12-23 · 触发项 2611.39251 2612.37035 touchicl-pairs · [§3.3, Appendix A.1, Table S2, Appendix B.4](https://arxiv.org/html/2612.01109v1#A2.SS2.p1.1))
 - **Online distillation** · B → B · 新增日志只是部分批次，LoopEngine 用回合结果分配奖励，原作对学生前缀的教师监督仍独立。 (2026-12-23 · 触发项 2612.06147 loop-rua · [§3, Table 2](https://arxiv.org/html/2612.03077v1#S4.SS2.SSS0.Px1.p1.1))
 - **DexScale** · A → A · 新抓取程序扩展构型覆盖，未对常驻训练器在线改奖励的等待时间给出对照。 (2026-12-23 · 触发项 2612.37328 · [§§III-D, V-A, Fig. 2](https://arxiv.org/html/2612.04162v2#S5.SS1.p2.1))
@@ -76,6 +80,7 @@ S 31 · A 131 · B 235 · C 230
 - **Observation timing** · A → A · StreamingRUA 测消息和运动相对时刻。原工作穷举剩余动作，仍可验证第一次动作是否已使成功不可达。多目标分支和移动坐标更新扩大了适用范围，原作仍能穷举动作菜单并定位首次失去可达性的步骤。 (2026-12-23 · 触发项 2605.12160 2611.31522 2612.32650 zenodo-25306657 · [§§2–3, Figs. 2–3, §7](https://arxiv.org/html/2612.18240v2#S3.p1.1))
 - **Lento 1.0** · B → B · FlashCUA 的屏幕动作计时不含机械臂运动。保留十次真机扰动中提速却未多完成任务的对照。 (2026-12-23 · 触发项 flashcua · [§5.1, Table 6](https://arxiv.org/html/2612.18627v2#S5.SS1.SSS1.p3.1))
 - **Self-demonstration** · B → B · 新版本改变抬升量取样区间，未给原示范重标与下游重测。保留原级别，等待筛选翻转数。 (2026-12-23 · 触发项 self-shot-window · [§§3.2–3.5, 4.3, 4.5–4.6, Tables 6–7](https://arxiv.org/html/2612.20074v1#S4.T6.9.2))
+- **WorldEdit** · B → B · 世界模型筛权重补丁、虚拟轨迹训练与程序改写优化对象不同，四足结果仍适合作为专项参考。 (2026-12-23 · 触发项 2612.32619 2612.34257 · [§§3.5–3.9, 4.2, 8, Tables 1, 3](https://arxiv.org/html/2612.21440v1#S3.F2))
 - **Memory evaluation** · B → B · CoMeBench 给出真机历史选择分解，原工作固定注入预算比较记忆结构。各自只覆盖其中一面。 (2026-12-23 · 触发项 2612.36576 · [§§III-C, V-A, VI-A, Table I](https://arxiv.org/html/2612.21549v1#S6.T1.4.2))
 - **InSpatio-R2S2R** · B → B · RoboRAS 与苹果采摘研究给出随机化范围的来源，RF-DROPO 用动作回放辨识。这里仍有六物体上仿真示范与真机遥操作的直接学生策略对照，范围窄，维持 B。 (2026-12-23 · 触发项 2609.20477 2612.03552 2612.12589 2612.34831 · [§§3.3–3.4, 4.5, 5.1, Table 4](https://arxiv.org/html/2612.21930v1#S4.T4.7.3))
 - **Control design** · C → C · VSAP 新增快速闭环的实现，不能补足原参数搜索对训练预算敏感的限制。CORES 从目标响应推导增益，没有匹配原研究中两种搜索器能看到的反馈与可改变量。控制器调参仍作为背景。 (2026-12-23 · 触发项 2612.31577 2612.36946 · [§§4.1–4.2, 5.1.1, Table 3, §6](https://arxiv.org/html/2612.22550v1#S5.SS1.SSS1.p2.1))
@@ -83,11 +88,11 @@ S 31 · A 131 · B 235 · C 230
 - **PRIORA** · C → C · 新增控制流程用 GPT 生成运动，不能据此提高原学习先验的证据等级。 (2026-12-23 · 触发项 priora-execution · [§§3.4, 4.2, 5](https://arxiv.org/html/2612.22936v1#S4.SS2.p2.1))
 - **Mobile transfer** · C → C · 跨场景方位估计出现排序反转，仍可提醒感知迁移的边界。相机标定已给定，不能据此判断本体分布或跨任务真机相关，保留 C。 (2026-12-23 · 触发项 2609.27449 2611.28274 · [§§5.1–5.3, Table 1](https://arxiv.org/html/2612.24470v1#S5.T1.2.3))
 - **Smoke Before Fire** · S → S · v3 关键表格与正文无数值变化。Duplex C2 的无介入汇总不能重建同一报警点下继续与接管两条轨迹。补回执行器状态会改变个别分支结果。首次报警时接管与不接管的配对仍直接估计挽回和损失。TouchICL 给出了中断的总差异，原作保留逐例接管和不接管的双向转移。 (2026-12-23 · 触发项 2612.24820 2612.32650 2612.37035 duplex-c2-attempts touchicl-pairs · [v3 §§3.4, 4.3, Apps. B.2, G.1–G.2, Tables 3, 16–17](https://arxiv.org/html/2612.24820v3#S4.T3))
-- **RehearseBot** · A → A · MXI 新布局重建中止揭示预演代价，原工作的真实场景试验仍有独立价值。 (2026-12-23 · 触发项 2612.04911 · [§§3.3–3.4, 4.1, 4.5, Tables 2–3](https://arxiv.org/html/2612.24939v1#S4.SS5.p2.1))
+- **RehearseBot** · A → A · MXI 新布局重建中止揭示预演代价，原工作的真实场景试验仍有独立价值。学习式世界的异常扣分不能替代在具体动作前核对任务约束，原有过程违规测试仍有价值。 (2026-12-23 · 触发项 2612.04911 2612.32619 slotworld-referee tensororbit · [§§3.3–3.4, 4.1, 4.5, Tables 2–3](https://arxiv.org/html/2612.24939v1#S4.SS5.p2.1))
 - **RoboRSIBench** · A → A · RUA-Arena 新编号保持原练习对照。RoboRSIBench 仍单独隔离前置任务迁移。新增接口让练习和冻结更易复查，没有补上新的跨任务对照。 (2026-12-23 · 触发项 arena-adapter rua-arena · [§4.2, §§5.2, 5.5, Table 10](https://arxiv.org/html/2612.25122v1#S5.SS5.p3.1))
 - **RUABench** · S → S · DeployBench 在推理时暂停物理，RoboClock 在仿真里补走等待，RoboDeploy-0 又比较两种仿真与真机。RUABench 仍有统一 RPent 框架下 73 个配置各 15 个布局的配对对照，保留 S。StreamingRUA 在方向全对时只改时钟就翻转完成结果。TSAF 暂停教师仍可生成数据，部署能力需另测。通用变速评测混合不同领域。RUABench 继续提供机器人专用的相同布局与时钟对照。RobotArena 360 额外测量观测年龄，仍缺同任务、多智能体的动态时钟对照。 (2026-12-23 · 触发项 2609.40284 2610.22155 2611.05155 2611.32233 2612.08593 2612.15479 2612.15836 2612.32909 asyncrobosim cua-speedrun-board deploybench liveworld-counts realtime-15 robodeploy-0 zenodo-25306657 · [v2 §§5.1–5.3, 6.1, App. C.3, Tables 2, 13](https://arxiv.org/html/2612.25287v2#S5.T2))
 - **3DSceneBench** · A → A · 扫描误差和物理稳定性可以反向变化，需要保留对同一场景多维验收。 (2026-12-23 · 触发项 2612.13621 2612.34577 · [§§3.3, 4.3, 5.2, Fig. 5](https://arxiv.org/html/2612.25847v1#S5.SS2.p1.1))
-- **Narcissus** · A → A · RoboRAS 解释标定不确定性如何进入训练，FrankaTwin 检查同指令误差。Narcissus 的 35 块仿真摆放成功却真机 0/3，仍能揭示实际接触和硬件偏差对整项部署的影响，保留 A。自建预演与 RPG 的特权诊断尚未复现接触校准的硬件对照。保留仿真全成却上机失效的案例。质心在线修正和材质编译没有替代从真实交互拟合场景的证据。 (2026-12-23 · 触发项 2603.20827 2609.20477 2610.02204 2611.28274 2612.03411 2612.03552 2612.12589 2612.14455 2612.37187 frankatwin-sysid ibr-pushing rua-rsi · [§§2.1, 2.5, 4.5–4.6, Tables 4–5](https://arxiv.org/html/2612.26114v1#S4.T4.2.3))
+- **Narcissus** · A → A · RoboRAS 解释标定不确定性如何进入训练，FrankaTwin 检查同指令误差。Narcissus 的 35 块仿真摆放成功却真机 0/3，仍能揭示实际接触和硬件偏差对整项部署的影响，保留 A。自建预演与 RPG 的特权诊断尚未复现接触校准的硬件对照。保留仿真全成却上机失效的案例。质心在线修正和材质编译没有替代从真实交互拟合场景的证据。TensorOrbit 缩短建场过程，仍缺逐次版本对照。Narcissus 对接触进行标定并冻结测试新布局，保留其独立价值。 (2026-12-23 · 触发项 2602.18707 2603.20827 2609.20477 2609.38418 2610.02204 2610.15294 2611.28274 2612.03411 2612.03552 2612.12589 2612.14455 2612.26425 2612.37187 frankatwin-sysid ibr-pushing rua-rsi tensororbit · [§§2.1, 2.5, 4.5–4.6, Tables 4–5](https://arxiv.org/html/2612.26114v1#S4.T4.2.3))
 - **Fast monitoring** · B → B · 新版报警干预表没有改变快慢监控器的检测与执行分工。保留监控成本参照。 (2026-12-23 · 触发项 2612.24820 · [§§4.5, 5.4, 6, Table 6](https://arxiv.org/html/2612.26338v1#S5.SS4.p2.1))
 - **StreamRUA** · A → A · ForceDuplex 加入接触控制与撤销，原研究仍单独比较推理开销相当时的局部监督。桌面中的提交时间和语音静默无法代替改令后的首次纠正运动。保留执行时刻对照。Talk2Switch 多测了改令后的状态约束，首个纠正运动的时间仍需单独保留。 (2026-12-23 · 触发项 2611.05155 2611.31522 2612.32416 2612.36391 2612.37610 flashcua · [v2 §§3–5, Tables 3–6, App. A Table 9](https://arxiv.org/html/2612.26902v2#S4.T5))
 - **COHERE** · A → A · v2 执行正文与 v1 一致，五工位 311 回合的复位证据仍有效，未增加独立成功判定。 (2026-12-23 · 触发项 2612.27471 · [§§III-C–E, IV-A–B, V, Fig. 2](https://arxiv.org/html/2612.27471v2#S4.SS1.p1.1))
@@ -95,19 +100,22 @@ S 31 · A 131 · B 235 · C 230
 - **Act, Observe, Evolve** · A → A · RF-DROPO 从回放估计物理参数分布，NFC 联合估计残差。这里另有变形物模型与策略同步更新后四项真实任务的独立复测，维持 A。 (2026-12-23 · 触发项 2611.15020 2611.28274 2612.34831 · [§§3.1–3.3, 4.2–4.3, Fig. 5, Table 5](https://arxiv.org/html/2612.28265v1#S4.SS3.p1.1))
 - **GrimoDex** · B → B · 跨手泛化的代码学习与原来的触觉调试权限不同，仍需统一探索条件才能比较。新实验区分形态图、有效本体及已知机器人上的接触。原工作仍提供触觉探索后冻结程序的独立证据。 (2026-12-23 · 触发项 2612.07456 2612.24500 2612.31577 2612.37328 omniact-policy synreach-contact · [§§3.1–3.3, 4.1–4.4, 5, Table 1](https://arxiv.org/html/2612.28344v1#S4.SS4.p1.1))
 - **HERON-WorldRUA** · B → B · MXI 的几何基线在受控组打平，仍需低成本几何筛选并计入状态估计失败。 (2026-12-23 · 触发项 2612.04911 · [§§4.1, 5.3, Table 3](https://arxiv.org/html/2612.29099v1#S5.SS1.p1.1))
+- **Metamorphysics** · A → A · 局部冲击与物理场误差均未覆盖遮挡下主动选择下一观测和对齐真实物体的实验。 (2026-12-23 · 触发项 2602.18707 axiom-scores tensoraxiom · [§§VII-A, VIII, hypotheses H1–H2](https://arxiv.org/html/2612.29337v1#S7.SS1.p6.1))
 - **InterHarness** · A → A · BoTBench 用真机日志改程序，尚未在同一批留出条件下隔离视觉批评的贡献。 (2026-12-23 · 触发项 2612.37604 · [§§3.1–3.4, 4.1–4.5, 5, Tables 2, 4, Fig. 6](https://arxiv.org/html/2612.29980v1#S4.T4))
 - **DexSkydive** · A → A · SkyRUA 的驱动更新没有替代慢界面直接操作和快控制器接力之间的实测差异。浏览器分拣的综合得分补充了交互场景，直接写关节曲线和调用本地控制器的消融仍独立。 (2026-12-23 · 触发项 2612.35593 github-hexafuture-skyrua miniskydive-robot · [§§3.3–3.4, 4.1–4.3, Tables 1, 2, 6](https://arxiv.org/html/2612.30130v1#S4.T1))
 - **Etak** · B → B · v2 改了三类指令的领先幅度并明确 450 项消融。执行器差异仍在，地图和记忆的独立在线更新收益待测。 (2026-12-23 · 触发项 2612.30218 2612.36163 · [v2 §§7.1, 7.3, 7.5–7.8, Table 1 and Fig. 9](https://arxiv.org/html/2612.30218v2#S7.SS7.p1.1))
 - **LOGIC** · A → A · v2 改题名，九项操作及等预算分支对照不变。仍能隔离几何分支与单纯重复采样。 (2026-12-23 · 触发项 2612.30258 · [§§4–5, Tables 1, 3, 9–10, 12–13, Apps. D.3, F.1–F.6](https://arxiv.org/html/2612.30258v2#S5.T3))
 - **Near-miss judges** · A → A · RobotArena 360 的偏好一致率不等于对近似成功的识别率，保留误判专项测试。 (2026-12-23 · 触发项 2609.03276 2612.15479 robotarena360-spec · [§§3–6, 8, Tables 1–2, 27–28, 30, 36, Apps. H, J](https://arxiv.org/html/2612.30279v1#S5.T2.fig1))
 - **RDUA** · A → A · 实现入口补齐了联合设计空间，未新增固定本体与可改形态的真实硬件对照。CORES 与 OmniAct 训练共用策略，EmbodiX 预训练结构。RDUA 仍检验 Agent 能否在限额内共同选择硬件和控制程序。 (2026-12-23 · 触发项 2611.33158 2612.07456 2612.24500 2612.31577 cores-distribution embodiverse-110k omniact-generator rdua-code · [§§3.2–3.3, 4.1–4.3, 5, Tables 2–5](https://arxiv.org/html/2612.30328v1#S4.T2))
+- **ExecWorld** · A → A · 预测精度和可用性可能排序相反，任务探针能直接揭示物理检查未发现的缺陷。 (2026-12-23 · 触发项 2612.34257 tensoraxiom · [§§2–4, Tables 1–3](https://arxiv.org/html/2612.31059v1#S4.T3))
 - **AuroRUA** · A → A · 公开执行器区分超时和轮次耗尽，尚无独立重训证据来重新判断反思数据的贡献。 (2026-12-23 · 触发项 auro-rua-code · [§§III-C, IV-A, IV-D–E, Tables III–IV, VII–VIII, Fig. 3](https://arxiv.org/html/2612.31345v1#S3.T3))
 - **TSAF** · S → S · DeployBench 示范混有失败恢复且控制频率不同，未提供训练后表现。TSAF 在三项动态真机任务上另测学生，仍是暂停教师采集能否支持实时执行的直接证据，维持 S。v2 未改变动态操作表。VSAP 在真值特征下验证反馈控制，TSAF 单独验证暂停教师向实时学生的迁移。常规基准显示暂停使评测偏乐观，TSAF 用暂停生成示范后另测实时学生，这一用途仍成立。 (2026-12-23 · 触发项 2610.22155 2612.32909 2612.36946 deploybench-expert-v1 · [§§III-B–E, IV-B–C, V-A–B, Table I](https://arxiv.org/html/2612.32909v2#S5.T1))
 - **EndoNav-RSI** · B → B · 体模实验的运动完成不等于成像达标，报警检测也不能直接归功于接管策略。保留触发来源的归因参照。 (2026-12-23 · 触发项 2612.24820 2612.37225 · [§§III-D, IV, Tables I–III](https://arxiv.org/html/2612.33033v1#S4.T1))
 - **Demo2Eval** · S → S · RoboDeploy-0 的 40 格中异步时钟只改善 4 格。Demo2Eval 的十格各有 30 次真机和 100 次仿真，能查到四格误差反而增大。两者的样本分母与控制对象不同，保留 S。Genie Sim 增加同任务校准前后对照，X2Real 测单策略跨任务相关。两者都没有取代 Demo2Eval 在两种策略、五个任务上的仿真时钟实验。Raiden 的九项任务支持有限的跨系统排序。单工位与人工调参仍需原有留出验证，教师时钟也要分开。ABC 的跨检查点相关性不能排除 INVAR 单项任务中仿真同分、真机分开的现象。保留对时钟、初态和策略排序的逐项校验。AsyncRoboSim 检验策略排序，Demo2Eval 还检验真实场景重建后哪些失败能复现。跨域分别训练或视频偏好一致率均不能替代同一策略下的仿真真机失败复现。 (2026-12-23 · 触发项 2511.04665 2606.27375 2607.01410 2609.03276 2609.27449 2610.11322 2611.15020 2612.15479 2612.23888 2612.32909 2612.36361 abc-sim-224 asyncrobosim frankatwin-sysid raiden-sim robodeploy-0 robotarena360-spec · [§§III-C, IV-C–D, Tables III–IV](https://arxiv.org/html/2612.33436v1#S4.T4))
 - **PRIME** · S → S · 公开运行配置可核对版本。世界模型扩量增加总预算，未替代可编程世界中独立任务与奖励生成的证据。 (2026-12-23 · 触发项 2612.35592 prime-runtime · [§§3.2–3.3, 4.1–4.4, 4.7, Fig. 3, Tables 2–3, 7](https://arxiv.org/html/2612.33800v1#S4.SS3.p2.1))
 - **VLM reward judges** · B → B · 排序不变时训练效用也会变化。原工作仍专门揭示策略变化后评判器的漏检。 (2026-12-23 · 触发项 2612.36350 · [§§3, 5–7, Figs. 4, 24](https://arxiv.org/html/2612.33811v1#S6.SS2.p2.1))
-- **TreeHarness** · A → A · MXI 受状态估计失败影响，原作仍独立验证恢复状态后多分支比较的作用。 (2026-12-23 · 触发项 2612.04911 · [§§3–4, Tables 1–3, App. A](https://arxiv.org/html/2612.34417v1#S4.T1))
+- **CoSiT** · A → A · 把试做记录交给冻结策略所节省的真机动作与世界模型的排名相关性是两种独立指标。 (2026-12-23 · 触发项 2610.15294 · [§§4.3, 5.3, Table 2, App. F](https://arxiv.org/html/2612.34071v1#S5.T2))
+- **TreeHarness** · A → A · MXI 受状态估计失败影响，原作仍独立验证恢复状态后多分支比较的作用。RoboAuto 允许写诊断脚本，仍需读档和仿真真值的独立对照来估计额外权限的收益。 (2026-12-23 · 触发项 2610.36533 2612.04911 · [§§3–4, Tables 1–3, App. A](https://arxiv.org/html/2612.34417v1#S4.T1))
 - **LiveRUA** · A → A · ForceDuplex 的零指令时间与实际停止是不同读数。保留 LiveRUA 的动作中断分段测量。SocialVLA 只测一名新参与者，桌面停止只看界面。LiveRUA 仍把真机中断和仿真改目标完成分开测。Talk2Switch 测改令后的完整约束，TSV 仿真固定计划。原有物理中断和模拟重规划对照仍成立。 (2026-12-23 · 触发项 2610.02360 2611.28947 2612.24688 2612.32416 2612.35593 2612.36391 2612.37610 duplex-stop flashcua flashcua-live talk2switch-results · [§§3–5, Tables 3–5, App. A Tables 10–12](https://arxiv.org/html/2612.34811v1#A1.T10))
 - **LabAtlas** · B → B · TempoPlan 冻结程序、体模实验分开评图像，两者都未替代 LabAtlas 的任务读数验收。 (2026-12-23 · 触发项 2612.36513 2612.37225 tempoplan-code · [§§2–3, 5, Table 1, Figs. 6–7](https://arxiv.org/html/2612.35038v1#S3.F7))
 - **Datum** · A → A · 数据卡明确了重复决策数。示范数量的口径变清楚了，未改变按技能留出的训练证据。MolmoB0T 固定采样量改变场景和类别，不能替代按技能删示范后的学习对照。 (2026-12-23 · 触发项 2603.16861 datum-libero · [§§3, 4.2–4.4, 6, Fig. 7, App. F Table 13](https://arxiv.org/html/2612.35146v1#S4.SS4.p6.1))
@@ -348,6 +356,30 @@ S 31 · A 131 · B 235 · C 230
 - **RUA-Arena · Custom harness** (arena-adapter) · 复评 2612.25122, rua-arena　跟踪训练后冻结清单及适配器的计时约束。
 - **Robota-PD · PEAR replication** (robota-pd-replay) · 复评 2611.18562　PEAR 复现与原作的预算不同，不与同日 Robota-PD 评测合并。
 - **PRIORA · Final action** (priora-execution) · 复评 2612.22936　剥离控制程序完整记录和仿真器最终成功。
+- **TensorOrbit** (tensororbit) · 复评 2603.04466, 2611.16872, 2611.34778, 2612.24939, 2612.26114　比较开发期和运行时、可重建场景与观测驱动的仿真及各自真机核验方式。
+  - 补查线索　ENPIRE (2606.19980, S), SimEX (2609.38982, S), Harness² (2611.41846, S), Cléo (2612.07934, S), EdgeRunner (2612.29497, S), WAMJET (2610.03797, A), BT-Agent (2610.13862, A), BennuFork (2612.07080, A), Anydev-Auto (2612.10445, A), OPAL for VLA (2612.22083, A), COHERE (2612.27471, A), RDUA (2612.30328, A), RoboClaw (2603.11558, B), AgenticRobotics (2608.07555, B), FIND (2609.32069, B), Compile Once, Run Cheap (2610.25114, B), HardwareRSI (2611.39816, B), AGCCD (2612.23116, B), CyberStudio (2612.30179, B), WBC-Agent (2612.32725, B), Unisis (2612.34431, B), AALS-1T (2612.35284, B), RHO (2606.16458, C), Skill2Real (2610.02788, C), Self-Building Labs (2610.23826, C), Lab automation coding (2612.00384, C), Control design (2612.22550, C)
+- **TensorAxiom** (tensoraxiom) · 复评 2612.29337, 2612.31059　区分物理场误差、可控场景和任务验收，比较这些物理结果能否改变下一步动作。
+  - 补查线索　RoboUniverse-10K (2611.31002, S), RoboSimReady (2612.00957, S), Video2World (2610.04432, A), Real2Worlds2Real (2611.31098, A), 3DSceneBench (2612.25847, A), Narcissus (2612.26114, A), Act, Observe, Evolve (2612.28265, A), VibeArena (2612.32424, A), CoSiT (2612.34071, A), Agentic Real2Sim (2607.19190, B), RPG (2610.02204, B), Gym-Anything (2610.40565, B), CUE (2611.02691, B), RESET (2611.31894, B), Code2RSI (2611.40749, B), DemoEvo (2612.19550, B), InSpatio-R2S2R (2612.21930, B), ScenePress (2612.33100, B), PerceptTwin (2606.04226, C), Agentic RSR (2610.10479, C)
+- **RoboAuto** (2610.36533) · 复评 2607.00272, 2611.16872, 2612.34417　诊断程序也用掉试验预算，对照技能迁移、读档搜索和按需试验。
+  - 补查线索　ENPIRE (2606.19980, S), SimEX (2609.38982, S), Harness² (2611.41846, S), Cléo (2612.07934, S), EdgeRunner (2612.29497, S), WAMJET (2610.03797, A), BT-Agent (2610.13862, A), BennuFork (2612.07080, A), Anydev-Auto (2612.10445, A), OPAL for VLA (2612.22083, A), COHERE (2612.27471, A), RDUA (2612.30328, A), RoboClaw (2603.11558, B), CaP-X (2603.22435, B), RATs (2606.19419, B), ETA (2608.03924, B), AgenticRobotics (2608.07555, B), FIND (2609.32069, B), RPG (2610.02204, B), Who Improves the Robot? (2610.18842, B), Compile Once, Run Cheap (2610.25114, B), HardwareRSI (2611.39816, B), AGCCD (2612.23116, B), CyberStudio (2612.30179, B), WBC-Agent (2612.32725, B), Unisis (2612.34431, B), AALS-1T (2612.35284, B), RHO (2606.16458, C), Skill2Real (2610.02788, C), Self-Building Labs (2610.23826, C), Lab automation coding (2612.00384, C), Control design (2612.22550, C)
+- **Code-as-Policy retry study** (2611.06863) · 复评 2603.04466, 2611.16872　区分重写代码、任务先验、按失败定制建议和重试本身。
+  - 补查线索　ENPIRE (2606.19980, S), SimEX (2609.38982, S), Harness² (2611.41846, S), Cléo (2612.07934, S), EdgeRunner (2612.29497, S), WAMJET (2610.03797, A), BT-Agent (2610.13862, A), BennuFork (2612.07080, A), Anydev-Auto (2612.10445, A), OPAL for VLA (2612.22083, A), COHERE (2612.27471, A), RDUA (2612.30328, A), RoboClaw (2603.11558, B), CaP-X (2603.22435, B), AgenticRobotics (2608.07555, B), FIND (2609.32069, B), Compile Once, Run Cheap (2610.25114, B), HardwareRSI (2611.39816, B), AGCCD (2612.23116, B), CyberStudio (2612.30179, B), WBC-Agent (2612.32725, B), Unisis (2612.34431, B), AALS-1T (2612.35284, B), RHO (2606.16458, C), Skill2Real (2610.02788, C), Self-Building Labs (2610.23826, C), Lab automation coding (2612.00384, C), Control design (2612.22550, C)
+- **TwinTrial** (2612.26425) · 复评 2610.04432, 2612.00957, 2612.26114　从整体验收下钻到相同初态的逐例一致性及错误方向。
+  - 补查线索　123 Rounds (2609.31760, S), RLE-Bench (2609.34210, S), RSIJudge (2611.08318, S), Embodied First Exam (2611.12177, S), ToyBlocks (2612.27334, S), RoboNemesis (2612.35259, S), RUA-Arena (rua-arena, S), Harness evolution study (2609.39304, A), RobotAgentBench (2610.34649, A), Skills and curriculum (2611.09030, A), Policy audit (2612.02930, A), EmbRSI-Bench (2612.08379, A), RoboShadow (2612.09980, A), RoboExam (2612.15228, A), Robot Daily Exam (2612.15352, A), PhAIL (2612.16633, A), The Vase Test (2612.17223, A), RoboRSIBench (2612.25122, A), TENET (2612.29296, A), Near-miss judges (2612.30279, A), Hidden Solver Dependencies (2612.32182, A), Embodied Studio (2612.33569, A), Peak / Dusk (zenodo-25214329, A), CaP-X (2603.22435, B), RoboMemArena (2605.10921, B), Astra trials (2609.24170, B), Astra transfer (2609.38537, B), RoboQuest (2610.10388, B), SEAR (2610.18792, B), EmbodiedLab (2610.35385, B), RoboColosseum (2611.02497, B), Flex-RSI (2611.08946, B), AgentRoboCritic (2611.26613, B), RoboMite (2611.37041, B), RoboEscape tasks (2612.02012, B), RoboMetriX (2612.08560, B), e2RUA (2612.10501, B), RoboDeliberator (2612.10561, B), Astra baseline (2612.17522, B), CurrentDojo (2612.19531, B), RoboQuiz 1.0 (2612.25717, B), Clutter audit (2612.25782, B), ARC-AGI-3D (2612.28817, B), RelVerify (2612.30140, B), VLM reward judges (2612.33811, B), EmbodiGrade (2612.34004, B), DRIBench (2612.34176, B), LabAtlas (2612.35038, B), Cross-Embodiment Agent (2612.35138, B), Embodied Agents of Chaos (2612.35217, B), RoboVIF (2612.35352, B), EmbodiedBench (2502.09560, C), RoboCerebra (2506.06677, C), REAL (2607.13653, C), CodeActionBench (2609.33807, C), LIBERO-Agent (2609.39507, C), Embodied Agent Arena (2610.00854, C), RobotWorld (2610.10409, C), EmbodiedCLBench (2610.13021, C), Embodied Skill Bench (2610.16238, C), VLM manipulation memory (2610.17350, C), PhysRSI-Eval (2610.26848, C), Embodied Playground (2610.27039, C), Direct control (2610.28259, C), LIBERO-10 frontier models (2610.30051, C), RoboARCade (2611.08209, C), EmbodiVerse (2612.04362, C), ELLSA-Bench (2612.11226, C), Progress estimates (2612.13848, C), RoboEscape test (2612.14646, C), CapabilityBench (2612.23203, C), RoboRookie (2612.26252, C), COOK-E (2612.27404, C)
+- **ProWorld** (2610.15294) · 复评 2612.26114, 2612.34071　对照视觉与本体反馈、失败数据及真机验证的统计单位。
+  - 补查线索　123 Rounds (2609.31760, S), RLE-Bench (2609.34210, S), RSIJudge (2611.08318, S), Embodied First Exam (2611.12177, S), ToyBlocks (2612.27334, S), RoboNemesis (2612.35259, S), RUA-Arena (rua-arena, S), Harness evolution study (2609.39304, A), RobotAgentBench (2610.34649, A), Skills and curriculum (2611.09030, A), Policy audit (2612.02930, A), EmbRSI-Bench (2612.08379, A), RoboShadow (2612.09980, A), RoboExam (2612.15228, A), Robot Daily Exam (2612.15352, A), PhAIL (2612.16633, A), The Vase Test (2612.17223, A), RoboRSIBench (2612.25122, A), TENET (2612.29296, A), Near-miss judges (2612.30279, A), Hidden Solver Dependencies (2612.32182, A), Embodied Studio (2612.33569, A), Peak / Dusk (zenodo-25214329, A), CaP-X (2603.22435, B), RoboMemArena (2605.10921, B), Astra trials (2609.24170, B), Astra transfer (2609.38537, B), RoboQuest (2610.10388, B), SEAR (2610.18792, B), EmbodiedLab (2610.35385, B), RoboColosseum (2611.02497, B), Flex-RSI (2611.08946, B), AgentRoboCritic (2611.26613, B), RoboMite (2611.37041, B), RoboEscape tasks (2612.02012, B), RoboMetriX (2612.08560, B), e2RUA (2612.10501, B), RoboDeliberator (2612.10561, B), Astra baseline (2612.17522, B), CurrentDojo (2612.19531, B), RoboQuiz 1.0 (2612.25717, B), Clutter audit (2612.25782, B), ARC-AGI-3D (2612.28817, B), RelVerify (2612.30140, B), VLM reward judges (2612.33811, B), EmbodiGrade (2612.34004, B), DRIBench (2612.34176, B), LabAtlas (2612.35038, B), Cross-Embodiment Agent (2612.35138, B), Embodied Agents of Chaos (2612.35217, B), RoboVIF (2612.35352, B), EmbodiedBench (2502.09560, C), RoboCerebra (2506.06677, C), REAL (2607.13653, C), CodeActionBench (2609.33807, C), LIBERO-Agent (2609.39507, C), Embodied Agent Arena (2610.00854, C), RobotWorld (2610.10409, C), EmbodiedCLBench (2610.13021, C), Embodied Skill Bench (2610.16238, C), VLM manipulation memory (2610.17350, C), PhysRSI-Eval (2610.26848, C), Embodied Playground (2610.27039, C), Direct control (2610.28259, C), LIBERO-10 frontier models (2610.30051, C), RoboARCade (2611.08209, C), EmbodiVerse (2612.04362, C), ELLSA-Bench (2612.11226, C), Progress estimates (2612.13848, C), RoboEscape test (2612.14646, C), CapabilityBench (2612.23203, C), RoboRookie (2612.26252, C), COOK-E (2612.27404, C)
+- **Rehearsal · Saros** (2612.34257) · 复评 2612.21440, 2612.31059　固定学习器比较预测指标和策略收益能否一致排序。
+  - 补查线索　Planner context (2612.23105, S), PreFlight (2612.12919, A), Executable but Not Composable (2612.30380, A), Semantic handoff failures (2607.06256, B), Multi-robot manipulation (2607.06990, B), RoboHarness memory (2607.18060, B), BATON (2608.16889, B), Orchestra (2610.18352, B), InteractVLA (2611.22584, B), A²-VLA (2611.25656, B), Contact Harness (2611.29377, B), Boundary-aware policies (2611.32238, B), 3D Skill Envelopes (2611.32245, B), Stage by Stage (2611.35981, B), AgentHOI (2612.07435, B), Steer-S1 (2612.15277, B), Emerge-Harness (2612.22178, B), GrimoDex (2612.28344, B), EvoDex (2612.32395, B), SuperSONIC (supersonic-2026, B), Hi Robot (2502.19417, C), VLA orchestration study (2606.10267, C), Cortex (2607.05377, C), Harness VLA (2607.08448, C), Physical Agency (2607.21725, C), EmbodiedSkills (2609.01281, C), OmniBrain-0 (2610.36013, C), SkillHarness (2611.32186, C), Next-Manip (2611.32533, C), Atomic Policy (2611.32813, C), Tactile oversight (2611.38632, C), HandoffSelect (2612.05107, C), SparseToBody (2612.09664, C), DexRUA-Zero (2612.10606, C), Geometry and VLA (2612.12633, C), BodyHarness (2612.16041, C), PRIORA (2612.22936, C), Mobile transfer (2612.24470, C), CHIMERA (2612.24612, C), Healthcare teams (2612.26796, C)
+- **SlotWorld** (2612.32619) · 复评 2612.21440, 2612.24939　核对学习式环境的异常结果会否误导训练及验收。
+  - 补查线索　Planner context (2612.23105, S), PreFlight (2612.12919, A), Executable but Not Composable (2612.30380, A), Semantic handoff failures (2607.06256, B), Multi-robot manipulation (2607.06990, B), RoboHarness memory (2607.18060, B), BATON (2608.16889, B), Orchestra (2610.18352, B), InteractVLA (2611.22584, B), A²-VLA (2611.25656, B), Contact Harness (2611.29377, B), Boundary-aware policies (2611.32238, B), 3D Skill Envelopes (2611.32245, B), Stage by Stage (2611.35981, B), AgentHOI (2612.07435, B), Steer-S1 (2612.15277, B), Emerge-Harness (2612.22178, B), GrimoDex (2612.28344, B), EvoDex (2612.32395, B), SuperSONIC (supersonic-2026, B), Hi Robot (2502.19417, C), VLA orchestration study (2606.10267, C), Cortex (2607.05377, C), Harness VLA (2607.08448, C), Physical Agency (2607.21725, C), EmbodiedSkills (2609.01281, C), OmniBrain-0 (2610.36013, C), SkillHarness (2611.32186, C), Next-Manip (2611.32533, C), Atomic Policy (2611.32813, C), Tactile oversight (2611.38632, C), HandoffSelect (2612.05107, C), SparseToBody (2612.09664, C), DexRUA-Zero (2612.10606, C), Geometry and VLA (2612.12633, C), BodyHarness (2612.16041, C), PRIORA (2612.22936, C), Mobile transfer (2612.24470, C), CHIMERA (2612.24612, C), Healthcare teams (2612.26796, C)
+- **CLASH** (2602.18707) · 复评 2612.26114, 2612.29337　比较瞬时碰撞、持续接触标定与整条真机路线。
+  - 补查线索　RoboUniverse-10K (2611.31002, S), RoboSimReady (2612.00957, S), Video2World (2610.04432, A), Real2Worlds2Real (2611.31098, A), 3DSceneBench (2612.25847, A), Act, Observe, Evolve (2612.28265, A), ExecWorld (2612.31059, A), VibeArena (2612.32424, A), CoSiT (2612.34071, A), Agentic Real2Sim (2607.19190, B), RPG (2610.02204, B), Gym-Anything (2610.40565, B), CUE (2611.02691, B), RESET (2611.31894, B), Code2RSI (2611.40749, B), DemoEvo (2612.19550, B), InSpatio-R2S2R (2612.21930, B), ScenePress (2612.33100, B), PerceptTwin (2606.04226, C), Agentic RSR (2610.10479, C)
+- **PneuTac** (2609.38418) · 复评 2611.31098, 2612.26114　对照同量数据增强、材料和接触带来的真机差异。
+  - 补查线索　RoboUniverse-10K (2611.31002, S), RoboSimReady (2612.00957, S), Video2World (2610.04432, A), 3DSceneBench (2612.25847, A), Act, Observe, Evolve (2612.28265, A), Metamorphysics (2612.29337, A), ExecWorld (2612.31059, A), VibeArena (2612.32424, A), CoSiT (2612.34071, A), Agentic Real2Sim (2607.19190, B), RPG (2610.02204, B), Gym-Anything (2610.40565, B), CUE (2611.02691, B), RESET (2611.31894, B), Code2RSI (2611.40749, B), DemoEvo (2612.19550, B), InSpatio-R2S2R (2612.21930, B), ScenePress (2612.33100, B), PerceptTwin (2606.04226, C), Agentic RSR (2610.10479, C)
+- **TensorOrbit · program revisions** (orbit-replays) · 复评 2603.04466, 2611.16872　核对公开回放能否把改动归因到实际执行的程序。
+- **TensorOrbit · action trajectories** (orbit-trajectories) · 复评 2610.04432　展示轨迹可供核查，不能自动证明新动作分支可用。
+- **TensorAxiom · field errors** (axiom-scores) · 复评 2612.29337　比较物理量误差和任务指标的可追溯性。
+- **SlotWorld · air hockey referee** (slotworld-referee) · 复评 2612.24939　对照异常物理惩罚和过程违规检测。
 
 ## 候选判断
 
@@ -665,6 +697,16 @@ Agent 从起点和目标两端试写程序，依据失败记录决定哪里值�
 - **证据位置** §§3–4, Tables 1, 4, 6, A1–A4, A6, continual.py 120–139
 - **下一步** 对齐总时间与模型费用，在新任务序列上比较只读与可写经验库，再复测旧任务。
 
+### [TensorOrbit](https://research.tensorworld.com/blog/tensororbit?lang=en#policy-evolution-follow-the-learning-process) · S · L3
+
+从一次观测启动学习式仿真，让开发智能体在其中反复改写可部署程序，再用真机比较不同开发环境的价值。
+
+- **原文证据** 一次试验中程序按预测画面继续行动。试验结束后，Astra 根据记录改程序。10 项任务各 10 个布局，作者报告的真机成功率分别为学习式仿真开发 85%、重建仿真开发 47%、真机开发 88%、在线决策 97%。
+- **对照** ACE-CaP-0 (2611.16872)
+- **边界** 已核查精选回放与动作文件。完整修改历史、各组试验预算和逐例真机结果没有公开。一次成功回放中桶沿仍有形变异常。
+- **证据位置** §§2.1–3.4, 4.2, 5.1 · zipper and tissue replay records · four learning conditions
+- **下一步** 新旧程序在相同留出初态上分别跑仿真和真机，分别统计修复和退步。
+
 ### [HARBOR](https://arxiv.org/html/2606.08610v1#S4.T3.6.1.8) · A · L2
 
 从仿真代码库和任务规格出发自动设计奖励、调算法，便于核算完整 RL 研发成本。
@@ -865,6 +907,16 @@ HARBOR 自动开发强化学习策略。WAMJET 让编程智能体优化已训练
 - **证据位置** §§2.2, 3.4, Table 3
 - **下一步** 在相同任务增加多套 Agent 和相同权限的交叉对照。
 
+### [RoboAuto](https://arxiv.org/html/2610.36533v1#A2.T9) · A · L2
+
+开发智能体能先写一个临时实验，判断正式程序该改在哪里。
+
+- **原文证据** 每个设置有 15 个开发场景，最多试 55 次，其中一部分可用于单独检验抓取假设。LIBERO-PRO Long 十个设置各留出 50 个初态，同用 Opus 4.6，冻结程序平均成功率为 73.4%，ASPIRE 为 30.8%。
+- **对照** ASPIRE (2607.00272)
+- **边界** 消融把阶段搜索与诊断实验一起加入，主对照在仿真基准中完成。
+- **证据位置** §3.3, §4.2, Apps A.2, A.4, Tables 2, 9, 12, Fig. 14
+- **下一步** 固定总预算，只让其中一组单独编写诊断程序。
+
 ### [Diagnosis-Guided Adaptive Recovery](https://arxiv.org/html/2611.04226v2#S5.T2) · A · L2
 
 同一扰动下对照复用原程序、调用预设恢复技能和大模型重规划，能区分哪些物理变化值得增加规划开销。
@@ -894,6 +946,16 @@ HARBOR 自动开发强化学习策略。WAMJET 让编程智能体优化已训练
 - **边界** 每条验收数据均摊成本从百条规模的 1.06 美元降到千条规模的 0.83 美元，但最低价适配方案曾放过关节超速。
 - **证据位置** §§4.3–4.6, 5, 6.1–6.2, Fig. 4, Table 4
 - **下一步** 按相同学生模型和真机验收门槛比较单位有效数据成本。
+
+### [Code-as-Policy retry study](https://arxiv.org/html/2611.06863v1#S4.T2) · A · L2
+
+固定重试次数，分开检验失败反馈和通用任务提示的价值。
+
+- **原文证据** robosuite 上 252 次初次失败后最多再试五次。无提示重写挽回 68.3%，按失败分类提示为 85.3%，固定任务提示和错配标签均为 86.1%。
+- **对照** Act-Observe-Rewrite (2603.04466)
+- **边界** 两项主任务可读取状态并重置到同一场景。数值接近不能证明等效，错误的抓取先验还损害了螺母插入。
+- **证据位置** §§3.1–4.5, Table 2, Apps A.1, C.2–3
+- **下一步** 在新布局仅用视觉，比较真实、打乱和通用反馈。
 
 ### [Skills and curriculum](https://arxiv.org/html/2611.09030v1#S5.T2.6.1.3) · A · L2
 
@@ -1355,6 +1417,16 @@ Agent 自己写中断程序，仿真能在同一干扰下比较继续执行与�
 - **证据位置** §§2.1, 2.5, 4.5–4.6, Tables 4–5
 - **下一步** 换物体与摩擦条件后，分别消融动作延迟校准和几何重建。
 
+### [TwinTrial](https://arxiv.org/html/2612.26425v1#S4.T3) · A · L2
+
+即使平均策略排名一致，仿真也可能判错开发者想修复的那一次试验。
+
+- **原文证据** 七项任务、三个检查点共 419 次 Franka 试验。五个世界模型闭环逐次判断与真机一致率为 47.5%–52.3%，固定布局的真机重复试验之间为 71.4%。
+- **对照** Narcissus (2612.26114)
+- **边界** 真机本身也有波动。闭环结果包含视频判分误差，五个模型均非 TensorOrbit。
+- **证据位置** §§3.3, 4.1–4.4, Table 3, Apps S4–S6
+- **下一步** 真机重复测试，检查两边会接受哪些相同的程序修改。
+
 ### [StreamRUA](https://arxiv.org/html/2612.26902v2#S4.T5) · A · L2
 
 v2 扩展跨仿真器和双臂对照。固定思考档位再比较改令响应，能把本地监控与流式下发的作用拆开。
@@ -1614,6 +1686,16 @@ Agent 可以编写生成训练起点的程序。接触和受力状态会改变�
 - **边界** 每个任务每种条件只运行一次。未计重建和生成记录的时间，不能估计稳定成功率或总成本。
 - **证据位置** §§4.3, 5.3, Table 2, App. F
 - **下一步** 在配对初态下重复比较真机、仿真和等长度无关记录，计入生成成本。
+
+### [Rehearsal · Saros](https://arxiv.org/html/2612.34257v1#S6.T3) · A · L2
+
+固定策略更新算法后，预测更准的模型可能训练出更差的控制器。
+
+- **原文证据** RoboCasa 中 Cosmos3-Edge 四项预测指标均优于 GigaWorld-1 Pro。做完 100 次 VLA-MBPO 更新，两者训练出的策略成功率分别为 50.72% 和 54.08%。Saros 从相同的 39.44% 起点达到 56.96%。
+- **对照** World-model RL (2612.35592)
+- **边界** 受控对照只在仿真中做，真机部分也改了学习方法。
+- **证据位置** §§4.1, 5, 6.2.4, 6.4–5, Tables 1, 3, 5
+- **下一步** 固定修改程序的智能体，只换模拟器，再做独立真机测试。
 
 ### [TreeHarness](https://arxiv.org/html/2612.34417v1#S4.T1) · A · L2
 
@@ -1975,11 +2057,21 @@ Agent 从视频构造任务，用世界模型试跑筛选。逐题真机结果�
 - **证据位置** How we tested · Results · Comparing LLM Agents across environments · Comparing the two simulation clocks · audit/robodeploy-results.txt
 - **下一步** 补齐逐次数据和缺测原因，按目标工位检验选出的系统在真机上表现如何。
 
+### [TensorAxiom](https://research.tensorworld.com/blog/tensoraxiom?lang=en#applications-industry-level-precision) · A · L3
+
+共享物理模型经逐任务微调后预测物理场。公开分数可以检验场预测精度，机器人仿真的开发价值则需要另一项实验。
+
+- **原文证据** 复算 30 项，每项相对 L2 误差均最低。先逐项与从头训练比较再取中位数，降幅为 39.3%。PET-Grasp 衡量瓶身应力，RoboCFD-4D 衡量流体速度。
+- **对照** Metamorphysics (2612.29337)
+- **边界** 核查对象是已公布的分项指标。作者称该模型支撑 TensorOrbit，未公开连接方式或单独测量对控制的贡献。
+- **证据位置** §§3.2–3.3, 4.2–4.3, 5.2–5.3, 6.2 · benchmarks JSON
+- **下一步** 固定控制程序，检查物理场误差会怎样改变对真机抓稳、滑脱和释放的预测。
+
 ## 本轮增量
 
 新增和修订按节点计数。资料关联到主工作后只占一个阅读名额。
 
-### 论文 · 89
+### 论文 · 99
 
 - 新增 · A · L3 · [DeployBench (Factory)](https://robotdeploybench.org/)
 - 新增 · A · L3 · [RoboDeploy-0](https://www.midcentury.xyz/blog/robodeploy-0)
@@ -2070,8 +2162,18 @@ Agent 从视频构造任务，用世界模型试跑筛选。逐题真机结果�
 - 新增 · B · L3 · [Belief-grounded reasoning](https://arxiv.org/abs/2612.37187v1)
 - 新增 · B · L2 · [R2S-Eval](https://arxiv.org/abs/2609.03276v1)
 - 新增 · B · L2 · [Soft-body Real2Sim-Eval](https://arxiv.org/abs/2511.04665v2)
+- 新增 · S · L3 · [TensorOrbit](https://research.tensorworld.com/blog/tensororbit?lang=en)
+- 新增 · A · L3 · [TensorAxiom](https://research.tensorworld.com/blog/tensoraxiom?lang=en)
+- 新增 · A · L2 · [RoboAuto](https://arxiv.org/abs/2610.36533v1)
+- 新增 · A · L2 · [Code-as-Policy retry study](https://arxiv.org/abs/2611.06863v1)
+- 新增 · A · L2 · [TwinTrial](https://arxiv.org/abs/2612.26425v1)
+- 新增 · B · L2 · [ProWorld](https://arxiv.org/abs/2610.15294v1)
+- 新增 · A · L2 · [Rehearsal · Saros](https://arxiv.org/abs/2612.34257v1)
+- 新增 · B · L2 · [SlotWorld](https://arxiv.org/abs/2612.32619v1)
+- 新增 · B · L2 · [CLASH](https://arxiv.org/abs/2602.18707v2)
+- 新增 · B · L2 · [PneuTac](https://arxiv.org/abs/2609.38418v1)
 
-### 其他资料 · 52
+### 其他资料 · 56
 
 - 新增 · 关联至 DeployBench (Factory) · [DeployBench · Scoring](https://github.com/robotdeploybench/deploybench/tree/ec655214f80273fed32f7e6d9e24009c2787bba3)
 - 新增 · 关联至 DeployBench (Factory) · [DeployBench · Expert Dataset v1](https://huggingface.co/collections/murobotics/deploybench-expert-dataset-v1-6b22dada06fe4207fd9f5344)
@@ -2125,3 +2227,7 @@ Agent 从视频构造任务，用世界模型试跑筛选。逐题真机结果�
 - 新增 · 关联至 RUA-Arena · [RUA-Arena · Custom harness](https://github.com/xwzhang221/RUA-Arena/blob/584890f13ae267666bf3018e0b3cd89fa7b4870e/rua_arena/harness/harness_api.py#L45-L79)
 - 新增 · 关联至 Robota-PD · [Robota-PD · PEAR replication](https://github.com/robota-ai/robota-pd/blob/e7aba556728a79a6d2b3c063b8c1cb9a0b149552/index.html#L309-L324)
 - 新增 · 关联至 PRIORA · [PRIORA · Final action](https://github.com/EchO-NN/PRIORA/blob/569ecdae667296238d2df0dbd94f9b3af722b078/priora/robocoliseum/finish.py#L1-L25)
+- 新增 · 关联至 TensorOrbit · [TensorOrbit · program revisions](https://tensorworld-blog.cdn.bcebos.com/blog/_files/content/orbit/v1.0/3417cf210e1897f9cbb8f95e88b29367123e9326/assets/development-v27/zipper/console.json?v=183ddaf5f808)
+- 新增 · 关联至 TensorOrbit · [TensorOrbit · action trajectories](https://research.tensorworld.com/blog/tensororbit?lang=en#fine-grained-action-control)
+- 新增 · 关联至 TensorAxiom · [TensorAxiom · field errors](https://research.tensorworld.com/blog/tensoraxiom?lang=en#errorTitle)
+- 新增 · 关联至 SlotWorld · [SlotWorld · air hockey referee](https://github.com/slotworld/slotworld/blob/0311a0876fe51c34de1fd17048e0b75d2fc2c6d4/slotworld/airhockey/env.py#L211-L268)

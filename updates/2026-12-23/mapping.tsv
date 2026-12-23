@@ -140,3 +140,17 @@ PyRUA-Lean · GitHub	github-dagroup-pku-pyrua-lean	PyRUA-Lean · GitHub	revised	
 RUA-Arena · Custom harness	arena-adapter	RUA-Arena · Custom harness	added	code	https://github.com/xwzhang221/RUA-Arena/blob/584890f13ae267666bf3018e0b3cd89fa7b4870e/rua_arena/harness/harness_api.py#L45-L79
 Robota-PD · PEAR replication	robota-pd-replay	Robota-PD · PEAR replication	added	data	https://github.com/robota-ai/robota-pd/blob/e7aba556728a79a6d2b3c063b8c1cb9a0b149552/index.html#L309-L324
 PRIORA · Final action	priora-execution	PRIORA · Final action	added	code	https://github.com/EchO-NN/PRIORA/blob/569ecdae667296238d2df0dbd94f9b3af722b078/priora/robocoliseum/finish.py#L1-L25
+TensorOrbit	tensororbit	TensorOrbit	added	paper	https://research.tensorworld.com/blog/tensororbit?lang=en
+TensorAxiom	tensoraxiom	TensorAxiom	added	paper	https://research.tensorworld.com/blog/tensoraxiom?lang=en
+RoboAuto	2610.36533	RoboAuto	added	paper	https://arxiv.org/abs/2610.36533v1
+Code-as-Policy retry study	2611.06863	Code-as-Policy retry study	added	paper	https://arxiv.org/abs/2611.06863v1
+TwinTrial	2612.26425	TwinTrial	added	paper	https://arxiv.org/abs/2612.26425v1
+ProWorld	2610.15294	ProWorld	added	paper	https://arxiv.org/abs/2610.15294v1
+Rehearsal · Saros	2612.34257	Rehearsal · Saros	added	paper	https://arxiv.org/abs/2612.34257v1
+SlotWorld	2612.32619	SlotWorld	added	paper	https://arxiv.org/abs/2612.32619v1
+CLASH	2602.18707	CLASH	added	paper	https://arxiv.org/abs/2602.18707v2
+PneuTac	2609.38418	PneuTac	added	paper	https://arxiv.org/abs/2609.38418v1
+TensorOrbit · program revisions	orbit-replays	TensorOrbit · program revisions	added	demo	https://tensorworld-blog.cdn.bcebos.com/blog/_files/content/orbit/v1.0/3417cf210e1897f9cbb8f95e88b29367123e9326/assets/development-v27/zipper/console.json?v=183ddaf5f808
+TensorOrbit · action trajectories	orbit-trajectories	TensorOrbit · action trajectories	added	data	https://research.tensorworld.com/blog/tensororbit?lang=en#fine-grained-action-control
+TensorAxiom · field errors	axiom-scores	TensorAxiom · field errors	added	data	https://research.tensorworld.com/blog/tensoraxiom?lang=en#errorTitle
+SlotWorld · air hockey referee	slotworld-referee	SlotWorld · air hockey referee	added	code	https://github.com/slotworld/slotworld/blob/0311a0876fe51c34de1fd17048e0b75d2fc2c6d4/slotworld/airhockey/env.py#L211-L268
