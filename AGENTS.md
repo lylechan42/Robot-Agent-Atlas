@@ -38,7 +38,20 @@ python3 -m unittest discover -s scripts
 After the first build of a new batch, freeze `communities.tsv`, `paper-reviews.tsv` and `rating-history.tsv` from `data/` in that batch. Repeat the checks. Resolve historical discrepancies through the review process and preserve the published record.
 
 8. Summarize additions, revisions, changed and retained grades, budget exceptions, open questions and one to three recommended readings. Refresh the date, counts and links in [README.md](README.md) and the [notes index](updates/README.md). Include both generated pages and the current exports.
-9. Review the diff for private information, local paths, access tokens, internal URLs and redistribution restrictions. Summarize the changes and test results for a pull request. Publishing, changing remotes or sending changes to a hosting service requires a separate explicit request.
+9. Review the complete diff, including generated files, for private information, local paths, access tokens, internal URLs and redistribution restrictions. Follow the delivery rules below.
+
+## Deliver a Research Graph update
+
+Check `git config --local --bool --get atlas.autoPush`. When it returns `true`, automatically commit and push each verified Research Graph update without asking again. Honor any exception in the current request.
+
+Only enable this clone-local setting with the owner's explicit authorization for recurring pushes. If the setting is absent or false, summarize the changes and checks for a pull request and require an explicit request before pushing.
+
+- Finish the applicable review, build and test checks. Skip empty updates. Stage only this update, inspect the staged diff and run `git diff --cached --check`. Use the owner's public GitHub noreply identity for automated commits.
+- Confirm the branch is `main` and the only push URL from `git remote get-url --push --all origin` is `https://github.com/lylechan42/Robot-Agent-Atlas.git`. Check that the outgoing commits contain only the requested update.
+- Run `git push origin HEAD:refs/heads/main`. Never force-push. If checks fail, the target differs or the histories conflict, leave the changes intact and report the blocker.
+- Compare `git ls-remote --exit-code origin refs/heads/main` with `git rev-parse HEAD`. Report the verified commit link and check results, or explain what remains unverified.
+
+Keep lookups, discussions and screening read-only. Changing remotes, deploying GitHub Pages and other publication actions require a separate explicit request.
 
 ## Data and rendering
 
