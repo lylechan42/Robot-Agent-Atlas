@@ -21,3 +21,44 @@ RebarSim	2609.20477	RebarSim	added	paper	https://arxiv.org/abs/2609.20477v1
 X2Real	2609.27449	X2Real	added	paper	https://arxiv.org/abs/2609.27449v3
 RoboRAS · SAEP sampler	roboras-saep	RoboRAS · SAEP sampler	added	code	https://github.com/Roboparty/RoboRAS/tree/af4e386d1d536855fa72247562b06811b9031a9d
 FrankaTwin · Sys-ID	frankatwin-sysid	FrankaTwin · Sys-ID	added	code	https://github.com/tsrobcvai/frankatwin/tree/acf16009c09c99c9a2bb86050b57eb248982ba9f
+RUA-RSI	rua-rsi	RUA-RSI	added	paper	https://rua-rsi.github.io/
+Raiden	2612.36361	Raiden	added	paper	https://arxiv.org/abs/2612.36361v1
+World-model RL	2612.35592	World-model RL	added	paper	https://arxiv.org/abs/2612.35592v1
+VSAP	2612.36946	VSAP	added	paper	https://arxiv.org/abs/2612.36946v1
+HiPhys-RSI	2612.35965	HiPhys-RSI	added	paper	https://arxiv.org/abs/2612.35965v1
+AgenDexGrasp	2612.37328	AgenDexGrasp	added	paper	https://arxiv.org/abs/2612.37328v1
+LongRua-Mech	2612.36158	LongRua-Mech	added	paper	https://arxiv.org/abs/2612.36158v1
+ForceDuplex	2612.36391	ForceDuplex	added	paper	https://arxiv.org/abs/2612.36391v1
+Visual reward audit	2612.36350	Visual reward audit	added	paper	https://arxiv.org/abs/2612.36350v1
+Demonstration repair	2612.36489	Demonstration repair	added	paper	https://arxiv.org/abs/2612.36489v1
+CoMeBench	2612.36576	CoMeBench	added	paper	https://arxiv.org/abs/2612.36576v1
+TempoPlan	2612.36513	TempoPlan	added	paper	https://arxiv.org/abs/2612.36513v1
+HomeBody	2612.36163	HomeBody	added	paper	https://arxiv.org/abs/2612.36163v1
+Ultrasound phantom	2612.37225	Ultrasound phantom	added	paper	https://arxiv.org/abs/2612.37225v1
+FlashRobo	2612.36461	FlashRobo	added	paper	https://arxiv.org/abs/2612.36461v1
+Robota-PD	robota-pd	Robota-PD	added	paper	https://robota-ai.github.io/robota-pd/
+StreamingRUA	zenodo-25306657	StreamingRUA	revised	paper	https://arxiv.org/abs/2612.37232v1
+RPG	2610.02204	RPG	revised	paper	https://arxiv.org/abs/2610.02204v2
+H2E	2611.16246	H2E	revised	paper	https://arxiv.org/abs/2611.16246v5
+Smoke Before Fire	2612.24820	Smoke Before Fire	revised	paper	https://arxiv.org/abs/2612.24820v3
+COHERE	2612.27471	COHERE	revised	paper	https://arxiv.org/abs/2612.27471v2
+Etak	2612.30218	Etak	revised	paper	https://arxiv.org/abs/2612.30218v2
+LOGIC	2612.30258	LOGIC	revised	paper	https://arxiv.org/abs/2612.30258v2
+TSAF	2612.32909	TSAF	revised	paper	https://arxiv.org/abs/2612.32909v2
+RUA-RSI · Practice worlds	rua-rsi-code	RUA-RSI · Practice worlds	added	code	https://github.com/RUA-RSI/RUA-RSI/blob/07e5c33ca566e1078cfd23cf9a808532e1c3799f/rua_rsi/continual.py
+Raiden-Sim	raiden-sim	Raiden-Sim	added	code	https://github.com/TRI-ML/raiden-sim/blob/07f9be16cc6e1dc1b325002f7eb8b5718d6049f9/raiden_sim/policy/episode.py
+LongRua-Mech · Runtime	longrua-code	LongRua-Mech · Runtime	added	code	https://github.com/LongShine-AI-Research/LongRua-Mech/blob/c08eb533495f5f38e37a67e9681c08d052bcfe67/src/longmech/evidence/verify.py
+FlashRobo · Length reward	flashrobo-code	FlashRobo · Length reward	added	code	https://github.com/xiyuanyang45/FlashRobo/blob/a49d1bcf43bcba869a949ce69043b6bf63616cfa/1_post_training/flashrobo_rl/trainer/length_reward.py
+TempoPlan · Frozen batches	tempoplan-code	TempoPlan · Frozen batches	added	code	https://github.com/hbhuiyou/TempoPlan/blob/93acc6ab760ff86e171918fdfe0d9f353b5e9b7f/docs/TEST_BATCHES.md
+PRIME · Evaluation	prime-runtime	PRIME · Evaluation	added	code	https://github.com/UMass-Embodied-AGI/PRIME/blob/3fe253a9ec890403ad6899efe1576d9e7d6c6a03/configs/eval/libero.json
+AuroRUA · Evaluation	auro-rua-code	AuroRUA · Evaluation	added	code	https://github.com/ruili3/auro-rua/blob/9f91346d978fab1568737229beede8115c517b1b/aurorua/eval/episode.py
+RDUA · Co-design	rdua-code	RDUA · Co-design	added	code	https://github.com/MobileLLM/RDUA/tree/061b3b8390da5efa3c354ec17f7ac6ac4e052c03
+Self-Shot · Grasp interval	self-shot-window	Self-Shot · Grasp interval	added	code	https://github.com/ai-nuts/self-shot-code/blob/b6e0a8f79ca3e0b8d12678d16d76c4d30435f608/src/selfshot/recording.py
+Datum · LIBERO	datum-libero	Datum · LIBERO	added	data	https://huggingface.co/datasets/benni23/Datum-LIBERO/blob/0953836e71e361956720cdca9ffda728e8286209/README.md
+OAR · PEAR LIBERO	oar-pear-libero	OAR · PEAR LIBERO	added	data	https://huggingface.co/datasets/open-agentic-robotics/OpenAgenticRobotics/tree/8559eee98ad5e8ae9ed1176d8c3af5e5a017bdd0/sources/pear-libero
+OAR · FastRUA	oar-fast-rua	OAR · FastRUA	added	data	https://huggingface.co/datasets/open-agentic-robotics/OpenAgenticRobotics/tree/8559eee98ad5e8ae9ed1176d8c3af5e5a017bdd0/sources/ora
+Duplex C2	duplex-c2	Duplex C2	revised	data	https://huggingface.co/datasets/robot-duplex-agent/robot-duplex-agent-c2-data/blob/336e8baf33fa90594e83c8677e4bfc72b10d05b1/20261222T1351Z-dataset/dataset/rda/libero-events/episodes.json
+Duplex C2 · Attempts	duplex-c2-attempts	Duplex C2 · Attempts	added	data	https://huggingface.co/datasets/robot-duplex-agent/robot-duplex-agent-c2-episodes/tree/a736e40cda3b600fb07556d51576bec67c1cf1bf
+World-RUA-4B	world-rua-4b	World-RUA-4B	revised	code	https://huggingface.co/TuWaveGod/World-RUA-4B/tree/bb22ceaef3c10172b9ca3c75ae0edb3dd0655f10/models/formal-v1/World-RUA-4B/checkpoint-1816
+RoboAide	roboaide	RoboAide	revised	benchmark	https://github.com/changxuanfan/RoboAide/tree/68ad307133a84bb83980bc9fb0348bcd8ef88a2a
+SkyRUA	github-hexafuture-skyrua	SkyRUA	revised	code	https://github.com/HexaFuture/SkyRUA/tree/4d86621b3f9a926e8e60eb4e565ba274573aae50

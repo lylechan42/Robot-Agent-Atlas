@@ -85,7 +85,14 @@ async function check(browser, lang) {
   await page.keyboard.press('Enter');
   await loc('peek').waitFor();
   await loc('back').click();
+  const mapCoordinates=()=>loc('plot').locator('.rn-node>circle:first-of-type').evaluateAll(nodes=>
+    nodes.map(n=>[n.getAttribute('cx'),n.getAttribute('cy')]));
+  const grouped=await mapCoordinates();
+  assert.ok(grouped.length>32);
   await loc('layout').click();
+  const original=await mapCoordinates();
+  assert.equal(original.length,grouped.length);
+  assert.notDeepEqual(original,grouped);
   assert.equal(await loc('layout').getAttribute('aria-pressed'),'true');
   await loc('in').click();
   assert.equal(await loc('fit').textContent(),'150%');
@@ -127,7 +134,9 @@ async function check(browser, lang) {
   await page.locator('.ra-cta').click();
   const articleUrl=page.url();
   assert.match(articleUrl,/section=journal/);
-  assert.match(await loc('article').locator('h2').innerText(),/DeployBench/);
+  const notes=JSON.parse(await loc('journal-data').textContent());
+  assert.equal(new URL(articleUrl).searchParams.get('note'),notes[0].key);
+  assert.equal(await loc('article').locator('h2').innerText(),notes[0].title);
   await page.reload();
   await loc('article').waitFor();
   await snap('article');
@@ -137,7 +146,7 @@ async function check(browser, lang) {
   assert.match(await loc('article').locator('h2').innerText(),/RoboRAS/);
   await loc('toc').locator('[data-go=journal]').click();
   const articles=await loc('cover').locator('[data-article]').count()+1;
-  assert.ok(articles>=9);
+  assert.equal(articles,notes.length);
   await page.locator('.ra-cta').click();
   const visited=new Set();
   for(let i=0;i<articles;i++){

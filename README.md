@@ -6,16 +6,16 @@
 
 Follow a robot learning result from a point on the map to its experimental setup, its closest comparisons and the evidence that might change its rating. Each paper has a short review in English and Chinese.
 
-**23 December 2026** · 565 papers and technical reports · 200 related resources · 1,770 citations within the collection · 203 reassessments
+**23 December 2026** · 581 papers and technical reports · 213 related resources · 1,885 citations within the collection · 252 reassessments
 
 ## Explore the Atlas
 
-Try [RoboRAS in the reader](https://lylechan42.github.io/Robot-Agent-Atlas/?section=library&paper=2612.12589) or [the DeployBench field note](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-23%2Fbrief). The [desktop map](docs/atlas.png) groups papers into eight research communities. The [reading list](data/reading.md) is also available as plain Markdown.
+Try [Raiden in the reader](https://lylechan42.github.io/Robot-Agent-Atlas/?section=library&paper=2612.36361) or [the rehearsal field note](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-23%2Frehearsal). The [desktop map](docs/atlas.png) groups papers into seven research communities. The [reading list](data/reading.md) is also available as plain Markdown.
 
-For offline use, extract the ZIP and open `research-graph.html` in a browser. Each page contains the map, the paper library and nine [field notes](updates/README.md). Keep `research-graph-zh.html` beside it to switch languages without losing the current selection or filters. Keep the repository folders to open local audit files. External sources need an internet connection.
+For offline use, extract the ZIP and open `research-graph.html` in a browser. Each page contains the map, the paper library and ten [field notes](updates/README.md). Keep `research-graph-zh.html` beside it to switch languages without losing the current selection or filters. Keep the repository folders to open local audit files. External sources need an internet connection.
 
-- **Map** opens with 132 papers in the **S + A** view. Choose **Full library** for all 765 entries, including code and datasets. Rings mark S papers. Select a node to explore its references or open the paper in **Library**. **Original layout** restores the saved graph coordinates.
-- **Library** lists 565 papers and reports. Switch between **Overview**, **Evidence** and **Related** to compare results, inspect limitations and follow changes in priority. On a phone, use **All papers** to open the list.
+- **Map** opens with 143 papers in the **S + A** view. Choose **Full library** for all 794 entries, including code and datasets. Rings mark S papers. Select a node to explore its references or open the paper in **Library**. **Original layout** restores the saved graph coordinates.
+- **Library** lists 581 papers and reports. Switch between **Overview**, **Evidence** and **Related** to compare results, inspect limitations and follow changes in priority. On a phone, use **All papers** to open the list.
 - **Journal** connects each field note to its sources and its place on the map. Select a title in the date index or search for a project.
 
 Press `/` to search the current view. When the map has keyboard focus, use the arrow keys to move between nodes and Enter to open one. The browser address records your selection. Existing links such as `?node=2612.12589` still open the named node.
@@ -24,6 +24,7 @@ Press `/` to search the current view. When the map has keyboard focus, use the a
 
 | If you want to know… | Start here | What to compare |
 | --- | --- | --- |
+| Does simulation practice help the next task? | [RUA-RSI and Raiden](updates/2026-12-23/rehearsal.md) | Compare preparation time, cross-task carryover and real student performance. |
 | How does hardware calibration change simulated training? | [RoboRAS](updates/2026-12-23/roboras.md) | Keep the variances fixed and inspect what correlations change. |
 | What counts as progress when no robot finishes an order? | [DeployBench](updates/2026-12-23/brief.md) | Compare retained parts, complete orders and throughput. |
 | Can a program pass a regression check and lose a skill? | [RoboAgentLab](updates/2026-12-22/roboagentlab.md) | Follow the change from B to A and inspect the individual test cases. |
@@ -36,9 +37,9 @@ Reading priority reflects how much a paper changes the evidence for a research q
 
 | Priority | When to read it | Papers |
 | --- | --- | ---: |
-| S | The result could change a research direction. | 27 |
-| A | The work offers a key method, independent check or counterexample. | 105 |
-| B | The work answers a narrower technical question. | 203 |
+| S | The result could change a research direction. | 29 |
+| A | The work offers a key method, independent check or counterexample. | 114 |
+| B | The work answers a narrower technical question. | 208 |
 | C | The work provides background or a related example. | 230 |
 
 Depth ranges from **L0** (discovered) and **L1** (abstract or project overview) through **L2** (paper and experimental conditions), **L3** (implementation or data checked) and **L4** (independent verification of a specific claim).

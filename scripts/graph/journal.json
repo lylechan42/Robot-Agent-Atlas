@@ -1,5 +1,50 @@
 [
   {
+    "path": "2026-12-23/rehearsal",
+    "node": "rua-rsi",
+    "section": "RUA-RSI · Raiden",
+    "en": [
+      "What survives rehearsal?",
+      "A robot can carry a procedure to the next scene, or its demonstrations can train a different policy. Each claim needs its own test."
+    ],
+    "zh": [
+      "预演之后，机器人带走了什么？",
+      "一套流程可以交给下一个任务，成功轨迹也能训练另一个策略。两种收益要分别验收。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        63.3,
+        67.8,
+        79.7,
+        83.6
+      ],
+      "en": {
+        "title": "Success on held-out scenes",
+        "caption": "640 simulated scenes per method",
+        "lead": "The four methods use the same model. Rehearsal adds preparation time. The separate 540-scene comparison tests what transfers across episodes.",
+        "labels": [
+          "One program",
+          "Live agent",
+          "Rehearsal",
+          "Prior + rehearsal"
+        ]
+      },
+      "zh": {
+        "title": "留出场景成功率",
+        "caption": "每种方法 640 个仿真场景",
+        "lead": "四组用同一模型，预演额外占用准备时间。跨回合积累的收益另用 540 个场景检验。",
+        "labels": [
+          "一次写完",
+          "在线执行",
+          "当前场景预演",
+          "通用经验加预演"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-23/brief",
     "node": "deploybench",
     "section": "DeployBench",

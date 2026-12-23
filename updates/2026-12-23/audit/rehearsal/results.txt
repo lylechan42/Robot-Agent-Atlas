@@ -1,0 +1,24 @@
+max100 development / R1 / R2 100 200 500 overlap dev-R1 / dev-R2 / R1-R2 0 0 0
+pro80 development / R1 / R2 80 160 160 overlap dev-R1 / dev-R2 / R1-R2 0 0 0
+plus112 development / R1 / R2 112 280 280 overlap dev-R1 / dev-R2 / R1-R2 0 0 0
+RUA-RSI scheduled first / second / both 640 940 1580
+Table 6 SFT / 16 / 64 / 256 / 1024 tasks
+successful trials of 1140 474 554 665 755 806
+columns 0 to 4 higher / equal / lower 144 56 28
+columns 3 to 4 higher / equal / lower 65 122 41
+pear-libero records / unique IDs 76081 76081
+scope and outcome [(('complete_episode', 'failure'), 17454), (('complete_episode', 'success'), 52516), (('episode_prefix', 'unknown'), 6111)]
+responses / parsed / acted 1211204 1204549 1203340
+without any executed step 57
+ora records / unique IDs 3557 3557
+scope and outcome [(('complete_episode', 'failure'), 800), (('complete_episode', 'success'), 2757)]
+Duplex C2 base scenario rows / trials / successes 1856 7424 6332
+Duplex C2 none scenario rows / trials / successes 1856 7424 4746
+original training episodes / frames 1693 273465
+base training episodes / frames 6332 1017140
+none training episodes / frames 4746 790238
+event absent / at start / inside 124 0 4622
+Robota-PD single example LIBERO-Spatial 6 15
+pear_xhigh turns / thinking tokens / steps / success 10 17348 153 True
+pear_low turns / thinking tokens / steps / success 11 13379 220 False
+robota_fast turns / thinking tokens / steps / success 9 2103 154 True

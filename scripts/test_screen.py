@@ -26,6 +26,15 @@ class ScreeningTest(unittest.TestCase):
         self.assertIn('2601.12345v10', revised[0])
         self.assertIn('Check the budget.', revised[0])
 
+    def test_preprint_keeps_the_original_project_id(self):
+        reviews = {'project-id': {'source': 'https://arxiv.org/html/2601.12345v1#S1',
+                                  'next_en': 'Recheck the paired comparison.'}}
+        self.assertEqual(queues(parse_feed(feed(entry('2601.12345', 1))), reviews, set()), ([], []))
+        new, revised = queues(parse_feed(feed(entry('2601.12345', 2))), reviews, set())
+        self.assertEqual(new, [])
+        self.assertEqual(len(revised), 1)
+        self.assertIn('Recheck the paired comparison.', revised[0])
+
     def test_invalid_responses_do_not_look_like_empty_searches(self):
         for invalid in (b'<html/>', b'<!DOCTYPE feed><feed/>', feed('<entry><title>Error</title></entry>')):
             with self.assertRaises(ValueError):

@@ -34,6 +34,7 @@ const briefNames=new Map([
  ['Agent harnesses & generalization',tr('智能体框架','Agent frameworks')],
  ['Long-horizon control & task evaluation',tr('长程任务','Long-horizon tasks')],
  ['Skill development & simulation',tr('技能开发','Skill development')],
+ ['Skill development & experience reuse',tr('技能与经验复用','Skills & experience')],
  ['RUA orchestration & post-training',tr('任务编排','Orchestration')],
  ['Experience reuse & self-evolution',tr('自演化','Self-evolution')],
  ['World reconstruction & sim-to-real transfer',tr('仿真迁移','Sim-to-real')],
@@ -42,7 +43,8 @@ const briefNames=new Map([
 ]);
 const shortNames=names.map((n,i)=>briefNames.get(n[1])||groupNames[i]);
 const unassigned=tr('未标注','Unassigned'),other=tr('其他资料','Other sources');
-const palette=['#3679c8','#008378','#8659bf','#ce4a77','#de7027','#1895ab','#aa841d','#596f96','#923e73'].slice(0,groupNames.length);
+const swatches=['#3679c8','#008378','#8659bf','#ce4a77','#de7027','#1895ab','#aa841d','#596f96','#923e73'];
+const palette=groupNames.map((_,i)=>swatches[i]||'hsl('+Math.round(i*137.508%360)+' 57% 42%)');
 const muted='#adb8c0';
 const groupOf=i=>N[i].group<0?groupNames.length:N[i].group;
 const roleKeys=['RUA','RDA'],simKeys=['Sim Infra','SDG','Evaluation'];
@@ -374,7 +376,7 @@ function updateMenu(){
    b.replaceChildren(caption,icon(recent?'back':'arrow'));
    $('update').append(b);
   }
-  const favorites=[...(scope.value===currentBatch?['2612.29497','2612.30130','rua-arena','robodojo-22x50']:[]),...(grade.value==='all'?[]:['2612.29497','2612.30130','rua-arena','2612.29980','2612.17172','2611.41846','2612.13193','2612.25287','2611.08318']),"supersonic-2026","robodojo-22x50","dextutor","real2prim2real","2612.28589","robolumine","2612.16207","simple-rua-onetn","repo-airdive","oar-efe","2610.22496","2612.13193","2612.28817","repo-roboparty-skydive","2611.41846","2612.07934","2612.25287","2612.00957","2612.26114"].map(id=>ids.get(id));
+  const favorites=[...(scope.value===currentBatch||grade.value!=='all'?['rua-rsi','2612.36361','zenodo-25306657','2612.36946']:[]),...(grade.value==='all'?[]:['2612.29497','2612.30130','rua-arena','2612.29980','2612.17172','2611.41846','2612.13193','2612.25287','2611.08318']),"supersonic-2026","robodojo-22x50","dextutor","real2prim2real","2612.28589","robolumine","2612.16207","simple-rua-onetn","repo-airdive","oar-efe","2610.22496","2612.13193","2612.28817","repo-roboparty-skydive","2611.41846","2612.07934","2612.25287","2612.00957","2612.26114"].map(id=>ids.get(id));
   const options=query?lookup:Array.from(new Set([...favorites,...lookup])).filter(i=>lookup.includes(i));
   if(options.length){
    picks.append(create('span','',query?tr('匹配','Matches'):tr('快速查看','Explore')));
@@ -576,16 +578,24 @@ function overviewMap(svg,w,h){
  };
  const xMap=fitRange(0),yMap=fitRange(1);
  // Separate dense communities on screen without changing any saved positions or links.
- const spaced=!originalLayout && active.length>32 && groupNames.length===8;
- const anchors=[[.32,.19],[.225,.565],[.76,.23],[.48,.8],[.51,.38],[.80,.715],[.086,.25],[.204,.885],[.46,.53]];
- const stat=anchors.map(()=>({count:0,slot:0}));
- for(const i of active)if(spaced)stat[groupOf(i)].count++;
+ const spaced=!originalLayout && active.length>32;
+ // Include the separate sources group and let filtered-out communities give up their space.
+ const stat=Array.from({length:groupNames.length+1},()=>({count:0,slot:0}));
+ if(spaced){
+  for(const i of active)stat[groupOf(i)].count++;
+  const groups=stat.filter(g=>g.count).sort((a,b)=>b.count-a.count);
+  groups.forEach((g,i)=>{
+   // Give the largest group the center and spread the others around it.
+   const angle=(i-1)*2*Math.PI/Math.max(1,groups.length-1)-Math.PI/2;
+   g.center=i===0?[.5,.5]:[.5+.40*Math.cos(angle),.5+.38*Math.sin(angle)];
+  });
+ }
  const scale=Math.min(1.18,Math.max(.62,w/885)), dense=active.length>240;
  for(const i of active){
   const [x,y]=N[i].xy;
   let px=xMap(x),py=yMap(y);
   if(spaced){
-   const g=groupOf(i),[cx,cy]=anchors[g],group=stat[g],k=group.slot++;
+   const g=groupOf(i),group=stat[g],[cx,cy]=group.center,k=group.slot++;
    const angle=2.39996*k+3.73*g;
    const radius=Math.min(.205,.067+.10*Math.sqrt(group.count/(dense?115:25)))*Math.sqrt((k+.4)/group.count);
    const blend=dense?.27:.17;
@@ -669,7 +679,7 @@ function overviewMap(svg,w,h){
  }
  const choices=active.filter(i=>{const a=points.get(i);return spotMatch(i)&&a.x>0&&a.x<w&&a.y>0&&a.y<h}),first=new Set();
  for(const i of choices)if(!first.has(groupOf(i)))first.add(groupOf(i));
- const pinned=(filtered?['rua-arena','2612.12589','2612.29497','2611.39431','2612.25287','2612.33800','2612.13193','2612.33436']:['dextutor','real2prim2real']).map(id=>ids.get(id)).filter(i=>choices.includes(i));
+ const pinned=(filtered?['rua-rsi','2612.36361','rua-arena','2612.12589','2612.29497','2611.39431','2612.25287','2612.33800','2612.13193','2612.33436']:['dextutor','real2prim2real']).map(id=>ids.get(id)).filter(i=>choices.includes(i));
  const leaders=[...pinned,...[...first].map(g=>choices.find(i=>groupOf(i)===g))];
  const budget=small?8:choices.length<34?34:filtered?15:14;
  const list=[...new Set([...leaders,...choices])].slice(0,spaced?budget*4:budget);
@@ -809,7 +819,7 @@ window.addEventListener('pointercancel',endPan);
 
 function paint(){
  const w=Math.floor(holder.getBoundingClientRect().width);if(w<1)return;
- $('layout').hidden=cur>=0||visible.length<=32||groupNames.length!==8;
+ $('layout').hidden=cur>=0||visible.length<=32;
  $('layout').setAttribute('aria-pressed',originalLayout);
  $('layout-text').textContent=originalLayout?tr('社区布局','Group clusters'):tr('原始布局','Original layout');
  $('layout').setAttribute('aria-label',$('layout-text').textContent);

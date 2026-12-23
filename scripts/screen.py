@@ -51,6 +51,12 @@ def parse_feed(raw):
 
 
 def queues(entries, reviews, reserved):
+    # A project first published outside arXiv keeps its original Atlas ID.
+    by_source = {}
+    for review in reviews.values():
+        source_id = re.match(r'https://arxiv\.org/(?:abs|html|pdf)/(\d{4}\.\d{5})v\d+\b', review['source'])
+        if source_id:
+            by_source[source_id[1]] = review
     new, revised = [], []
     for key, (version, changed, title) in sorted(entries.items(), key=lambda item: item[1][1], reverse=True):
         if key in reserved:
@@ -59,7 +65,7 @@ def queues(entries, reviews, reserved):
         # Titles are external text. Keep them inside a code span, even in a public Actions summary.
         safe_title = title.replace('`', "'").replace('@', '＠')
         row = f'- [{ref}](https://arxiv.org/abs/{ref}) · {changed} · `{safe_title}`'
-        prior = reviews.get(key)
+        prior = reviews.get(key) or by_source.get(key)
         if prior is None:
             new.append(row)
         else:

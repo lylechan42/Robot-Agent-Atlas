@@ -1,0 +1,34 @@
+source	query	matches	rows_inspected
+GitHub	"""robot-use agent"" in:readme pushed:>=2026-12-22T12:40:29Z fork:false is:public"	73	73
+GitHub	"""robot-dev"" ""agent"" in:readme pushed:>=2026-12-22T12:40:29Z fork:false is:public"	14	14
+GitHub	"""robot development agent"" in:readme pushed:>=2026-12-22T12:40:29Z fork:false is:public"	1	1
+GitHub	"""RoboDojo"" in:readme pushed:>=2026-12-22T12:40:29Z fork:false is:public"	75	75
+GitHub	"""robot"" ""self-improvement"" ""skill"" in:readme pushed:>=2026-12-22T12:40:29Z fork:false is:public"	160	100
+GitHub	"""robot"" ""agent"" ""simulation"" ""manipulation"" in:readme pushed:>=2026-12-22T12:40:29Z fork:false is:public"	358	100
+GitHub	"""robot"" ""evaluation"" ""real2sim"" in:readme pushed:>=2026-12-22T12:40:29Z fork:false is:public"	32	32
+GitHub	"""agent"" ""robotics"" ""sandbox"" in:readme pushed:>=2026-12-22T12:40:29Z fork:false is:public"	1048	100
+GitHub	"""robot agent"" in:name,description,topics pushed:>=2026-12-22T12:40:29Z fork:false is:public"	13	13
+GitHub	"""RUA"" ""robot"" in:readme pushed:>=2026-12-22T12:40:29Z fork:false is:public"	116	100
+GitHub	"""skydive"" ""robot"" in:readme pushed:>=2026-12-22T12:40:29Z fork:false is:public"	97	97
+Hugging Face datasets	LiveRUA		0
+Hugging Face datasets	RUA-Arena		0
+Hugging Face datasets	RoboNemesis		0
+Hugging Face datasets	RoboRAS		0
+Hugging Face datasets	Sim2Real		40
+Hugging Face datasets	agentic robotics		13
+Hugging Face datasets	manipulation		40
+Hugging Face datasets	real2sim		35
+Hugging Face datasets	roboagentlab		2
+Hugging Face datasets	robodojo		40
+Hugging Face datasets	robot-dev		3
+Hugging Face datasets	robot-use		13
+Hugging Face datasets	robot agent		18
+Hugging Face datasets	robotic agent		0
+Hugging Face datasets	self-improvement		6
+Hugging Face models	LiveRUA		1
+Hugging Face models	RUA		40
+Hugging Face models	RoboDojo		40
+Hugging Face models	RoboNemesis		0
+Hugging Face models	agentic robotics		14
+Hugging Face models	robot-use agent		0
+Hugging Face models	robot development		0
