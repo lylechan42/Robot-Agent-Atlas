@@ -1,5 +1,50 @@
 [
   {
+    "path": "2026-12-25/opensauce",
+    "node": "2612.17072",
+    "section": "OpenSauce",
+    "en": [
+      "When does sharing a robot skill help?",
+      "A transfer study and a counterexample across 23 tasks show why the choice of reference matters."
+    ],
+    "zh": [
+      "什么时候值得复用机器人技能？",
+      "九对迁移任务和一组 23 项任务的对照，揭示选择参考技能的代价。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        78.4,
+        85.6,
+        88.5,
+        74.6
+      ],
+      "en": {
+        "title": "Test success by task similarity",
+        "caption": "OpenSauce · 10 close and 9 unrelated targets. The 4 partial matches tie at 70%. Groups were assigned after testing.",
+        "lead": "Using one picking reference improves the closer group and hurts the unrelated group.",
+        "labels": [
+          "Close · no skill",
+          "Close · with skill",
+          "Unrelated · no skill",
+          "Unrelated · with skill"
+        ]
+      },
+      "zh": {
+        "title": "按任务相关性比较成功率",
+        "caption": "OpenSauce · 强相关 10 项，无关 9 项。部分相关的 4 项两组均为 70%。相关性为事后划分。",
+        "lead": "同一份抓放技能提高了强相关组的成功率，无关组则下降。",
+        "labels": [
+          "强相关 · 无参考",
+          "强相关 · 有参考",
+          "无关 · 无参考",
+          "无关 · 有参考"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-25/sdg",
     "node": "2612.01738",
     "section": "CAST · FOCUS · CuraEval",

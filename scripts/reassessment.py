@@ -11,6 +11,15 @@ SCOPE = 'trigger_id related_ids rationale'.split()
 REVIEW = 'node_id triggers before after date reason reason_en source locator'.split()
 EXPORT = ['snapshot', 'name', *REVIEW]
 MONTHLY = '@monthly'
+PORTFOLIO = '@scope'
+
+
+def trigger_name(key, nodes, lang):
+    if key == MONTHLY:
+        return '月度校准' if lang == 'zh' else 'Monthly calibration'
+    if key == PORTFOLIO:
+        return '全库复评' if lang == 'zh' else 'Full collection review'
+    return nodes.get(key, {}).get('name', key)
 
 
 def by_key(path, columns):
@@ -54,12 +63,11 @@ class Audit:
         result = defaultdict(dict)
         for key, note in self.significance.items():
             result[key]['significance'] = note['significance' if lang == 'zh' else 'significance_en']
-        monthly = '月度校准' if lang == 'zh' else 'Monthly calibration'
         for r in self.events:
             entry = {k: r[k] for k in ('snapshot', 'date', 'before', 'after', 'source', 'locator')}
             entry['reason'] = r['reason' if lang == 'zh' else 'reason_en']
             entry['triggers'] = [
-                {'id': t, 'name': monthly if t == MONTHLY else nodes.get(t, {}).get('name', t)}
+                {'id': t, 'name': trigger_name(t, nodes, lang)}
                 for t in r['triggers'].split()
             ]
             result[r['node_id']].setdefault('history', []).append(entry)
@@ -117,7 +125,7 @@ def relations(graph, previous, nodes, changes, notes, official, old_graph=(), ap
     return hard, hints
 
 
-def scope_for_batch(folder, hard, hints, old, nodes, audit, prepare, latest):
+def scope_for_batch(folder, hard, hints, old, nodes, audit, prepare, latest, *, originals):
     path = folder / 'impact.tsv'
     rows = by_key(path, SCOPE)
     missing = [t for t in hard if t not in rows]
@@ -125,6 +133,10 @@ def scope_for_batch(folder, hard, hints, old, nodes, audit, prepare, latest):
         write_rows(path, SCOPE, [dict(trigger_id=t, related_ids=' '.join(sorted(hard[t])))
                                  for t in missing], append=True)
         rows = by_key(path, SCOPE)
+    # Freeze the cohort at review time. Later additions on the same day are
+    # ordinary intake unless explicitly included in this review.
+    if PORTFOLIO in rows:
+        hard[PORTFOLIO] = set(old)
     unexpected = rows.keys() - hard.keys()
     if unexpected:
         audit.issues.append(f'{path} has triggers outside this batch {sorted(unexpected)}')
@@ -137,9 +149,10 @@ def scope_for_batch(folder, hard, hints, old, nodes, audit, prepare, latest):
             issues.append('Explain the selected comparisons or why none apply')
         if direct - selected:
             issues.append('Missing direct links to ' + ' '.join(sorted(direct - selected)))
-        if selected - old.keys():
-            issues.append('Expected previously graded papers ' + ' '.join(sorted(selected - old.keys())))
-        for k in (selected | direct) & old.keys():
+        eligible = old.keys() | originals.keys() if t == PORTFOLIO else old.keys()
+        if selected - eligible:
+            issues.append('Expected previously graded papers ' + ' '.join(sorted(selected - eligible)))
+        for k in (selected | direct) & eligible:
             required[k].add(t)
         if issues:
             audit.issues.append(f'{folder.name}/impact.tsv {t} ' + ', '.join(issues))
@@ -273,12 +286,26 @@ def audit_updates(folder, history, *, prepare=False):
             hard[MONTHLY] = {k for k, grade in old.items() if grade == 'S'}
             hints[MONTHLY] = {k for k, grade in old.items() if grade == 'A'}
         start = len(audit.issues)
-        required = scope_for_batch(batch, hard, hints, old, nodes, audit, prepare and latest, latest)
+        # A paper first published in this batch can already have a recorded
+        # priority when a full review takes place later that day.
+        portfolio = by_key(batch / 'impact.tsv', SCOPE).get(PORTFOLIO, {})
+        included = set(portfolio.get('related_ids', '').split())
+        originals = {}
+        for k in current:
+            r = active[k]
+            if r['snapshot'] != batch.name:
+                continue
+            if k in included and changes.get(k) == 'added':
+                originals[k] = r.get('initial_priority', current[k])
+            elif 'initial_priority' in r:
+                audit.issues.append(f'{stamp} same-day regrade for {k} requires intake in {PORTFOLIO}')
+        required = scope_for_batch(batch, hard, hints, old, nodes, audit, prepare and latest, latest,
+                                   originals=originals)
         scoped = len(audit.issues) == start
         for k in old.keys() - required.keys():
             if current.get(k) != old[k] or active[k]['snapshot'] == day.isoformat():
                 audit.issues.append(f'{stamp} new decision for {k} lacks a trigger and reassessment')
-        review_batch(batch, day, nodes, required, old, current, audit, prepare and latest and scoped, latest)
+        review_batch(batch, day, nodes, required, old | originals, current, audit, prepare and latest and scoped, latest)
         if not latest:
             compare_published(batch, active, audit)
         if len(audit.issues) == start:

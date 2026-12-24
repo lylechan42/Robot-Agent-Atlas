@@ -119,11 +119,11 @@ def decisions(history, day):
         reviewed = date.fromisoformat(r["date"])
         require(batch <= reviewed, "A decision cannot predate its snapshot")
         require(key and work and r["delta"] and r["source"], "Include both IDs, a rationale and a source")
-        require(action in {"adopt", "proposal", "attach", "exclude"}, "Unknown decision")
+        require(action in {"adopt", "proposal", "attach", "exclude", "regrade"}, "Unknown decision")
         require((key != work) == (action == "attach"), "Only attached resources use a distinct work ID")
         require(r["depth"] in {"L0", "L1", "L2", "L3", "L4"}, "Invalid verification depth")
         require(r["depth"] == "L0" or r["locator"], "Missing evidence locator")
-        if action in {"adopt", "proposal"}:
+        if action in {"adopt", "proposal", "regrade"}:
             require(r["axis"] in {"Agent", "Simulation", "Enabler"}, "Specify Agent, Simulation or Enabler")
             require(r["priority"] in PRIORITIES, "Invalid grade")
             if r["priority"] in {"S", "A"}:
@@ -139,6 +139,13 @@ def decisions(history, day):
         if previous:
             require(batch >= date.fromisoformat(previous["snapshot"]) and
                     reviewed >= date.fromisoformat(previous["date"]), "Snapshots and decision dates must be chronological for each node")
+        if action == "regrade":
+            # Preserve the initial adoption when a later review falls on its intake date.
+            first = official.get(key, {})
+            require(first.get("snapshot") == r["snapshot"] and first["decision"] == "adopt"
+                    and "initial_priority" not in first and first["priority"] != r["priority"],
+                    "A regrade requires one different initial adoption in this batch")
+            r = dict(r, decision="adopt", initial_priority=first["priority"])
         if action == "proposal":
             proposals[key] = r
         else:

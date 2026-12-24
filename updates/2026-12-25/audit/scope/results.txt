@@ -1,0 +1,20 @@
+Table 7 close 10
+  equal task weights 78.44% pooled 353/450
+  equal task weights 85.56% pooled 385/450
+Table 7 partial 4
+  equal task weights 70.00% pooled 126/180
+  equal task weights 70.00% pooled 126/180
+Table 7 unrelated 9
+  equal task weights 88.52% pooled 345/390
+  equal task weights 74.57% pooled 297/390
+Table 7 all 23
+  equal task weights 80.92% pooled 824/1020
+  equal task weights 78.55% pooled 808/1020
+Wins, ties, losses 8 6 9
+Faster without lower success 6
+Table 15 simulation w/o skill 41.111% 831.2s 24/60
+Table 15 sim-to-real w/o skill 30.000% 1217.2s 27/55
+Table 15 real-to-real w/o skill 30.000% 1217.2s 27/55
+Table 15 simulation OpenSauce 93.333% 552.8s 55/60
+Table 15 sim-to-real OpenSauce 89.375% 651.2s 52/55
+Table 15 real-to-real OpenSauce 94.375% 671.5s 53/55

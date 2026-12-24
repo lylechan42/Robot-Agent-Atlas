@@ -5,7 +5,7 @@ from datetime import date
 from urllib.parse import urlsplit
 
 from catalog import TRACK_FROM, decisions, get_json, index_by_id, load_network, localized_records, read_table
-from reassessment import EXPORT, MONTHLY, audit_updates, by_key
+from reassessment import EXPORT, audit_updates, by_key, trigger_name
 
 
 def require(ok, message):
@@ -106,9 +106,7 @@ def check_note(note, paper, edition, records, nodes, suffix, context):
         require([t['id'] for t in triggers] == record['triggers'].split(), f'{context} triggers')
         for t in triggers:
             key = t['id']
-            name = nodes.get(key, {}).get('name', key)
-            if key == MONTHLY:
-                name = 'Monthly calibration' if suffix else '月度校准'
+            name = trigger_name(key, nodes, 'en' if suffix else 'zh')
             require(t['name'] == name, f'{context} trigger label for {key}')
 
 

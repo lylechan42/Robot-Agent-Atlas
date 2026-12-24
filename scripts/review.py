@@ -4,7 +4,7 @@ from collections import Counter
 from datetime import date
 
 from catalog import DATA, UPDATES, snapshots, BUDGET, PRIORITIES, TRACK_FROM, decisions, get_snapshot, read_table
-from reassessment import audit_updates
+from reassessment import PORTFOLIO, audit_updates, trigger_name
 
 
 def latest_changes(folder, day, nodes, changes):
@@ -43,9 +43,10 @@ def review_summary(folder, day, audit, nodes, zh):
             lines += [f'[Selection rationales in Chinese](../updates/{day}/impact.tsv) · '
                       'Additional leads are candidates for comparison.', '']
     for trigger, scope in audit.scope.items():
-        monthly = '月度校准' if zh else 'Monthly calibration'
-        name = nodes.get(trigger, {}).get('name', monthly)
+        name = trigger_name(trigger, nodes, 'zh' if zh else 'en')
         ids = ', '.join(scope['reviewed']) or ('无' if zh else 'none')
+        if trigger == PORTFOLIO:
+            ids = str(len(scope['reviewed'])) + (' 项研究' if zh else ' studies')
         line = f"- **{name}** ({trigger}) · " + ('复评 ' if zh else 'Reviewed ') + ids
         if zh:
             line += '　' + (scope['rationale'] or '待核对范围')

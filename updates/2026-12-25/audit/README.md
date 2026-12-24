@@ -4,9 +4,11 @@ On 25 December 2026, 00:49–00:54 UTC+8, we checked [arXiv v2](https://arxiv.or
 
 The [second review on 25 December](sdg/README.md) extends this snapshot with studies of demonstration quality and learnability. Counts below refer to the initial FOCUS review.
 
+The [full collection review](scope/README.md) then revisited all 705 priorities and checked all 266 supporting resources. The [change log](scope/changes.tsv) supersedes the intake priorities for the affected studies.
+
 ## What changed
 
-The Atlas adds one A/L3 paper and its ungraded table of task scores. [Five prior ratings](../reassessments.tsv) are unchanged. The 34 S, 152 A and 249 B entries exceed the suggested reading budgets. FOCUS merits a separate A because it measures the effect of selecting demonstrations for a particular student's inputs with an equal-size random control and downstream policy tests. There is no test of autonomous edits to a demonstration generator.
+The Atlas adds one A/L3 paper and its ungraded table of task scores. [Five prior ratings](https://github.com/lylechan42/Robot-Agent-Atlas/blob/a029ca615976f263c064a923d869576ae1f4f82b/updates/2026-12-25/reassessments.tsv) were unchanged at intake. The 34 S, 152 A and 249 B entries exceed the suggested reading budgets. FOCUS merits a separate A because it measures the effect of selecting demonstrations for a particular student's inputs with an equal-size random control and downstream policy tests. There is no test of autonomous edits to a demonstration generator.
 
 Read [FOCUS](https://arxiv.org/html/2612.29411v2#S4) for selection, [CodeMotion](https://arxiv.org/abs/2612.32134) for making transitions visible during generation, and [Agentic Data Curation](https://arxiv.org/abs/2612.06252) for generator edits driven by student failures. The [impact table](../impact.tsv) also covers physical repair, layout coverage and abrupt commands. These are editorial comparisons. None of the 41 bibliography entries matched a catalogued paper by arXiv ID or normalized title.
 

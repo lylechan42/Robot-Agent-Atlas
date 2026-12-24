@@ -4,43 +4,723 @@
 
 705 papers and reports · 266 related resources · 0 unrated papers
 
-S 34 · A 171 · B 271 · C 229
+S 28 · A 146 · B 372 · C 159
 
 49 updates · 0 awaiting review (0 papers)
 
-- S exceeds the suggested reading budget by 14. Check for overlapping work.
-- A exceeds the suggested reading budget by 111. Check for overlapping work.
-- B exceeds the suggested reading budget by 121. Check for overlapping work.
+- S exceeds the suggested reading budget by 8. Check for overlapping work.
+- A exceeds the suggested reading budget by 86. Check for overlapping work.
+- B exceeds the suggested reading budget by 222. Check for overlapping work.
 
 ## Reassessments
 
-0 changed, 25 unchanged, 0 unresolved.
+217 changed, 488 unchanged, 0 unresolved.
 
-- **RoboClaw** · B → B · Automatic resets expand collection. They leave the visibility of operator cues unresolved. (2026-12-25 · Triggered by 2611.22388 · [§§3.2, 4.2, 4.4, Tables 2–3](https://arxiv.org/html/2603.11558v3#S3.T3.2.2))
-- **CaP-X** · B → B · CaP-X tests rewards for code policies. The diversity study changes expert generation without retesting that interface. (2026-12-25 · Triggered by 2610.32093 · [§§2.1, 5, Table 4](https://arxiv.org/html/2603.22435v2#S5.T4.6.1.4))
-- **Astra trials** · B → B · The early RoboDojo baseline uses different tasks from the video ablations and remains a historical comparator. (2026-12-25 · Triggered by 2612.08887 · [§§3–4, Table 1, §7](https://arxiv.org/html/2609.24170v3#S7.p1.1))
-- **DexAgent** · C → C · Human2Sim also retargets video. Single runs cannot resolve the contribution of the tool library across DexAgent tasks. (2026-12-25 · Triggered by human2sim-persim · [§§III-A, III-E, V-B, VI, Tables III–IV](https://arxiv.org/html/2609.35318v2#S4.T4.4.1.4))
-- **PneuTac** · B → B · PneuTac compares tactile augmentation at matched counts. Larger bag-lift pools and altered loads do not isolate tactile rendering. (2026-12-25 · Triggered by 2609.19600 2612.32913 · [§§III-C, IV-C, V-B–C, Fig. 2, Table III](https://arxiv.org/html/2609.38418v1#S5.T3))
-- **EmbodiedSmith** · B → B · Under a fixed demonstration budget, changing layout mix helps randomized layouts and hurts simple ones. FOCUS leaves the coverage of difficult layouts after filtering unresolved. CAST adds target labels to coverage. It cannot isolate the effect of the layout mix. (2026-12-25 · Triggered by 2506.19121 2603.11634 2607.06442 2610.38221 2611.05368 2612.01738 2612.29411 focus-task-results · [§§4.2–4.3, Tables 3–4](https://arxiv.org/html/2610.07969v1#S4.T4))
-- **PyRUA-DataFarm** · A → A · Matched counts help isolate rendering. AutoRSR scales volume and CAST adds target replay costs. (2026-12-25 · Triggered by 2610.20336 2612.01738 · [§§4.3–4.6, 5, 6.1–6.2, Fig. 4, Table 4](https://arxiv.org/html/2611.05320v1#S6.SS1.p1.1))
-- **RoboUniverse-10K** · S → S · Reset and scoring audits across a video-derived task bank retain value. Five sequential edits do not establish reliability across scenes. (2026-12-25 · Triggered by human2sim-persim · [§§2.3, 3.1, 4.1–4.2, Fig. 9, Table 3](https://arxiv.org/html/2611.31002v1#S4.T3.6.1.3))
-- **Harness²** · S → S · Representation alignment, active observation and offline errors lack a common handoff test. The staged student replacements retain their value. (2026-12-25 · Triggered by 2611.12251 2612.19325 2612.19612 2612.31631 rail-align · [§§3.3–3.4, p.9 Table 4](https://arxiv.org/pdf/2611.41846v2#page=9))
-- **ORCAs** · A → A · Frozen programs expose production costs. The diverse expert study fixes accepted counts but leaves generation time unmatched. (2026-12-25 · Triggered by 2607.06442 2610.20336 2610.32093 2611.26046 · [§§III-B–E, IV-D, V, Table III](https://arxiv.org/html/2612.00846v1#S4.SS4.p2.1))
-- **Agentic Data Curation** · S → S · Student failures can guide edits to a demonstration generator. FOCUS selects from a fixed pool. It leaves open how much of the gain from generator edits comes from training changes or repeated access to held-out scores. New selectors and repairs leave program edits, compute and repeated holdout feedback intertwined. (2026-12-25 · Triggered by 2503.03707 2505.09603 2610.38221 2611.05368 2611.30099 2612.29411 2612.32777 curaeval-stats · [§§3.2–3.4, 4.2, Tables 2–4, Fig. 4](https://arxiv.org/html/2612.06252v2#S4.SS2.SSS0.Px1.p1.1))
-- **Code as DAgger** · A → A · Executable correction code and repaired suffixes teach recovery differently. The paired physical stacking evaluation remains informative. (2026-12-25 · Triggered by 2612.13296 2612.27871 2612.32777 · [§§3.2–3.4, 4.3, 4.6, Tables 2–3](https://arxiv.org/html/2612.10332v1#S4.T3))
-- **StED** · S → S · FourSight counts expert calls. StED matches simulator interactions, preserving the comparison of supervision per interaction. (2026-12-25 · Triggered by 2612.13296 2612.25992 · [§§4.2–4.4, 5.1, 5.3, 5.5, Tables 3–4, §6](https://arxiv.org/html/2612.12927v1#S5.SS3.p2.1))
-- **CoEvoDAgger** · A → A · Suffix repair and denoising targets leave the explicit handback to the student untested. (2026-12-25 · Triggered by 2610.02339 2612.25992 2612.27871 2612.32777 · [§§III-B–E, IV-B, V, Table II](https://arxiv.org/html/2612.13474v1#S3.T2.8.1.3))
-- **Emelia** · A → A · Cross-engine differences test process screening beyond what pixel or state replay can establish. (2026-12-25 · Triggered by 2609.19600 2611.12251 2612.08489 2612.38769 · [§§III-A, IV-A–D, Tables I–II, Fig. 5](https://arxiv.org/html/2612.16207v1#S4.SS2.p1.1))
-- **Bimanual costs** · C → C · Retiming tests coordination constraints. It does not settle the robustness of learned symbolic costs across budgets. (2026-12-25 · Triggered by 2610.26507 · [§§II-B, III-C–D, Figs. 2–3, Table IV](https://arxiv.org/html/2612.18632v1#S3.SS4.p1.1))
-- **Thinker-RSI** · C → C · Thinker-RSI flags abrupt joint commands for review. A downstream test of observability filtering cannot establish the value of that separate motion check. Mixed failures narrow the interpretation of smoothness scores. The effect of the joint-motion gate alone remains unknown. (2026-12-25 · Triggered by 2604.23000 2606.05588 2606.10229 2610.17427 2611.35578 2612.29411 libero-filter-check smoothness-seeds · [v4 §§3.3.2, 4.2, Eqs. 5–7, Table 2](https://arxiv.org/html/2612.18668v4#S3.SS3.SSS2.Px1.p1.2))
-- **Planner context** · S → S · Label repair and missing videos affect behavior. Training on actual planner requests still tests a separate distribution shift. (2026-12-25 · Triggered by 2608.07895 2612.08887 · [§§4–5, Tables 3, 4a, 36](https://arxiv.org/pdf/2612.23105v1#page=12))
-- **INVAR** · A → A · Paired rendering supports both invariance and sensitive-window selection. Simulated window tests leave physical encoder transfer open. (2026-12-25 · Triggered by 2607.27261 2612.38769 · [§§3–5, Tables 1, 5–7, 13, Appendices A and B.2](https://arxiv.org/html/2612.23888v1#S4.T1))
-- **ExecWorld** · A → A · The gap between saved and executed tasks reinforces functional checks. The matched feedback ablation still isolates what static inspection misses. (2026-12-25 · Triggered by 2611.26046 · [§§2–4, Tables 1–3](https://arxiv.org/html/2612.31059v1#S4.T3))
-- **CodeMotion** · A → A · CodeMotion makes phase changes visible during generation. FOCUS screens existing trajectories and cannot isolate the effect of the concurrent contact changes in CodeMotion. Stall removal and arm retiming support checking phase transitions. Neither disentangles the original change in contact handling. (2026-12-25 · Triggered by 2502.08623 2503.03707 2604.23000 2606.15587 2610.26507 2611.22388 2612.10781 2612.19612 2612.29411 · [§§3.2–3.3, 4–5, Tables 1–2](https://arxiv.org/html/2612.32134v1#S5.SS2.p1.1))
-- **Demo2Eval** · S → S · Demonstration pauses and time advancing during inference are distinct. Paired simulation and hardware timing retains its value. (2026-12-25 · Triggered by 2612.01738 2612.10781 · [§§III-C, IV-C–D, Tables III–IV](https://arxiv.org/html/2612.33436v1#S4.T4))
-- **Demonstration repair** · A → A · The matched comparison of 531 demonstrations still tests repair against removal. Visibility of action cues cannot establish physical robustness to perturbations. State checks, relabeling and local rewriting address additional defects. Matched physical repair still tests the value of retaining hard states. (2026-12-25 · Triggered by 2506.19121 2603.09056 2606.10229 2610.02339 2610.38221 2612.08489 2612.10781 2612.29411 2612.32777 focus-task-results push2d-quality push2d-seeds · [§§5.4–5.6, Tables 3–4, Figs. 5–6](https://arxiv.org/html/2612.36489v1#S5.SS6.SSS0.Px1.p2.1))
-- **WorldRUA** · S → S · PFO measures outcomes of rejected replays. WorldRUA studies when a running program should stop to look again. (2026-12-25 · Triggered by 2612.29549 · [§§3.2–3.5, 4.2–4.3, Tables 2–3, Apps C, E–F. Runtime program.py 27–83](https://arxiv.org/html/2612.38306v1#S4.T2))
-- **LATCH** · A → A · Load coverage and slower demonstrations aid recovery but do not isolate masking failed actions while retaining their observations. (2026-12-25 · Triggered by 2606.15587 2612.32913 · [§§III-C3, IV-B2, IV-C2, V, Fig. 7, Table III](https://arxiv.org/html/2612.38887v1#S4.F7))
+- **Robotic Programmer** · C → B · Downstream execution tests make video-derived programs a training-data baseline under a shared predefined skill interface. (2026-12-25 · Triggered by @scope · [§§III-B, IV-A1, Table I, Fig. 4](https://arxiv.org/html/2501.04268v1#S3.T1.1.4))
+- **Hi Robot** · C → B · Blinded trials with matched data test mid-task clarifications and help evaluate synthetic dialogue supervision for exclusions. (2026-12-25 · Triggered by @scope · [§§4.3, 5.2–5.4, Figs. 7–8](https://arxiv.org/html/2502.19417v2#S4.SS3.p1.1))
+- **Agentic Robot** · C → B · Long tasks respond to review frequency while shorter suites change little, supporting horizon-specific scheduling baselines. (2026-12-25 · Triggered by @scope · [§§2.4, 3.1, 3.4, Fig. 4](https://arxiv.org/html/2505.23450v2#S3.SS4.p2.1))
+- **CUPID** · A → B · A shifted center of mass changes which pushing demonstrations help, tying data selection to the intended deployment shift. (2026-12-25 · Triggered by @scope · [§5, §§6.1–6.3, Fig. 4b, §§7.2 and 9, App. B.3](https://arxiv.org/html/2506.19121v2#S6.SS2))
+- **Soft-body Real2Sim-Eval** · B → A · Strong soft-body policy correlations coexist with replay disagreements. Validate ranking and individual outcomes separately. (2026-12-25 · Triggered by @scope · [§§III–IV, Tables I and VIII, Appendix B.2](https://arxiv.org/html/2511.04665v2#S4.T1))
+- **FAEA** · C → B · Irrelevant prompts raise costs and solve three fewer cases, recommending unrelated experience as a transfer control. (2026-12-25 · Triggered by @scope · [§§II, III-C, Table VI](https://arxiv.org/html/2601.20334v2#S3.SS3.SSS0.Px2.p1.1))
+- **SERP** · C → B · Separate reasoning and gradient ablations plus narrow-passage gains on hardware support stratifying trials by clearance. (2026-12-25 · Triggered by @scope · [§§III–IV, V-A, V-C, Tables II, IV](https://arxiv.org/html/2603.02772v2#S5.SS1.p4.1))
+- **Sim–real co-training** · B → A · Holding mixtures fixed reverses the effect of alignment across ratios. Test the interaction before choosing a synthetic data mix. (2026-12-25 · Triggered by @scope · [§4.2, Figs. 5, 7–8, §5.2, Table 2, Appendix D.6](https://arxiv.org/html/2604.13645v1#S4.T2))
+- **VAP-TAMP** · C → B · Separate precondition and effect checks inform verifier design. Injected faults favor errors visible after execution. (2026-12-25 · Triggered by @scope · [§§IV-C, V-B, Tables II–III](https://arxiv.org/html/2604.26988v1#S5.T3.4.2))
+- **AgentChord** · C → B · Repeated physical disturbances test scripted recovery branches, with a tray-task tie motivating separate compound-fault trials. (2026-12-25 · Triggered by @scope · [§§III-C–D, IV-A, IV-C, V, Table II](https://arxiv.org/html/2605.11951v1#S4.T2.2.1.9))
+- **Guava** · B → A · Distilling recovery after mid-task faults mostly helps unseen tasks, with basket pushing motivating regression tests. (2026-12-25 · Triggered by @scope · [§§2.2–2.3, 3.2, 3.4, Table 2](https://arxiv.org/html/2606.18363v3#S3.SS2.p4.1))
+- **RATs** · B → A · A fixed executor separates active practice from random and absent practice, guiding compute allocation. (2026-12-25 · Triggered by @scope · [§§3.2–3.4, 4.3–4.4, Tables 3–4](https://arxiv.org/html/2606.19419v1#S4.SS4.p1.1))
+- **ENPIRE** · S → A · Hardware parallelism shortens development while raising resource use, an important comparator for scheduling physical experiments. (2026-12-25 · Triggered by @scope · [§§2.1–2.2, 3.1–3.3, 4, Fig. 7](https://arxiv.org/html/2606.19980v2#S3.SS1.SSS0.Px1.p1.1))
+- **GaP** · C → B · Fresh regression cases before throughput comparisons offer a practical acceptance rule for optimizing simulated workflows. (2026-12-25 · Triggered by @scope · [§§4.2, 5.6, Fig. 3, Table 3](https://arxiv.org/html/2607.05369v3#S5.T3.4.1.3))
+- **Cortex** · C → B · Human and model direction of one executor expose a long-horizon coordination gap after low-level fine-tuning. (2026-12-25 · Triggered by @scope · [§§3.4, 4.3, Table 3](https://arxiv.org/html/2607.05377v1#S4.T3.2.5))
+- **REAL** · C → B · A shared interface transfers exploration and questioning to hardware, with separate adaptation costs for physical primitives. (2026-12-25 · Triggered by @scope · [§§4.2–4.3, 5.3, Table 2, §6](https://arxiv.org/html/2607.13653v2#S5.T2.6.5))
+- **Physical Agency** · C → B · Broad hardware tests favor combining planning and policies, while near-saturated simple grasps argue for difficulty breakdowns. (2026-12-25 · Triggered by @scope · [§§3.4–3.5, 4, 5.2, Table 3](https://arxiv.org/html/2607.21725v1#S5.T3.1.1.10))
+- **MMPF** · A → B · Correcting injected label errors beats discarding samples. Natural noise in full tasks requires a separate test. (2026-12-25 · Triggered by @scope · [§§III, IV-A–B, D–G, Tables III–IV and VII, §V](https://arxiv.org/html/2608.07895v1#S4.T7))
+- **Thea** · C → B · Every error falsely accepts success. Report false acceptance separately and estimate its deployment frequency. (2026-12-25 · Triggered by @scope · [§§4.2, 5.3, Fig. 9](https://arxiv.org/html/2608.11246v1#S5.SS3.p2.1))
+- **SHAPER** · C → B · Fixed planning and execution isolate skill revision, while joint task and target shifts remain difficult. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.1–4.2, Tables 1–2, §4.4](https://arxiv.org/html/2608.11350v2#S4.SS2.SSS0.Px1.p1.1))
+- **BATON** · B → A · With exploration fixed, stage scores mask full-task losses when skills omit handoff conditions. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1, 4.3, Table 3](https://arxiv.org/html/2608.16889v3#S4.T3.2.3))
+- **AGM** · C → B · False rejections can trigger duplicate deposits, favoring reversibility-aware thresholds over a single rule for gripper events. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 4.4, Table 3](https://arxiv.org/html/2608.29537v2#S4.T3))
+- **EmbodiedSkills** · C → B · Training on branched outcomes adds just eight completed chains, making intervention reachability central to estimating value. (2026-12-25 · Triggered by @scope · [§§3.4, 5.4, 6, Table 6](https://arxiv.org/html/2609.01281v2#S5.T6))
+- **2AM** · C → B · With history fixed, pointing beats richer descriptions, though the comparison retrains each action interface. (2026-12-25 · Triggered by @scope · [§§3.3, 5.2, Table 1](https://arxiv.org/html/2609.11308v3#S5.T1.10.8))
+- **SmolVLA deployment** · A → B · Text width changes spatial performance with little effect on tail latency, warranting closed-loop tests of exported models. (2026-12-25 · Triggered by @scope · [§§II–IV, Tables II–VI](https://arxiv.org/html/2609.14146v2#S3.T5))
+- **ARSTAG** · C → B · At fixed training budget, randomization helps only under execution shifts, supporting disturbance-specific data evaluation. (2026-12-25 · Triggered by @scope · [§§III-A–D, IV-C, Table II](https://arxiv.org/html/2609.24563v1#S4.SS3.p1.1))
+- **EmbodiedSWE** · A → B · Agent augmentation raises held-out scores. Grasping the lampshade and completing bulb removal require separate reporting. (2026-12-25 · Triggered by @scope · [§§4.1–4.3, Tables 1–2, 22](https://arxiv.org/html/2609.27308v2#S4.T1.2.8))
+- **X2Real** · A → B · Fine manipulation lowers correlation. Comparing tasks for one policy leaves rankings across policies untested. (2026-12-25 · Triggered by @scope · [§§3.2.3, 4.1.1–4.1.2, Eqs. 12–14, Figs. 18–21](https://arxiv.org/html/2609.27449v3#S4.SS1.SSS2))
+- **RegenHarness** · C → B · Loop routes can start inside goal tolerance, making evidence of departure necessary for independent scoring. (2026-12-25 · Triggered by @scope · [§4.4, §§6.5–6.6](https://arxiv.org/html/2609.27612v1#S6.SS6.p1.1))
+- **RACaP** · C → B · Changing embodiment and control backend weakens frozen performance, making direct transfer and renewed development separate outcomes. (2026-12-25 · Triggered by @scope · [§§3.4–3.5, 4.2–4.3, 5, Table 1](https://arxiv.org/html/2609.29394v1#S3.SS4.p1.1))
+- **World Action Agent** · C → B · Empty, seeded and revised libraries help separate the contribution of skill refinement from initial demonstrations. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.1–4.3, Table 1](https://arxiv.org/html/2609.29964v1#S4.SS3.p1.1))
+- **RAPID** · C → A · Scene variation helps one programming approach while the other slips, motivating joint tests of skill representation and verification. (2026-12-25 · Triggered by @scope · [§§V-A–C, VI-A–B, Table II](https://arxiv.org/html/2609.30249v1#S6.SS2.p1.1))
+- **FIND** · B → A · Scheduling compatible tasks by recent failures yields independently assessed gains and quantifies remaining manual resets. (2026-12-25 · Triggered by @scope · [§§III-B–C, IV-B, V, Fig. 3, Table II](https://arxiv.org/html/2609.32069v2#S4.SS2.SSS0.Px3.p1.1))
+- **CodeActionBench** · C → B · Hidden scoring separates false completion claims from silence, making fixed scenes useful for testing termination protocols. (2026-12-25 · Triggered by @scope · [§§3.4–3.5, 4.4, Table 2, §5](https://arxiv.org/html/2609.33807v1#S4.T2.4.1))
+- **DexAgent** · C → B · Testing human-video demonstrations through closed-loop deployment exposes contact failures that survive simulation screening. Human2Sim also retargets video. Single runs cannot resolve the contribution of the tool library across DexAgent tasks. (2026-12-25 · Triggered by @scope human2sim-persim · [§§III-A, III-E, V-B, VI, Tables III–IV](https://arxiv.org/html/2609.35318v2#S4.T4.4.1.4))
+- **Spotter** · C → B · Parallel oversight shortens successful runs. An efficiency comparison must include time spent on failures. (2026-12-25 · Triggered by @scope · [§§3.2, 4.4, Fig. 6, §5](https://arxiv.org/html/2609.36808v2#S4.SS4.p1.1))
+- **Encore** · C → B · More demonstrations improve aggregate performance but hurt tube insertion, favoring task-specific demonstration budgets. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.5, Table 2](https://arxiv.org/html/2609.37359v1#S4.SS5.p2.1))
+- **Harness evolution study** · A → B · Unconditional adoption can depress later training scores. Keeping the best revision still requires independent validation. (2026-12-25 · Triggered by @scope · [§§3.2, 4.3, Fig. 3](https://arxiv.org/html/2609.39304v4#S4.SS3.SSS0.Px1.p1.1))
+- **LIBERO-Agent** · C → B · Requiring three passes from identical starts exposes a gap between reliable recognition and reliable completion. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1–4.2, Table 1](https://arxiv.org/html/2609.39507v1#S4.SS2.SSS0.Px1.p1.1))
+- **CUA-Speedrun** · B → C · Faster desktop I/O alongside slower trials illustrates timing pitfalls outside a physical control loop. (2026-12-25 · Triggered by @scope · [§§2.1–2.3, Fig. 5, Tables 1, 4 and 7](https://arxiv.org/html/2609.40284v1#S3.F5))
+- **NEEDLEWORK** · A → B · Checking synthetic joins helps at fixed counts. Trajectory stitching under sustained contact needs further testing. (2026-12-25 · Triggered by @scope · [§§3.2–3.4, 4.1–4.6, Figs. 4, 7, 12, App. A.2](https://arxiv.org/html/2610.02339v2#S4.F12))
+- **Skill2Real** · C → A · With model and API fixed, composition lifts physical drawer success from zero with local skills to half. (2026-12-25 · Triggered by @scope · [§§3.1–3.4, 4.4, 5.2, Table 1](https://arxiv.org/pdf/2610.02788v2#page=8))
+- **RobotUse** · C → B · Unequal degradation after removing grasp tools provides a test of dependence on existing capabilities. (2026-12-25 · Triggered by @scope · [§5.2, Fig. 5](https://arxiv.org/html/2610.04929v2#S5.SS2.SSS0.Px2.p1.1))
+- **EmbodiedSmith** · B → A · With demonstration time fixed, mixed layouts help randomized tests and hurt simple ones, informing sampling ratios. Under a fixed demonstration budget, changing layout mix helps randomized layouts and hurts simple ones. FOCUS leaves the coverage of difficult layouts after filtering unresolved. CAST adds target labels to coverage. It cannot isolate the effect of the layout mix. (2026-12-25 · Triggered by 2506.19121 2603.11634 2607.06442 2610.38221 2611.05368 2612.01738 2612.29411 @scope focus-task-results · [§§4.2–4.3, Tables 3–4](https://arxiv.org/html/2610.07969v1#S4.T4))
+- **RoboRender** · A → B · Varying appearance trails expanding the door-opening trajectory pool. Generated contact geometry also needs verification. (2026-12-25 · Triggered by @scope · [§§III-C, V-A–B, Table III and Fig. 8, pp. 6–8](https://arxiv.org/pdf/2610.09254v1#page=7))
+- **RobotWorld** · C → B · Sustained hovering and support after release offer reusable temporal criteria despite single runs per model and task. (2026-12-25 · Triggered by @scope · [§§3.3, 4.3, 5.1–5.2, Fig. 7](https://arxiv.org/html/2610.10409v1#S5.SS3.p1.1))
+- **Agentic RSR** · C → B · Paired outcomes reveal failures hidden by conditioning transfer on simulation success, supporting a second all-task denominator. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.4, Table 4](https://arxiv.org/html/2610.10479v2#S4.SS4.p4.1))
+- **EmbodiedRSI** · C → B · Transferring simulator revisions to a tuned robot improves average success while glasses grasping regresses, motivating per-task checks. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.3, Table 3](https://arxiv.org/html/2610.10498v2#S4.SS3.p3.1))
+- **Fly-by-Code** · C → B · Active diagnostics reduce false claims beyond logs alone, while timeouts require separate reporting alongside declaration precision. (2026-12-25 · Triggered by @scope · [§§3, 4.1–4.2, 6, Table 1](https://arxiv.org/html/2610.12549v1#S4.T1.2.1.3))
+- **EmbodiedCLBench** · C → B · Context learning and skill libraries reverse rank across harnesses, requiring multiple harnesses when testing compositional transfer. (2026-12-25 · Triggered by @scope · [§§3.4, 4.1–4.2, Table 1, §5.4](https://arxiv.org/html/2610.13021v1#S4.T1.4.1))
+- **EndoForge** · A → B · Bench iterations favor retaining failures, while human approval and changing prompts limit conclusions about autonomous development. (2026-12-25 · Triggered by @scope · [Results, Table 1, Figs. 3–6, Discussion](https://arxiv.org/html/2610.13376v2#Sx2.T1))
+- **BT-Agent** · A → B · Text trials can shortlist behavior trees within one home. Many apparent successes still fail in physical simulation. (2026-12-25 · Triggered by @scope · [§3.2, §5.3, Fig. 4](https://arxiv.org/html/2610.13862v1#S5.SS3.SSS1.p2.1))
+- **VLM manipulation memory** · C → B · Paired observation edits affect two models differently. Control frame sampling and final-state hints in memory tests. (2026-12-25 · Triggered by @scope · [§§3, 6–7, Table 4](https://arxiv.org/html/2610.17350v2#S6.T4.2.5))
+- **Smoothness audit** · A → B · Smoothness filtering trails random selection in a mixed pool. Successful demonstrations require a separate comparison. (2026-12-25 · Triggered by @scope · [§§4–5, Tables 3–5, train_results_all.csv](https://arxiv.org/html/2610.17427v1#S5.T3))
+- **SEAR** · B → A · Equal-budget sessions disentangle longer debugging from cross-task inheritance, a critical control for claims of persistent improvement. (2026-12-25 · Triggered by @scope · [§§2.4, 3.1–3.2, Table 5](https://arxiv.org/html/2610.18792v2#S3.SS1.p4.1))
+- **Who Improves the Robot?** · B → A · The proposed comparison between learning procedures sets a falsifiable threshold for claims of recursive improvement. (2026-12-25 · Triggered by @scope · [§§2.1, 2.3, 6.2, Definition 2, Fig. 3](https://arxiv.org/html/2610.18842v1#Thmdefinition2))
+- **AutoRSR** · B → A · Synthetic demonstrations lag at matched counts and close the gap at scale, making learning curves essential for substitution costs. (2026-12-25 · Triggered by @scope · [§§III-C–D, IV-A–D, Tables I–V, VII–VIII](https://arxiv.org/html/2610.20336v1#S4.T1))
+- **RAX** · A → B · Parallel development shortens the toast task, while complete success and partial credit lead to different conclusions. (2026-12-25 · Triggered by @scope · [§§3.3–3.5, 5.3.1, Table 7](https://arxiv.org/html/2610.22496v1#S5.SS3.SSS1.p1.1))
+- **HexaShell v4** · A → B · Grasp-loss interrupts with training improve practiced tasks. Eight unseen tasks leave transfer gains uncertain. (2026-12-25 · Triggered by @scope · [§3, §4.8, Tables 6–8](https://arxiv.org/html/2610.23479v4#S4.SS8.p5.1))
+- **FlashRT-PAI** · A → B · Branches can restore compatible inference context. New frames require recomputation, so time the two paths separately. (2026-12-25 · Triggered by @scope · [§§4.1–4.5, Tables 4, 6–7, App. A.2, Tables 10–12](https://arxiv.org/html/2610.24349v2#S4.T6))
+- **The Bitter Lesson** · C → B · Hardware throughput includes execution and reasoning. Different models lead on hourly output and cost per subtask. (2026-12-25 · Triggered by @scope · [§§3, 5, Figs. 5–6](https://arxiv.org/html/2610.25287v2#S5.p2.1))
+- **CTR** · A → B · Premature reaches demonstrate the value of timing constraints. Reusing the generation process still requires human design and review. (2026-12-25 · Triggered by @scope · [§§4.1–4.3, 5.2–5.5, Tables 1–5, Apps. F–G, Tables 13–14](https://arxiv.org/html/2610.26507v3#S5.T1))
+- **PhysRSI-Eval** · C → B · Adding raw records to frozen workspaces shows little advantage, providing a control for deciding what experience to retain. (2026-12-25 · Triggered by @scope · [§§3.2, 6.2, 7, Table 9](https://arxiv.org/html/2610.26848v1#S6.SS2.p1.1))
+- **RobotAgentBench** · A → B · Five-task rankings offer a preliminary reference. A single coding agent cannot establish ranking transfer across harnesses. (2026-12-25 · Triggered by @scope · [§§2.2, 3.4, Table 3](https://arxiv.org/html/2610.34649v1#S3.T3.7.1.3))
+- **OmniBrain-0** · C → B · An external model gains across three suites when granted retrieval, making access a separate variable from retraining. (2026-12-25 · Triggered by @scope · [§§5.2, 6.3, Fig. 11, §7](https://arxiv.org/html/2610.36013v1#S6.SS3.SSS0.Px3.p1.1))
+- **RoboAuto** · A → B · Development trials can test grasp hypotheses, though the contributions of diagnostics and stage search remain entangled. (2026-12-25 · Triggered by @scope · [§3.3, §4.2, Apps A.2, A.4, Tables 2, 9, 12, Fig. 14](https://arxiv.org/html/2610.36533v1#A2.T9))
+- **TinyAstral** · C → B · Removing reasoning from fixed examples hurts three suites, informing retention of reasoning traces during distillation. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 4.4](https://arxiv.org/html/2610.41216v2#S3.SS3.SSS0.Px1.p1.1))
+- **VLALagBench** · A → B · Frequent asynchronous updates outperform slower zero-delay updates. Hold feedback frequency fixed when measuring latency costs. (2026-12-25 · Triggered by @scope · [§§3.5–3.6, 4.1–4.4, Fig. 8b, App. D Table 6](https://arxiv.org/html/2611.03103v2#S4.SS3.p4.1))
+- **VerifLM** · B → A · Single-model and multi-model checks on the same hardware tasks support accounting for parameter uncertainty when selecting actions. (2026-12-25 · Triggered by @scope · [§§IV-F–G, V, Table VI](https://arxiv.org/html/2611.03268v1#S5.SS5.p2.1))
+- **ARP-Agent** · A → B · Slower planning both ages plans and reduces calls, complicating estimates of the cost of stale plans alone. (2026-12-25 · Triggered by @scope · [§§3.2, 4.3, 4.7, Table 6 and Appendix D.2](https://arxiv.org/html/2611.05155v2#S4.T6))
+- **GUILD** · A → B · Value estimates guide teleoperation schedules, with target demonstrations and human collection time still needed. (2026-12-25 · Triggered by @scope · [§§4.1–4.2, 5.1, Fig. 3, Apps. B.2 and E](https://arxiv.org/html/2611.05368v1#S5.F3))
+- **HITCH** · C → A · Adding a few target demonstrations improves the training suite but harms held-out tasks, changing how data mixtures should qualify. (2026-12-25 · Triggered by @scope · [§§III-B–E, IV-A, IV-C–D, V, Table II](https://arxiv.org/html/2611.08039v1#S4.T2.2.5))
+- **RoboARCade** · C → B · Text revisions nearly match successful demonstrations on score, while persistent false claims require separate stopping checks. (2026-12-25 · Triggered by @scope · [§§3.3, 4.3, Table 2](https://arxiv.org/html/2611.08209v2#S4.SS3.p1.1))
+- **A2-MEAS** · C → B · Local recovery and final completion reverse the ranking, motivating follow-up through termination for each intervention cohort. (2026-12-25 · Triggered by @scope · [§§2.1, 2.4, 6.3, Table 13, Fig. 14, §7.3](https://arxiv.org/html/2611.09124v1#S6.SS3.p1.1))
+- **AMP1** · B → A · Notes alone approach full practice gains, making text memory an essential control for reusable code. (2026-12-25 · Triggered by @scope · [§§2C, 4E, Fig. 4F–N](https://arxiv.org/html/2611.09892v4#S2.SS3.SSS0.Px1.p2.1))
+- **SimplEvo** · C → B · Memory gains vary by control interface on identical scene sequences, with visual replay hurting the policy-based system. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 5.1–5.2, Table 5](https://arxiv.org/html/2611.11509v1#S5.SS1.SSS0.Px1.p1.1))
+- **RAIL** · A → B · Encoder updates change the teacher–student gap. Simulated representation alignment still needs physical manipulation comparisons. (2026-12-25 · Triggered by @scope · [§§3.4, 5.1–5.3, 6, App. D.3, Table 2 and released QuarterCheetah code](https://arxiv.org/html/2611.12251v1#S5.T2))
+- **Genie Sim Benchmark** · A → B · A failed sponge lift flags transfer issues between engines. One physical trace per object aids contact diagnostics. (2026-12-25 · Triggered by @scope · [§§II-C–E, IV-B, Tables B1–B2, D3 and D9, Fig. 7](https://arxiv.org/html/2611.15020v1#A2.p2.1))
+- **JustRUA** · B → C · Retaining history and truncating motion suggest design options, though selection and evaluation share the same set. (2026-12-25 · Triggered by @scope · [§§2.4, 3.4, 8](https://arxiv.org/html/2611.16009v1#S3.SS4.p2.1))
+- **Agentic-Teacher** · B → A · Correcting student failures beats full program demonstrations on MetaWorld, informing where to start data collection. (2026-12-25 · Triggered by @scope · [§3, §4.1, §5](https://arxiv.org/html/2611.17394v2#S4.I1.i2.p1.1))
+- **SR-VLA** · B → A · Minimizing wait sacrifices success. Checking observations recovers performance and informs asynchronous execution design. (2026-12-25 · Triggered by @scope · [§§III–IV, Tables III–V, Fig. 6](https://arxiv.org/html/2611.22356v2#S4.SS3.p1.1))
+- **AgenticTask** · B → A · Scarce execution evidence for composite tasks makes verified completion a separate count from generated inventory. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.2–4.6, Tables 1–4, App. A](https://arxiv.org/html/2611.26046v3#S4.T1))
+- **Reasoning on Call** · C → B · Intervening beyond monitoring improves simulated and physical outcomes, with individual event triggers still bundled. (2026-12-25 · Triggered by @scope · [§§3.3, 4.4–4.5, Table 3, Fig. 6b](https://arxiv.org/html/2611.26341v2#S4.SS5.SSS0.Px2.p1.1))
+- **EvoTER** · C → B · Simulation skills reduce attempts to first physical success while tube insertion consumes more tokens overall. (2026-12-25 · Triggered by @scope · [§§III-C–D, IV-D, Table II](https://arxiv.org/html/2611.27797v1#S4.SS4.p3.1))
+- **Judgment-in-the-Loop** · B → A · Targeted interventions beat equal chunks from full demonstrations, while replay and student successes mitigate regression. (2026-12-25 · Triggered by @scope · [§§3.4–3.6, 4.1, 4.4, Table 6](https://arxiv.org/html/2611.30188v2#S4.SS4.SSS0.Px1.p1.1))
+- **RoboHarness-Zero** · C → A · Paired gains and losses plus fixed reissue controls distinguish actual takeover benefits from successes achievable through retries. (2026-12-25 · Triggered by @scope · [§§3.5–3.7, 4.1, 4.5–4.6, Table 6](https://arxiv.org/html/2611.30550v1#S4.SS5.p2.1))
+- **Robo-MOPD** · C → B · Specialist distillation trades places with online reinforcement learning across suites, favoring domain-specific training comparisons. (2026-12-25 · Triggered by @scope · [§§3.2–3.4, 4.1–4.3, Table 1, Fig. 3](https://arxiv.org/html/2611.30997v3#S4.SS2.SSS0.Px2.p2.1))
+- **RoboUniverse-10K** · S → A · A large video-to-environment training example shows substantial embodiment gaps and lacks matched-cost alternatives for sourcing data. Reset and scoring audits across a video-derived task bank retain value. Five sequential edits do not establish reliability across scenes. (2026-12-25 · Triggered by @scope human2sim-persim · [§§2.3, 3.1, 4.1–4.2, Fig. 9, Table 3](https://arxiv.org/html/2611.31002v1#S4.T3.6.1.3))
+- **ReWeave** · C → B · Source fit drops as mean transfer improves and long tasks regress, favoring selection by intended transfer target. (2026-12-25 · Triggered by @scope · [§§3.2, 4.1, 4.3, Table 3 (panel A, shared distillation)](https://arxiv.org/html/2611.31053v1#S4.SS3.p1.1))
+- **ChronotopeGym** · B → C · Moving-target clicks illustrate coordinate updates, leaving robot motion feasibility outside the task-specific rule. (2026-12-25 · Triggered by @scope · [§§3–5, Fig. 1b and Table 1](https://arxiv.org/html/2611.31522v1#S5.T1))
+- **OVOK** · B → C · Pose accuracy differs sharply across two video sets, suggesting distribution sensitivity without online execution tests. (2026-12-25 · Triggered by @scope · [§§4.1–5.4, Table 1, Figs. 7–8, Apps A, C](https://arxiv.org/html/2611.32185v3#S5.T1))
+- **SkillHarness** · C → B · Precommit checks improve route completion with the executor fixed. Hardware tests use additional human rule edits. (2026-12-25 · Triggered by @scope · [§§3.3, 4.3, Fig. 2](https://arxiv.org/html/2611.32186v1#S4.SS3.SSS0.Px1.p1.1))
+- **Atomic Policy** · C → B · Removing replanning while preserving phase checks reveals how recovery benefits vary with task dependencies. (2026-12-25 · Triggered by @scope · [§§3, 4.3, Table 3](https://arxiv.org/html/2611.32813v1#S4.SS3.p2.1))
+- **OmniAct** · A → B · Large embodiment libraries can inform joint robot and scene holdouts. Different step budgets limit direct hardware comparisons. (2026-12-25 · Triggered by @scope · [§§2.3, 3.2–3.3, Tables 1, 3, 5, generator and policy source](https://arxiv.org/html/2611.33158v2#S2.SS3))
+- **DemoFoundry** · C → B · Matching trajectories and policy training isolates the physical benefit of paired renderer tuning across three tasks. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.3–4.5, Table 4, Fig. 7](https://arxiv.org/html/2611.34671v1#S4.SS4.SSS0.Px1.p1.1))
+- **RoboEvo²** · B → A · Testing the policy alone after program corrections reveals how much progress survives removal of the harness. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1](https://arxiv.org/html/2611.34675v1#S4.SS1.p2.1))
+- **PCW** · A → S · Injected faults validate agent-written checks that detect broken subgoals after confirmation and trigger re-execution of affected steps. (2026-12-25 · Triggered by @scope · [§§3.4, 4.3, Figs. 3–5, Table S4](https://arxiv.org/pdf/2611.36808v1#page=8))
+- **Tactile oversight** · C → B · Tactile patterns compile into local feedback programs. Sensor transfer remains confined to simulation. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.1–4.4, Fig. 4, Table 3](https://arxiv.org/html/2611.38632v1#S4.SS2.SSS0.Px1.p1.1))
+- **RoboVerify** · C → B · Geometric review improves recovery at fixed candidate count, with supplied failures isolating takeover from fault detection. (2026-12-25 · Triggered by @scope · [§3.3, Fig. 2, §§5.1, 6, Fig. 8](https://arxiv.org/html/2611.40769v3#S6.SS0.SSS0.Px3.p1.1))
+- **KARD** · A → B · Reviewed skill notes help contact tasks. Removing layout constants and retaining checks deserve separate tests. (2026-12-25 · Triggered by @scope · [§§2, 5, 6.2–6.3, Table 8, App. A Fig. 10](https://arxiv.org/html/2612.01893v2#S6.T8))
+- **GigaEvo** · C → A · Changing starts in familiar kitchens costs 35 successes in 90 trials, making independent reset tests essential for program acceptance. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 4.2, Table 2](https://arxiv.org/html/2612.02290v2#S4.SS2.SSS0.Px2.p1.1))
+- **WASD** · C → B · Editing future representations repairs a frozen policy on hardware under fixed layouts and optional pauses. (2026-12-25 · Triggered by @scope · [§§4.1–4.2, 5.5, Table 6](https://arxiv.org/html/2612.02446v1#S5.SS5.p1.1))
+- **ReSOAR** · C → B · Measured coasting and missed signals after disconnection make physical standstill a distinct event to record. (2026-12-25 · Triggered by @scope · [§3.2, §5](https://arxiv.org/html/2612.02952v2#S3.SS2.SSS6.p2.1))
+- **ANCHOR** · C → B · Pre-move checks alone miss much of the benefit of confirming passage on labeled navigation maps. (2026-12-25 · Triggered by @scope · [§§III-E, IV-A, IV-D–E, Table V](https://arxiv.org/html/2612.02981v1#S4.SS1.p1.1))
+- **EmbodiEvo** · C → B · Separate scene and template holdouts support graph updates, leaving simultaneous changes as a distinct transfer test. (2026-12-25 · Triggered by @scope · [§§3.2, 8.4, Table 7, §9](https://arxiv.org/html/2612.03276v1#S7.T7.5.5))
+- **Apple Picking · Sys-ID DR** · A → B · Branch identification saves training steps and cuts detachment time. Choosing randomization bounds for orchards needs field trials. (2026-12-25 · Triggered by @scope · [§§V-B, VI-A, VII, VIII-A/B/D, IX, Tables I–III, Fig. 6](https://arxiv.org/html/2612.03552v1#S6.SS1.p2.1))
+- **PAT** · A → B · Fixing the orchestrator reveals system gains from subgoal-based tuning. Standalone executor performance remains unresolved. (2026-12-25 · Triggered by @scope · [§§3.2, 4.3, Fig. 3](https://arxiv.org/html/2612.04896v1#S4.SS3.SSS0.Px1.p1.1))
+- **ManipISA** · B → C · Axis-specific commands and receipts illustrate interface design, with cross-paper scores lacking paired reruns. (2026-12-25 · Triggered by @scope · [§3, Table 1, §6](https://arxiv.org/html/2612.05002v1#S4.SS2.SSS0.Px2.p1.1))
+- **RoboIntervene** · A → B · Correction branches with handback conditions transfer across policies, though rescue rates vary sharply across platforms. (2026-12-25 · Triggered by @scope · [§§3–5, Figs. 4–5](https://arxiv.org/html/2612.05133v1#S5.p8.1))
+- **CARE-VLA** · C → B · Text preserves most retrieval gains in a read-only bank, providing a baseline for storing before-and-after images. (2026-12-25 · Triggered by @scope · [§§3.4, 4.1–4.3, Table 1](https://arxiv.org/html/2612.05148v1#S4.SS2.SSS0.Px1.p1.1))
+- **Hill climbing** · B → A · Brief takeovers rescue tasks cheaply, yet a separate fixed-count demonstration substitution fails to improve student performance. (2026-12-25 · Triggered by @scope · [§§3–4, 5.2, Fig. 2, Tables 2–3](https://arxiv.org/html/2612.05579v1#S4.T3.6.4))
+- **LoEI** · C → B · Checkpoint forks and interleaved retests define a sustained-improvement protocol whose audit covers public evidence only. (2026-12-25 · Triggered by @scope · [§3.2, Fig. 2, Table 15](https://arxiv.org/html/2612.05701v2#S12.T15))
+- **ADLIB** · C → B · Removing hand-path adjustments halves success, making local correction worth comparing separately with language replanning. (2026-12-25 · Triggered by @scope · [§§III–VI, Fig. 8c](https://arxiv.org/html/2612.05833v1#S5.SS5.p3.1))
+- **Fast-RUA** · A → B · Shared tools support hardware comparisons. Added trajectories from the same robot configuration limit claims about transfer across embodiments. (2026-12-25 · Triggered by @scope · [§§3.1, 4.4, 5, Fig. 6](https://arxiv.org/html/2612.06021v3#S4.SS4.p1.1))
+- **Agentic Policies** · C → B · Mid-rotation violations escape decision-frame checks, motivating safety measurements throughout execution even in simple simulated tasks. (2026-12-25 · Triggered by @scope · [§§5.1–5.2, Fig. 4, pp. 30–33](https://arxiv.org/pdf/2612.06301v1#page=30))
+- **RSI survey** · B → C · The survey clarifies improvement metrics. Its equal-budget comparison of learning procedures remains a proposal. (2026-12-25 · Triggered by @scope · [§§II-A, VII-A–B, Table II](https://arxiv.org/html/2612.06775v1#S7.T2.2.2))
+- **SpecMotion** · C → B · Expert specifications on the same solver expose a generation bottleneck and help separate planning from execution errors. (2026-12-25 · Triggered by @scope · [§§3.1, 4.1–4.2, Table 1](https://arxiv.org/html/2612.06860v1#S4.SS2.p4.1))
+- **Genie** · C → B · Perfect detection alignment can coexist with long delays, so phase transitions need a separate execution clock. (2026-12-25 · Triggered by @scope · [§§3.3, 4.5, 5, Appendix F, Table F1](https://arxiv.org/html/2612.06958v1#A6.p3.1))
+- **LiveWorldBench** · A → B · A speed sweep probes response margins. Aggregating three task families makes robot-specific failures difficult to diagnose. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 5–6, Figs. 7–8 and public chart arrays rows and tempo.pooled](https://arxiv.org/html/2612.08593v1#S6.F8))
+- **SteeringRSI** · C → B · Simulation-derived skills help a fixed policy stack cups on hardware, with few trials per embodiment. (2026-12-25 · Triggered by @scope · [§§III-A–D, IV-B, Table II](https://arxiv.org/html/2612.08756v1#S4.SS2.p4.1))
+- **RoboEden** · C → B · Offline practice in reconstructed scenes outperforms live skill development, with reconstruction costs missing from the comparison. (2026-12-25 · Triggered by @scope · [§§III-A–C, IV-C, IV-E, Table I, Fig. 5](https://arxiv.org/html/2612.08837v2#S4.SS3.p2.1))
+- **LoopVLN** · C → B · Long routes benefit substantially from orchestration but require more calls, supporting cost estimates by route length. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4, Fig. 3](https://arxiv.org/html/2612.08956v1#S4.SS3.p3.1))
+- **SEER** · C → B · Event triggers save calls, while smaller gains across seeds and weak long chains warrant length-stratified retests. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1–4.2, Tables 2, 4](https://arxiv.org/html/2612.09158v1#S4.SS2.p1.1))
+- **SparseToBody** · C → B · One specification runs across four simulated humanoids. Heavy-load tracking lag limits what successful compilation guarantees. (2026-12-25 · Triggered by @scope · [§§3–4, Table III, §6](https://arxiv.org/html/2612.09664v1#S4.p3.1))
+- **RoboShadow** · A → B · High-force presses flag reduced subsequent progress. Matched observational traces leave causation uncertain. (2026-12-25 · Triggered by @scope · [§§3.4, 5.4, Fig. 10b](https://arxiv.org/html/2612.09980v1#S5.SS4.SSS0.Px2.p1.1))
+- **DexRUA-Zero** · C → B · Paired simulations favor object-relative contact reconstruction over joint mapping, with physical tests on different hardware. (2026-12-25 · Triggered by @scope · [§§IV-A–C, VI-D–E, Tables I–II](https://arxiv.org/html/2612.10606v2#S6.SS4.p2.1))
+- **Kinex** · C → A · One frozen library of utilities and instructions improves four new executors, supporting independent tests of reusable experience. (2026-12-25 · Triggered by @scope · [§§3.3, 5.2–5.4, Figs. 8, 11, 14, Table 2, App. E.1](https://arxiv.org/html/2612.12448v1#S5.SS3.SSS0.Px3.p1.1))
+- **Asynchronous execution energy** · B → A · Preregistered hardware pairs show equal completion counts, with timeout energy complicating claims of asynchronous savings. (2026-12-25 · Triggered by @scope · [§§II–V, Study 3, Tables I–II, Fig. 3](https://arxiv.org/html/2612.12567v1#S4.T1))
+- **Robota-RSI** · S → A · Library merges repair and break prior cases. This development-set result complements stronger held-out tests of retention. (2026-12-25 · Triggered by @scope · [§§2, 4.2, Table 2](https://arxiv.org/html/2612.13193v1#S4.SS1.p1.1))
+- **PRUDENT-Nav** · C → B · Verification alone raises navigation success while lowering path efficiency, separating its contribution from later additions. (2026-12-25 · Triggered by @scope · [§§3.1–3.5, 4.1, 4.3, Table 3](https://arxiv.org/html/2612.14496v1#S4.T3.2.2))
+- **RobotArena∞ 360** · A → B · Generated checks agree more often with human preferences, though excluding indifferent pairs leaves ties untested. (2026-12-25 · Triggered by @scope · [§§3–4, Tables 6, 9–10, App. D, scoring/spec.py 227–295](https://arxiv.org/html/2612.15479v1#A4.T10))
+- **Safety memory** · C → B · A low-completion variant avoids violations, motivating joint measurement of safety and completion across sequential physical tasks. (2026-12-25 · Triggered by @scope · [§§IV-B, V-A, V-C, Fig. 5](https://arxiv.org/html/2612.16165v1#S5.SS3.p2.1))
+- **Emelia** · A → S · Similar training-engine scores mask a large transfer gap, making process checks central to autonomous skill expansion. Cross-engine differences test process screening beyond what pixel or state replay can establish. (2026-12-25 · Triggered by 2609.19600 2611.12251 2612.08489 2612.38769 @scope · [§§III-A, IV-A–D, Tables I–II, Fig. 5](https://arxiv.org/html/2612.16207v1#S4.SS2.p1.1))
+- **LabFixer** · C → B · Monitoring alone adds little until localization drives correction, and valid detections still need geometric error checks. (2026-12-25 · Triggered by @scope · [§§3.4, 4.3–4.5, Tables 4–5](https://arxiv.org/pdf/2612.16223v1#page=8))
+- **PhAIL** · A → B · Scheduling by expected error reduction per minute can save evaluation time. Setup costs need recalibration across sites. (2026-12-25 · Triggered by @scope · [§§2.2–2.3, 3.1, 3.4, Fig. 3a](https://arxiv.org/html/2612.16633v1#S3.F3))
+- **LoopROS** · C → B · Four ablations expose complementary effects of logic and trajectory correction, with demonstrations supplying the trajectories. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.2–4.3, Table 2](https://arxiv.org/html/2612.16642v1#S4.T2.5.15))
+- **ALTER** · B → A · Four weight edits reveal the cost of retention for new tasks that the best edit obscures. (2026-12-25 · Triggered by @scope · [§§III-B–C, IV-A–C, Table II](https://arxiv.org/html/2612.16706v1#S4.T2.2.4))
+- **REVEAL** · C → B · Fixed slowdown beats learned slowdown during inference waits until joint corrections enter the simulated comparison. (2026-12-25 · Triggered by @scope · [§§3.5, 4.1, 4.3, Table 2](https://arxiv.org/html/2612.16866v1#S4.T2.3.2))
+- **OpenSauce** · B → A · Nine transfer pairs and broad reuse of one skill give different answers. Eight adapters were checked. Prospective skill selection remains open. (2026-12-25 · Triggered by @scope · [§§3.2–3.5, 4.1–4.2, 4.5.3, Tables 2, 7, 15, App. F.2 · Environment MCP V1.0, VALIDATION.json](https://arxiv.org/html/2612.17072v2#S4.T7))
+- **PyRUA-Coder 1.0** · S → A · Keeping reasoning annotations on matched trajectories informs labeling choices. The contribution of code as an action interface remains open. (2026-12-25 · Triggered by @scope · [§4.2, Fig. 6, Table 4, §4.3](https://arxiv.org/html/2612.17172v1#S4.SS2.p1.1))
+- **The Vase Test** · A → B · Deliberately rewarding shortcuts tests explicit prohibitions. Reduced damage comes with more task abandonment. (2026-12-25 · Triggered by @scope · [§§2, 3.1–3.2, Table 2, §7](https://arxiv.org/html/2612.17223v1#S3.T2.4.4))
+- **Astra baseline** · B → C · This interface baseline uses different denominators for score and success, limiting attribution across systems. (2026-12-25 · Triggered by @scope · [§§3–4, 6](https://arxiv.org/html/2612.17522v1#S4.SS0.SSS0.Px2.p1.1))
+- **ReCaP** · B → A · Paired faults distinguish restarting from mid-task handback, which depends on explicit phase interfaces. (2026-12-25 · Triggered by @scope · [§III-A, §IV, §V-B, Fig. 4](https://arxiv.org/html/2612.17848v1#S5.SS2.p2.1))
+- **SAFARI** · C → B · Three thousand episodes separate target rechecking from frontier masking, leaving false stopping as another test. (2026-12-25 · Triggered by @scope · [§§3.2–3.4, 4.1, 4.3, Table 2](https://arxiv.org/html/2612.18237v2#S3.T3.fig1.1.5))
+- **DemoEvo** · B → A · Replacing oracle poses under frozen logic exposes a vision gap that targeted rewriting only partly recovers. (2026-12-25 · Triggered by @scope · [§§4.2–4.4, 6.2, 7, Table 1](https://arxiv.org/html/2612.19550v2#S6.SS2.SSS0.Px3.p1.1))
+- **POGD** · A → B · Extra views can teach wrist-camera policies when to observe. Budget for human labels marking observation readiness. (2026-12-25 · Triggered by @scope · [§§3–4, Tables 1, 3–4, §7.5](https://arxiv.org/html/2612.19612v1#S4.T3))
+- **AGenCode** · C → A · Frozen code beats closed-loop PPO with matched observations and training instances, warranting both routes in skill development trials. (2026-12-25 · Triggered by @scope · [§§IV-A–B, V-A, V-E, VI, Table II](https://arxiv.org/html/2612.20951v1#S5.SS1.p2.1))
+- **Sustained tasks** · C → B · Mid-skill observation improves deliveries with identical recovery skills, informing event-monitor experiments under scripted disturbances. (2026-12-25 · Triggered by @scope · [§§III-D, IV-D, Table IV](https://arxiv.org/html/2612.21816v1#S4.SS4.SSS0.Px2.p4.1))
+- **Auto-Insert** · C → B · A test lift distinguishes engagement from stalls with similar current traces, while development still requires human resets. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.2, Fig. 6, Table 4](https://arxiv.org/html/2612.22108v1#S4.SS2.SSSx3.p1.1))
+- **Planner context** · S → A · Changing planner context on identical demonstrations benefits some students, with uneven results across suites. Label repair and missing videos affect behavior. Training on actual planner requests still tests a separate distribution shift. (2026-12-25 · Triggered by 2608.07895 2612.08887 @scope · [§§4–5, Tables 3, 4a, 36](https://arxiv.org/pdf/2612.23105v1#page=12))
+- **ARISE** · C → B · Removing trajectory rehearsal lowers simulated success, making observation age a necessary cost measure for moving scenes. (2026-12-25 · Triggered by @scope · [§III-B, §V-D, Table II, §§V-E, VI](https://arxiv.org/html/2612.24235v1#S5.SS4.p1.1))
+- **Mind the Cache** · C → B · Matched demonstrations support testing cache guidance on physical arms, though both tasks require dedicated adaptation. (2026-12-25 · Triggered by @scope · [§§4.3–4.4, Figs. 3–4](https://arxiv.org/pdf/2612.24836v1#page=10))
+- **RehearseBot** · A → B · Rehearsal reduces violations overall but hurts stacking safety. Dynamic deployments must account for time spent waiting. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 4.1, 4.5, Tables 2–3](https://arxiv.org/html/2612.24939v1#S4.SS5.p2.1))
+- **NavMoments** · C → B · Offline rankings mostly transfer to recorded scenes, with weaker frontier agreement and closed-loop recovery still open. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.5, 5, App. S7.4](https://arxiv.org/html/2612.25045v2#S4.SS5.p1.1))
+- **RoboRSIBench** · A → B · Prerequisite practice raises progress without completing orders. Count accumulated practice budgets when comparing transfer. (2026-12-25 · Triggered by @scope · [§4.2, §§5.2, 5.5, Table 10](https://arxiv.org/html/2612.25122v1#S5.SS5.p3.1))
+- **SkillGEM** · C → A · Freezing skills learned on one garment and testing seven unseen garments provides a physical comparison for cross-object reuse. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 4.2, 4.4, Fig. 8, Table 1](https://arxiv.org/html/2612.25417v1#S4.SS2.SSS0.Px2.p1.1))
+- **RoboQuiz 1.0** · B → A · A shared interface improves held-out tasks for all three development executors, supporting independent interface tests. (2026-12-25 · Triggered by @scope · [§§5.1–5.3, Table 12](https://arxiv.org/html/2612.25717v1#S5.T12.9.12))
+- **3DSceneBench** · A → B · Check object coverage in generated scenes before attributing lost functional points to contact physics. (2026-12-25 · Triggered by @scope · [§§3.3, 4.3, 5.2, Fig. 5](https://arxiv.org/html/2612.25847v1#S5.SS2.p1.1))
+- **LIBERO-Belt** · B → A · At fixed latency, chunk length changes last-action repetition, making queue depletion essential to policy comparisons. (2026-12-25 · Triggered by @scope · [§§3.2–3.4, 5.2, 5.5, 5.7, Tables C1, G1, Fig. 4](https://arxiv.org/html/2612.25945v1#A7.T1))
+- **FourSight** · A → B · Shared failures merit expert labels for sideways insertion. Gains from this allocation across tasks remain uncertain. (2026-12-25 · Triggered by @scope · [§§2–4.4, Tables 1–3, App. D Table 5](https://arxiv.org/html/2612.25992v1#S4.T3))
+- **LLM²RBTP** · C → B · Injected races validate atomic replacement, while hardware outcomes justify separate counts for verification, commitment and completion. (2026-12-25 · Triggered by @scope · [§IV-C–D, §§VI-D–E, Tables VII–VIII](https://arxiv.org/html/2612.26157v1#S6.T8.2))
+- **RoboRookie** · C → B · Supplying counts and poses eliminates false declarations, motivating separate controls for each search cue. (2026-12-25 · Triggered by @scope · [§§3.1, 4.2–4.4, 5.3, Table 4](https://arxiv.org/html/2612.26252v2#S5.SS3.SSS0.Px2.p1.1))
+- **TwinTrial** · A → S · All five world models fall below hardware repeatability on individual trials. Measure both before diagnosing specific failures. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1–4.4, Table 3, Apps S4–S6](https://arxiv.org/html/2612.26425v1#S4.T3))
+- **GigaBrain-R0** · C → B · Physical reset timings include failures, while reward false positives need separate accounting when costing unattended collection. (2026-12-25 · Triggered by @scope · [§3.2, §§4.2–4.3, Table 2](https://arxiv.org/html/2612.26856v1#S4.T2.5.5))
+- **ToyBlocks** · S → A · Explicit hypotheses aid skill documentation under a fixed budget, with little advantage when task examples are absent. (2026-12-25 · Triggered by @scope · [§9.3, Fig. 15, App. I.4, Table 17](https://arxiv.org/html/2612.27334v1#A9.T17.3.3))
+- **COOK-E** · C → B · Slower reasoning can reduce human obstruction, making robot contribution essential alongside team efficiency in collaboration tests. (2026-12-25 · Triggered by @scope · [§§3.2–3.4, 4.2, 4.4, Table 3](https://arxiv.org/html/2612.27404v1#S4.SS4.p1.1))
+- **ATHENA** · C → B · Oracle substitutions isolate a perception bottleneck under fixed navigation tools, with no gain from shortest paths. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.1, 4.3, Table 5](https://arxiv.org/html/2612.27944v2#S4.T5.8.3))
+- **Ego2Robot** · B → A · Corrected demonstrations improve valid completion, while further scaling reduces endpoint error without raising valid passes. (2026-12-25 · Triggered by @scope · [§§3.2, 4.6–4.7, Table 3](https://arxiv.org/html/2612.28251v1#S4.SS6.p3.1))
+- **Act, Observe, Evolve** · A → B · Replaying physical actions helps refine deformable models. One feedback round leaves the value of repeated revision open. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.2–4.3, Fig. 5, Table 5](https://arxiv.org/html/2612.28265v1#S4.SS3.p1.1))
+- **ReSoccer** · A → B · In dribbling, inherited trajectories beat inherited weights. Reusing older environment data may also save recollection effort. (2026-12-25 · Triggered by @scope · [§§IV-A–B, V-E, VI, Table II](https://arxiv.org/html/2612.28589v1#S5.T2.5.1.4))
+- **Metamorphysics** · A → B · Actively presenting parts improves registration, but search latency limits its use during closed-loop insertion. (2026-12-25 · Triggered by @scope · [§§VII-A, VIII, hypotheses H1–H2](https://arxiv.org/html/2612.29337v1#S7.SS1.p6.1))
+- **Phase-Frame-Object** · B → A · Hardware records expose rejected outcomes and support rebinding trials, making coverage essential alongside conditional risk. (2026-12-25 · Triggered by @scope · [§§VI-B, VII-A, VII-E–F, VIII-A, Table VIII](https://arxiv.org/html/2612.29549v1#S7.T8))
+- **InterHarness** · A → B · Hand penetration flags synthetic motion defects. External assistance and rigidly attached objects leave training value uncertain. (2026-12-25 · Triggered by @scope · [§§3.1–3.4, 4.1–4.5, 5, Tables 2, 4, Fig. 6](https://arxiv.org/html/2612.29980v1#S4.T4))
+- **DexSkydive** · A → B · Pen spinning favors delegating fast curve control, with evidence confined to one hand, one pen and a frozen residual policy. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 4.1–4.3, Tables 1, 2, 6](https://arxiv.org/html/2612.30130v1#S4.T1))
+- **CyberStudio** · B → C · The proposed experiment scheduler budgets queues and resets, with cluster comparisons still pending. (2026-12-25 · Triggered by @scope · [Table 5, §§8.1–8.2, 9.2, 9.5, App. G.3](https://arxiv.org/html/2612.30179v1#S5.T5))
+- **RDUA** · A → S · Joint search over arm designs and control programs can extend reach, making motion planning part of design evaluation. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.1–4.3, 5, Tables 2–5](https://arxiv.org/html/2612.30328v1#S4.T2))
+- **AeroDive** · B → C · Single-map aerial navigation illustrates multi-view sensing, with route guidance confounding comparisons across benchmarks. (2026-12-25 · Triggered by @scope · [§§3–4, Table 1, Apps. A, D](https://arxiv.org/html/2612.30655v1#S3.T1))
+- **AuroRUA** · A → B · Snapshot replay and reflection each help. A compute-matched comparison would inform whether to fund another round. (2026-12-25 · Triggered by @scope · [§§III-C, IV-A, IV-D–E, Tables III–IV, VII–VIII, Fig. 3](https://arxiv.org/html/2612.31345v1#S3.T3))
+- **MXI-RoboICL** · B → C · One layout drives the demonstration-frame gain, leaving the projection tool’s contribution unclear. (2026-12-25 · Triggered by @scope · [§§3–6, Tables 1–3, App. B Table 4](https://arxiv.org/html/2612.31854v1#S5.T1))
+- **CodeMotion** · A → B · Student timeouts warrant checking idle frames. Simultaneous contact changes obscure the effect of event-based switching. CodeMotion makes phase changes visible during generation. FOCUS screens existing trajectories and cannot isolate the effect of the concurrent contact changes in CodeMotion. Stall removal and arm retiming support checking phase transitions. Neither disentangles the original change in contact handling. (2026-12-25 · Triggered by 2502.08623 2503.03707 2604.23000 2606.15587 2610.26507 2611.22388 2612.10781 2612.19612 2612.29411 @scope · [§§3.2–3.3, 4–5, Tables 1–2](https://arxiv.org/html/2612.32134v1#S5.SS2.p1.1))
+- **Demo2Eval** · S → A · Asynchrony corrects one policy ordering across five tasks. This informs clock calibration, with agent selection still open. Demonstration pauses and time advancing during inference are distinct. Paired simulation and hardware timing retains its value. (2026-12-25 · Triggered by 2612.01738 2612.10781 @scope · [§§III-C, IV-C–D, Tables III–IV](https://arxiv.org/html/2612.33436v1#S4.T4))
+- **Embodied Studio** · A → B · Turntable speed variants reveal model weaknesses, though pausing physics during inference limits tests of real-time tracking. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.1, 4.5, 6.2, 8.1, Table 4](https://arxiv.org/html/2612.33569v1#S4.T4))
+- **VLM reward judges** · B → A · Random judges with matched initial error expose alternative explanations for falling detection rates during reward optimization. (2026-12-25 · Triggered by @scope · [§§3, 5–7, Figs. 4, 24](https://arxiv.org/html/2612.33811v1#S6.SS2.p2.1))
+- **Anatomy of Embodied Agent Harnesses** · A → B · The evaluation matrix exposes gaps in recovery testing. Its taxonomy alone cannot determine which control interface to deploy. (2026-12-25 · Triggered by @scope · [§3, Table 1, §§6.1–6.3, Table 3, §7.2 (pp. 32–39, 42). Companion evaluation.md, lines 78–289](https://arxiv.org/pdf/2612.33998v1#page=42))
+- **EmbodiGrade** · B → C · Occupational scenarios illustrate simulator difficulty, with action-driven clocks limiting conclusions about hardware. (2026-12-25 · Triggered by @scope · [§§3.1–3.4, 4.1, Table 2](https://arxiv.org/html/2612.34004v1#S4.T2))
+- **CoSiT** · A → B · Physical action counts compare rehearsal tools. Single development runs leave overall savings including resets uncertain. (2026-12-25 · Triggered by @scope · [§§4.3, 5.3, Table 2, Apps A and F. Public real_robot.csv and results README](https://arxiv.org/html/2612.34071v1#S5.T2))
+- **LLScenes** · B → C · Human-reviewed scenes inform geometric reconstruction, though articulation and dynamics annotations remain sparse. (2026-12-25 · Triggered by @scope · [§§3.1–4.4, Fig. 5 and §5](https://arxiv.org/html/2612.34577v1#S4.SS3))
+- **RF-DROPO** · A → B · Soft-arm identification depends on initial conditions and tolerance. Check positioning repeatability before adopting it. (2026-12-25 · Triggered by @scope · [§§4.2–4.3, 5.4, 6.2, Figs. 16–18, Appendix H Table 7](https://arxiv.org/html/2612.34831v1#A8.T7))
+- **AALS-1T** · B → C · The table rotation example changes demonstrations and curriculum together, obscuring which reduced model calls. (2026-12-25 · Triggered by @scope · [§§II, III-A–F, IV-A–C, V, Tables I–IV](https://arxiv.org/html/2612.35284v1#S4.T3))
+- **Project MoMaInf** · A → B · More concurrency increases aggregate throughput but can lengthen episodes. Capacity planning still needs actual model workloads. (2026-12-25 · Triggered by @scope · [§§1–4, §5.1, Figs. 11–16, App. D](https://arxiv.org/html/2612.35350v1#S3.F12))
+- **SIMON** · A → B · Tea-can trials suggest simulation experience helps hardware execution. Continued learning and uncertain start matching complicate attribution. (2026-12-25 · Triggered by @scope · [§§III–VI, Fig. 7, Table IV, Apps. F–H, pp. 33–34](https://arxiv.org/pdf/2612.35514v1#page=8))
+- **World-model RL** · A → S · Agents derive tasks from video. Training inside a world model improves hardware performance, with regressions on some tasks as scale grows. (2026-12-25 · Triggered by @scope · [§§6–7, Fig. 10, Table 5, Appendix C.2–3, Table 6 pp. 30–36 and Fig. 6b](https://arxiv.org/pdf/2612.35592v2#page=30))
+- **HiPhys-RSI** · A → B · Hidden testing exposes search regressions. Simultaneous tool and scheduling edits complicate decisions about which changes to keep. (2026-12-25 · Triggered by @scope · [§§4.1–4.6, 6.1–6.6, Figs. 2–6](https://arxiv.org/html/2612.35965v1#S6.SS3.p1.1))
+- **LongRua-Mech** · A → B · Early termination biases which episodes permit self-reporting. Estimating accuracy requires leaving successful episodes open. (2026-12-25 · Triggered by @scope · [§§2–4, Table 2, §4.6, Appendix A, evidence/verify.py](https://arxiv.org/html/2612.36158v1#S4.SS6.p1.1))
+- **Raiden** · S → A · Paired hardware evaluation and student training show feasibility with just one agent and one student task. (2026-12-25 · Triggered by @scope · [§§4–8, Figs. 3–4, raiden_sim/policy/episode.py](https://arxiv.org/html/2612.36361v1#S7.SS2.p3.1))
+- **VSAP** · A → B · A disturbance observer improves dynamic tracking. Privileged keypoints and zero latency limit comparisons with learned policies. (2026-12-25 · Triggered by @scope · [§§3.2–3.5, 4.1–4.3, Table 1b, §5](https://arxiv.org/html/2612.36946v1#S4.SS2.p1.1))
+- **Ultrasound phantom** · B → C · Repeated trials on one static phantom establish workflow feasibility within a single geometry. (2026-12-25 · Triggered by @scope · [§§II–IV, Tables IV and XI](https://arxiv.org/html/2612.37225v1#S3.SS6.SSS1.p1.1))
+- **AgenDexGrasp** · A → B · Count adaptation trials separately for grasp transfer across arms. Other manipulation tasks still require their own programs. (2026-12-25 · Triggered by @scope · [§§III-B, IV-C–E, Tables III–IV](https://arxiv.org/html/2612.37328v2#S4.SS3.SSS0.Px1.p2.1))
+- **BoTBench** · A → B · Fluctuating obstacle scores inform repeat counts. The selected revision still needs an independent test. (2026-12-25 · Triggered by @scope · [§§III–VI and Figs. 4 and 7, paper p. 5](https://arxiv.org/html/2612.37604v1#S5.F7))
+- **DexGauge** · A → B · A controller can finish every heavy-can stage while applying excessive force. Tactile thresholds need hardware calibration. (2026-12-25 · Triggered by @scope · [§§5–6.1.3, Table 6, pp. 7–10, 14–15, 20](https://arxiv.org/pdf/2612.38303v1#page=15))
+- **WorldRUA** · S → A · Local rehearsal improves simulated outcomes and time. Small hardware samples and simplified contact limit substitution for full simulation. PFO measures outcomes of rejected replays. WorldRUA studies when a running program should stop to look again. (2026-12-25 · Triggered by 2612.29549 @scope · [§§3.2–3.5, 4.2–4.3, Tables 2–3, Apps C, E–F. Runtime program.py 27–83](https://arxiv.org/html/2612.38306v1#S4.T2))
+- **JevBot** · A → B · Grasping four objects supplies an adaptation baseline. Single-request latency poorly represents the duration of the full manipulation sequence. (2026-12-25 · Triggered by @scope · [§§4.1–4.2, 4.5–4.6, Tables 1, 6–7, Fig. 5](https://arxiv.org/html/2612.38446v1#S4.F5))
+- **Robo-Pi** · A → B · Fewer input tokens coincide with longer waits. Measure both costs when choosing a robot coding harness. (2026-12-25 · Triggered by @scope · [§§3–4, Tables 4–5, Fig. 8. replay.py 37–102](https://arxiv.org/html/2612.38661v1#S4.T5))
+- **Agent-guided RL** · A → B · Action guidance improves success throughput per step on difficult tasks. Training speed estimates still need diagnostic costs. (2026-12-25 · Triggered by @scope · [§§3.1–4.2, Fig. 2, Tables 2, 7–8](https://arxiv.org/html/2612.38679v1#S4.T2))
+- **Fast-CogNav** · B → C · Navigation compute savings illustrate edge deployment, though prior route knowledge weakens the hardware comparison. (2026-12-25 · Triggered by @scope · [§IV-E, Tables V–VII, §V](https://arxiv.org/html/2612.38771v1#S4.T6))
+- **LATCH** · A → B · Preset connector faults supply recovery data at scale, though the separate contribution of masking rules remains unclear. Load coverage and slower demonstrations aid recovery but do not isolate masking failed actions while retaining their observations. (2026-12-25 · Triggered by 2606.15587 2612.32913 @scope · [§§III-C3, IV-B2, IV-C2, V, Fig. 7, Table III](https://arxiv.org/html/2612.38887v1#S4.F7))
+- **RoboWeave** · A → B · Actual skill switches gain as many cases as they lose. Log rule activation and compare individual outcomes. (2026-12-25 · Triggered by @scope · [§§IV-C–D, V Q2–5, Tables I–III](https://arxiv.org/html/2612.38929v1#S5.T1))
+- **SKIM** · A → B · Success changes in opposite directions across suites. Counting only shared successes excludes expensive failures. (2026-12-25 · Triggered by @scope · [§§III–IV, Tables I, IV, VI–VII](https://arxiv.org/html/2612.39037v1#S2.T1))
+- **Multivac-RSI** · A → B · A fixed harness helps trace weight updates. Missing budget-matched baselines limit conclusions about checkpoint selection. (2026-12-25 · Triggered by @scope · [§§2.1–2.3, 3.4, Tables 7–8. RoboCasa VLA configuration 210–231](https://arxiv.org/html/2612.39353v1#S3.SS4.p1.fig1))
+- **The Harness** · A → B · Gains and losses nearly cancel on the full harness. Memory comparisons need matched starting capabilities and layouts. (2026-12-25 · Triggered by @scope · [§4.6, Table 10, App. O. self_improve.py 95–149, 228–249](https://arxiv.org/html/2612.39739v1#S4.T10))
+- **FlashCUA** · B → C · Short desktop clicks illustrate rapid interaction, though differing hardware and absent physical execution limit robotics conclusions. (2026-12-25 · Triggered by @scope · [Results, Fig. 9, Behavior Prompting, Live session lines 521–554 and design notes 149–167](https://cmu-l3.github.io/blog/2026/flashcua/#results-cuaspeedrun))
+- **Human2Sim · Persim Labs** · B → C · One physical performance per stage with concurrent trajectory changes illustrates development without establishing repeatability. (2026-12-25 · Triggered by @scope · [Human2Sim, Closing the loop, Figs. 1–2](https://persimlabs.ai/blog/announcement/#human2sim-env))
+- **Leap OS Preview** · A → B · Starting with a held cup helps tune detours. Deployment decisions still depend on complete runs under randomized layouts. (2026-12-25 · Triggered by @scope · [Report §§2–5, limits. Hang Mugs route lines 12–31, 103–143. RoboDojo summary rows 35–36](https://worldleap-ai.github.io/Leap-OS-Preview/#workflow))
+- **RUA-Arena** · S → A · Practice effects diverge by embodiment within an ablation limited to one model and six task families. (2026-12-25 · Triggered by @scope · [§§3–5, Table D.1 and paired practice exports](https://arxiv.org/html/2612.37516v2#A4.T1))
+- **SuperSONIC** · B → C · The demonstrations illustrate whole-body integration. Different tasks prevent a direct comparison of control interfaces. (2026-12-25 · Triggered by @scope · [§§6, 7.3.1, 7.4, Table 7, Fig. 39](https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf#page=44))
+- **TensorAxiom** · A → B · Per-task errors inform physical prediction choices. The contribution to downstream control still needs an isolated test. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.2–4.3, 5.2–5.3, 6.2 · benchmarks JSON](https://research.tensorworld.com/blog/tensoraxiom?lang=en#applications-industry-level-precision))
+- **TensorOrbit** · S → A · Learned simulation supports program development with promising hardware outcomes. Trial budgets and complete revision histories remain unavailable. (2026-12-25 · Triggered by @scope · [§§2.1–3.4, 4.2, 5.1 · zipper and tissue replay records · four learning conditions](https://research.tensorworld.com/blog/tensororbit?lang=en#policy-evolution-follow-the-learning-process))
+- **DemInf** · B → B · Deliberately degraded demonstrations test filtering benefits, though predictable pauses can distort rankings. (2026-12-25 · Triggered by @scope · [§§V–VI-D, Fig. 9, §VII-A and App. F](https://arxiv.org/html/2502.08623v3#S6.F9))
+- **EmbodiedBench** · C → C · Removing detection boxes hurts both models on the basic subset, highlighting the need to align visual inputs. (2026-12-25 · Triggered by @scope · [§§4.3, 5.4, Fig. 5(b)](https://arxiv.org/html/2502.09560v3#S5.SS4.p3.1))
+- **Demo-SCORE** · A → A · Successful grasps can obstruct the student's view. Student rollouts can identify demonstrations that are difficult to imitate. (2026-12-25 · Triggered by @scope · [§§IV, V-A–D, Tables I and III, Apps. A-A, A-F](https://arxiv.org/html/2503.03707v2#S5.T3))
+- **DataMIL** · B → B · Target-guided segment selection edges out behavioral retrieval, though task regressions and selection costs matter. (2026-12-25 · Triggered by @scope · [§§4.2–5.1, App. C.7 Table 1, Apps. F.2 and G](https://arxiv.org/html/2505.09603v2#A3.T1))
+- **RoboCerebra** · C → C · Periodic review helps slightly in mixed conditions and shows no clear advantage under full visibility. (2026-12-25 · Triggered by @scope · [§§4.2, 5.2, Table 3](https://arxiv.org/html/2506.06677v2#S5.T3.p1.1.1))
+- **Robot autonomy review** · C → C · Four integration patterns classify model responsibilities without comparing architectures on shared tasks. (2026-12-25 · Triggered by @scope · [§III, Table I, §VI](https://arxiv.org/html/2508.05294v4#S3.p2.1))
+- **ASBI** · B → B · Posterior sampling improves depth agreement for granular pouring, leaving downstream policy benefits uncertain. (2026-12-25 · Triggered by @scope · [§§4.1–4.3, 6–7, Figs. 15–16](https://arxiv.org/html/2510.15331v1#S6.F16))
+- **ALRM** · C → C · Placeholder poses and syntax-based success make latency informative while leaving physical grasp quality unknown. (2026-12-25 · Triggered by @scope · [§§III-B, V-C, VI-A, Table III](https://arxiv.org/html/2601.19510v2#S6.SS1.p2.1))
+- **PLanAR** · C → C · Removing fruit exposes stale grasp state, but a single perturbation limits conclusions about broader recovery. (2026-12-25 · Triggered by @scope · [§§3.1, 4.3, Fig. 6a](https://arxiv.org/html/2602.01662v4#S3.SS1.p1.1))
+- **Agentic robot control** · C → C · Variable charging targets expose ambiguous stopping criteria, with no comparison of costs across choices. (2026-12-25 · Triggered by @scope · [§§3, 6–7](https://arxiv.org/html/2602.13081v1#S6.SSx2.SSSx6.p2.1))
+- **CLASH** · B → B · Hardware routing results support selectively calibrating collision responses for brief impacts on specific objects. (2026-12-25 · Triggered by @scope · [§§III–IV, Fig. 3, Table VII](https://arxiv.org/html/2602.18707v2#S4.T7))
+- **Trial-and-error planning** · C → C · Per-object scores illustrate the gap between reaching a compartment and choosing the requested one. (2026-12-25 · Triggered by @scope · [§§3.1–3.2, 5, Table 4, Appendix Q](https://arxiv.org/html/2602.21198v3#S5.T5.fig1.1.2))
+- **Embodied robot cognition** · C → C · Testing replacement only after successful storage obscures whether fewer calls reflect better sequential performance. (2026-12-25 · Triggered by @scope · [§III-C, §§IV-A, IV-D, Figs. 4–5](https://arxiv.org/html/2603.03148v1#S4.F4.sf3))
+- **Act-Observe-Rewrite** · C → C · Correcting camera conventions left finger collisions unresolved, limiting guidance on repair beyond this stacking example. (2026-12-25 · Triggered by @scope · [§§4–5, 6.2–6.3, 8, Tables 2–3](https://arxiv.org/html/2603.04466v1#S6.SS2.SSS0.Px1.p6.1))
+- **Quality over Quantity** · B → B · Aggressive filtering erases gains on mixed outcomes, with the known success count limiting generalization. (2026-12-25 · Triggered by @scope · [§§IV-B, V-A–B, V-D–E, Fig. 2 and Table III](https://arxiv.org/html/2603.09056v1#S5.T3))
+- **RoboClaw** · B → B · Reverse policies reduce reset labor during collection, but fallen objects still need separate recovery. Automatic resets expand collection. They leave the visibility of operator cues unresolved. (2026-12-25 · Triggered by 2611.22388 @scope · [§§3.2, 4.2, 4.4, Tables 2–3](https://arxiv.org/html/2603.11558v3#S3.T3.2.2))
+- **FAKTUAL** · B → B · Selection helps pen placement yet trails random sampling on door opening, warranting checks against inconsistent captions. (2026-12-25 · Triggered by @scope · [Fig. 6, §8, Apps. G.3 and H.2, Table 5, pp. 7, 9, 34–35](https://arxiv.org/pdf/2603.11634v2#page=7))
+- **MolmoB0T** · B → B · At fixed trajectory counts, hardware gains from object diversity saturate early, warranting separate scene-count sweeps. (2026-12-25 · Triggered by @scope · [§5.3, Fig. 5 and Appendix C.6](https://arxiv.org/html/2603.16861v3#S5.SS3.p5.1))
+- **Swim2Real** · B → B · Calibration trades fewer calls for larger trajectory error. One parameter estimate leaves the randomization distribution unspecified. (2026-12-25 · Triggered by @scope · [v2 §§III-B–D, IV, V-A–E, VI-A, Tables II–III and V, Fig. 8](https://arxiv.org/html/2603.20827v2#S5.T2))
+- **CaP-X** · B → B · Code policies transfer from privileged training to physical stacking through shared perception and control tools. CaP-X tests rewards for code policies. The diversity study changes expert generation without retesting that interface. (2026-12-25 · Triggered by 2610.32093 @scope · [§§2.1, 5, Table 4](https://arxiv.org/html/2603.22435v2#S5.T4.6.1.4))
+- **RoboHarness · frozen VLA** · C → C · Visual intervention and retrieval improve cluttered scenes together, leaving the independent value of memory unresolved. (2026-12-25 · Triggered by @scope · [§§III-A, III-C–D, IV-A–B](https://arxiv.org/html/2603.24060v3#S4.SS2.SSS1.p1.1))
+- **ROSClaw** · C → C · Decision logs separate attempts from execution, while interception counts measure only how often safeguards trigger. (2026-12-25 · Triggered by @scope · [§§3.1, 5.6](https://arxiv.org/html/2603.26997v1#S5.SS6.p1.1))
+- **SafeGate** · C → C · Hazard templates test authorization before action while leaving subsequent execution drift outside the protocol. (2026-12-25 · Triggered by @scope · [§4.2, Table I, §6.1](https://arxiv.org/html/2604.05427v1#S5.T1))
+- **ABot-Claw** · C → C · Cross-robot demonstrations illustrate progress feedback but leave recovery without the evaluator unmeasured. (2026-12-25 · Triggered by @scope · [§§2.4, 4.1–4.4, Fig. 7](https://arxiv.org/html/2604.10096v2#S4.SS1.p1.1))
+- **SpaceMind** · C → C · Workspace reuse yields gains and regressions on selected weak cases without a frozen evaluation. (2026-12-25 · Triggered by @scope · [§§3.5, 4.4–4.5, Tables 6–7](https://arxiv.org/html/2604.14399v1#S4.T6.2.1.3))
+- **DESPITE** · C → C · Redundant actions disrupt hazard judgments in a symbolic test confined to planning. (2026-12-25 · Triggered by @scope · [Fig. 4d, §2](https://arxiv.org/html/2604.18463v2#S1.SS3.p6.1))
+- **RINSE** · B → B · Filtering successful demonstrations helps pushing and ties on pick-and-place, leaving missed grasps for mixed-outcome tests. (2026-12-25 · Triggered by @scope · [§§III–V, Tables II–IV, Appendix c](https://arxiv.org/html/2604.23000v1#S4.T3))
+- **EmbodiSkill** · C → C · Fine-grained skill edits help unevenly across editors in a text environment with uncertain robot transfer. (2026-12-25 · Triggered by @scope · [§§3.2, 4.3, Table 3](https://arxiv.org/html/2605.10332v2#S4.SS3.SSS0.Px1.p2.1))
+- **RoboMemArena** · B → B · A five-frame baseline leaves keyframe selection confounded with the additional history available to the agent. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 4, 5.3, Tables 2–3](https://arxiv.org/html/2605.10921v2#S5.T2.6.1.14))
+- **Premover** · B → B · Early movement saves time, while revised instructions require checking whether the new goal remains reachable. (2026-12-25 · Triggered by @scope · [§§3–4, Table 1 and Fig. 4](https://arxiv.org/html/2605.12160v2#S4.T1))
+- **RoboAbstention** · C → C · Testing only prohibited requests leaves false refusals unmeasured, motivating a control set of valid instructions. (2026-12-25 · Triggered by @scope · [§§3.3, 4.4, Table 3, §5](https://arxiv.org/html/2605.20544v1#S4.SS4.p1.1))
+- **Embodied Tool Protocol** · C → C · Manipulation slows after tools become available, with missed calls pointing to tool selection as a diagnostic. (2026-12-25 · Triggered by @scope · [§3.1, §§4.4–4.5, Table 4, Fig. 5](https://arxiv.org/html/2605.26637v1#S4.T4.5.1.6))
+- **PhAIL · Time to success** · B → B · Throughput and probability of beating a human rank policies differently, making timeout treatment consequential. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.1–4.3, 5.1–5.3, 6, Tables 2–4](https://arxiv.org/html/2605.29710v1#S5.SS3))
+- **PerceptTwin** · C → C · Feedback from reconstructed scenes improves plans against modeled goals without independent hardware validation. (2026-12-25 · Triggered by @scope · [§§IV-B, V-C, Fig. 8](https://arxiv.org/html/2606.04226v1#S5.SS3.SSS1.p1.1))
+- **VASO** · B → B · Formal feedback informs skill development. The mapping from physical states to propositions needs independent checks. (2026-12-25 · Triggered by @scope · [§§4–5, Fig. 6, §7](https://arxiv.org/html/2606.05395v1#S5.SS0.SSS0.Px3.p1.1))
+- **Structural defect audit** · B → B · Smoothness filtering hurts under injected corruption. Simplified dynamics and seed variation limit generalization. (2026-12-25 · Triggered by @scope · [§§III–VI, Table IV](https://arxiv.org/html/2606.05588v1#S4.T4))
+- **vla.cpp** · B → B · Delay tolerance and observation frequency tell different stories on different models and tasks. (2026-12-25 · Triggered by @scope · [§§III-E, IV-D, IV-G, V, Fig. 5, Table VIII](https://arxiv.org/html/2606.08094v2#S4.T8))
+- **HARBOR** · A → A · Experience ablations and executable gates expose misleading self-reports during RL development. Complete training runs still need validation. (2026-12-25 · Triggered by @scope · [§§3, 4.3, 5, Table 3](https://arxiv.org/html/2606.08610v1#S4.T3.6.1.8))
+- **Robot middleware** · C → C · Middleware admission and revocation examples inform design without demonstrating enforcement in operation. (2026-12-25 · Triggered by @scope · [§§4–5, Listing 1](https://arxiv.org/html/2606.09416v1#S4.p6.1))
+- **Curation metric audit** · B → B · Defect detection and policy utility disagree sharply, with unresolved sample composition warranting a metric audit. (2026-12-25 · Triggered by @scope · [§§III-B, IV–VI, Table II, run_curation_eval.py lines 34–39 and seed rates](https://arxiv.org/html/2606.10229v1#S5.T2))
+- **VLA orchestration study** · C → C · Three static tasks compare orchestration choices. Clock interventions provide stronger evidence on real-time scheduling. (2026-12-25 · Triggered by @scope · [§4.8, Table 2, §5](https://arxiv.org/html/2606.10267v2#S4.T2.2.3))
+- **STAIR** · A → A · At equal demonstration counts, including corrections helps more than slowing down alone, supporting retention of corrective actions. (2026-12-25 · Triggered by @scope · [§§4.1–4.2, 6 and App. A.3, Table 7](https://arxiv.org/html/2606.15587v3#A1.T7))
+- **RHO** · C → C · Repository search costs more, with differing generations and warm starts confounding the effect of file structure. (2026-12-25 · Triggered by @scope · [§§3.1–3.2, 4.3, Table 3](https://arxiv.org/html/2606.16458v1#S4.SS3.p2.1))
+- **FlashRT · Execution-State Capsules** · B → B · Complete state restores offline actions, leaving physical resumption after scene changes to test. (2026-12-25 · Triggered by @scope · [§§6, 7.2, 7.4, 8, Tables 5, 8, Fig. 3](https://arxiv.org/html/2606.20537v1#S7.SS4.SSS0.Px3.p1.1))
+- **HoloAgent-0** · C → C · Several navigation modules change together, while proximity leaves readiness for subsequent manipulation unresolved. (2026-12-25 · Triggered by @scope · [§3.3, Fig. 3, §5.2, Tables 1–2](https://arxiv.org/html/2606.23565v1#S5.T1.6.8))
+- **ABC-Sim** · B → B · Public starting states support replication, while correlations pooled across three tasks leave individual rankings open. (2026-12-25 · Triggered by @scope · [§4 and Fig. 9, sim_224 manifest, abc_sim/rendering/replay/renderer.py](https://arxiv.org/html/2606.27375v1#S4.p6.1))
+- **VLK** · B → B · Separating lighting from camera perturbations informs visual randomization for simulated locomotion. (2026-12-25 · Triggered by @scope · [§§3, 4.3–4.5, Table 2, Fig. 5](https://arxiv.org/html/2606.30645v1#S4.SS5))
+- **ASPIRE** · S → S · A growing skill library transfers under frozen weights and one-shot target programming, making the library itself a deliverable. (2026-12-25 · Triggered by @scope · [§§2.2–2.4, 3.5, 5, Tables 8–9](https://arxiv.org/html/2607.00272v2#A3.T8))
+- **BIFROST** · B → B · Paired segments support representation learning, though state divergence after contact limits framewise alignment. (2026-12-25 · Triggered by @scope · [§§III-C–E, IV-B, Table II, §V](https://arxiv.org/html/2607.01410v1#S4.T2))
+- **Embodied.cpp** · B → B · The same four-bit deployment affects policies differently, warranting closed-loop tests for each model. (2026-12-25 · Triggered by @scope · [§3.2, §4, Fig. 2, Tables 3–4](https://arxiv.org/html/2607.02501v3#S4.T3))
+- **Semantic handoff failures** · B → B · Chained states expose handoff failures hidden by demonstration starts. Different evaluators limit causal attribution. (2026-12-25 · Triggered by @scope · [§§IV-A–D, V-B, Tables I–III](https://arxiv.org/html/2607.06256v2#S4.SS4.p1.1))
+- **SIEVE** · B → B · SIEVE beats random halves with matched updates. Filtering cost and per-task gains still matter. (2026-12-25 · Triggered by @scope · [Table 1, Tables 2–4, primitive discovery and exposure allocation](https://arxiv.org/html/2607.06442v1#Sx3.T1))
+- **Multi-robot manipulation** · B → B · Physical stacking triggers replanning consistently yet succeeds only half the time, making final-state checks essential. (2026-12-25 · Triggered by @scope · [§§III-D, IV-C–D, Tables III–IV](https://arxiv.org/html/2607.06990v1#S4.T3.4.4))
+- **Harness VLA** · C → C · Object-relative skill cards illustrate reuse, while differing tool and planning clocks preclude a speedup estimate. (2026-12-25 · Triggered by @scope · [§§2.2, 4.1, Table 7](https://arxiv.org/html/2607.08448v5#S4.SS1.SSS0.Px1.p1.1))
+- **ABot-AgentOS** · C → C · System checks rejected three locally promising updates, with rollback evidence confined to question answering. (2026-12-25 · Triggered by @scope · [§9, Tables 8–9](https://arxiv.org/html/2607.10350v3#S9.T8))
+- **VIA** · C → C · The virtual gripper demonstrates interface feasibility on a small set of quasi-static tasks. (2026-12-25 · Triggered by @scope · [§§3.1–3.2, 4.3, Table 3](https://arxiv.org/html/2607.11119v2#S4.SS3.p3.1))
+- **EagleVLA** · B → B · Scheduling alone improves system response, leaving inference duration and physical settling as separate measurements. (2026-12-25 · Triggered by @scope · [§§4–5, Tables 3–4](https://arxiv.org/html/2607.12659v7#S5.T4))
+- **Reflex** · B → B · Naive asynchronous recovery trails synchronous execution, though unclear hardware denominators limit interpretation. (2026-12-25 · Triggered by @scope · [§§3, 4.2, 4.4, Table 2, App. D](https://arxiv.org/html/2607.14695v2#S4.T2))
+- **PhyAgentOS** · C → C · Small gains from retrying first failures include extra execution opportunities and leave retention untested. (2026-12-25 · Triggered by @scope · [§§4.2–4.3, 5.2.1, Table 4, §6.2](https://arxiv.org/html/2607.16636v1#S5.SS2.SSS1.p3.1))
+- **RoboHarness memory** · B → B · Heterogeneous skills complete long tasks, but routing and policy updates obscure the contribution of memory. (2026-12-25 · Triggered by @scope · [§§4.3–4.4, 6–8, Figs. 3b, 5](https://arxiv.org/html/2607.18060v3#S6.p4.1))
+- **Agentic Real2Sim** · B → B · Replay screening can expand reconstructed scene pools, though permissive judging leaves contact parameters underdetermined. (2026-12-25 · Triggered by @scope · [§§III-A, IV-A–B, V](https://arxiv.org/html/2607.19190v5#S4.SS2.SSS0.Px1.p1.1))
+- **CFNBC** · B → B · Diverse drift beats extreme drift on tight budgets, with larger random samples providing a useful cost comparison. (2026-12-25 · Triggered by @scope · [§§III–V, Tables II and IV](https://arxiv.org/html/2607.27261v1#A4.T4))
+- **ETA** · B → B · Manuals hurt under fixed tools and budgets, warranting separate source reproduction and held-out checks. (2026-12-25 · Triggered by @scope · [§§6.2–6.4, Table 6, §8](https://arxiv.org/html/2608.03924v1#S6.T6.6.4))
+- **DIME** · B → B · World memory benefits vary across environments, making its dependence on task memory worth testing. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.5, Table 5](https://arxiv.org/html/2608.04933v2#S4.T5.5.9))
+- **AgenticRobotics** · B → B · A checkpoint gap disappears on new seeds, supporting independent evaluation after selection. (2026-12-25 · Triggered by @scope · [§§3–5, checkpoint audit](https://arxiv.org/html/2608.07555v2#S5.SS0.SSS0.Px4.p1.1))
+- **ReflexBench** · B → B · Inference frequency reverses the synchronous versus asynchronous ranking on ball interception under injected delay. (2026-12-25 · Triggered by @scope · [§§III-C and V, Figs. 4–5, Tables I and IV](https://arxiv.org/html/2608.14379v1#S5.F4))
+- **Zetta ζ** · A → A · Resident processes and batching raise throughput, while further concurrency substantially lengthens individual episodes. (2026-12-25 · Triggered by @scope · [§3.3, §4.6, Figs. 14–15](https://arxiv.org/html/2608.16590v1#S4.SS6.SSS0.Px2.p1.1))
+- **VLCP** · C → C · Lifting after missed grasps illustrates local repair with privileged poses and a partial completion criterion. (2026-12-25 · Triggered by @scope · [§§3.1, 4.1, 4.5, Table 2](https://arxiv.org/html/2608.16978v1#S4.SS5.p2.1))
+- **Teach and Grow** · C → C · Reloading confirms skill availability. Six trials revisiting old states offer little transfer evidence. (2026-12-25 · Triggered by @scope · [§§III-B–C, V, VI-D, Table III](https://arxiv.org/html/2608.17209v3#S5.T3.2.4))
+- **FlashVLA** · B → B · Steady-state inference timing pairs with synchronous task checks, leaving real concurrency for dynamic tests. (2026-12-25 · Triggered by @scope · [§§4.3–4.5, Fig. 4, Table 5](https://arxiv.org/html/2608.27384v1#S4.T5))
+- **PRACTICE** · C → C · Distillation improves results alongside catalog expansion, confounding editor quality with skill capacity. (2026-12-25 · Triggered by @scope · [§§3.2, 3.4, 4.3, Table 3](https://arxiv.org/html/2608.30760v1#S4.SS3.SSS0.Px2.p1.1))
+- **HINT** · B → B · Event-triggered updates and continuous tracking shorten spelling runs, with their individual contributions unresolved. (2026-12-25 · Triggered by @scope · [v4 §§III–V, Tables I, V–VI](https://arxiv.org/html/2609.02653v4#S4.T5))
+- **R2S-Eval** · B → B · Small measured gaps span separately trained models across domains, while grader agreement needs recalculation. (2026-12-25 · Triggered by @scope · [§§III–IV, Tables I–IV and Algorithm 1](https://arxiv.org/html/2609.03276v1#S4.T2))
+- **Show-Harness** · C → C · Combining translations saves decision steps with little change in success on parallel-gripper tasks. (2026-12-25 · Triggered by @scope · [§3.2, §5.3.1, §6](https://arxiv.org/html/2609.10522v1#S3.SS2.p1.1))
+- **Agent as Policy** · C → C · Reused programs and parameters cut repeat costs, with only three evaluations per version on one task. (2026-12-25 · Triggered by @scope · [§§3.3, 4.3, Fig. 3](https://arxiv.org/html/2609.12541v4#S4.SS3.p2.1))
+- **GAVEL** · C → C · Symbolic execution supports precondition checks while leaving plan repairs under contact errors untested. (2026-12-25 · Triggered by @scope · [§§IV-E–F, V-A–B, Table I](https://arxiv.org/html/2609.19315v1#S5.SS5.p3.1))
+- **WorldContact** · B → B · More bag-lifting examples help on hardware. Filtering, sample count and contact modeling change together. (2026-12-25 · Triggered by @scope · [§§III-D, IV-A–E, V, Table I, Fig. 6 and policy appendix](https://arxiv.org/html/2609.19600v1#S5))
+- **RebarSim** · B → B · Rebar insertion illustrates randomization around identified dynamics, leaving unseen specifications for physical testing. (2026-12-25 · Triggered by @scope · [§§III-C–E, IV, Tables II–III, FrankaTwin docs/sysid.md L108–167](https://arxiv.org/html/2609.20477v1#S3.SS3.p5.1))
+- **SafeHarness** · C → C · Simulation improves both safety and completion, but bundled comparisons and two hardware tasks limit attribution to planning. (2026-12-25 · Triggered by @scope · [§3.2, §§4.1, 4.3](https://arxiv.org/html/2609.20822v2#S4.SS3.p3.1))
+- **RoboDawn** · C → C · The first demonstration provides most gains, with diminishing returns established only in one model ablation. (2026-12-25 · Triggered by @scope · [§3, Table 3c, §5](https://arxiv.org/html/2609.22966v1#S4.SS1.SSS1.Px1.p1.1))
+- **World state** · C → C · Additional reasoners bring limited gains on shared routes. Offline image processing leaves live decisions untested. (2026-12-25 · Triggered by @scope · [§§III-B–C, IV-A, V, Fig. 3](https://arxiv.org/html/2609.23841v2#S4.SS1.SSS0.Px8.p1.1))
+- **Astra trials** · B → B · Repeated trials with a common end-effector interface preserve a historical baseline for direct control. The early RoboDojo baseline uses different tasks from the video ablations and remains a historical comparator. (2026-12-25 · Triggered by 2612.08887 @scope · [§§3–4, Table 1, §7](https://arxiv.org/html/2609.24170v3#S7.p1.1))
+- **HarnessPAI** · B → B · Development seeds overlap evaluation, making results on starts excluded from program search essential. (2026-12-25 · Triggered by @scope · [§§5.1–5.2, Table 6](https://arxiv.org/html/2609.29166v2#S5.SS2.SSS1.p1.1))
+- **Robo-Harness K1** · C → C · Paired scores improve with queries and receipts, while changes to calibrated depth complicate attribution to history. (2026-12-25 · Triggered by @scope · [§3, §§4.1–4.2, §5](https://arxiv.org/html/2609.29389v2#S4.SS2.p1.1))
+- **Coding agents for TAMP** · B → B · Repeated fixed-budget synthesis and frozen evaluation help separate development variability from the challenge of dynamics. (2026-12-25 · Triggered by @scope · [§§II-C, III-A, IV-A–B, VI, Tables I–II](https://arxiv.org/html/2609.30233v1#S4.SS2.p1.1))
+- **123 Rounds** · S → S · Repeatedly accepted patches never solve the refrigerator task. Test downstream reachability and complete episodes during skill evolution. (2026-12-25 · Triggered by @scope · [§§2–3, 6–7, Figs. 1, 5, Table 5](https://arxiv.org/pdf/2609.31760v1#page=18))
+- **RoboFoundry** · C → C · Transfer tasks improve during online updates, with frozen reuse still awaiting independent evaluation. (2026-12-25 · Triggered by @scope · [§2.3, §3.2, Tables 2–3](https://arxiv.org/html/2609.32862v1#S3.T4.fig1.3.3))
+- **Harness distillation** · B → B · A manual first hurts then helps on identical held-out instances, supporting recipient-side retesting after revision. (2026-12-25 · Triggered by @scope · [§3.3, §4.3, Fig. 5](https://arxiv.org/html/2609.33378v1#S4.SS3.p1.1))
+- **RLE-Bench** · S → S · Separating the development workspace from hidden acceptance reveals large score drops and changes how developer agents should be evaluated. (2026-12-25 · Triggered by @scope · [§§3.3, 4.3, 5, Fig. 5](https://arxiv.org/html/2609.34210v2#S4.SS3.p2.1))
+- **HexaAnything** · C → C · Small unprivileged retests offer limited evidence given keypoint assistance during development and regression on another task. (2026-12-25 · Triggered by @scope · [§§5.2, 6.3, Table 5, Fig. 8, §8.3](https://arxiv.org/html/2609.35432v1#S6.SS3.p2.1))
+- **F4R** · A → A · Targeting known faults beats broad randomization at matched budgets, guiding where to collect more data after hardware failures. (2026-12-25 · Triggered by @scope · [§§3.2–4.7, Tables 1, 2, 4–5, Fig. 4](https://arxiv.org/html/2609.35575v3#S4.SS2))
+- **RoboHarn-Evo** · C → C · Skill indexing improves performance within six tasks, leaving reuse across suites unmeasured. (2026-12-25 · Triggered by @scope · [§§4.2–4.3, 5.1, Table 1](https://arxiv.org/html/2609.37583v2#S5.SS1.p1.1))
+- **RoboSkill** · C → C · Compiling skills improves success slightly while successful runs take longer, leaving overall throughput uncertain. (2026-12-25 · Triggered by @scope · [§§3.2, 3.4, 4.5, Table 8, §6.4](https://arxiv.org/html/2609.37810v1#S4.SS5.SSS0.Px2.p1.1))
+- **MotorMind** · C → C · Moving objects tests the asynchronous system without a monitoring ablation under identical disturbances. (2026-12-25 · Triggered by @scope · [§§3.4, 5, Table 6](https://arxiv.org/html/2609.38078v1#S5.T7.2.5))
+- **PneuTac** · B → B · Tactile simulation helps under matched augmentation counts, with extra physical demonstrations competitive on switch operation. PneuTac compares tactile augmentation at matched counts. Larger bag-lift pools and altered loads do not isolate tactile rendering. (2026-12-25 · Triggered by 2609.19600 2612.32913 @scope · [§§III-C, IV-C, V-B–C, Fig. 2, Table III](https://arxiv.org/html/2609.38418v1#S5.T3))
+- **Astra transfer** · B → B · Action revision improves progress over either controller alone, with demonstrations charged to the supporting policy. (2026-12-25 · Triggered by @scope · [§4.1, Table 3](https://arxiv.org/html/2609.38537v1#S4.SS1.p3.1))
+- **SimEX** · S → S · Testing repairs in approximate replicas of hardware failures changes how a limited budget of physical trials can be spent. (2026-12-25 · Triggered by @scope · [§§2.2–2.4, 3.1–3.3, Table 1](https://arxiv.org/html/2609.38982v1#S3.SS3.p2.1))
+- **URAI** · B → B · A shared backend supports tool-based control, with a custom pouring tool inflating the apparent scope of reuse. (2026-12-25 · Triggered by @scope · [§§3.2, 4.1, Table 1](https://arxiv.org/html/2609.39018v1#S4.SS1.p1.1))
+- **ASENA** · C → C · Ground-truth feedback improves repeat navigation with shared notes, leaving transfer beyond practiced starts unresolved. (2026-12-25 · Triggered by @scope · [§§3.2, 4.3, 5, Fig. 4](https://arxiv.org/html/2609.39207v2#S3.F4))
+- **NavHarness** · C → C · Physical navigation using a front camera leaves local goal updates and verification jointly tested. (2026-12-25 · Triggered by @scope · [§§3.2–3.5, 4.4–4.5, Table 3](https://arxiv.org/html/2609.39915v1#S4.SS5.p2.1))
+- **DynaHarness** · C → C · Drawer gains dwarf suite-wide improvement, with an intermediate starting version obscuring the total development effect. (2026-12-25 · Triggered by @scope · [§3.3, §4.6, Fig. 8c](https://arxiv.org/html/2609.40306v1#S4.SS6.p2.1))
+- **Embodied Agent Arena** · C → C · Repairing invalid boxes raises mean overlap without any passes, a metric warning from nine examples. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.4, Table A34](https://arxiv.org/html/2610.00854v3#S4.SS4.p2.1))
+- **Recova** · A → A · Staged hardware tests distinguish training from online recovery gains. Attempt accounting matters separately for intervention rates. (2026-12-25 · Triggered by @scope · [§§3.1–3.4, 4.2, Table 3, Fig. 4](https://arxiv.org/html/2610.01178v1#S4.SS2.SSS0.Px2.p1.1))
+- **PyRUA-Lean** · B → B · Paired tasks test programmatic feedback selection, with relative gains distinguished from percentage-point changes. (2026-12-25 · Triggered by @scope · [§§3.4–3.5, Table 2, §6](https://arxiv.org/html/2610.01939v2#S3.SS5.p1.1))
+- **RPG** · B → B · Paired privileged traces guide hardware debugging. System gains cannot isolate the contribution of reconstruction accuracy. (2026-12-25 · Triggered by @scope · [§§III-B–D, IV-E, Table V, Appendix A](https://arxiv.org/html/2610.02204v2#S4.SS5.p4.1))
+- **SocialVLA** · B → B · Detection, fusion and physical stopping need separate clocks. A single participant limits inference about recovery. (2026-12-25 · Triggered by @scope · [§§III-G–H, IV, V-B, Table II and VII](https://arxiv.org/html/2610.02360v1#S5.T2))
+- **OpenRUA** · A → A · Documentation and editable scripts form a viable simulation baseline for testing whether specialized tools add value. (2026-12-25 · Triggered by @scope · [§3, Table 1, §5](https://arxiv.org/html/2610.02459v1#S4.SS2.p2.1))
+- **WAMJET** · A → A · Independent coding agents already cut inference time substantially, making their results the baseline for evaluating specialized guidance. (2026-12-25 · Triggered by @scope · [§§IV-B–C, V-A–E, VI, Tables II–V, Fig. 3](https://arxiv.org/html/2610.03797v3#S5.T2))
+- **Video2World** · A → A · Swapping reconstructed worlds and actions breaks many apparent successes, exposing compensating errors through cross-testing. (2026-12-25 · Triggered by @scope · [§§3.3, 10.1, Tables A13, A15, §13](https://arxiv.org/html/2610.04432v3#S10.T15.4.3))
+- **Robo-COP** · B → B · Validated updates outperform scheduled ones, while fresh starts leave variation across learning runs unmeasured. (2026-12-25 · Triggered by @scope · [§§3, 4.1–4.2, Fig. 5](https://arxiv.org/html/2610.09228v1#S4.SS2.SSS0.Px1.p1.1))
+- **RoboQuest** · B → B · An agent preserves puzzle accuracy under occlusion by probing more. Count interactions alongside solved puzzles. (2026-12-25 · Triggered by @scope · [§§3.1, 5, Table 5](https://arxiv.org/html/2610.10388v2#S5.SS2.SSS0.Px4.p1.1))
+- **USDCraft** · A → A · Two pipelines tie on simulated drawer opening yet diverge on hardware, making student transfer part of asset validation. (2026-12-25 · Triggered by @scope · [§§3–4, Table 4 and App. E](https://arxiv.org/html/2610.11322v1#S4.T4))
+- **SuperNav** · C → C · The progress tool yields a small navigation gain. Hardware results cover the combined system. (2026-12-25 · Triggered by @scope · [§§3.3, 4.4–4.5, 5, Tables 5–6](https://arxiv.org/html/2610.12126v2#S4.SS4.SSS3.p1.1))
+- **COAP** · C → C · Many layouts establish a per-task debugging baseline while leaving the contribution of stateful programs unresolved. (2026-12-25 · Triggered by @scope · [§§3.4, 4.1–4.2, Table 2](https://arxiv.org/html/2610.12369v1#S4.SS2.p1.1))
+- **SpatialHarness** · A → A · Physical observations correcting a running simulator improve direct control, motivating a separate test of online synchronization. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.1, 4.3, Table 3](https://arxiv.org/html/2610.12457v2#S4.SS3.p3.1))
+- **RoboHarness code** · B → B · Training across domains improves integration scores. The fixed robot limits conclusions about portability. (2026-12-25 · Triggered by @scope · [§§4–5.2, Fig. 9d–e](https://arxiv.org/html/2610.14018v3#S5.SS2.SSS0.Px3.p1.1))
+- **ProWorld** · B → B · Adding failures modestly improves agreement with hardware, leaving the contribution of video grading unresolved. (2026-12-25 · Triggered by @scope · [§§3.4, 4.1–4.2, Fig. 6, App. A.5](https://arxiv.org/html/2610.15294v1#S4.F6))
+- **Embodied Skill Bench** · C → C · A shared skill package narrows model gaps, while all three struggle on multistage tasks under one seed. (2026-12-25 · Triggered by @scope · [§§4.1, 4.3, 5.2, Table 1](https://arxiv.org/html/2610.16238v1#S5.SS2.SSS0.Px1.p1.1))
+- **LIBERO-Industry** · A → A · Comparing filled slots against their initial occupancy prevents crediting a policy for work already completed. (2026-12-25 · Triggered by @scope · [§§3.4–3.5, 4.1–4.4, Table 3, Fig. 4, Apps. C.2, E.4](https://arxiv.org/html/2610.16782v2#S4.SS2.p1.1))
+- **Navigation beyond reach** · B → B · Updating maps with interaction effects helps navigation, with human door assistance tracked separately from autonomous arrival. (2026-12-25 · Triggered by @scope · [§§4.2–4.3, 5.3–5.5, Table 4](https://arxiv.org/html/2610.17089v1#S5.SS3.SSS0.Px3.p1.1))
+- **Orchestra** · B → B · Frame history improves transition timing, while longer completed sequences also depend on policy input changes. (2026-12-25 · Triggered by @scope · [§§3.2, 5.3–5.4, Fig. 3, Table 2](https://arxiv.org/html/2610.18352v2#S5.SS4.p3.1))
+- **EmbodiedEvo** · B → B · Organizing identical exploration histories saves test tokens, with paired results leaving success gains uncertain. (2026-12-25 · Triggered by @scope · [§§3.4, 4.1, 4.5–4.6, Fig. 11, Table 8, Appendix E](https://arxiv.org/html/2610.18867v2#S4.SS5.p3.1))
+- **ChunkAct** · B → B · Scripts alone solve over half the trials, making compiled actions a necessary baseline for online reasoning. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.1–4.3, Tables 1–2](https://arxiv.org/html/2610.18874v1#S4.SS2.p1.1))
+- **Cracking mobile control** · C → C · New layouts support the combined mobile system, while the incremental base adjustment result comes from development trials. (2026-12-25 · Triggered by @scope · [§§4.2, 5, 6.1–6.3, Table 1](https://arxiv.org/html/2610.19600v1#S6.T1))
+- **Agent survey** · C → C · Separating task reuse from novel-task transfer helps interpret studies whose differing budgets prevent direct ranking. (2026-12-25 · Triggered by @scope · [§6.3, Table 13, §7.4, Table 18, §8.1](https://arxiv.org/html/2610.20442v2#S7.T18.4.4))
+- **AdaRSI** · A → A · Staging interface and weight changes helps target training. Regressions on fruit washing justify acceptance checks per task. (2026-12-25 · Triggered by @scope · [§§4.1–4.3, 5.3, Tables 4–5](https://arxiv.org/html/2610.20474v2#S5.SS3.SSS0.Px3.p1.1))
+- **CarryOn** · B → B · Filtering sharply reduces violations with little change in safe completion, warranting both metrics. (2026-12-25 · Triggered by @scope · [§3.3, §4.2, Table 3](https://arxiv.org/html/2610.21453v1#S4.SS2.p2.1))
+- **Realtime-Bench** · B → B · Changing the clock reverses benefits from extra reasoning, informing timing controls beyond web tasks. (2026-12-25 · Triggered by @scope · [§§3.2, 4–6, Fig. 6, Appendix A.2](https://arxiv.org/html/2610.22155v5#S6.F6))
+- **InstAgent** · C → C · Tree updates improve existing team tasks, leaving skill reuse with different robot combinations untested. (2026-12-25 · Triggered by @scope · [§§3.1, 4.1–4.2, §5](https://arxiv.org/html/2610.23098v1#S4.SS2.p2.1))
+- **CoEvolve** · C → C · Progress masks declining load support, while snapshot rollback and few layouts limit conclusions about physical recovery. (2026-12-25 · Triggered by @scope · [§§3.2, 4.2, 4.5, Table 3, Fig. 4, §6](https://arxiv.org/html/2610.23288v2#S4.T3.2.3))
+- **Self-Building Labs** · C → C · One physical demonstration supports device extension, with broader workstation scaling confined to simulation. (2026-12-25 · Triggered by @scope · [§§2.1, 2.6–2.7, 3, Figs. 8–9](https://arxiv.org/html/2610.23826v3#S2.SS6.p3.1))
+- **LIBERO-Dynamic** · A → A · Longer chunks hurt after queue starvation disappears, so scheduling also needs to account for feedback frequency. (2026-12-25 · Triggered by @scope · [§§3, 4.2, 5, Fig. 4, App. A](https://arxiv.org/html/2610.24579v1#S4.SS2.p3.1))
+- **Compile Once, Run Cheap** · B → B · Inheriting prior programs explains much of the repair gain, leaving extra feedback to test across more development runs. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 7.4, Tables 6–7, §9](https://arxiv.org/html/2610.25114v1#S7.SS4.p3.1))
+- **Embodied Playground** · C → C · Second attempts expand coverage under privileged inputs and a fixed base seed, leaving persistent learning untested. (2026-12-25 · Triggered by @scope · [§§5.2, 6.1–6.2, Table 5](https://arxiv.org/html/2610.27039v2#S6.T5.4.2))
+- **Tactile-ETA** · C → C · A few demonstrations add vision and action together with touch, obscuring the contribution of tactile experience. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.3, 4.5, Table 2, Fig. 6](https://arxiv.org/html/2610.27613v1#S5))
+- **Direct control** · C → C · Camera parameters and depth provide input baselines, but ideal depth leaves sensor-noise sensitivity unknown. (2026-12-25 · Triggered by @scope · [§§3.2, 4.4.1, Table 1](https://arxiv.org/html/2610.28259v1#S4.T1.6.1.2))
+- **AgenticRoboRL** · B → B · Resampled trajectories train code planners, but privileged state at both ends limits conclusions about visual deployment. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.4, Table 3](https://arxiv.org/html/2610.28589v2#S4.SS4.SSS0.Px2.p1.1))
+- **Plan First, Act Later** · C → C · Two-stage training improves streaming task execution, with update frequency examined on just four tasks. (2026-12-25 · Triggered by @scope · [§§4.2–4.3, 5.2, Tables 1–2](https://arxiv.org/html/2610.29329v1#S5.SS2.p2.1))
+- **Self-evolving VLM harness** · C → C · Physical memory tasks show promise, but prompt changes after observing errors preclude a frozen blind comparison. (2026-12-25 · Triggered by @scope · [§§3.1, 4.2, Fig. 3](https://arxiv.org/html/2610.29560v2#S4.SS2.SSS0.Px2.p1.1))
+- **TARSphere** · C → C · Assistance improves both groups while the collaboration gap persists for the one tested model. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.3.2, Table 4](https://arxiv.org/html/2610.30043v1#S4.T4.10.1.7))
+- **LIBERO-10 frontier models** · C → C · Models respond oppositely to increased reasoning on limited initial states with unequal spending. (2026-12-25 · Triggered by @scope · [§§2.2–2.3, 3.1–3.2, Fig. 6](https://arxiv.org/html/2610.30051v1#S3.SS2.p3.1))
+- **PAPAV** · C → C · The inventory documents sparse process diagnostics without testing whether independent verification reduces shared blind spots. (2026-12-25 · Triggered by @scope · [§§2.4, 3.5, 4.4–4.6, Fig. 10](https://arxiv.org/html/2610.30108v1#S4.SS4.p1.1))
+- **FastHarness** · C → C · Review time falls along a memory chain with changing layouts and success baselines from other studies. (2026-12-25 · Triggered by @scope · [§§4.1, 5.1–5.3, Fig. 4b](https://arxiv.org/html/2610.31427v1#S5.SS2.p3.1))
+- **DiscoDemo** · A → A · Expert diversity raises hardware success at fixed demonstration counts, supporting explicit searches for alternative solutions. (2026-12-25 · Triggered by @scope · [§§3.2–3.4, 4.1–4.5, App. F.1 Tables 7–8](https://arxiv.org/html/2610.32093v1#A6.T7))
+- **EmbodiedLab** · B → B · Perfect action tools diagnose execution bottlenecks, while practical tool upgrades need direct measurement. (2026-12-25 · Triggered by @scope · [§§3.2, 4.1, 4.3, Table 3](https://arxiv.org/html/2610.35385v2#S4.SS3.p7.1))
+- **ZAP** · B → B · Later mined successes improve training while both the dataset size and difficult-case coverage increase. (2026-12-25 · Triggered by @scope · [§3, §4.5, Table 4](https://arxiv.org/html/2610.35817v3#S4.SS5.p1.1))
+- **CuraEval** · A → A · A filtering advantage vanishes after checkpoint and evaluation sampling changes, making common protocols essential for comparing datasets. (2026-12-25 · Triggered by @scope · [§§3.2, 4.1–4.5, Table 1, §5, re-evaluation and comparison scripts](https://arxiv.org/html/2610.38221v1#S4.SS5))
+- **EvoLife** · C → C · Stored directions support return visits, though an oracle guide limits transfer to assistance from ordinary people. (2026-12-25 · Triggered by @scope · [§§3.4–3.5, 4.3, Table 5](https://arxiv.org/html/2610.39446v1#S4.SS3.p1.1))
+- **Gym-Anything** · B → B · Gift-box demonstrations establish student learning on a subset, leaving the wider generated suite untested. (2026-12-25 · Triggered by @scope · [§§3–4, 6.2–6.4, Figs. 4, 6–7](https://arxiv.org/html/2610.40565v1#S6.SS3.SSS0.Px5.p1.1))
+- **CaPtain** · B → B · Requiring an explicit finish on identical rollouts lowers success, motivating separate evaluation of stopping decisions. (2026-12-25 · Triggered by @scope · [§3, §4.1, Fig. 2](https://arxiv.org/html/2610.40799v3#S4.SS1.p1.1))
+- **BioAgent** · C → C · Completing every call can still fail final acceptance, and the comparison covers recovery after development only. (2026-12-25 · Triggered by @scope · [§§III-C, IV-E, Table V](https://arxiv.org/html/2610.41383v1#S4.T5.2.10))
+- **REA** · C → C · Asynchronous switching improves placement while grasp failures persist, with small samples collected on separate days. (2026-12-25 · Triggered by @scope · [§§3.2, 4.9, Fig. 8](https://arxiv.org/html/2610.42053v1#S4.SS9.p1.1))
+- **RoboArchitect** · B → B · Harnesses can bypass frozen policies and memorize reset schedules, making call traces essential for attribution. (2026-12-25 · Triggered by @scope · [§§3, 4.1–4.4, Tables 1, 3](https://arxiv.org/html/2610.42141v1#S4.T1.20.4))
+- **Auriga** · B → B · Previews and receipts help completion, yet a clean program exit can conceal aborted motion. (2026-12-25 · Triggered by @scope · [§§3.2, 4.1, 6.4, Table 10](https://arxiv.org/html/2611.01112v1#S6.SS4.p6.1))
+- **Uni-Robot-Agent** · C → C · Unified feedback provides a baseline with only two layouts per task for ranking comparisons. (2026-12-25 · Triggered by @scope · [§§2–3, Table 1](https://arxiv.org/html/2611.01560v2#S3.SS1.SSS2.p1.1))
+- **RoboColosseum** · B → B · Adaptive pairing can ration hardware trials. Ranking agreement uses the same pool of comparisons. (2026-12-25 · Triggered by @scope · [§§3.2, 4.5–4.6, Figs. 10–11, §5](https://arxiv.org/html/2611.02497v1#S4.SS5.SSS0.Px2.p1.1))
+- **CUE** · B → B · Active shots target poor model fits, though differing priors complicate comparisons of experiment selection. (2026-12-25 · Triggered by @scope · [§2, Fig. 1](https://arxiv.org/html/2611.02691v1#S2.SS0.SSS0.Px1.p1.1))
+- **TAMPAgent** · C → C · Obstacle rearrangement illustrates belief updates within a narrow action domain and small scenario set. (2026-12-25 · Triggered by @scope · [§§3.1, 4, 7, Fig. 7](https://arxiv.org/html/2611.03584v1#S4.p4.1))
+- **Diagnosis-Guided Adaptive Recovery** · A → A · Blocked paths often defeat local retries. Diagnosis can route recovery to slower replanning for better success. (2026-12-25 · Triggered by @scope · [§§III–VI, Tables I–V, v1 App. B Table S6](https://arxiv.org/html/2611.04226v2#S5.T2))
+- **PyRUA-DataFarm** · A → A · With demonstration counts fixed, rendering with real images improves hardware performance. Cheaper generation also needs joint-speed checks. Matched counts help isolate rendering. AutoRSR scales volume and CAST adds target replay costs. (2026-12-25 · Triggered by 2610.20336 2612.01738 @scope · [§§4.3–4.6, 5, 6.1–6.2, Fig. 4, Table 4](https://arxiv.org/html/2611.05320v1#S6.SS1.p1.1))
+- **VLA inference bottlenecks** · B → B · Speed rankings reverse across hosts, motivating kernel measurements on the intended deployment platform. (2026-12-25 · Triggered by @scope · [§§3.1, 5.2–5.3, 6, Apps. C, G–H](https://arxiv.org/html/2611.06710v1#S5.SS3.p1.1))
+- **Code-as-Policy retry study** · A → A · Mismatched labels also rescue many failures, making fixed and mismatched prompts essential controls for evaluating diagnostic feedback. (2026-12-25 · Triggered by @scope · [§§3.1–4.5, Table 2, Apps A.1, C.2–3](https://arxiv.org/html/2611.06863v1#S4.T2))
+- **RSIJudge** · S → S · Rescoring identical trajectories reverses the apparent benefit of rubric access. Separate feedback for developers from final judgment. (2026-12-25 · Triggered by @scope · [§§3.1–3.4, 4.2, 5, Table 1, Fig. 5](https://arxiv.org/html/2611.08318v1#S4.SS2.SSS1.Px2.p1.1))
+- **Flex-RSI** · B → B · Joint executor and optimizer edits help under matched budgets, leaving the optimizer’s own contribution unresolved. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 5.4, Table 8](https://arxiv.org/html/2611.08946v1#S3.SS3.p1.1))
+- **Skills and curriculum** · A → A · Repeated development runs favor semantic skill feedback. Gear and syringe exceptions suggest choosing granularity by task. (2026-12-25 · Triggered by @scope · [§§4, 5.3–5.4, Table 2, Fig. 10](https://arxiv.org/html/2611.09030v1#S5.T2.6.1.3))
+- **Computer-use generalists** · C → C · Mixed API and GUI results in software leave contact and timing costs on robots unresolved. (2026-12-25 · Triggered by @scope · [§§2.1, 3.2, Table 2](https://arxiv.org/html/2611.09847v1#S3.SS2.p3.1))
+- **ReSkill** · B → B · Retesting disputed layouts helps resolve close adoption decisions, while reused functions still require behavioral regression checks. (2026-12-25 · Triggered by @scope · [§§2.4–2.5, 3.5](https://arxiv.org/html/2611.10510v2#S2.SS4.p3.1))
+- **ArmedAgent** · C → C · Separating dangerous attempts from consequences helps define risk, though single physical trials cannot estimate incidence. (2026-12-25 · Triggered by @scope · [§§3.1, 4.1–4.2](https://arxiv.org/html/2611.11438v1#S3.SS1.SSS1.p2.2))
+- **Flip Anything** · C → C · Replay expands flipping strategies, but repeated tuning on the same objects weakens generalization evidence. (2026-12-25 · Triggered by @scope · [§§2–3, Figs. 2, 5](https://arxiv.org/html/2611.11941v1#S3.p1.1))
+- **Embodied First Exam** · S → S · Retry and snapshot privileges outperform state access alone on paired tasks. Treat sandbox permissions as experimental variables. (2026-12-25 · Triggered by @scope · [§§2.1, 3.2, Fig. 11(a), Appendix G, Table 5](https://arxiv.org/html/2611.12177v1#S3.SS2.p3.1))
+- **World In-Context Learning** · B → B · One demonstration reverses rehearsal gains in ten simulated tasks. Broader requirements for starting rehearsal remain unclear. (2026-12-25 · Triggered by @scope · [§§4.2–4.3, 5.1, 5.4, Table 2](https://arxiv.org/pdf/2611.12885v1#page=11))
+- **RoboACE** · B → B · Perturbed suites separate complete systems, leaving curriculum and harness contributions for independent tests. (2026-12-25 · Triggered by @scope · [§§4.1, 4.3, Fig. 3](https://arxiv.org/html/2611.13034v1#S4.SS3.p2.1))
+- **LEASH** · B → B · Per-action authorization reduces simulated harm, warranting checks of safe completion and subsequent operations. (2026-12-25 · Triggered by @scope · [§§3.3, 4, 5.2, Table 2](https://arxiv.org/html/2611.14115v1#S5.SS2.p1.1))
+- **H2E** · B → B · Distilled students stop better yet reach targets less often, supporting separate navigation and stopping labels. (2026-12-25 · Triggered by @scope · [v5 §§4.1–4.6, Tables 4–8, §5](https://arxiv.org/html/2611.16246v5#S4.T8))
+- **Reins · real arms** · C → C · Correct guesses can mask tracking failures when observations arrive late and operators score few trials. (2026-12-25 · Triggered by @scope · [§§2–4, Fig. 2b](https://arxiv.org/html/2611.16632v1#S3.p2.1))
+- **ACE-CaP-0** · A → A · A failed plug grasp under sequential transfer makes agent-selected simulation segments and starting states worth testing. (2026-12-25 · Triggered by @scope · [§§2.2, 3.3, Fig. 4](https://arxiv.org/pdf/2611.16872v1#page=5))
+- **ESI** · C → C · Rolling back the action model matters most, while later implementation changes obscure the isolated library effect. (2026-12-25 · Triggered by @scope · [§§3.1, 6.1, 6.5, Table 3](https://arxiv.org/html/2611.18176v2#S6.SS5.p1.1))
+- **Grid · Agentic Robotics** · A → A · Separating acceptance, action termination, physical effects and intent informs the design of execution receipts and independent verification. (2026-12-25 · Triggered by @scope · [§2 Fig. 5, §§3.3, 4.3](https://arxiv.org/html/2611.18359v3#S4.SS3.SSS0.Px5.p1.1))
+- **PEAR** · S → S · Task changes at matched starts motivate directly training reasoning models alongside approaches relying on fixed skills. (2026-12-25 · Triggered by @scope · [§§3–5, Fig. 4b](https://arxiv.org/html/2611.18562v2#S4.SS2.p2.1))
+- **ForceHarness** · B → B · Force tools improve physical contact tasks, though readings and self-terminating primitives need independent ablations. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 5.1, Table 3](https://arxiv.org/html/2611.21099v1#S5.SS1.SSS0.Px2.p1.1))
+- **Physical-world testing** · C → C · The review maps testing by execution level, but its cited comparison changes actions and termination together. (2026-12-25 · Triggered by @scope · [§§2.3–2.4, 3.1, Table 4](https://arxiv.org/html/2611.22291v1#S3.SS1.SSS4.p3.1))
+- **Hidden Variables in Robot Data** · A → A · Prior operator knowledge hides the need to search. Demonstrations should preserve evidence the student can use to choose an arm. (2026-12-25 · Triggered by @scope · [§4.1, Fig. 12, Table 6](https://arxiv.org/html/2611.22388v1#S4.T6))
+- **InteractVLA** · B → B · Pose guidance improves physical pouring scores, while faster standalone control makes elapsed time a relevant comparator. (2026-12-25 · Triggered by @scope · [§§2.1–2.3, 3.3, Table 6](https://arxiv.org/html/2611.22584v1#S3.T6.8.1.5))
+- **A²-VLA** · B → B · Simulated affordance refinement helps on hardware, though human guidance still exposes policy limitations. (2026-12-25 · Triggered by @scope · [§§4.4, 5.1–5.2, Table 3, §6](https://arxiv.org/html/2611.25656v2#S5.SS2.SSS0.Px2.p1.1))
+- **EmbodyAgent** · C → C · A shared program interface spans training stages, but single runs on one suite limit attribution. (2026-12-25 · Triggered by @scope · [§§3–6, Table 1](https://arxiv.org/html/2611.26196v1#S5.I1.i3.p1.1))
+- **UniCraft** · B → B · The same experience order yields opposite transfer trends across models while routing and skills change together. (2026-12-25 · Triggered by @scope · [§§3.2, 4.2–4.3, Table 1, Fig. 4](https://arxiv.org/html/2611.26376v1#S4.SS3.p2.1))
+- **AgentRoboCritic** · B → B · Logging local intent aids action diagnosis, though annotators shared that intent when assigning labels. (2026-12-25 · Triggered by @scope · [§§3.2, 5, Table 1](https://arxiv.org/html/2611.26613v1#S5.T1.6.4))
+- **Tripwire** · A → A · Comparing revised interrupt logic with a fixed version shows why safety tests must count both stops and completions. (2026-12-25 · Triggered by @scope · [§3, §4.4, Table 2](https://arxiv.org/html/2611.27182v4#S4.SS4.SSS0.Px1.p1.1))
+- **NavRSI** · B → B · Designer-only diagnostics enable harness revisions, though five stagnant rounds temper expectations of sustained gains. (2026-12-25 · Triggered by @scope · [§§3.2–3.4, 4.3, Tables 7–9](https://arxiv.org/html/2611.27499v1#S4.SS3.SSS0.Px1.p1.1))
+- **Embodied-Harness** · C → C · Different spatial and long-horizon challenges warrant separate reporting and complicate attribution to reflection. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1–4.2, Tables 2–3](https://arxiv.org/html/2611.27689v2#S4.SS2.p3.1))
+- **Neural Fidelity Calibration** · B → B · Outdoor tests with axle damage distinguish calibration from residual gains that saturated indoor scores conceal. (2026-12-25 · Triggered by @scope · [§§IV-A–D, VI–VII, Table II, Fig. 3](https://arxiv.org/html/2611.28274v1#S5.T2))
+- **NightWatch** · B → B · Pre-dispatch checks reduce moving-target mismatches, though gains vary by model in screenshot-only tests. (2026-12-25 · Triggered by @scope · [§4 Tables 1 and 4, loop.py lines 820–857](https://arxiv.org/html/2611.28947v1#S4.T4.4))
+- **Contact Harness** · B → B · Hiding force readings differs from removing compliance, informing which contact signals to expose to agents. (2026-12-25 · Triggered by @scope · [§§4.2–4.3, Tables 1, 5, App. H](https://arxiv.org/pdf/2611.29377v1#page=9))
+- **SuperNav-1.5** · C → C · Changed starts retain the same target, supporting memory for familiar searches within a scene. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.4, 6.3, Table 5](https://arxiv.org/html/2611.29912v3#S4.SS4.p2.1))
+- **PICKER** · B → B · Whole-trajectory selection beats full-data training under a shared protocol, though the lead disappears on another dataset. (2026-12-25 · Triggered by @scope · [§§4, 5.1–5.2, Tables 1–2 and 4, Supplement S4](https://arxiv.org/html/2611.30099v2#S5.T1))
+- **Agent on Guard** · C → C · Broad tests of intervention and handback change several rules at once, limiting guidance on intervention timing. (2026-12-25 · Triggered by @scope · [§3, §4.1–4.2, Table 1](https://arxiv.org/html/2611.30101v1#S4.SS2.p1.1))
+- **SWEEP-Bench** · B → B · Midrange peaks justify speed sweeps. Paused inference limits transfer of these curves to continuous control. (2026-12-25 · Triggered by @scope · [§§3.3, 4.2–4.3, 5, Table 2, Figs. 4, 7, 10](https://arxiv.org/html/2611.30637v1#S4.SS2.SSS0.Px1.p3.1))
+- **Real2Worlds2Real** · A → A · More scenes help cup stacking at a fixed demonstration count, favoring new layouts when allocating collection budgets. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.2, Fig. 4](https://arxiv.org/html/2611.31098v2#S4.SS2.SSS0.Px2.p1.1))
+- **RUIBench** · A → A · Models bundle different numbers of actions into programs. Compare success and call counts when choosing interfaces. (2026-12-25 · Triggered by @scope · [§§4.1–4.2, 5.1–5.2, Table 3](https://arxiv.org/html/2611.31115v1#S5.SS1.SSS0.Px2.p1.1))
+- **Embo-Harness** · B → B · Removing history saves time but increases uncached tokens, separating runtime savings from inference costs. (2026-12-25 · Triggered by @scope · [§3.2, Table 1](https://arxiv.org/html/2611.31201v1#S3.SS2.p3.1))
+- **ACAP** · B → B · Asynchronous coordination improves physical progress, though failure penalties obscure the speedup from concurrency. (2026-12-25 · Triggered by @scope · [§§3.1–3.2, 4.3, 5.1, Table 1](https://arxiv.org/html/2611.31205v1#S5.T1.7.6))
+- **RESET** · B → B · Code reuse varies sharply across embodiments in one world, motivating task checks by contact structure. (2026-12-25 · Triggered by @scope · [§4.5, Fig. 4, §5](https://arxiv.org/html/2611.31894v3#S4.SS5.SSS0.Px3.p1.1))
+- **RoboHarness-RL** · B → B · Paired failures support a recovery comparison. Overall deployment gains require the full starting population. (2026-12-25 · Triggered by @scope · [§§3–4, Table 1, Appendix A.6](https://arxiv.org/html/2611.32016v1#S4.SS4.p3.1))
+- **MARGIN** · B → B · Optimizing margins after success mainly reduces steps, providing a benchmark for program efficiency. (2026-12-25 · Triggered by @scope · [§4.4, Fig. 5](https://arxiv.org/html/2611.32093v1#S4.SS4.p2.1))
+- **RoboClock** · A → A · Scoring deadlines and inference delay separately shows how physical completion alone overstates timely delivery. (2026-12-25 · Triggered by @scope · [§§3.1, 4.1–4.3, 5–7, Tables 5, 9, Figs. 3, 5](https://arxiv.org/html/2611.32233v1#S5.T5))
+- **Boundary-aware policies** · B → B · Swapping policies and handoff rules probes their contributions, with separate exploration complicating attribution. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.1, 4.5, 5, Fig. 6](https://arxiv.org/html/2611.32238v1#S4.SS5.SSS0.Px1.p1.1))
+- **3D Skill Envelopes** · B → B · Swept volumes flag handoff conflicts, but clearance planning near reach limits needs separate tests. (2026-12-25 · Triggered by @scope · [§§III-A, IV-B–C, V, Fig. 4](https://arxiv.org/html/2611.32245v2#S4.SS3.p2.1))
+- **Next-Manip** · C → C · Lightweight routing approaches the larger model’s average, but baselines cover only half the layouts. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1, 4.4, Table 4](https://arxiv.org/html/2611.32533v1#S4.SS4.SSS0.Px1.p1.1))
+- **Skeptic** · B → B · Event checks help select repairs. A retry protocol leaves first-attempt performance unresolved. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1–4.2, Table 1](https://arxiv.org/html/2611.33560v1#S4.SS2.p1.1))
+- **RegHarness** · B → B · Varying skills and runtime review helps locate gains, with replay steps counted in the budget. (2026-12-25 · Triggered by @scope · [§§3.2, 4.3, Fig. 5](https://arxiv.org/html/2611.33739v1#S5.p1.1))
+- **SEEK** · B → B · Combining action records with procedures improves progress under unrestricted calls on new layouts of familiar tasks. (2026-12-25 · Triggered by @scope · [§§4.1, 4.3–4.4, Table 4](https://arxiv.org/html/2611.33915v2#S4.SS4.p3.1))
+- **SOLVE** · C → C · Overwritten notes suggest forgetting, but changing layouts complicate attribution of later regressions. (2026-12-25 · Triggered by @scope · [§§3.4, 4.1, 4.3, Fig. 7](https://arxiv.org/html/2611.34750v1#S4.SS4.SSS0.Px3.p1.1))
+- **X-Harness** · S → S · The value of live intervention varies by model across offline, rescue and online modes. Select development and runtime strategies jointly. (2026-12-25 · Triggered by @scope · [§3.2, §5.3, Fig. 8](https://arxiv.org/html/2611.34778v2#S3.SS2.p4.1))
+- **Beyond Success** · B → B · Jerk correlations reverse across operator groups, warranting subgroup checks before adopting one filtering threshold. (2026-12-25 · Triggered by @scope · [§§IV–VIII, Table I and Figs. 6–9](https://arxiv.org/html/2611.35578v1#S5.T1))
+- **Stage by Stage** · B → B · Stage transitions help trace recovery, but the attribution window changes the association with subsequent progress. (2026-12-25 · Triggered by @scope · [§§3–5, Fig. 3](https://arxiv.org/html/2611.35981v2#S5.SS2.p1.1))
+- **SmolVLA on Jetson** · B → B · On-device inference dominates individual requests but accounts for a smaller share of episode time. Useful for profiling. (2026-12-25 · Triggered by @scope · [§§3.1–3.4, 4.2–4.3, 5.4, Tables 3–4, Fig. 5d](https://arxiv.org/html/2611.36267v1#S4.T4))
+- **LEAP** · B → B · Constraint certificates verify specified trajectory conditions, with coverage determined by the chosen checkpoints. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 5.2, §6](https://arxiv.org/html/2611.36564v1#S5.SS2.SSS0.Px1.p1.1))
+- **RoboMite** · B → B · Robot-only resets isolate handoff errors. Successful demonstrations still supply the recovery pose. (2026-12-25 · Triggered by @scope · [§§3.1, 5.2, Table 4](https://arxiv.org/html/2611.37041v1#S5.SS2.SSS3.p3.1))
+- **EngineTailor** · B → B · Faster attention slows the full request, supporting version-matched whole-model timing when selecting kernels. (2026-12-25 · Triggered by @scope · [§4 Tables 3–4 and §4.4, Orin case study lines 13–35](https://arxiv.org/html/2611.37129v1#S4.T4))
+- **RALLY** · C → C · Generated challenges come with more practice, leaving a matched random-scene baseline necessary to assess curriculum value. (2026-12-25 · Triggered by @scope · [§§3.1, 4.2, Table 1](https://arxiv.org/html/2611.37676v1#S4.SS2.p3.1))
+- **ATLAS** · C → C · Physical pickup improves with endpoint correction, but unequal warmup and calibration obscure how much learning contributed. (2026-12-25 · Triggered by @scope · [§§3.3–3.5, 4.6, Table 3](https://arxiv.org/html/2611.39194v1#S4.SS6.SSS0.Px5.p1.1))
+- **STRING** · A → A · The harness changes hardware outcomes with demonstration, simulator and interfaces held constant. Component effects still need isolation. (2026-12-25 · Triggered by @scope · [§§3.3–3.7, 4.2–4.3, Tables 3–4 and 8–13](https://arxiv.org/html/2611.39251v2#S4.T3))
+- **RoboAgentLab** · A → A · Versioned tests expose lost successes behind unchanged totals, a key regression check for development sandboxes. (2026-12-25 · Triggered by @scope · [§6 p.34, Fig.13 p.35, App. B.1–B.3 pp.76–77 · 908d969e8 vs 04b86412e · HF 4583ac36 / 878e701a · roboagentlab-zh.md](https://arxiv.org/pdf/2611.39431v1#page=77))
+- **Demo2Skill** · B → B · Thin-rimmed bowls distinguish grasp from completion, leaving transfer to other hand designs for hardware tests. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.4–4.6, Figs. 6–7](https://arxiv.org/html/2611.39453v1#S4.SS5.p1.2))
+- **Agent functions** · C → C · The review distinguishes autonomous detection from recovery after supplied deviations without measuring the benefit of external alerts. (2026-12-25 · Triggered by @scope · [§§6.1, 7.5, 8.4, Table 5](https://arxiv.org/html/2611.39572v3#S6.T5))
+- **Grounded RSI** · A → A · Rewriting proposal procedures increased passes yet failed the safety criterion. Recursive improvement needs both measures. (2026-12-25 · Triggered by @scope · [§§8.1–8.4, 9.1, Tables 5–6](https://arxiv.org/html/2611.39595v2#S8.T5.2.8))
+- **EmbodiedBrain** · C → C · Map and memory ablations illustrate interface sensitivity, with benefits varying sharply across model backbones. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 5.1–5.2, Tables 7–8, S5](https://arxiv.org/html/2611.39655v1#S5.SS2.p2.1))
+- **EVA** · C → C · Separating calibration from failure reconstruction clarifies the roadmap, with equal-budget evidence for online rebuilding still missing. (2026-12-25 · Triggered by @scope · [§2.3, Fig. 8, §§5.1, 5.3, 6.1, 7](https://arxiv.org/html/2611.39809v2#S2.F8))
+- **HardwareRSI** · B → B · Gripper edits extend the search to hardware. The shortest successful attempt needs confirmation with a frozen design. (2026-12-25 · Triggered by @scope · [§§3.2, 4.2–4.3, Fig. 5](https://arxiv.org/html/2611.39816v1#S4.SS2.p6.1))
+- **Agentic embodiment survey** · C → C · Grouping metrics by how long updates persist leaves their predictive value for long-term degradation open. (2026-12-25 · Triggered by @scope · [§§6.3–6.4, 10.3, 11.8, Table 11](https://arxiv.org/html/2611.40518v1#S10.T11))
+- **CaAP** · C → C · Transient success and extra selection episodes limit comparisons with fixed practice budgets and final-state tests. (2026-12-25 · Triggered by @scope · [§§4.1–4.3, 5.1, 5.3, 5.6, Fig. 5(b)](https://arxiv.org/html/2611.40563v1#S5.SS3.SSS0.Px1.p1.1))
+- **Code2RSI** · B → B · Physical checks modestly aid reconstruction, while outer iterations still need regression tests for geometric accuracy. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.3, Tables 2–3](https://arxiv.org/html/2611.40749v1#S4.SS3.p4.1))
+- **RA-RT** · B → B · Asynchronous planning improves deadline success under shared safeguards, with one start per task limiting generalization. (2026-12-25 · Triggered by @scope · [§§3.1, 4.1–4.4, Table 2](https://arxiv.org/html/2611.40946v1#S4.T2.23.1))
+- **RoboBuilder** · B → B · Connected parts often miss target poses, warranting final tolerance checks and count reconciliation for long assemblies. (2026-12-25 · Triggered by @scope · [§§3.5–3.6, 4.2–4.4, Table 3, Figs. 5–6](https://arxiv.org/html/2611.41336v2#S4.T3))
+- **Harness²** · S → S · Replacing the teacher stage by stage localizes student failure and makes skill handoffs a unit of distillation testing. Representation alignment, active observation and offline errors lack a common handoff test. The staged student replacements retain their value. (2026-12-25 · Triggered by 2611.12251 2612.19325 2612.19612 2612.31631 @scope rail-align · [§§3.3–3.4, p.9 Table 4](https://arxiv.org/pdf/2611.41846v2#page=9))
+- **Lab automation coding** · C → C · Scripted correction handles induced offsets yet fails to rescue the unsuccessful routine trial. (2026-12-25 · Triggered by @scope · [Workflow accuracy and error correction, Figs. 2–3, 5A](https://arxiv.org/pdf/2612.00384v1#page=25))
+- **ORCAs** · A → A · Include expert development time when estimating whether parallel demonstration production can amortize the upfront investment. Frozen programs expose production costs. The diverse expert study fixes accepted counts but leaves generation time unmatched. (2026-12-25 · Triggered by 2607.06442 2610.20336 2610.32093 2611.26046 @scope · [§§III-B–E, IV-D, V, Table III](https://arxiv.org/html/2612.00846v1#S4.SS4.p2.1))
+- **RoboSimReady** · S → S · Intact and damaged controls expose the gap between loading and manipulation. Reconstructed scenes need functional acceptance tests. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.2–4.3, 6.1, 7, Fig. 5 · b435282 / workcell.py](https://arxiv.org/html/2612.00957v1#S6.SS1.p3.1))
+- **TouchMem** · B → B · Tactile revisions gain on one physical task and regress on another. Primitive boundaries constrain recovery timing. (2026-12-25 · Triggered by @scope · [§3.3, Appendix A.1, Table S2, Appendix B.4](https://arxiv.org/html/2612.01109v1#A2.SS2.p1.1))
+- **SCAR** · B → B · Near misses inform program repair. Selective restarts change the trial budget behind the reported success rate. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1–4.2, Table 2](https://arxiv.org/html/2612.01225v1#S5.p1.1))
+- **HarnessNav-0** · C → C · Navigation and full interaction rates diverge, with humans performing physical interactions in hardware demonstrations. (2026-12-25 · Triggered by @scope · [§§III-C, IV-A–B, IV-D, Table II](https://arxiv.org/html/2612.01281v1#S4.T2.1.5))
+- **CAST** · A → A · At equal retention, joint filtering beats coverage alone. Budget for target replay labels when choosing a filter. (2026-12-25 · Triggered by @scope · [§§IV–V, §V-A5, Tables II–IV](https://arxiv.org/html/2612.01738v1#S5.T4))
+- **Long-horizon agent study** · C → C · Rankings vary by instruction or position shifts, making this mixed-protocol review useful for finding controls. (2026-12-25 · Triggered by @scope · [§§2, 5–6](https://arxiv.org/html/2612.01746v1#S2.p2.1))
+- **RoboEscape tasks** · B → B · Useful for designing prerequisites in multiroom tasks. Recoverability assumptions change the number of dead ends. (2026-12-25 · Triggered by @scope · [§§3.2, 3.4, 5.1, 5.3, Fig. 6](https://arxiv.org/html/2612.02012v1#S5.SS3.p1.1))
+- **Neso** · C → C · Physical completions after staged rewards lack a matched comparison because the base model received fewer trials. (2026-12-25 · Triggered by @scope · [§2, Table 3, §5](https://arxiv.org/html/2612.02557v1#S3.SS3.p3.1))
+- **Policy audit** · A → A · Interface comparisons change with the unit of analysis. Repeated layouts share a program and require grouped inference. (2026-12-25 · Triggered by @scope · [§§3, 6, Fig. 5, §9](https://arxiv.org/html/2612.02930v1#S6.SS0.SSS0.Px4.p1.1))
+- **Online distillation** · B → B · Teachers score prefixes the student actually visits, with tool and memory dependencies relevant to transfer. (2026-12-25 · Triggered by @scope · [§3, Table 2](https://arxiv.org/html/2612.03077v1#S4.SS2.SSS0.Px1.p1.1))
+- **Active Perception** · C → C · Stating observation goals improves evidence gathering while an external controller handles the arm. (2026-12-25 · Triggered by @scope · [§3, §§5.1–5.2, §6](https://arxiv.org/html/2612.03306v1#S5.SS2.p1.1))
+- **USDCraft v2** · S → S · Cross-checking generator and evaluator versions preserves held-out gains and offers a test for improvement in simulation tooling. (2026-12-25 · Triggered by @scope · [§§3.2, 4.1–4.7, Tables 3, 5 and 18–19, App. D](https://arxiv.org/html/2612.03411v1#S4.T5.fig1))
+- **ActiveMoMa** · A → A · Testing repairs from failure snapshots supplies student targets. Search budgets determine which states earn a recoverable label. (2026-12-25 · Triggered by @scope · [§3, Table 1, §5](https://arxiv.org/html/2612.03729v1#S4.SS4.p2.1))
+- **DexScale** · A → A · Keeping simulators running shortens the wait after reward edits. Track reward versions when reusing buffered experience. (2026-12-25 · Triggered by @scope · [§§III-D, V-A, Fig. 2](https://arxiv.org/html/2612.04162v2#S5.SS1.p2.1))
+- **Rehearsal** · B → B · Reusable scene pools support grasp rehearsal, while later stalls motivate full-task checks. (2026-12-25 · Triggered by @scope · [§3, Table 1, §5](https://arxiv.org/html/2612.04330v1#S6.p1.1))
+- **EmbodiVerse** · C → C · Hidden embodiment details and injected faults expose weaknesses under paused simulation that excludes live latency. (2026-12-25 · Triggered by @scope · [§§2.3, 6, Appendix C.4, Table 6](https://arxiv.org/html/2612.04362v1#A3.SS4.p1.1))
+- **InSync** · B → B · Stepwise state checks improve symbolic planning, though the gain remains uncertain with a different executor. (2026-12-25 · Triggered by @scope · [§§2.2–2.3, 3.2, Table 3, Fig. 6, App. C](https://arxiv.org/html/2612.04415v1#S3.SS2.SSS1.p1.1))
+- **OrganizeIt** · C → C · Idealized placement isolates layout preferences while leaving first-attempt physical execution success unknown. (2026-12-25 · Triggered by @scope · [§§3.1, 5.1, 5.3, Table 3](https://arxiv.org/html/2612.04581v2#S5.SS3.p4.1))
+- **MXI SimWorld** · A → A · State estimation aborts on half the new layouts, so search evaluations must include failed rehearsal starts. (2026-12-25 · Triggered by @scope · [§§3.1–4.5, Tables 3–4, 6 and 8–9, Apps. A and C](https://arxiv.org/html/2612.04911v3#S4.SS3))
+- **CADRE** · B → B · Drawer ablations distinguish diagnosis from rollback benefits, though resumed training cannot establish the inferred cause. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 4.5, 5, Table 4](https://arxiv.org/html/2612.05022v1#S4.T4.7.2))
+- **HandoffSelect** · C → C · Selecting handoffs for downstream skills merits testing under matched budgets, especially as false alerts also increase. (2026-12-25 · Triggered by @scope · [§§4–5, 7–8, Fig. 2, Table 1](https://arxiv.org/html/2612.05107v1#S7.F2))
+- **EviPilot** · C → C · A code harness alone improves the base model, while initial subsets limit estimates of added training value. (2026-12-25 · Triggered by @scope · [§§3–5.2, Fig. 4](https://arxiv.org/html/2612.05163v1#S3.p1.1))
+- **SnowBall** · B → B · An empty-library control supports task-specific accumulation. Held-out layouts leave cross-task reuse untested. (2026-12-25 · Triggered by @scope · [§3, §4.1, Fig. 7](https://arxiv.org/html/2612.05284v1#S4.SS1.SSS1.p2.1))
+- **World as Interface** · B → B · Model-dependent gains from selectable viewpoints call for testing spatial tool use before deployment. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.3, Fig. 4, Table 6](https://arxiv.org/html/2612.05553v1#S4.SS3.p1.1))
+- **Trajectory diagnosis** · B → B · Staged verification reduces unsupported diagnoses. Rerunning the robot would establish whether repairs improve. (2026-12-25 · Triggered by @scope · [§§2, 3.1–3.2, 4.1, Table 2, §6](https://arxiv.org/html/2612.05648v1#S4.T2.8.3))
+- **LoopEngine** · A → A · Reusing only successes underperforms across ten matched rounds. Hardware expansion still requires human resets and labeling. (2026-12-25 · Triggered by @scope · [§§3–4, Table 2, Fig. 6, App. D Tables 9–11](https://arxiv.org/html/2612.06147v1#S4.T2))
+- **Agentic Data Curation** · S → S · Near-perfect teachers initially yield weak students. Feeding first divergences back into generation changes the objective of data production. Student failures can guide edits to a demonstration generator. FOCUS selects from a fixed pool. It leaves open how much of the gain from generator edits comes from training changes or repeated access to held-out scores. New selectors and repairs leave program edits, compute and repeated holdout feedback intertwined. (2026-12-25 · Triggered by 2503.03707 2505.09603 2610.38221 2611.05368 2611.30099 2612.29411 2612.32777 @scope curaeval-stats · [§§3.2–3.4, 4.2, Tables 2–4, Fig. 4](https://arxiv.org/html/2612.06252v2#S4.SS2.SSS0.Px1.p1.1))
+- **Task recovery** · C → C · Labeled cases measure recovery choice. Full task outcomes following the selected response remain unclear. (2026-12-25 · Triggered by @scope · [§§III-D, IV-A–B, V-A–B, Tables I–II](https://arxiv.org/html/2612.06597v1#S5.SS2.p2.1))
+- **DrillMem** · C → C · Retrieval on demand improves on direct search, yet full context can prevail on sequential tasks. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1–4.2, Table 1](https://arxiv.org/html/2612.06747v1#S4.SS2.p1.1))
+- **Thinking Faster** · B → B · Three clocks isolate the timing cost of direct control. The prewritten controller also receives practice. (2026-12-25 · Triggered by @scope · [§§IV-A–B, V-A, V-C, Fig. 2, Table 3](https://arxiv.org/html/2612.06920v1#S5.T3.2.4))
+- **BennuFork** · A → A · Large score swings for identical insertion code justify interleaving fresh baseline and candidate runs before accepting skill edits. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 7.2, Figs. 11–12, §8](https://arxiv.org/html/2612.07080v2#S7.F11))
+- **AgentHOI** · B → B · Equal registration counts conceal different held-out results, making generalization relevant to verifier selection. (2026-12-25 · Triggered by @scope · [§§IV-C–E, Table IV](https://arxiv.org/html/2612.07435v1#S4.T4.4.5))
+- **EmbodiX** · B → B · Incorrect kinematic chains approach the no-input baseline, motivating fault injection into embodiment descriptions. (2026-12-25 · Triggered by @scope · [§§2.1, 2.4, 2.6, 3.6, Fig. 5e, §4](https://arxiv.org/html/2612.07456v2#S2.SS4.p3.1))
+- **Cléo** · S → S · Linking student failures, teacher takeover and simulator edits from hardware feedback demonstrates an end-to-end development path. (2026-12-25 · Triggered by @scope · [§§3.1–3.4, 4.1, 5, Figs. 6–7, 12–13](https://arxiv.org/html/2612.07934v1#S4.F7.sf2))
+- **LAGEN** · A → A · Replaying bursts of slow requests generally improves timing fidelity. Independent sampling comes close on interception tasks. (2026-12-25 · Triggered by @scope · [§§2.2, 3.1–3.4, Fig. 4, §7 and 750 public run pairs](https://arxiv.org/html/2612.08038v1#S3.F4))
+- **EmbRSI-Bench** · A → A · Transplanting the updater isolates a change to the learning process. Both later passes and old-skill losses increase. (2026-12-25 · Triggered by @scope · [§§2.2, 3.1, 3.3, 5.2, Table 3, §6](https://arxiv.org/html/2612.08379v1#S5.T3.2.4))
+- **Replay Consistency** · A → A · State checks beat pixel checks at matched counts. Access to test object positions limits generalization claims. (2026-12-25 · Triggered by @scope · [§§4.1–4.2, 5.1–5.4, 6, Figs. 3 and 6](https://arxiv.org/html/2612.08489v1#S5.F3))
+- **RoboMetriX** · B → B · Active measurement reduces selection mistakes in a narrow task that distinguishes screwdrivers by length. (2026-12-25 · Triggered by @scope · [§§3.3, 4.3, Fig. 6](https://arxiv.org/html/2612.08560v1#S4.SS3.p6.1))
+- **Social Harness** · C → C · Nightly replay screens interaction edits while fixed human responses omit behavioral feedback to those edits. (2026-12-25 · Triggered by @scope · [§§III-B, III-E–F, IV-A, V–VI, Fig. 3](https://arxiv.org/html/2612.08766v2#S5.SS2.p1.1))
+- **DemoShift-Bench** · B → B · Blank video and missing instructions probe demonstration dependence, though different tasks preclude a clean model ranking. (2026-12-25 · Triggered by @scope · [§§3–4.3, Tables 2–4](https://arxiv.org/html/2612.08887v1#S4.T3))
+- **PhysicalHarm** · B → B · Hazardous attempts outnumber simulated consequences, making execution ability a confound in refusal evaluation. (2026-12-25 · Triggered by @scope · [§§3, 5.1, 8](https://arxiv.org/html/2612.10080v1#S5.SS1.p2.1))
+- **NeuRobot** · B → B · Adding intermediate frames to verification helps downstream training, leaving judgment errors in reward assignment to measure. (2026-12-25 · Triggered by @scope · [§§3.2–3.4, 4.3–4.4, Tables 4–5](https://arxiv.org/html/2612.10197v1#S4.SS4.p2.2))
+- **Code as DAgger** · A → A · Correction programs scale recovery demonstrations and improve hardware outcomes. Equal data volumes would isolate the value of corrections. Executable correction code and repaired suffixes teach recovery differently. The paired physical stacking evaluation remains informative. (2026-12-25 · Triggered by 2612.13296 2612.27871 2612.32777 @scope · [§§3.2–3.4, 4.3, 4.6, Tables 2–3](https://arxiv.org/html/2612.10332v1#S4.T3))
+- **CARIO** · B → B · Forcing a workflow with fixed tools increases calls and lowers progress, warranting a separate orchestration ablation. (2026-12-25 · Triggered by @scope · [§4, Table 2](https://arxiv.org/html/2612.10357v1#S4.SS2.SSS0.Px2.p1.1))
+- **Anydev-Auto** · A → A · Kernel fusion slowed the full model, giving development agents a concrete reason to time complete inference cycles. (2026-12-25 · Triggered by @scope · [§§1, 3.2–3.4, 4.1–4.4, Fig. 3, Table 5, App. B](https://arxiv.org/html/2612.10445v2#S4.F3))
+- **Patch, Don’t Retrain** · B → B · Incremental weight patches improve grasping under shadows, yet fail to elicit grasps outside the training workspace. (2026-12-25 · Triggered by @scope · [§§III, IV-A–E, V, Table I](https://arxiv.org/html/2612.10458v1#S4.T1.4.3))
+- **e2RUA** · B → B · A tool revision exhausts its budget, making parent versions necessary for tracing useful changes. (2026-12-25 · Triggered by @scope · [§4, Table 5, Fig. S20](https://arxiv.org/html/2612.10501v1#S5.SS2a.p1.1))
+- **ToaSt** · B → B · Interpreted tactile quantities help the executor, with a trained translator contributing to the result. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1, Tables 1a–b](https://arxiv.org/html/2612.10533v2#S4.SS1.p1.1))
+- **RoboDeliberator** · B → B · Fewer repeated retries coexist with more guard violations. Attributed failures alone cannot estimate overall risk. (2026-12-25 · Triggered by @scope · [§4.3, Fig. 5, Appendix E.4, Table S10](https://arxiv.org/html/2612.10561v1#S4.SS3.p2.1))
+- **The Illusion of Success** · A → A · At matched duration, pauses hurt learning more than smooth slowing. Distinguish idle frames from required waits. (2026-12-25 · Triggered by @scope · [§§IV-A, V-A, V-D, Tables I–III](https://arxiv.org/html/2612.10781v1#S4.T1))
+- **R²SI** · B → B · Shared guidance shifts precision and generalization in opposite directions. Tool changes complicate the transfer test. (2026-12-25 · Triggered by @scope · [§§4.1–4.5, Table 3 and transfer results](https://arxiv.org/html/2612.11024v2#S4.T3))
+- **RUAcc-3D** · C → C · Trajectory-based estimates omit visual encoding and lack measured silicon performance, limiting end-to-end timing claims. (2026-12-25 · Triggered by @scope · [§4.2, Table A5, §6](https://arxiv.org/html/2612.11103v1#S4.SS2.SSS0.Px1.p1.1))
+- **ELLSA-Bench** · C → C · Progress-triggered instructions support modality comparisons, though single runs per condition leave reliability open. (2026-12-25 · Triggered by @scope · [§§5, 6.4, Table 5](https://arxiv.org/html/2612.11226v1#S6.SS4.p1.1))
+- **Digital twin** · B → B · Clearance previews help before irreversible placements, with value depending on available recovery skills. (2026-12-25 · Triggered by @scope · [§§IV-B–C, V-A–B, Figs. 3, 5](https://arxiv.org/html/2612.12095v1#S5.SS1.SSS0.Px1.p1.1))
+- **AgentMimic** · B → B · Decoder edits reduce falls after embodiment transfer, leaving torque-limited single-leg support to test. (2026-12-25 · Triggered by @scope · [§§IV, V-B–C, VI, VIII-A, Table 3](https://arxiv.org/html/2612.12289v1#S6.p3.1))
+- **RoboRAS** · A → A · Measured errors become simulator distributions tested against manual settings on hardware. Transfer evidence covers one platform. (2026-12-25 · Triggered by @scope · [v2 §§3.1–3.2, Eqs. 3–8, Fig. 1d, Tables 2–3, §§4–6 · af4e386d1 · audit/roboras/saep-results.txt](https://arxiv.org/html/2612.12589v2#S3.SS2))
+- **Geometry and VLA** · C → C · Notes cover unseen combinations and six tasks regress, limiting attribution of aggregate gains to monitoring. (2026-12-25 · Triggered by @scope · [§§3.4, 4, 5.1, Table 3](https://arxiv.org/html/2612.12633v1#S5.SS1.p1.1))
+- **PreFlight** · A → A · Successful samples exist in hindsight, yet online guidance stays within baseline variation. Test trajectory selection first. (2026-12-25 · Triggered by @scope · [§§3, 4.4–4.5](https://arxiv.org/html/2612.12919v1#S4.SS4.SSS0.Px1.p1.1))
+- **StED** · S → S · At matched interaction counts, branching beats independent sampling and makes saved states a resource for learning corrections. FourSight counts expert calls. StED matches simulator interactions, preserving the comparison of supervision per interaction. (2026-12-25 · Triggered by 2612.13296 2612.25992 @scope · [§§4.2–4.4, 5.1, 5.3, 5.5, Tables 3–4, §6](https://arxiv.org/html/2612.12927v1#S5.SS3.p2.1))
+- **vla-hip** · B → B · A sustained run measures tail latency. Separate suite scores leave its behavioral effect unresolved. (2026-12-25 · Triggered by @scope · [§§5–8, 10, Tables 3–5](https://arxiv.org/html/2612.13120v2#S8.T5))
+- **ADAPT** · B → B · Student continuation governs correction acceptance, while physical disassembly tests score only reaching the target pose. (2026-12-25 · Triggered by @scope · [§§3, 4.1–4.4, Table 1, Fig. 3, §6](https://arxiv.org/html/2612.13296v1#S4.F3))
+- **CoEvoDAgger** · A → A · Students trained with branch comparisons and local handbacks outperform those taught through full takeovers. Suffix repair and denoising targets leave the explicit handback to the student untested. (2026-12-25 · Triggered by 2610.02339 2612.25992 2612.27871 2612.32777 @scope · [§§III-B–E, IV-B, V, Table II](https://arxiv.org/html/2612.13474v1#S3.T2.8.1.3))
+- **FlashRUA** · B → B · Blind long-skill calls consume substantial steps, motivating queue occupancy checks alongside uncertain paired gains. (2026-12-25 · Triggered by @scope · [§§3, 5, Table 3](https://arxiv.org/html/2612.13580v4#S3.p1.1))
+- **VLA-HIL** · A → A · Paired hardware-in-the-loop records show divergent outcomes after speedup across two tasks. Small samples limit the effect estimate. (2026-12-25 · Triggered by @scope · [§§IV-A–B, V-A–B, Table I, Fig. 5](https://arxiv.org/html/2612.13613v2#S5.F5))
+- **SimNet++** · A → A · Geometric error and object stability move differently, motivating separate checks of interaction readiness and scan accuracy. (2026-12-25 · Triggered by @scope · [§5.2 Table 5, §5.3 and Tables 2–4](https://arxiv.org/html/2612.13621v1#S5.T5))
+- **Apexio** · C → C · Pantry completion holds steady with fewer calls, while different executors complicate attribution to scheduling. (2026-12-25 · Triggered by @scope · [§§3.4, 5.1–5.2, Table 3, §6](https://arxiv.org/html/2612.13810v1#S5.SS2.SSS0.Px1.p1.1))
+- **Progress estimates** · C → C · Multiview video improves failure attribution, leaving the effect of acting on those diagnoses unknown. (2026-12-25 · Triggered by @scope · [§3.1, §4.1, Table 2](https://arxiv.org/html/2612.13848v1#S4.SS1.SSS0.Px2.p2.1))
+- **CaP-Safe** · A → A · Equal numbers of successful packing demonstrations transmit different risks. Check protected items throughout each demonstration. (2026-12-25 · Triggered by @scope · [§§3.3, 5.2, App. C.2, Fig. 8, Table 9](https://arxiv.org/html/2612.13899v1#S5.SS2.p2.1))
+- **MobileRUA** · C → C · Fixed mobile interfaces support model-version comparisons within a paired subset distinct from the full leaderboard. (2026-12-25 · Triggered by @scope · [§§3.1, 4.4, Table 4](https://arxiv.org/html/2612.14377v2#S4.SS4.p2.1))
+- **Dataset as Policy** · B → B · Recombining segments solves an undemonstrated long task using a large demonstration library from the same embodiment. (2026-12-25 · Triggered by @scope · [§§2.2–2.4, 3.1–3.3, Fig. 3](https://arxiv.org/html/2612.14378v1#S3.SS2.p4.1))
+- **EDIT v2** · B → B · Removing interaction traces impairs simulated fault recovery, supporting closed-loop logging for weight edits. (2026-12-25 · Triggered by @scope · [§4.4, §5](https://arxiv.org/html/2612.14417v2#S4.SS4.SSS3.p1.1))
+- **PhysSelf** · B → B · State input improves judgment, while combining it with control compensation substantially improves task completion. (2026-12-25 · Triggered by @scope · [§§VII-D–E, IX-C–D, Table V, §X and App. E](https://arxiv.org/html/2612.14455v4#S9.T5))
+- **RoboEscape test** · C → C · Component swaps reveal bottlenecks but alter subsequent states, limiting failure attribution from single puzzle runs. (2026-12-25 · Triggered by @scope · [§§3.3, 5.2, Tables 3–4, Fig. 6](https://arxiv.org/html/2612.14646v1#S5.SS2.p2.1))
+- **PACE** · A → A · Layout swaps expose instruction shortcuts. Repeated trials of unchanged weights establish how often outcomes flip without an update. (2026-12-25 · Triggered by @scope · [§§III-A, IV-B–C, V-C–E](https://arxiv.org/html/2612.14682v1#S5.SS3.p1.1))
+- **SpecRUA** · B → B · Read-only tools permit speculation. Estimated delay savings lack a measurement of when motion takes effect. (2026-12-25 · Triggered by @scope · [§§2.2, 4.1–4.2, 5](https://arxiv.org/html/2612.14929v1#S4.SS2.p2.1))
+- **RoboLive** · C → C · Tracking and control frequency change together, and localization readings cannot substitute for completed trial counts. (2026-12-25 · Triggered by @scope · [§4.4, Tables 4–5](https://arxiv.org/html/2612.15093v1#S4.SS4.p1.1))
+- **RoboExam** · A → A · Even accurate previews rarely elicit good actions on repairable cases, warranting separate tests of repair generation. (2026-12-25 · Triggered by @scope · [§§4, 5.4, Table 2, App. E.2](https://arxiv.org/html/2612.15228v1#S5.SS4.SSS0.Px3.p1.1))
+- **Steer-S1** · B → B · Trajectories help a fixed executor. The cost of generating reliable spatial guidance remains open. (2026-12-25 · Triggered by @scope · [§§3.1, 4.4, Table 6a](https://arxiv.org/html/2612.15277v2#S4.SS4.SSS0.Px1.p1.1))
+- **Robot Daily Exam** · A → A · Similar model rankings conceal daily errors by simulated users, supporting independent physical checks for long-running tasks. (2026-12-25 · Triggered by @scope · [§§3.4–3.5, 6.3, 7, Appendix B, Table 7](https://arxiv.org/html/2612.15352v1#A2.T7.4.1.4))
+- **Phycoder** · B → B · Waypoint programs reduce calls on successful episodes, leaving failure costs and physical motion time uncounted. (2026-12-25 · Triggered by @scope · [§3, §4.2, Table 1, Fig. 4](https://arxiv.org/html/2612.15470v1#S4.SS2.p2.1))
+- **FoosBench** · B → B · Competitive self-play measures latency sensitivity, warranting separate reporting of goal share and match victories. (2026-12-25 · Triggered by @scope · [§§III-B–C, V–VI, latency experiment](https://arxiv.org/html/2612.15836v1#S5))
+- **Prompt2Fly** · C → C · Structural checks pass despite flight failures, with separate samples preventing a direct estimate of transfer. (2026-12-25 · Triggered by @scope · [§III-C, §IV Q1–Q2, Tables II–III](https://arxiv.org/html/2612.15907v2#S4.T3.5.2))
+- **BodyHarness** · C → C · Physical trials show callable motion experts, while brief simulated replay leaves the contribution of preview unresolved. (2026-12-25 · Triggered by @scope · [§§III-A–C, IV-A, IV-C, Table I, Fig. 4](https://arxiv.org/html/2612.16041v2#S4.SS1.p1.1))
+- **Unified-RUA** · B → B · Time limits affect model selection in grasping, with model size and depth inputs confounding the representation comparison. (2026-12-25 · Triggered by @scope · [§§3.1–3.2, 4.3, Table 2](https://arxiv.org/html/2612.16356v2#S4.SS3.p1.1))
+- **ReasonGrasp** · C → C · Grasp counts disagree with the reported aggregate, favoring separate interpretation of the small obstacle-removal sample. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 5.3, Table 6](https://arxiv.org/html/2612.16436v1#S5.SS3.p9.1))
+- **CodeScaff** · B → B · Teacher labels on student visits help, though only two tasks control label counts and training updates. (2026-12-25 · Triggered by @scope · [§§III-B–D, IV-E–F, Table 6, Fig. 9](https://arxiv.org/html/2612.16912v2#S4.SS5.p3.1))
+- **UruBots** · C → C · A reception error motivates person detection. The report lacks post-change false alarm counts. (2026-12-25 · Triggered by @scope · [§§3.1, 3.7, 4–5](https://arxiv.org/html/2612.17670v1#S3.SS1.p1.1))
+- **Weight repair** · B → B · Matched pushing targets expose extra overshoot even at perfect success. Retest control quality after weight repair. (2026-12-25 · Triggered by @scope · [§§III-B–C, V-B, Table IV](https://arxiv.org/html/2612.17806v1#S5.SS2.p1.1))
+- **Recovery practice** · A → A · Choosing models and revising drills around deployment faults improves recovery. Dropped parts still warrant distinct regrasp tests. (2026-12-25 · Triggered by @scope · [§§3.3–3.5, 4.2–4.4, Fig. 4, Tables 1–2](https://arxiv.org/html/2612.18043v1#S4.SS2.SSS0.Px4.p1.1))
+- **VENOM** · C → C · The duty and cancellation protocol specifies behavior while concurrent completion gains remain unmeasured. (2026-12-25 · Triggered by @scope · [§§2.3–2.4, 3.4–3.6, 5](https://arxiv.org/html/2612.18131v1#S2.SS3.p1.1))
+- **CoGrow** · B → B · Full runs supply skill practice starts, while single-layout training curves leave independent starts untested. (2026-12-25 · Triggered by @scope · [§3.3, §4.3, Table 3, Appendix D.4](https://arxiv.org/html/2612.18192v2#S4.SS3.p2.1))
+- **Observation timing** · A → A · Enumerating continuations distinguishes correct direction from retained feasibility under a finite budget and action menu. (2026-12-25 · Triggered by @scope · [§§2–3, Figs. 2–3, §7](https://arxiv.org/html/2612.18240v2#S3.p1.1))
+- **TERN** · C → C · Pixel goals reduce model calls with a navigation mesh at some cost to path efficiency. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.4–4.5, 4.8, Table 3](https://arxiv.org/html/2612.18284v2#S4.SS4.p5.1))
+- **Lento 1.0** · B → B · Observation and interruption shorten responses to physical disturbances, while identical completion counts warrant separate reporting. (2026-12-25 · Triggered by @scope · [§5.1, Table 6](https://arxiv.org/html/2612.18627v2#S5.SS1.SSS1.p3.1))
+- **Bimanual costs** · C → C · Strong pushing with few samples coexists with inconsistent gains across budgets and scraping during lifting. Retiming tests coordination constraints. It does not settle the robustness of learned symbolic costs across budgets. (2026-12-25 · Triggered by 2610.26507 @scope · [§§II-B, III-C–D, Figs. 2–3, Table IV](https://arxiv.org/html/2612.18632v1#S3.SS4.p1.1))
+- **Thinker-RSI** · C → C · Two tasks show gains across harness and policy revisions, leaving the informative failure segments uncertain. Thinker-RSI flags abrupt joint commands for review. A downstream test of observability filtering cannot establish the value of that separate motion check. Mixed failures narrow the interpretation of smoothness scores. The effect of the joint-motion gate alone remains unknown. (2026-12-25 · Triggered by 2604.23000 2606.05588 2606.10229 2610.17427 2611.35578 2612.29411 @scope libero-filter-check smoothness-seeds · [v4 §§3.3.2, 4.2, Eqs. 5–7, Table 2](https://arxiv.org/html/2612.18668v4#S3.SS3.SSS2.Px1.p1.2))
+- **Visual Thought** · C → C · Video rewards improve the simulation mean while three tasks remain unsolved and transfer remains unclear. (2026-12-25 · Triggered by @scope · [§§IV-A, V-I, Table VII](https://arxiv.org/html/2612.19032v2#S5.T7.4.1))
+- **PLAMI** · B → B · Most physical successes involve direct intervention, requiring separate evaluation of monitoring and takeover. (2026-12-25 · Triggered by @scope · [§§3.1–3.4, 4.4, Table 5](https://arxiv.org/html/2612.19034v1#S4.SS4.p2.1))
+- **Offline observability diagnostics** · C → C · More demonstrations reduce offline action distance without corresponding rollouts to validate sample selection. (2026-12-25 · Triggered by @scope · [§§IV–VI, Tables VI, VIII and XI](https://arxiv.org/html/2612.19325v1#S5.T8))
+- **Bri4Dge** · B → B · Editing visible point trajectories helps assembly planning, while additional sampling delays constrain online use. (2026-12-25 · Triggered by @scope · [§§3.5, 4.1–4.2, Table 1](https://arxiv.org/html/2612.19475v1#S4.SS2.SSS0.Px1.p1.1))
+- **CurrentDojo** · B → B · Physical skill breakdowns locate bottlenecks, but conditioning later scores on reaching those steps introduces selection bias. (2026-12-25 · Triggered by @scope · [§§3.2, 5.2](https://arxiv.org/html/2612.19531v1#S5.SS2.p2.1))
+- **SHAPE** · C → C · Shared task graphs improve node coverage in heterogeneous teams, with three runs insufficient for estimating team completion. (2026-12-25 · Triggered by @scope · [§§III-A–C, IV-C, V-A, Table III](https://arxiv.org/html/2612.19615v1#S5.SS1.p1.1))
+- **Self-demonstration** · B → B · Interaction clips beat whole episodes at matched image cost, provided the agent first completes a useful interaction. (2026-12-25 · Triggered by @scope · [§§3.2–3.5, 4.3, 4.5–4.6, Tables 6–7](https://arxiv.org/html/2612.20074v1#S4.T6.9.2))
+- **Active perception** · B → B · Ideal views estimate the potential of active perception before charging for camera travel and occlusion. (2026-12-25 · Triggered by @scope · [§§3.3, 4.2, Table 1](https://arxiv.org/html/2612.20083v1#S4.SS2.p1.1))
+- **Nav-RUA** · C → C · Map retention gains four successes overall but loses twelve individual cases amid several configuration changes. (2026-12-25 · Triggered by @scope · [§§4.1–4.2, 5.5, Table 7](https://arxiv.org/html/2612.20497v1#S5.T7))
+- **APXInf-RACE** · C → C · Fewer live cloud calls leave the interaction cost of offline tuning for each task outstanding. (2026-12-25 · Triggered by @scope · [§§3.2, 6.1–6.2, 8](https://arxiv.org/html/2612.20788v1#S6.SS2.p1.1))
+- **RTGR** · B → B · One guided demonstration transfers across drawer layouts. The comparison still needs to price in human assistance. (2026-12-25 · Triggered by @scope · [§§3.2–3.4, 4.1–4.4, Tables 2–3](https://arxiv.org/html/2612.20904v1#S4.T3))
+- **WorldEdit** · B → B · Matched retraining narrows the case for weight edits to earlier success on some robot variants. (2026-12-25 · Triggered by @scope · [§§3.5–3.9, 4.2, 8, Tables 1, 3](https://arxiv.org/html/2612.21440v1#S3.F2))
+- **Memory evaluation** · B → B · Under equal injection budgets, wiki and graph memory remain close while procedural memory trails in text tasks. (2026-12-25 · Triggered by @scope · [§§III-C, V-A, VI-A, Table I](https://arxiv.org/html/2612.21549v1#S6.T1.4.2))
+- **VGMP** · B → B · Paired starts favor geometry for both planning modes under calibrated sensing and predefined skills. (2026-12-25 · Triggered by @scope · [§§3.3, 4.3, 5.1–5.2, Table 2](https://arxiv.org/html/2612.21781v1#S5.SS2.p1.1))
+- **Conditional teaching** · B → B · Replaying teacher repairs from the start checks feasibility, though additional demonstrations confound gains across rounds. (2026-12-25 · Triggered by @scope · [§4, Fig. 7, §6](https://arxiv.org/html/2612.21809v1#S6.p1.1))
+- **Small models** · C → C · Faster calls accompany a changed training recipe, leaving size effects and end-to-end latency open. (2026-12-25 · Triggered by @scope · [§4, §5.5, Table 4](https://arxiv.org/html/2612.21840v1#S5.SS5.p2.1))
+- **InSpatio-R2S2R** · B → B · On matched objects synthetic training approaches teleoperation results, with compute and labor requiring separate accounting. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 4.5, 5.1, Table 4](https://arxiv.org/html/2612.21930v1#S4.T4.7.3))
+- **OPAL for VLA** · A → A · Simple learning-rate selection beats default automated tuning, so post-training comparisons should account for search costs too. (2026-12-25 · Triggered by @scope · [§§3–5, 9, Table 3, pp. 5–11, 20](https://arxiv.org/pdf/2612.22083v1#page=9))
+- **Emerge-Harness** · B → B · With the backbone frozen, uneven skill adaptation calls for regression checks across viewpoints and layouts. (2026-12-25 · Triggered by @scope · [§§2, 5.2, Table 1](https://arxiv.org/html/2612.22178v1#S5.SS2.SSS0.Px1.p3.1))
+- **Emerge-ICL** · C → C · Matched starts still combine preview and review changes, leaving preview alone an open design choice. (2026-12-25 · Triggered by @scope · [§4.3, Tables 4–5](https://arxiv.org/html/2612.22199v1#S4.SS5.p1.1))
+- **Uni-MapX** · B → B · A shared metric map supports precise manipulation. Excluding unstable starts limits estimates across all layouts. (2026-12-25 · Triggered by @scope · [v3 §4.1–4.2, Table 1, Appendix A](https://arxiv.org/html/2612.22483v3#S4.SS2.p1.1))
+- **Control design** · C → C · Held-out cost compares controllers, while unequal diagnostics and adjustable variables complicate claims about search efficiency. (2026-12-25 · Triggered by @scope · [§§4.1–4.2, 5.1.1, Table 3, §6](https://arxiv.org/html/2612.22550v1#S5.SS1.SSS1.p2.1))
+- **FRAME** · C → C · Sharing facts helps two robots locate every target in one office, leaving coordination across settings open. (2026-12-25 · Triggered by @scope · [§§III-C–D, IV-B, Table II](https://arxiv.org/html/2612.22655v1#S4.SS2.p1.1))
+- **LinkAgent 1.0** · C → C · Joint changes to dialogue and planning obscure the value of cross-checking receipts against environment evidence. (2026-12-25 · Triggered by @scope · [§§5.3, 6.3, Table 8](https://arxiv.org/html/2612.22771v1#S6.T8.4.9))
+- **Bayesian-RUA** · B → B · Paired perturbations reveal gains and losses from posterior-guided retries under simulated depth noise. (2026-12-25 · Triggered by @scope · [§3, §4.4, Table 3](https://arxiv.org/html/2612.22791v1#S4.T3.10.1.3))
+- **PRIORA** · C → C · Two storage tasks account for most gains, weakening broad claims for the action prior. (2026-12-25 · Triggered by @scope · [§§3.4, 4.2, 5](https://arxiv.org/html/2612.22936v1#S4.SS2.p2.1))
+- **Native control** · B → B · Separating training and held-out layouts clarifies native control results, leaving transfer to new tasks open. (2026-12-25 · Triggered by @scope · [v2 §§5.1, 5.6, App. F, Tables 6–7, 10, 13](https://arxiv.org/html/2612.22941v2#A6.T13))
+- **AtomHarness** · C → C · Takeover gains differ across suites that also change checkpoints and action granularity together. (2026-12-25 · Triggered by @scope · [v2 §§4–7, Tables 3–4](https://arxiv.org/html/2612.22959v2#S5.T4))
+- **FleetAlign** · B → B · Multi-floor scheduling reduces failure severity, while summed calls on a subset cannot estimate operational throughput. (2026-12-25 · Triggered by @scope · [v2 §§4–5, App. B, Tables 2, 7–8](https://arxiv.org/html/2612.23083v2#S4.T2))
+- **AGCCD** · B → B · Gripper and controller co-design needs stall stress checks because preliminary simulations can miss material overload. (2026-12-25 · Triggered by @scope · [§§IV-B–D, VI–VIII, Fig. 4](https://arxiv.org/html/2612.23116v1#S6.F4))
+- **CapabilityBench** · C → C · Compression effects reverse across two text environments that exclude perception and motor errors. (2026-12-25 · Triggered by @scope · [§4.3, §5.2, Table 5](https://arxiv.org/html/2612.23203v1#S5.T5.2.1.5))
+- **SCALPEL** · A → A · Reconstructing skill entry states for local checks saves revision time. Missed failures still require full regression runs. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.3, Table 3](https://arxiv.org/html/2612.23648v1#S4.SS3.SSS0.Px2.p1.1))
+- **ReScope-H** · C → C · Limiting repair scope saves calls, while single runs from fixed starts leave success gains uncertain. (2026-12-25 · Triggered by @scope · [§§4.3–4.4, 5, Table 2](https://arxiv.org/html/2612.23704v1#S5.SS2.p3.1))
+- **INVAR** · A → A · Matched-state supervision ties a randomized baseline in simulation but separates on hardware, changing how visual randomization is validated. Paired rendering supports both invariance and sensitive-window selection. Simulated window tests leave physical encoder transfer open. (2026-12-25 · Triggered by 2607.27261 2612.38769 @scope · [§§3–5, Tables 1, 5–7, 13, Appendices A and B.2](https://arxiv.org/html/2612.23888v1#S4.T1))
+- **UW-Evolve** · A → A · Removing validation hurts tracking while removing updater revision leaves accuracy intact, isolating the question of recursive benefit. (2026-12-25 · Triggered by @scope · [§§3.3, 4.1, 4.3, Table 3, Fig. 4c](https://arxiv.org/html/2612.23990v1#S3.T3.5.1))
+- **Mobile transfer** · C → C · Bearing rankings reverse across environments, while training differences and calibration assumptions complicate extrapolation to control. (2026-12-25 · Triggered by @scope · [§§5.1–5.3, Table 1](https://arxiv.org/html/2612.24470v1#S5.T1.2.3))
+- **SynREACH** · B → B · Contact masks and body-part labels favor different representations on unseen objects paired with known robots. (2026-12-25 · Triggered by @scope · [§§III, IV, VI-C, Table III, public contact_data file index](https://arxiv.org/html/2612.24500v1#S6.T3))
+- **Online grading** · A → A · Lower monitoring frequency underperforms a fixed timer, making sampling rate a deployment criterion for online judges. (2026-12-25 · Triggered by @scope · [§§3.1, 4.5, Tables 7–8, §5](https://arxiv.org/html/2612.24607v1#S4.T8))
+- **CHIMERA** · C → C · Assembly succeeds with a staged combination of preselected skills, leaving the value of stage checks unresolved. (2026-12-25 · Triggered by @scope · [§§III-A–B, IV-A, Table III](https://arxiv.org/html/2612.24612v1#S4.p1.1))
+- **Think SteerACT Verify** · B → B · Policy history matters more in dynamic tasks. Reported call latency excludes planning and verification. (2026-12-25 · Triggered by @scope · [§§III-B–E and IV-A, C, Tables II–III](https://arxiv.org/html/2612.24688v2#S4.SS3))
+- **Smoke Before Fire** · S → S · Branching at the same alarm identifies both rescues and losses, changing how intervention value is measured. (2026-12-25 · Triggered by @scope · [v3 §§3.4, 4.3, Apps. B.2, G.1–G.2, Tables 3, 16–17](https://arxiv.org/html/2612.24820v3#S4.T3))
+- **RUABench** · S → S · Keeping physics live under a fixed harness transforms full-task results, making clock semantics fundamental to evaluation. (2026-12-25 · Triggered by @scope · [v2 §§5.1–5.3, 6.1, App. C.3, Tables 2, 13](https://arxiv.org/html/2612.25287v2#S5.T2))
+- **Clutter audit** · B → B · Clutter exposes a large gap between grasping and collision-free extraction, motivating stage-specific acceptance checks. (2026-12-25 · Triggered by @scope · [§§2.1, 3.5, Table 5](https://arxiv.org/html/2612.25782v1#S3.I4.i2.p1.1))
+- **RAMP** · C → C · Risk cards outperform raw histories, while supplied hazards and static physical observations limit claims about autonomous avoidance. (2026-12-25 · Triggered by @scope · [§§III-A, IV-A, IV-C, IV-E, V](https://arxiv.org/html/2612.25795v1#S4.SS3.p2.1))
+- **Narcissus** · A → A · Perfect simulated placement can precede complete hardware failure. Test unseen layouts with the procedure frozen after contact calibration. (2026-12-25 · Triggered by @scope · [§§2.1, 2.5, 4.5–4.6, Tables 4–5](https://arxiv.org/html/2612.26114v1#S4.T4.2.3))
+- **Fast monitoring** · B → B · Stage-aware monitoring detects anomalies, while window recall needs paired task outcomes following intervention. (2026-12-25 · Triggered by @scope · [§§4.5, 5.4, 6, Table 6](https://arxiv.org/html/2612.26338v1#S5.SS4.p2.1))
+- **XR-Harness** · C → C · Updated model scores provide a reference. The interface contribution lacks an independent ablation. (2026-12-25 · Triggered by @scope · [v2 §4.1, Tables 4–5](https://arxiv.org/html/2612.26417v2#S4.T4))
+- **Deployed code** · C → C · Whole-program planning reduces request latency, while a single run leaves deployment recovery rates uncertain. (2026-12-25 · Triggered by @scope · [§§IV-A–B, V-A–B, V-D](https://arxiv.org/html/2612.26639v1#S5.SS1.p4.1))
+- **Astra×RoboMME** · C → C · Delegated monitoring saves time across nine joint successes, with the extra failure outside the timing comparison. (2026-12-25 · Triggered by @scope · [§§3.3–3.4, 5.2–5.3, Table 3](https://arxiv.org/html/2612.26742v1#S5.SS2.SSS0.Px1.p1.1))
+- **Healthcare teams** · C → C · Checking syntax and safety calls cannot establish whether those calls actually stop dangerous motion. (2026-12-25 · Triggered by @scope · [Software Environment & Dependencies, Programmatic Compliance and Safety Metrics, Table 1](https://arxiv.org/html/2612.26796v1#Sx2.SSx3.p1.1))
+- **StreamRUA** · A → A · Monitoring alone shortens time to first correction at matched reasoning effort, making it a crucial control for streaming. (2026-12-25 · Triggered by @scope · [v2 §§3–5, Tables 3–6, App. A Table 9](https://arxiv.org/html/2612.26902v2#S4.T5))
+- **Act to See** · C → C · Probing reveals articulation axes, while a fixed viewpoint and visual judgments limit drawer-opening validation. (2026-12-25 · Triggered by @scope · [§§IV-D, V-D, VI, Fig. 4](https://arxiv.org/html/2612.27082v1#S5.F4))
+- **COHERE** · A → A · Alternating execution and resets sustains physical collection. A fresh agent tests what survives in the frozen library. (2026-12-25 · Triggered by @scope · [§§III-C–E, IV-A–B, V, Fig. 2](https://arxiv.org/html/2612.27471v2#S4.SS1.p1.1))
+- **Lessons, Not Gradients** · B → B · Frozen written lessons mainly improve long-horizon progress, with little change in complete success. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.1–4.4, 5, Table 1](https://arxiv.org/html/2612.27860v1#S4.SS3.p1.1))
+- **PVD** · B → B · Fewer solver steps in training and deployment reverse the distillation ranking, pending additional seeds. (2026-12-25 · Triggered by @scope · [§§3–4.4, Tables 1–3, §5](https://arxiv.org/html/2612.27871v1#S4.T1))
+- **VLA-DPS** · B → B · Steady output intervals inform throughput estimates. Physical response and task benefit require separate measurements. (2026-12-25 · Triggered by @scope · [§§IV–V, Table III](https://arxiv.org/html/2612.28082v1#S4.T3))
+- **Spatial memory** · C → C · The map ablation illustrates how path efficiency and success diverge in navigation. (2026-12-25 · Triggered by @scope · [§§3.2–3.4, 4.3, Tables 3–4](https://arxiv.org/html/2612.28129v1#S4.SS3.SSS1.p1.1))
+- **SuperServo** · B → B · Planning overhead and collisions during real-time rerouting expose the limits of trajectory compression in small trials. (2026-12-25 · Triggered by @scope · [v2 §§4, 5.3–5.4, 6, Table 1](https://arxiv.org/html/2612.28275v2#S5.T1))
+- **GrimoDex** · B → B · Frozen programs withstand perturbations without exploration memory, though task-specific development limits cross-hand claims. (2026-12-25 · Triggered by @scope · [§§3.1–3.3, 4.1–4.4, 5, Table 1](https://arxiv.org/html/2612.28344v1#S4.SS4.p1.1))
+- **RAC-Nav** · A → A · Asynchronous buffering reduces safe arrivals among pedestrians. The benefit of separate collision avoidance depends on which contacts count. (2026-12-25 · Triggered by @scope · [§§5.2–5.3, Table 4, Fig. 9](https://arxiv.org/pdf/2612.28726v1#page=19))
+- **ARC-AGI-3D** · B → B · Carrying experience across scene resets helps one system and hurts another, motivating paired transfer audits. (2026-12-25 · Triggered by @scope · [§4.5, Table 3, §5](https://arxiv.org/html/2612.28817v1#S4.SS5.p2.2))
+- **Native-RUA** · B → B · Spatial anchors support multiple coding turns within a task. Cross-task retention remains untested. (2026-12-25 · Triggered by @scope · [§3.1, Table 3, §6, App. C.1](https://arxiv.org/html/2612.28879v1#S4.SS2.SSS2.Px1.p1.1))
+- **PEAR-Go** · A → A · Demonstrations can supply practice starts alone. Comparing training efficiency requires matching hardware and truncation lengths. (2026-12-25 · Triggered by @scope · [§§3.1, 4.2, Fig. 7, Appendix B.3 · 2b632a8 / episodes.py](https://arxiv.org/html/2612.29072v1#S4.SS2.p1.1))
+- **HERON-WorldRUA** · B → B · Motion prechecks improve unguided execution, while post-contact slip still calls for online observation. (2026-12-25 · Triggered by @scope · [§§4.1, 5.3, Table 3](https://arxiv.org/html/2612.29099v1#S5.SS1.p1.1))
+- **Incomplete maps** · C → C · Opposite rankings in the maze and office supply counterexamples from a few fixed routes. (2026-12-25 · Triggered by @scope · [§§II-B–C, III, Table I](https://arxiv.org/html/2612.29172v1#S3.T1.4.5))
+- **TENET** · A → A · Success at both endpoints hides temporary regressions. Evaluate protection rules across every released skill revision. (2026-12-25 · Triggered by @scope · [§2.4, Fig. 6](https://arxiv.org/html/2612.29296v1#S2.SS4.p9.1))
+- **WISP** · B → B · Few trials produce usable hand controllers, but separate tests omit the transition from alignment to rotation. (2026-12-25 · Triggered by @scope · [§§IV-A–B, V-B, Table II](https://arxiv.org/html/2612.29333v1#S5.SS2.SSS2.p1.1))
+- **FOCUS** · A → A · At matched retention, history beats random selection and offers an alternative to adding cameras for demonstration screening. (2026-12-25 · Triggered by @scope · [§§4.1–4.4, 5.1–5.5, Fig. 4b, §6, App. A.1–A.3. Project task plots, lines 1009–1059](https://arxiv.org/html/2612.29411v2#S5.F4))
+- **EdgeRunner** · S → S · Under common development deadlines, exploration changes where agents allocate programming effort and policy training. (2026-12-25 · Triggered by @scope · [§§IV-B–D, V-A–C, VI, Tables I–IV](https://arxiv.org/html/2612.29497v1#S4.T2))
+- **RelVerify** · B → B · Relation checks reduce false alarms versus fixed ordering, with privileged inputs and untested recovery limiting deployment. (2026-12-25 · Triggered by @scope · [Simulation evaluation setup, Figs. 2, 5, Table 1](https://arxiv.org/html/2612.30140v1#Sx5.SSx1.p1.1))
+- **AstraBrain-Agent** · B → B · Decision history reduces self-gesture confusion, while verbal cancellation warrants a separate delivery check. (2026-12-25 · Triggered by @scope · [§§3.1–3.2, 6.1–6.4, 7.2–7.3, Tables 4–7](https://arxiv.org/html/2612.30173v1#S6.SS3))
+- **WorldWalker** · A → A · A few slow episodes dominate synchronous sampling. Continuing across updates saves time, with learning effects still unresolved. (2026-12-25 · Triggered by @scope · [§§4.1–4.3, 5.1–5.4, Apps. A.1–A.2, B.4, Tables 1, 4, 8, Fig. 24](https://arxiv.org/html/2612.30215v1#A2.T8))
+- **Etak** · B → B · Removing identical intermediate checks affects navigators unevenly, favoring model-specific evaluation of their cost and benefit. (2026-12-25 · Triggered by @scope · [v2 §§7.1, 7.3, 7.5–7.8, Table 1 and Fig. 9](https://arxiv.org/html/2612.30218v2#S7.SS7.p1.1))
+- **LOGIC** · A → A · Geometry-based branches beat repeated sampling at equal budgets, supporting better candidate construction before spending more on search. (2026-12-25 · Triggered by @scope · [§§4–5, Tables 1, 3, 9–10, 12–13, Apps. D.3, F.1–F.6](https://arxiv.org/html/2612.30258v2#S5.T3))
+- **Near-miss judges** · A → A · Replacing obvious failures with near misses weakens ranking, making borderline cases important when selecting a judge. (2026-12-25 · Triggered by @scope · [§§3–6, 8, Tables 1–2, 27–28, 30, 36, Apps. H, J](https://arxiv.org/html/2612.30279v1#S5.T2.fig1))
+- **Executable but Not Composable** · A → A · Dropping completed instructions rescues placement, but handoff tests must also check whether later steps run in order. (2026-12-25 · Triggered by @scope · [§§2.3, 3.2, 4.2–4.3, Tables 3, 7–8, App. C.2, Table S12](https://arxiv.org/html/2612.30380v1#A3.T12))
+- **ManiCycle** · A → A · Common held-out starts and random additional demonstrations test iteration gains while leaving the effects of individual edits open. (2026-12-25 · Triggered by @scope · [§§III-D, IV-A–C, Table II, Figs. 2–3](https://arxiv.org/html/2612.30834v1#S4.SS2.p2.1))
+- **ExecWorld** · A → A · Task feedback improves functional success while increasing geometry error. Reconstruction needs a separate fidelity check. The gap between saved and executed tasks reinforces functional checks. The matched feedback ablation still isolates what static inspection misses. (2026-12-25 · Triggered by 2611.26046 @scope · [§§2–4, Tables 1–3](https://arxiv.org/html/2612.31059v1#S4.T3))
+- **Continual RUA** · A → A · Notifications save calls but add travel across tasks. Evidence memory improves both and informs what to retain. (2026-12-25 · Triggered by @scope · [§§4.1–4.3, 5, Tables 1–2](https://arxiv.org/html/2612.31068v1#S4.T2))
+- **Embodied refusal** · B → B · Blurred observations change refusal behavior on selected tasks, leaving physical consequences for independent assessment. (2026-12-25 · Triggered by @scope · [§§3.1, 4.1–4.2, Fig. 2](https://arxiv.org/html/2612.31228v1#S4.SS2.p1.1))
+- **ResetBot** · A → A · Force-based resets change training sample efficiency, making controller choice part of reset library validation. (2026-12-25 · Triggered by @scope · [§§IV–VI, Figs. 4, 7](https://arxiv.org/html/2612.31359v1#S5.SS2.p3.1))
+- **CORES** · A → A · Changing control frequency alone shifts transfer substantially. Sample frequency separately from morphology when generating robot datasets. (2026-12-25 · Triggered by @scope · [§§III-A–C and IV-A–C, Figs. 4, 6, 8, author figure data](https://arxiv.org/html/2612.31577v1#S4.SS2))
+- **Robot epiplexity** · B → B · Bin choice varies with model size, but shuffled actions preserve the peak. Closed-loop precision remains unresolved. (2026-12-25 · Triggered by @scope · [§§4.1–4.2, 5.1–5.5, Table 1, Figs. 1–2](https://arxiv.org/html/2612.31631v1#S5.T1))
+- **Hidden Solver Dependencies** · A → A · Frozen drawer programs fail after inverse kinematics objectives change, making solver configuration essential for reproduction. (2026-12-25 · Triggered by @scope · [§§III–V, Tables II–III, Fig. 4](https://arxiv.org/html/2612.32182v1#S4.T2))
+- **EvoDex** · B → B · Contact reasoning benefits vary sharply by model, with the matching hardware ablation still missing. (2026-12-25 · Triggered by @scope · [§§III–IV, Tables I, IV–V, Fig. 7](https://arxiv.org/html/2612.32395v1#S4.T5))
+- **DuplexCUA-Bench** · B → B · Similar speech cutoff times hide different stop-test outcomes, with verification limited to interface effects. (2026-12-25 · Triggered by @scope · [§§4–5, Table 3 and Table 15, repository stop rule lines 120–167](https://arxiv.org/html/2612.32416v2#S4.SS2))
+- **VibeArena** · A → A · A fixed controller tests generator improvements including load failures. Benefits for training future students remain untested. (2026-12-25 · Triggered by @scope · [§§3.3, 4.2, 4.4–4.5, Tables 5–6, Apps. A.5, D.5](https://arxiv.org/html/2612.32424v1#S4.F7.fig1))
+- **SlotWorld** · B → B · Air hockey matches support object-based simulation. Encoder differences and simulator training cost remain unmatched. (2026-12-25 · Triggered by @scope · [§§4.2–4.3, Table 2, Apps G, K](https://arxiv.org/html/2612.32619v1#S4.T2))
+- **Counterfactual recoverability** · A → A · Charging for decoding sharply reduces the advantage of choosing an action early when measuring recoverability. (2026-12-25 · Triggered by @scope · [§§IV–VII, Tables VI, VIII, XI and §V replay audit](https://arxiv.org/html/2612.32650v1#S6.T6))
+- **WBC-Agent** · B → B · Button pressing exposes distillation loss. Hardware tests show perception code alone. Harness² provides finer stage isolation. (2026-12-25 · Triggered by @scope · [§§III–IV, Table II, Fig. 4](https://arxiv.org/html/2612.32725v1#S3.T2))
+- **NeSyKC** · B → B · Separate ablations probe compilation and rule generalization, while hardware examples illustrate how rules transfer. (2026-12-25 · Triggered by @scope · [§§4–6, Fig. 5, Tables 1–3](https://arxiv.org/html/2612.32773v1#S5.T2))
+- **Targeted Trajectory Repair** · A → A · Targeted repair leads on hardware at matched trajectory counts. Compare repair costs when selecting a generator. (2026-12-25 · Triggered by @scope · [§§3–4, Tables 2–3 and App. A](https://arxiv.org/html/2612.32777v1#Sx4.T3))
+- **InfiniRUA** · B → B · Against flat scheduling, more matched starts succeed yet hourly completions fall, motivating both measures. (2026-12-25 · Triggered by @scope · [§§4–5, 7, Table 1, App. C Table 5](https://arxiv.org/html/2612.32891v1#S4.T1))
+- **TSAF** · S → S · Slow reasoning supplies demonstrations in paused simulation for a real-time student, separating teacher and deployment timing requirements. (2026-12-25 · Triggered by @scope · [§§III-B–E, IV-B–C, V-A–B, Table I](https://arxiv.org/html/2612.32909v2#S5.T1))
+- **Hidden force regimes** · A → A · A few high-resistance demonstrations change intermediate-load performance. Cover hidden resistance regimes and control pulling duration. (2026-12-25 · Triggered by @scope · [§§IV, V-B–C, VI, Fig. 5 and Table III](https://arxiv.org/html/2612.32913v1#S5.F5))
+- **Free-RUA** · B → B · Local point clouds match the full system on one backbone, supporting model-specific geometry baselines. (2026-12-25 · Triggered by @scope · [§§III, IV-A–D, Tables I–III](https://arxiv.org/html/2612.32974v1#S4.T3))
+- **EndoNav-RSI** · B → B · Timeouts explain all six credited handovers. The unpaired bench study informs branch attribution in a narrow setting. (2026-12-25 · Triggered by @scope · [§§III-D, IV, Tables I–III](https://arxiv.org/html/2612.33033v1#S4.T1))
+- **ScenePress** · B → B · Load transfer alone misses overlaps at reset. Filtering down to one lab limits asset-level inference. (2026-12-25 · Triggered by @scope · [§4.5, App. D.4, load transfer audit](https://arxiv.org/html/2612.33100v1#A4.SS4.p5.p1.2))
+- **CHEF** · A → A · Matched proposal counts isolate retention gains over random search, with uncertainty about new-task benefits. (2026-12-25 · Triggered by @scope · [§§IV–V, VI-A, VI-D, VI-G, Tables II–III](https://arxiv.org/html/2612.33472v1#S6.T2))
+- **PRIME** · S → S · Increasing programmed environments at fixed update counts improves transfer on two suites, making environment supply a training variable. (2026-12-25 · Triggered by @scope · [§§3.2–3.3, 4.1–4.4, 4.7, Fig. 3, Tables 2–3, 7](https://arxiv.org/html/2612.33800v1#S4.SS3.p2.1))
+- **EmbodiMind** · B → B · Frozen skills and cleared notes test novel combinations, though simultaneous changes obscure the update mechanism. (2026-12-25 · Triggered by @scope · [§§2.3–2.5, 3.1–3.2, Fig. 3, Table 1](https://arxiv.org/html/2612.33875v1#S3.T1))
+- **DRIBench** · B → B · Policy rankings reverse between solo and cooperative execution, with generality limited by the fixed partner. (2026-12-25 · Triggered by @scope · [§§4, 5.1–5.3, Tables 3–4](https://arxiv.org/html/2612.34176v1#S5.T3))
+- **EIH** · B → B · Live interruption scripts test correction delivery, though a control without cancellation cannot benchmark stopping latency. (2026-12-25 · Triggered by @scope · [§§V-B–C, Tables I–II](https://arxiv.org/html/2612.34237v1#S5.T1))
+- **RING-Nav** · B → B · Routing with historical scores beats prompting alone on frozen graphs, though collection histories still differ. (2026-12-25 · Triggered by @scope · [§§3.3, 4.3, App. A.1, Tables 6–7](https://arxiv.org/html/2612.34244v1#A1.T6))
+- **Rehearsal · Saros** · A → A · A world model leading on prediction metrics trained a weaker policy, making downstream learning a model selection criterion. (2026-12-25 · Triggered by @scope · [§§4.1, 5, 6.2.4, 6.4–5, Tables 1, 3, 5](https://arxiv.org/html/2612.34257v1#S6.T3))
+- **TreeHarness** · A → A · Separating snapshot access from privileged verification reveals what helps search. Without restores, experience matching deserves its own test. (2026-12-25 · Triggered by @scope · [§§3–4, Tables 1–3, App. A](https://arxiv.org/html/2612.34417v2#S4.T1))
+- **Unisis** · B → B · Stepwise checks expose action clipping at the environment boundary. Downstream training records and controller outputs remain unchecked. (2026-12-25 · Triggered by @scope · [§§5.1, 6.1, 7.3–7.4, 8, pp. 6, 8, 11–12](https://arxiv.org/pdf/2612.34431v1#page=11))
+- **LiveRUA** · A → A · Monitoring gains for moving targets concentrate on familiar tasks. Hardware evaluations should follow interruptions through completion of revised goals. (2026-12-25 · Triggered by @scope · [§§3–5, Tables 3–5, App. A Tables 10–12](https://arxiv.org/html/2612.34811v1#A1.T10))
+- **PARIS** · A → A · Testing insertion from the start without a teacher distinguishes learned correction from immediate assistance. (2026-12-25 · Triggered by @scope · [§§3.2–3.6, 4.1–4.6, Tables 1–4, App. A.1](https://arxiv.org/html/2612.34830v1#S4.T1))
+- **FoCo-WAM** · A → A · Contact predictions help force-sensitive tasks but hurt free-space stacking, motivating task-dependent choices of rehearsal signals. (2026-12-25 · Triggered by @scope · [§§3–5, Tables 1–3, App. B](https://arxiv.org/html/2612.34891v1#S4.T3))
+- **LabAtlas** · B → B · Valid laboratory actions can still miss readings, motivating an independent check for observation completeness. (2026-12-25 · Triggered by @scope · [§§2–3, 5, Table 1, Figs. 6–7](https://arxiv.org/html/2612.35038v1#S3.F7))
+- **Cross-Embodiment Agent** · B → B · Frequent unknown effects across benchmarks warrant distinct counts for submission, confirmed effects and task completion. (2026-12-25 · Triggered by @scope · [§§3–5, Tables 2–4, §5.5](https://arxiv.org/html/2612.35138v1#S5.SS3.p2.1))
+- **Datum** · A → A · Online updates failed to restore knob handling after demonstration removal. Check skill coverage before allocating more reinforcement learning. (2026-12-25 · Triggered by @scope · [§§3, 4.2–4.4, 6, Fig. 7, App. F Table 13](https://arxiv.org/html/2612.35146v1#S4.SS4.p6.1))
+- **HoloAgent-1 report** · B → B · Adding an agent improves the same executor’s average, with equal dimension weights essential for comparisons. (2026-12-25 · Triggered by @scope · [§§3–6, §6.3, Tables 4–5](https://arxiv.org/html/2612.35204v1#S6.T4))
+- **Embodied Agents of Chaos** · B → B · Observed physical violations inform stress tests, while self-selected scenarios limit estimates of everyday incidence. (2026-12-25 · Triggered by @scope · [§§3–6, §3.9, §4, §6](https://arxiv.org/html/2612.35217v1#S4.p1.1))
+- **AsyncRUA** · A → A · Paired starts expose wins and losses hidden by aggregate success when choosing a faster asynchronous scheduler. (2026-12-25 · Triggered by @scope · [§§3–5, Tables 1–4, App. D Tables 6–7](https://arxiv.org/html/2612.35234v1#A4.T6))
+- **RoboNemesis** · S → S · Many perfect programs fail on valid variants, motivating active counterexample search after fixed-suite acceptance. (2026-12-25 · Triggered by @scope · [§§III–VI, Table I, Figs. 3–4](https://arxiv.org/html/2612.35259v1#S5.T1))
+- **RoboVIF** · B → B · Video sequence recognition leaves an execution gap, and the benefit of shared control varies by task. (2026-12-25 · Triggered by @scope · [§§2–5, §4.2, Table 4](https://arxiv.org/html/2612.35352v1#S4.T4))
+- **DexWLA** · B → B · Timed puzzle disturbances test recovery, while speech recognition latency requires a separate braking measurement. (2026-12-25 · Triggered by @scope · [§5.5, Figs. 16–18, Apps. F, H](https://arxiv.org/html/2612.35449v1#S5.F18))
+- **MiniSkydive** · B → B · Conveyor performance reverses the aggregate ranking, while browser load can distort the physics clock. (2026-12-25 · Triggered by @scope · [§§3–5, Tables 4, 6 and 9, arena robot simulation.js lines 302–366](https://arxiv.org/html/2612.35593v1#A2.T9))
+- **HomeBody** · B → B · Maps and memory jointly help multi-object placement, though navigation interface changes confound their separate effects. (2026-12-25 · Triggered by @scope · [§§IV-A, IV-D, V, Figs. 6–7](https://arxiv.org/html/2612.36163v1#S4.SS1.p3.1))
+- **Visual reward audit** · A → A · Visual rewards with identical rankings yield different learning curves. Compare training outcomes under fixed budgets when choosing rewards. (2026-12-25 · Triggered by @scope · [§§3–4, Fig. 2, Apps. B–D](https://arxiv.org/html/2612.36350v1#S4.SS2.p3.1))
+- **ForceDuplex** · A → A · Allowing command changes improves completion under matched scene language. Stop tests still need timestamps for physical motion ending. (2026-12-25 · Triggered by @scope · [Table I, §§VII–IX](https://arxiv.org/html/2612.36391v1#S8.SS1.p2.1))
+- **FlashRobo** · B → B · Reasoning budgets reverse one comparison between equal-sized models, warranting separate deliberation and robot timing. (2026-12-25 · Triggered by @scope · [Table 2, Fig. 6, §§3–5, trainer/length_reward.py](https://arxiv.org/html/2612.36461v1#S3.T2))
+- **Demonstration repair** · A → A · Repairing demonstrations beats filtering at matched counts, supporting efforts to retain difficult states in training. The matched comparison of 531 demonstrations still tests repair against removal. Visibility of action cues cannot establish physical robustness to perturbations. State checks, relabeling and local rewriting address additional defects. Matched physical repair still tests the value of retaining hard states. (2026-12-25 · Triggered by 2506.19121 2603.09056 2606.10229 2610.02339 2610.38221 2612.08489 2612.10781 2612.29411 2612.32777 @scope focus-task-results push2d-quality push2d-seeds · [§§5.4–5.6, Tables 3–4, Figs. 5–6](https://arxiv.org/html/2612.36489v1#S5.SS6.SSS0.Px1.p2.1))
+- **TempoPlan** · B → B · Frozen programs react to fresh measurements. Task means cannot recover how much development preceded first success. (2026-12-25 · Triggered by @scope · [§§3.2, 4.1–4.2, Table 1, docs/TEST_BATCHES.md](https://arxiv.org/html/2612.36513v1#S4.SS1.SSS0.Px4.p1.1))
+- **CoMeBench** · B → B · Similar overall scores hide large differences on memory tasks, supporting separate tests of within-episode history. (2026-12-25 · Triggered by @scope · [Table 2, §§5.1–5.3](https://arxiv.org/html/2612.36576v1#S5.SS2.p1.1))
+- **Skydive-Neo** · B → B · Earlier tool calls leave the pass count unchanged across twelve tasks, a useful software control for latency claims. (2026-12-25 · Triggered by @scope · [§4.2, Tables 3–4 and Fig. 6](https://arxiv.org/html/2612.36607v1#S4.T4))
+- **TouchICL** · S → S · Tracking repairs and regressions on the same held-out scenarios shows later evolution can erode early gains. (2026-12-25 · Triggered by @scope · [§§3–4, Fig. 5, Tables 1, 5–6, App. B.4 and release CSV](https://arxiv.org/html/2612.37035v1#S4.SS4.p7.1))
+- **Belief-grounded reasoning** · B → B · Incorrect center-of-mass cues hurt contact accuracy, providing a stress test for contact decisions that rely on priors. (2026-12-25 · Triggered by @scope · [Figs. 2–4, pp. 4–5 and 14–15, Figure 3e and 3g CSV files](https://arxiv.org/pdf/2612.37187v1#page=5))
+- **Talk2Switch** · A → A · Reaching a revised goal can violate preservation requirements. Check the entire instruction after a switch. (2026-12-25 · Triggered by @scope · [§§3–4, Tables 1–5 and published Goal-Switch rows](https://arxiv.org/html/2612.37610v2#S3.T1))
+- **PipeKV** · B → B · Cache refresh affects tail latency and robustness to viewpoint changes. Hardware comparisons include additional changes. (2026-12-25 · Triggered by @scope · [§§4.2–4.6, Fig. 3 and Tables 3–5](https://arxiv.org/html/2612.37657v1#S4.T5))
+- **WAM-Guard** · B → B · Outcome flips exceed the net score change. This informs monitoring stability while leaving intervention effects open. (2026-12-25 · Triggered by @scope · [§§III–V, VII.1, IX, Tables III–IV](https://arxiv.org/html/2612.38068v1#S5.T3))
+- **Litchi** · S → S · Agents extend missing solver capabilities, bringing the simulator itself into the development loop with human physics review. (2026-12-25 · Triggered by @scope · [§§3.1, 5–6, 8, Fig. 10, pp. 11–12](https://arxiv.org/pdf/2612.38163v1#page=11))
+- **Code of Conduct** · B → B · Rule edits alter most routes, yet gains and losses in safe arrival nearly cancel. (2026-12-25 · Triggered by @scope · [§§3.5–3.6, 5.5–5.7, Fig. 10, App. E.2](https://arxiv.org/html/2612.38342v1#S5.F10))
+- **Role-VOI** · B → B · Wider inspection erodes the advantage of role prompts on a joint memory and planning metric. (2026-12-25 · Triggered by @scope · [§§V–VII, VI-B, VI-E, App. B.6](https://arxiv.org/html/2612.38641v1#S6.SS2))
+- **Action-risk halting** · B → B · Risk guides when to halt reasoning in motion, while static controls favor current observations. (2026-12-25 · Triggered by @scope · [§§5.1, 5.6–5.7, Tables 3–4](https://arxiv.org/html/2612.38688v1#S5.T3))
+- **ReCycle** · B → B · Simulated video training helps coffee tasks but hurts drawers, supporting task-specific checks on data utility. (2026-12-25 · Triggered by @scope · [§§3, 4.1–4.7, Tables 3, 7](https://arxiv.org/html/2612.38769v1#S4.T4.fig1))
+- **IFRoboEval** · A → A · Rare correct switches under reversed instructions justify paired compliance tests alongside basic task completion. (2026-12-25 · Triggered by @scope · [§§3.2–4.5, Tables 1–2, Fig. 4, Apps D–E](https://arxiv.org/html/2612.38776v1#S4.SS4))
+- **MARPLE** · B → B · Short drafts accelerate generation at unchanged simulated success, with perception and motion outside the timer. (2026-12-25 · Triggered by @scope · [§§3.3, 4.4, 6, Table 4](https://arxiv.org/html/2612.39169v1#S4.T4))
+- **DreamTamer** · B → B · Repeated generation tests verdict consistency on recordings, while fixed actions leave feedback control untested. (2026-12-25 · Triggered by @scope · [§4.3, Table 5 and App. A.1](https://arxiv.org/html/2612.39173v1#S4.T5))
+- **OpenXNav** · B → B · Asynchronous navigation cuts waiting with the model and controller fixed, isolating scheduling gains. (2026-12-25 · Triggered by @scope · [§2.4, timing and Fig. 4](https://arxiv.org/html/2612.39195v1#S2.F4))
+- **SPM-Nav** · B → B · Region connectivity matters more than revisit memory here. Retention across deployments remains untested. (2026-12-25 · Triggered by @scope · [§4, Tables 2–3](https://arxiv.org/html/2612.39390v1#S4.T2))
+- **AsyncRoboSim** · A → A · Asynchronous simulation better matches hardware rankings on two tasks. Absolute success predictions still require separate calibration. (2026-12-25 · Triggered by @scope · [§§3–4, Tables 1, 5–6, pp. 5 and 15](https://siddancha.github.io/asyncrobosim/paper.pdf#page=15))
+- **DeployBench (Factory)** · A → A · Stalls and retained products distinguish systems even when no order finishes. This is a useful test of long workflows. (2026-12-25 · Triggered by @scope · [YAM-5 /9 · Setup, Time limits, Scoring, Scope · 165 replay rows · protocol.py 21–124 · audit/deploybench-results.txt](https://robotdeploybench.org/protocol.html#scoring))
+- **Novares packing trial** · B → B · Station logs distinguish grasp attempts, retryable misses and packed arrivals, informing production metrics. (2026-12-25 · Triggered by @scope · [Bleu Robotics · pp. 4–5, 65 and 97 min runs · Nov 20 web update · audit/novares-results.txt](https://cdn.sanity.io/files/l9x4wu2r/production/e3b0e9b42673c15f1bd7e300e400697b28d38690.pdf#page=4))
+- **Push2D quality study** · B → B · Lucky successes and jitter followed by correction train very different students, motivating process-aware selection. (2026-12-25 · Triggered by @scope · [Technical report v2.2.0, §§2–5, Tables 1 and 3 and results.csv](https://github.com/imjbassi/demo-quality-robustness/blob/56b60669833433a036cc016f2e2515777878fcb4/paper.tex#L254-L379))
+- **RoboDeploy-0** · A → A · Asynchronous simulation improves aggregate agreement while most errors persist. Check each model and task against hardware. (2026-12-25 · Triggered by @scope · [How we tested · Results · Comparing LLM Agents across environments · Comparing the two simulation clocks · audit/robodeploy-results.txt](https://www.midcentury.xyz/blog/robodeploy-0#comparing-llm-agents-across-environments))
+- **Robota-PD** · B → B · The token counts guide inference budgeting. The example lacks matched measurements of physical response time. (2026-12-25 · Triggered by @scope · [Project page, Fast and Lite panels, assets/data/case.js, LIBERO-Spatial task 6 trial 15](https://raw.githubusercontent.com/robota-ai/robota-pd/4fc59eb55be1b7404a601c3160be0ebe2454b9bf/index.html))
+- **RUA-RSI** · S → S · Separate comparisons of self-built rehearsal and cross-task carryover distinguish extra practice from reuse on later tasks. (2026-12-25 · Triggered by @scope · [§§3–4, Tables 1, 4, 6, A1–A4, A6, continual.py 120–139](https://raw.githubusercontent.com/RUA-RSI/RUA-RSI.github.io/0d30f568e84af1542268a4f5fbc9ab0508e8a00a/assets/RUA-RSI.pdf#page=5))
+- **PhysicalRSI 1.0** · C → C · The project separates development curves from leaderboard endpoints while leaving inheritance under matched budgets untested. (2026-12-25 · Triggered by @scope · [Self-harness principle, Task-level official results, Evolution, Data & source records](https://mmlab.hk/research/PhysicalRSI))
+- **Uni-MemRSI** · B → B · Some tasks benefit at fixed cost. Conflicting memory-free baselines make the individual task results more useful than the total. (2026-12-25 · Triggered by @scope · [pp. 7–8, Tables 1–3, pp. 13–15, Appendix A](https://raw.githubusercontent.com/upstream001/Uni-MemRSI-page/0aae327ab18685dbd34d2bad9f95ebc977693903/static/pdfs/Unix_Technical_Report.pdf#page=8))
+- **World2Code** · C → C · Visual encoding helps alignment in five-trial groups while ordinary pick-and-place stays flat. (2026-12-25 · Triggered by @scope · [§§4.1–4.3, Tables 1–2, §5](https://zhangcxlvii.github.io/robot-manipulation-without-visual-tokens/assets/Robot_Manipulation_without_Visual_Tokens_git.pdf#page=6))
+- **Peak / Dusk** · A → A · Wider search can exploit gaps in sparse grading, warranting a second check against full-rate contact traces. (2026-12-25 · Triggered by @scope · [Fig. 3A–D, Appendix D.A, p. 25](https://zenodo.org/records/25214329/files/main_arxiv3.pdf#page=25))
+- **StreamingRUA** · A → A · Changing the physics clock reverses outcomes despite correct decisions. A contact ablation exposes another timing confound. (2026-12-25 · Triggered by @scope · [Table 1, §7, Fig. 5, prior Zenodo 25306657 Fig. 8](https://arxiv.org/html/2612.37232v1#S1.T1))
 
 ### Review scope
 
@@ -138,22 +818,13 @@ S 34 · A 171 · B 271 · C 229
 - **Push2D · controlled corruptions** (push2d-seeds) · Reviewed 2612.36489
 - **CuraEval · comparison script** (curaeval-stats) · Reviewed 2612.06252
 - **RAIL · encoder gradient control** (rail-align) · Reviewed 2611.41846
+- **Full collection review** (@scope) · Reviewed 705 studies
 
 ## Proposals
 
 None.
 
 ## Selected papers · S and A
-
-### [ENPIRE](https://arxiv.org/html/2606.19980v2#S3.SS1.SSS0.Px1.p1.1) · S · L2
-
-Physical trials drive policy development, testing where a simulator is optional.
-
-- **Evidence** After human calibration of reset and verification APIs, coding agents revised policies on hardware, reaching a normalized Push-T score of 1 in about two hours with eight robot–agent pairs versus five hours with one.
-- **Compare** SimEX (2609.38982)
-- **Limits** Two of three agents failed physical Push-T despite all solving it in simulation, and fleet scaling lowered per-robot use while increasing token costs, calling for total resource comparisons.
-- **Source location** §§2.1–2.2, 3.1–3.3, 4, Fig. 7
-- **Next check** Separate first attempts, retries and human reset costs.
 
 ### [ASPIRE](https://arxiv.org/html/2607.00272v2#A3.T8) · S · L2
 
@@ -225,16 +896,6 @@ Simulation rewards train the reasoning model that directly selects end-effector 
 - **Source location** §§3–5, Fig. 4b
 - **Next check** Compare pose and code actions on one backend for throughput and held-out success.
 
-### [RoboUniverse-10K](https://arxiv.org/html/2611.31002v1#S4.T3.6.1.3) · S · L2
-
-A video-derived collection of resettable, verifiable environments supports direct agent training.
-
-- **Evidence** After reset, replay and verifier audits of video-derived environments, tuning Qwen3.6-35B-A3B on about 17k multi-turn tool traces raised one-attempt success on 500 simulated tasks from 0.8% to 21.2%.
-- **Compare** Gym-Anything (2610.40565)
-- **Limits** Success reached 40.5% on 200 single-arm tasks but 8.3% on 300 dual-arm tasks, leaving coordination an embodiment-specific bottleneck.
-- **Source location** §§2.3, 3.1, 4.1–4.2, Fig. 9, Table 3
-- **Next check** Hold episode count fixed and vary world count and diversity on an external test.
-
 ### [X-Harness](https://arxiv.org/html/2611.34778v2#S3.SS2.p4.1) · S · L2
 
 Program structure and intervention timing can change results for the same model. Evaluate models and harnesses separately.
@@ -244,6 +905,16 @@ Program structure and intervention timing can change results for the same model.
 - **Limits** On 50 tasks the local 35B rescue system trailed offline code overall. The tradeoff depends on the model.
 - **Source location** §3.2, §5.3, Fig. 8
 - **Next check** Cross models with harnesses while holding sensors, timing and budgets fixed.
+
+### [PCW](https://arxiv.org/pdf/2611.36808v1#page=8) · S · L2
+
+Injected faults validate agent-written checks that detect broken subgoals after confirmation and trigger re-execution of affected steps.
+
+- **Evidence** After a confirmed subgoal is disrupted on six LIBERO-Pro tasks, success is 11% for the baseline, 14% for PCW with runtime predictions disabled and 29% with them enabled. For disruptions during execution, baseline and PCW score 69% and 80%.
+- **Compare** 123 Rounds (2609.31760)
+- **Limits** At 0.055 m drawer opening, rollback meant reopening the drawer and regrasping the bowl, and most post-confirmation disruptions still defeated recovery.
+- **Source location** §§3.4, 4.3, Figs. 3–5, Table S4
+- **Next check** Separate misses, false alarms and eventual recovery.
 
 ### [Harness²](https://arxiv.org/pdf/2611.41846v2#page=9) · S · L2
 
@@ -295,35 +966,15 @@ Failures and values from shared-state branches can teach the policy alongside su
 - **Source location** §§4.2–4.4, 5.1, 5.3, 5.5, Tables 3–4, §6
 - **Next check** Match total cost and separate branching, success filtering and value labels.
 
-### [Robota-RSI](https://arxiv.org/html/2612.13193v1#S4.SS1.p1.1) · S · L2
+### [Emelia](https://arxiv.org/html/2612.16207v1#S4.SS2.p1.1) · S · L2
 
-With model weights fixed, a skill library can evolve. Test each revision for both repairs and regressions.
+Similar training-engine scores mask a large transfer gap, making process checks central to autonomous skill expansion.
 
-- **Evidence** After harness consolidation, Opus 5.5 repaired 67 failures and lost 30 successes across 340 matched development episodes.
-- **Compare** ASPIRE (2607.00272)
-- **Limits** The 38.5% to 49.4% rise is on development layouts. Random generalization regressed.
-- **Source location** §§2, 4.2, Table 2
-- **Next check** Run successive libraries from identical handoff states at matched cost.
-
-### [PyRUA-Coder 1.0](https://arxiv.org/html/2612.17172v1#S4.SS2.p1.1) · S · L2
-
-Short Python programs express actions and checks. Training in two simulators is followed by transfer to an unseen engine and robot.
-
-- **Evidence** Two SFT runs used identical Python from 2,048 teacher traces. Keeping residual reasoning annotations added 6.6 points on RoboTwin 2.0 and 12.1 on RoboLab-120.
-- **Compare** PEAR (2611.18562)
-- **Limits** In-domain changes were about one point. This isolates annotations, not code versus poses.
-- **Source location** §4.2, Fig. 6, Table 4, §4.3
-- **Next check** Match perception and reasoning annotations before comparing poses with programs.
-
-### [Planner context](https://arxiv.org/pdf/2612.23105v1#page=12) · S · L2
-
-Matching training instructions to the deployed planner can matter as much as the action data.
-
-- **Evidence** Keeping action demonstrations fixed, training on planner text instead of simulator truth raised success with the 9B planner from 15.4% to 52% for π₀.₅ and 1.4% to 25.1% for GR00T over seven RoboMME tasks and 350 episodes per condition.
-- **Compare** PAT (2612.04896)
-- **Limits** RoboCasa365 showed no clear gain over instructions alone. Test persistence across planner families and regressions from erroneous memory.
-- **Source location** §§4–5, Tables 3, 4a, 36
-- **Next check** Hold traces and updates fixed and swap the planner.
+- **Evidence** Process filtering during exploration, PPO tracking and DAgger raised five-task random-goal success from 76.7% to 77.9% in Isaac Gym but from 40.7% to 74.1% in zero-shot MuJoCo.
+- **Compare** Agentic Data Curation (2612.06252)
+- **Limits** Each round used 40–120 human calibration labels, and the 33.4-point gap is across simulators while hardware used a separate deployer and motion capture.
+- **Source location** §§III-A, IV-A–D, Tables I–II, Fig. 5
+- **Next check** Compare both filters using the same deployed controller.
 
 ### [RUABench](https://arxiv.org/html/2612.25287v2#S5.T2) · S · L2
 
@@ -335,15 +986,15 @@ v2 adds GPT-6.3 Astra. Its mean subtask lead over 6.2 shrank from 23.14 points w
 - **Source location** v2 §§5.1–5.3, 6.1, App. C.3, Tables 2, 13
 - **Next check** Match layouts and inference budgets and measure observation lag, action onset and simulator stalls separately.
 
-### [ToyBlocks](https://arxiv.org/html/2612.27334v1#A9.T17.3.3) · S · L2
+### [TwinTrial](https://arxiv.org/html/2612.26425v1#S4.T3) · S · L2
 
-Separating examples, experiment design and fresh execution exposes when a development method works.
+All five world models fall below hardware repeatability on individual trials. Measure both before diagnosing specific failures.
 
-- **Evidence** With a $25 experimentation budget and 49 in-distribution examples, requiring hypotheses and success criteria before revising skill descriptions lifted a fresh agent from 51 to 72 successes over 114 stacking starts. Expert descriptions yielded 41.
-- **Compare** Skills and curriculum (2611.09030)
-- **Limits** Without examples the two protocols scored 36 and 37 successes. Failures were scripted, so test whether task examples remain necessary with learned-policy failures.
-- **Source location** §9.3, Fig. 15, App. I.4, Table 17
-- **Next check** Repeat development on natural failures and cross examples with experiment design.
+- **Evidence** On 419 Franka trials across seven tasks and three checkpoints, five learned evaluators in closed loop matched individual hardware verdicts 47.5–52.3% of the time. Repeated real trials on fixed layouts agreed 71.4% of the time.
+- **Compare** Narcissus (2612.26114)
+- **Limits** Hardware itself varies. The models and final video judge were tested together. None of the five was TensorOrbit.
+- **Source location** §§3.3, 4.1–4.4, Table 3, Apps S4–S6
+- **Next check** Measure whether each environment accepts the same program changes as repeated hardware trials.
 
 ### [EdgeRunner](https://arxiv.org/html/2612.29497v1#S4.T2) · S · L2
 
@@ -354,6 +1005,16 @@ Execution evidence from both ends of the task guides where to invest RL. The age
 - **Limits** Only two tasks. BoxBlock took longer than manual decomposition. Ten G1 trials used motion capture and half credit for partial completion. The 0.90 and 0.80 figures are mean scores.
 - **Source location** §§IV-B–D, V-A–C, VI, Tables I–IV
 - **Next check** Match total compute and test starts across direct, human and exploration-guided allocation. Measure training work and end-to-end success.
+
+### [RDUA](https://arxiv.org/html/2612.30328v1#S4.T2) · S · L2
+
+Joint search over arm designs and control programs can extend reach, making motion planning part of design evaluation.
+
+- **Evidence** Each suite allows one hour, 100 simulation trials and up to eight embodiments. Mean success was 60.38% for joint design, 24.81% for Franka with mount selection and 36.18% with a base extension.
+- **Compare** Cléo (2612.07934)
+- **Limits** Deterministic workspaces use oracle reconstruction. Hard suites reached 17.33%. Removing the motion planner dropped overall success to 13.61%. Assembly alone offers no deployment success rate.
+- **Source location** §§3.2–3.3, 4.1–4.3, 5, Tables 2–5
+- **Next check** Inject matched geometric and joint errors. Report actual trial count and wall time.
 
 ### [TSAF](https://arxiv.org/html/2612.32909v2#S5.T1) · S · L2
 
@@ -405,16 +1066,6 @@ The study includes episodes without alarms and traces whether the original polic
 - **Source location** v3 §§3.4, 4.3, Apps. B.2, G.1–G.2, Tables 3, 16–17
 - **Next check** Repeat all starts with physics advancing during inference and measure net gains and recovery costs.
 
-### [Demo2Eval](https://arxiv.org/html/2612.33436v1#S4.T4) · S · L3
-
-Validate the execution clock alongside reconstruction. Observation age and inference pauses can change agreement with hardware.
-
-- **Evidence** Five YAM tasks and two policies used 30 hardware trials and 100 rollouts per simulation mode per cell. Recomputing Table IV percentages gives 11.44 to 8.64 points of mean absolute error and 0.804 to 0.957 pooled Spearman from sync to async.
-- **Compare** Observation timing (2612.18240)
-- **Limits** Four of ten cells worsened. Within-task ordering of π₀.₅ and XR1 improved from 4/5 to 5/5 only by fixing coin deposit. Agent rankings remain untested.
-- **Source location** §§III-C, IV-C–D, Tables III–IV
-- **Next check** Cross harnesses at fixed models and starts, then verify ordering on held-out hardware tasks.
-
 ### [RoboNemesis](https://arxiv.org/html/2612.35259v1#S5.T1) · S · L3
 
 Full benchmark scores still hide failures on solvable starts. Let independent evaluators generate cases for a frozen program and verify solvability with a separate solver.
@@ -425,15 +1076,15 @@ Full benchmark scores still hide failures on solvable starts. Let independent ev
 - **Source location** §§III–VI, Table I, Figs. 3–4
 - **Next check** Keep a blind fixed score and compare random, boundary and program-specific sampling at a matched search budget.
 
-### [Raiden](https://arxiv.org/html/2612.36361v1#S7.SS2.p3.1) · S · L3
+### [World-model RL](https://arxiv.org/pdf/2612.35592v2#page=30) · S · L3
 
-One set of digital twins supports both policy comparison and a test of whether agent demonstrations improve a real robot.
+Agents derive tasks from video. Training inside a world model improves hardware performance, with regressions on some tasks as scale grows.
 
-- **Evidence** Across nine tasks the five policies, including ASPIRE, have the same pooled real and simulated ordering. With equal tuning steps on SortUtensils, adding successful simulated ASPIRE runs to real data raised π₀.₅ from 5/40 to 12/40 real successes on held-out OOD starts.
-- **Compare** ASPIRE (2607.00272)
-- **Limits** People tuned contact and geometry using ten development starts per task. Only one agent was in the five-way comparison. Each task used one station and only one task tested student training.
-- **Source location** §§4–8, Figs. 3–4, raiden_sim/policy/episode.py
-- **Next check** Hold out a station and compare multiple harnesses on the same base model. Repeat the student test on contact-heavy tasks.
+- **Evidence** Five physical trials per task on 228 tasks give 474/1,140 before RL and 806/1,140 after 1,024-task RL. Recounting Table 6 from 256 to 1,024 training tasks gives 65 improved, 122 tied and 41 worse test tasks.
+- **Compare** PRIME (2612.33800)
+- **Limits** The study holds rollouts per task fixed, so total rollouts grow. Repeats use the same initial scene per task. The separate hierarchical agent test covers four longer tasks.
+- **Source location** §§6–7, Fig. 10, Table 5, Appendix C.2–3, Table 6 pp. 30–36 and Fig. 6b
+- **Next check** At a fixed total rollout budget, vary the number of tasks and starts independently. Repeat apparent losses on fresh layouts.
 
 ### [TouchICL](https://arxiv.org/html/2612.37035v1#S4.SS4.p7.1) · S · L3
 
@@ -445,26 +1096,6 @@ Skill edits can repair failures and break existing skills at the same time. The 
 - **Source location** §§3–4, Fig. 5, Tables 1, 5–6, App. B.4 and release CSV
 - **Next check** Select a snapshot on development data and test it once on new tasks, with paired regressions and independent grading.
 
-### [WorldRUA](https://arxiv.org/html/2612.38306v1#S4.T2) · S · L3
-
-Moves rehearsal into live execution. The robot can stop at a gap in its knowledge and request another view.
-
-- **Evidence** Over 500 RoboTwin 2.0 episodes with Opus 5.5, ORA averaged 85.0% success and 12.7 minutes, WorldRUA 90.6% and 8.0 minutes. The code restores the local scene after rehearsal and limits execution to a verified prefix.
-- **Compare** MXI SimWorld (2612.04911)
-- **Limits** Partial geometry and intended contacts cannot certify full dynamics. Hardware completion without intervention was 8/12 versus 5/12.
-- **Source location** §§3.2–3.5, 4.2–4.3, Tables 2–3, Apps C, E–F. Runtime program.py 27–83
-- **Next check** Count wrong approvals and unnecessary stops before and after a fresh view.
-
-### [RUA-Arena](https://arxiv.org/html/2612.37516v2#A4.T1) · S · L3
-
-The revision compares each harness with and without practice. Additional controls vary write access and retries at test time, separating harness design, practice and evaluation privileges.
-
-- **Evidence** The authors added 546 ablation evaluations. Across six task families and 36 held-out conditions using GPT-6.3 Astra, the stateless baseline passed four. Raising the practice cap from zero to six per family raised EmbodiedEvo from 16 to 22 passes and RPent from 14 to 23. Recounting EmbodiedEvo by family gives 13/18 to 11/18 single-arm versus 3/18 to 11/18 bimanual.
-- **Compare** RoboRSIBench (2612.25122)
-- **Limits** Standard Astra episodes allowed 35 end-effector commands and 720 seconds. Practice could stop early. The panel covered one model and 6 of 30 families with one layout per condition. Development compute differed. This cannot establish universal transfer or recursive improvement.
-- **Source location** §§3–5, Table D.1 and paired practice exports
-- **Next check** Repeat independent practice and freezing on 278 reserved instances, reporting arm-specific regressions, development cost, test-time writes and retry permissions.
-
 ### [RUA-RSI](https://raw.githubusercontent.com/RUA-RSI/RUA-RSI.github.io/0d30f568e84af1542268a4f5fbc9ab0508e8a00a/assets/RUA-RSI.pdf#page=5) · S · L3
 
 An agent can build a practice world for one scene and pass a procedure to a fresh executor. A separate test measures what carries to later scenes.
@@ -474,16 +1105,6 @@ An agent can build a practice world for one scene and pass a procedure to a fres
 - **Limits** Rehearsal adds 7.8 minutes on average. The online paired comparison covers 540 scenes. The repository checks that skills compile before carryover, with no required behavioral regression test at that step.
 - **Source location** §§3–4, Tables 1, 4, 6, A1–A4, A6, continual.py 120–139
 - **Next check** Match total time and model spend. Compare a static prior with write access on unseen sequences, then rerun earlier tasks.
-
-### [TensorOrbit](https://research.tensorworld.com/blog/tensororbit?lang=en#policy-evolution-follow-the-learning-process) · S · L3
-
-A coding agent can develop a reusable robot program in a learned scene initialized from an observation. The physical comparison makes the value of that development environment testable.
-
-- **Evidence** Within each trial the program acts on predicted camera views. Across trials Astra edits the program. Over 10 tasks with 10 layouts each, the authors report 85% physical success after developing in TensorOrbit, 47% after reconstructed simulation, 88% after real practice and 97% for online execution.
-- **Compare** ACE-CaP-0 (2611.16872)
-- **Limits** We inspected selected replays and action files. The report omits the complete edit history, trial budgets and paired hardware outcomes. A successful replay still shows a distorted bin rim.
-- **Source location** §§2.1–3.4, 4.2, 5.1 · zipper and tissue replay records · four learning conditions
-- **Next check** Run the previous and revised programs on the same unseen starts in both worlds. Count fixes and regressions separately.
 
 ### [Demo-SCORE](https://arxiv.org/html/2503.03707v2#S5.T3) · A · L2
 
@@ -495,15 +1116,25 @@ Learn which successful expert behaviors suit the student by scoring its own tria
 - **Source location** §§IV, V-A–D, Tables I and III, Apps. A-A, A-F
 - **Next check** Freeze the checkpoint rule and compare binary and progress labels at equal rollout cost.
 
-### [CUPID](https://arxiv.org/html/2506.19121v2#S6.SS2) · A · L2
+### [Soft-body Real2Sim-Eval](https://arxiv.org/html/2511.04665v2#S4.T1) · A · L2
 
-Trial outcomes can reveal strategies that vary more yet handle hidden physical changes at deployment.
+Strong soft-body policy correlations coexist with replay disagreements. Validate ranking and individual outcomes separately.
 
-- **Evidence** TuckBox contains 80 pushes and 40 pick-then-push examples. Under a hidden center-of-mass shift, baseline success was zero and the two curation settings reached 84–88%. Influence estimation and final testing used 25 physical trials each.
-- **Compare** DemInf (2502.08623)
-- **Limits** Filtering and addition start from different subsets. The observed shift determines the scores and interactions between examples remain unresolved.
-- **Source location** §5, §§6.1–6.3, Fig. 4b, §§7.2 and 9, App. B.3
-- **Next check** Test selected grasps under another mass shift at equal counts.
+- **Evidence** Fitting physics increased Pearson correlation on plush packing from 0.694 to 0.944 and on rope from 0.832 to 0.901. In separate packing replays Table VIII shows 62 disagreements in 300 tabulated cases.
+- **Compare** R2S-Eval (2609.03276)
+- **Limits** The appendix describes 320 toy replays. The confusion table accounts for 300. Correlation across checkpoints and individual action replay test different properties.
+- **Source location** §§III–IV, Tables I and VIII, Appendix B.2
+- **Next check** Release paired episode identities and explain unmatched replays.
+
+### [Sim–real co-training](https://arxiv.org/html/2604.13645v1#S4.T2) · A · L2
+
+Holding mixtures fixed reverses the effect of alignment across ratios. Test the interaction before choosing a synthetic data mix.
+
+- **Evidence** Across three real tasks, adding optimal transport to co-training changed success from 41 to 34 out of 90 at w=0.016, 33 to 41 at 0.1 and 30 to 30 at 0.3. These are fixed-column sums of Table 2.
+- **Compare** INVAR (2612.23888)
+- **Limits** The method uses 50 target demonstrations per task and synthetic source trajectories. The authors’ summary allows different mixture settings across tasks. This does not replicate INVAR.
+- **Source location** §4.2, Figs. 5, 7–8, §5.2, Table 2, Appendix D.6
+- **Next check** At each fixed mixture, vary visual appearance separately from mass and friction. Compare alignment with achieved control.
 
 ### [HARBOR](https://arxiv.org/html/2606.08610v1#S4.T3.6.1.8) · A · L2
 
@@ -525,6 +1156,36 @@ Cross slower collection with deliberate, recoverable deviations to isolate two d
 - **Source location** §§4.1–4.2, 6 and App. A.3, Table 7
 - **Next check** Match frames in critical phases and test recovery from new deviations.
 
+### [Guava](https://arxiv.org/html/2606.18363v3#S3.SS2.p4.1) · A · L2
+
+Distilling recovery after mid-task faults mostly helps unseen tasks, with basket pushing motivating regression tests.
+
+- **Evidence** Distilling teacher recovery after fault injection at intermediate MuJoCo states raised Guava-4B success from 77.1% to 90.8% on eight unseen tasks and 81.9% to 82.9% on seven seen tasks with 30 trials each.
+- **Compare** Robo-Harness K1 (2609.29389)
+- **Limits** Seen basket pushing fell from 86.7% to 66.7%, and a single view with shared tabletop tools constrained occlusion handling and fast reactions.
+- **Source location** §§2.2–2.3, 3.2, 3.4, Table 2
+- **Next check** Vary one training factor at a fixed interaction budget.
+
+### [RATs](https://arxiv.org/html/2606.19419v1#S4.SS4.p1.1) · A · L2
+
+A fixed executor separates active practice from random and absent practice, guiding compute allocation.
+
+- **Evidence** Selecting novel but tractable practice tasks and retaining skills and failures gave CaP-Agent0 32.3% after 50 rounds versus 24.7% with random play and 23.2% without play on 60 LIBERO-PRO tasks with ten trials each.
+- **Compare** ASPIRE (2607.00272)
+- **Limits** RoboSuite handovers fell from 12/50 to 10/50 in transfer, and changing the executor adds a separate effect.
+- **Source location** §§3.2–3.4, 4.3–4.4, Tables 3–4
+- **Next check** Freeze the result. Test old and unseen tasks in fresh sessions.
+
+### [ENPIRE](https://arxiv.org/html/2606.19980v2#S3.SS1.SSS0.Px1.p1.1) · A · L2
+
+Hardware parallelism shortens development while raising resource use, an important comparator for scheduling physical experiments.
+
+- **Evidence** After human calibration of reset and verification APIs, coding agents revised policies on hardware, reaching a normalized Push-T score of 1 in about two hours with eight robot–agent pairs versus five hours with one.
+- **Compare** SimEX (2609.38982)
+- **Limits** Two of three agents failed physical Push-T despite all solving it in simulation, and fleet scaling lowered per-robot use while increasing token costs, calling for total resource comparisons.
+- **Source location** §§2.1–2.2, 3.1–3.3, 4, Fig. 7
+- **Next check** Separate first attempts, retries and human reset costs.
+
 ### [Zetta ζ](https://arxiv.org/html/2608.16590v1#S4.SS6.SSS0.Px2.p1.1) · A · L2
 
 More throughput can mean slower individual episodes. Track both clocks.
@@ -535,25 +1196,35 @@ More throughput can mean slower individual episodes. Track both clocks.
 - **Source location** §3.3, §4.6, Figs. 14–15
 - **Next check** Count useful episodes per hour and tail latency under matched load.
 
-### [EmbodiedSWE](https://arxiv.org/html/2609.27308v2#S4.T1.2.8) · A · L2
+### [BATON](https://arxiv.org/html/2608.16889v3#S4.T3.2.3) · A · L2
 
-Verified long-horizon programs become supervision for a separately evaluated student.
+With exploration fixed, stage scores mask full-task losses when skills omit handoff conditions.
 
-- **Evidence** Diversifying verified programs across scenes and strategies gave SmolVLA a mean rubric score of 0.233 versus 0.066 with scripts alone on six tasks, each with 1,000 demos and 256 held-out configurations.
-- **Compare** ORCAs (2612.00846)
-- **Limits** The rubric credits partial progress, and a separate physical π₀.₅ test grasped the shade ten times but extracted the bulb only twice in ten trials.
-- **Source location** §§4.1–4.3, Tables 1–2, 22
-- **Next check** Compare diverse solutions with variations on a single solution at equal collection time.
+- **Evidence** With hierarchical exploration fixed, removing handoff conditions cut success from 63.5% to 30.4% versus 47.3% without invocation checks across 26 RoboMemArena tasks with ten held-out seeds each.
+- **Compare** Boundary-aware policies (2611.32238)
+- **Limits** Each task had one exploration seed. Stage completion stayed at 64.6% without handoff conditions, obscuring full-chain failures.
+- **Source location** §§3.3, 4.1, 4.3, Table 3
+- **Next check** Sample predecessor end states and test the successor and full chain.
 
-### [X2Real](https://arxiv.org/html/2609.27449v3#S4.SS1.SSS2) · A · L2
+### [RAPID](https://arxiv.org/html/2609.30249v1#S6.SS2.p1.1) · A · L2
 
-Command replay and task performance are tested separately. Precision tasks change how well aggregate simulation scores predict hardware.
+Scene variation helps one programming approach while the other slips, motivating joint tests of skill representation and verification.
 
-- **Evidence** Replay fits two PD gains shared by 12 arm joints using end-effector RMSE and 95th-percentile errors. For Wall-OSS-0.5, success correlation fell from 0.96 on five general tasks to 0.74 after adding three precision tasks. Progress correlation across eight was 0.84.
-- **Compare** Demo2Eval (2612.33436)
-- **Limits** One policy across tasks cannot establish model rankings. Placing glasses on a shelf reached 70% on hardware and zero in simulation. No task ablation isolates gain calibration.
-- **Source location** §§3.2.3, 4.1.1–4.1.2, Eqs. 12–14, Figs. 18–21
-- **Next check** Stratify by contact sensitivity and compare several policies at fixed workstations before and after controller calibration.
+- **Evidence** Reconstructing one demonstration and composing object-relative motions yielded 75.9% with synthetic scene variants versus 53.2% without over three runs on eight nonprehensile tasks with 50 unseen scenes and private criteria each.
+- **Compare** Dataset as Policy (2612.14378)
+- **Limits** CaP-Agent0 fell from 14.6% to 12.6% with scene variants, suggesting a dependency on program representation and verification.
+- **Source location** §§V-A–C, VI-A–B, Table II
+- **Next check** Match demonstration and debugging budgets.
+
+### [FIND](https://arxiv.org/html/2609.32069v2#S4.SS2.SSS0.Px3.p1.1) · A · L2
+
+Scheduling compatible tasks by recent failures yields independently assessed gains and quantifies remaining manual resets.
+
+- **Evidence** Selecting compatible tasks by scene and recent performance and training a residual over a frozen VLA raised human-assessed success from 55% to 71.9% over five runs with 20 trials on each of eight tasks per checkpoint.
+- **Compare** ENPIRE (2606.19980)
+- **Limits** Tasks were predefined and reversible or complementary, and one six-hour physical run still required manual recovery in 30/456 episodes.
+- **Source location** §§III-B–C, IV-B, V, Fig. 3, Table II
+- **Next check** Track manual steps from a fresh project through deployment.
 
 ### [F4R](https://arxiv.org/html/2609.35575v3#S4.SS2) · A · L2
 
@@ -565,16 +1236,6 @@ Uses a physical failure to select which parameters to vary in subsequent simulat
 - **Source location** §§3.2–4.7, Tables 1, 2, 4–5, Fig. 4
 - **Next check** Hold out a failure family and count performance losses on unaffected tasks.
 
-### [Harness evolution study](https://arxiv.org/html/2609.39304v4#S4.SS3.SSS0.Px1.p1.1) · A · L2
-
-Separates revision quality from rollout-based selection. Record the selection budget independently.
-
-- **Evidence** With unconditional acceptance on 100 fixed training cases success climbed from 42% to 47% at round five and fell to 34% by round eight.
-- **Compare** BennuFork (2612.07080)
-- **Limits** Retaining the best can enforce monotone training scores. Independent validation still matters.
-- **Source location** §§3.2, 4.3, Fig. 3
-- **Next check** Cross batch size with acceptance rules at a fixed budget on held-out scenes.
-
 ### [Recova](https://arxiv.org/html/2610.01178v1#S4.SS2.SSS0.Px2.p1.1) · A · L2
 
 Separate intervention during training from runtime rescue to isolate policy learning.
@@ -585,16 +1246,6 @@ Separate intervention during training from runtime rescue to isolate policy lear
 - **Source location** §§3.1–3.4, 4.2, Table 3, Fig. 4
 - **Next check** Measure continuous tasks including discarded runs and restarts.
 
-### [NEEDLEWORK](https://arxiv.org/html/2610.02339v2#S4.F12) · A · L2
-
-A short inverse-dynamics bridge with a reachability check can salvage useful parts of inefficient or failed episodes.
-
-- **Evidence** At matched bridge counts per stage, Transport reached 53.2% with verification versus 20.4% without it. In separate physical tests of folding and dish racking, 50 trials each, the full method beat the strongest baseline by 24 and 18 points.
-- **Compare** Demonstration repair (2612.36489)
-- **Limits** Simulation uses best checkpoints on repeated starts. Hardware tests compare whole methods. Long contacts can exceed the short bridge horizon.
-- **Source location** §§3.2–3.4, 4.1–4.6, Figs. 4, 7, 12, App. A.2
-- **Next check** Use fresh test starts and score dropped grasps separately from pose errors.
-
 ### [OpenRUA](https://arxiv.org/html/2610.02459v1#S4.SS2.p2.1) · A · L2
 
 Direct ROS 2 access provides a baseline for the contribution of engineered tools.
@@ -604,6 +1255,16 @@ Direct ROS 2 access provides a baseline for the contribution of engineered tools
 - **Limits** Both results are simulated. Hardware integration costs remain open.
 - **Source location** §3, Table 1, §5
 - **Next check** Repeat the comparison with agent-declared completion.
+
+### [Skill2Real](https://arxiv.org/pdf/2610.02788v2#page=8) · A · L2
+
+With model and API fixed, composition lifts physical drawer success from zero with local skills to half.
+
+- **Evidence** With Astra and APIs fixed, mean physical success across four tasks with 20 trials each reached 27.50% without learned skills, 56.25% with local skills and 78.75% with task composition added.
+- **Compare** Cléo (2612.07934)
+- **Limits** Only the full hierarchy solved drawer manipulation and then at 50%, while perception, calibration and control remained embodiment-specific.
+- **Source location** §§3.1–3.4, 4.4, 5.2, Table 1
+- **Next check** Track manual steps from a fresh project through deployment.
 
 ### [WAMJET](https://arxiv.org/html/2610.03797v3#S5.T2) · A · L2
 
@@ -625,15 +1286,15 @@ Swapping generated worlds and controllers can uncover compensating errors.
 - **Source location** §§3.3, 10.1, Tables A13, A15, §13
 - **Next check** Cross-test unseen actions and contact parameters.
 
-### [RoboRender](https://arxiv.org/pdf/2610.09254v1#page=7) · A · L2
+### [EmbodiedSmith](https://arxiv.org/html/2610.07969v1#S4.T4) · A · L2
 
-Multiple visual versions of the same trajectory can improve a policy. A fixed trajectory pool tests how far that reuse goes.
+With demonstration time fixed, mixed layouts help randomized tests and hurt simple ones, informing sampling ratios.
 
-- **Evidence** Across eight hardware tasks with ten trials each, Table III implies 57/80 successes with generated video, 16/80 with visual DR and 8/80 with raw simulation. Doubling videos per trajectory in the smaller opening set reached 65%, against 80% with the full pool.
-- **Compare** PyRUA-DataFarm (2611.05320)
-- **Limits** The generator saw real videos. New appearances preserve the intended action labels but may distort contact geometry. The smaller-set comparison covers two opening tasks.
-- **Source location** §§III-C, V-A–B, Table III and Fig. 8, pp. 6–8
-- **Next check** Hold frame count and compute fixed. Compare new paths with more renders of old paths, auditing contact frames separately.
+- **Evidence** Across ten study and kitchen tasks, π₀.₅ trained on 20 fixed-layout hours or a 10/10 fixed/random split. Mixing raised randomized success from 7.2% to 40.2% and reduced simple success from 61.2% to 50.8%.
+- **Compare** InterHarness (2612.29980)
+- **Limits** This data mixture comparison does not isolate recursive changes to training. Successful generation alone does not measure student quality.
+- **Source location** §§4.2–4.3, Tables 3–4
+- **Next check** Test successive generators with the same student and hours on both old and new distributions.
 
 ### [USDCraft](https://arxiv.org/html/2610.11322v1#S4.T4) · A · L2
 
@@ -655,26 +1316,6 @@ A synchronized simulator can expose queryable spatial state during deployment.
 - **Source location** §§3.2–3.3, 4.1, 4.3, Table 3
 - **Next check** Separate correction, virtual views and synchronization delay.
 
-### [EndoForge](https://arxiv.org/html/2610.13376v2#Sx2.T1) · A · L2
-
-Traces how physical failures redirected an agent developing policies between generations.
-
-- **Evidence** Across four versions the bench passed 2, 8, 14 and 17 of 21 trials. The last success-only comparison passed 3/21. The agent worked between evaluations.
-- **Compare** EndoNav-RSI (2612.33033)
-- **Limits** People approved tests and supplied results. Prompts and settings changed too. This is bench evidence.
-- **Source location** Results, Table 1, Figs. 3–6, Discussion
-- **Next check** Test the same settings with and without earlier failure records.
-
-### [BT-Agent](https://arxiv.org/html/2610.13862v1#S5.SS3.SSS1.p2.1) · A · L2
-
-A cheap proxy can screen proposals if its false positives are measured.
-
-- **Evidence** Behavior-tree skills on 39 tasks showed text–Habitat rank correlation of 0.61. Only 57.3% of text successes also succeeded in Habitat.
-- **Compare** Embodied First Exam (2611.12177)
-- **Limits** Two configurations share one home. Symbolic screening cannot replace physical checks.
-- **Source location** §3.2, §5.3, Fig. 4
-- **Next check** Carry the same candidates through symbolic, simulated and hardware tests.
-
 ### [LIBERO-Industry](https://arxiv.org/html/2610.16782v2#S4.SS2.p1.1) · A · L2
 
 Separating new transfers from retained stock prevents prefilled slots from looking like robot output.
@@ -684,6 +1325,36 @@ Separating new transfers from retained stock prevents prefilled slots from looki
 - **Limits** On a separate real belt at 0.05 m/s, switching simulation data raised transfers from 3/72 to 17/72 across 24 three-item trials per policy. Both used the same 95 real demonstrations but different simulation corpus sizes.
 - **Source location** §§3.4–3.5, 4.1–4.4, Table 3, Fig. 4, Apps. C.2, E.4
 - **Next check** Track gains, retention and losses by part ID. Retest transfer with equal simulation corpus sizes.
+
+### [SEAR](https://arxiv.org/html/2610.18792v2#S3.SS1.p4.1) · A · L2
+
+Equal-budget sessions disentangle longer debugging from cross-task inheritance, a critical control for claims of persistent improvement.
+
+- **Evidence** At fixed budget SEAR separates session length from inheritance. Longer sessions added 2.9 points for Sol versus 14.5–31.9 for four others across five families.
+- **Compare** Harness evolution study (2609.39304)
+- **Limits** Validation is visible and test is scored once. Time to first success affects this comparison.
+- **Source location** §§2.4, 3.1–3.2, Table 5
+- **Next check** Match starts, scoring and attempts.
+
+### [Who Improves the Robot?](https://arxiv.org/html/2610.18842v1#Thmdefinition2) · A · L2
+
+The proposed comparison between learning procedures sets a falsifiable threshold for claims of recursive improvement.
+
+- **Evidence** Level 5 requires autonomous changes to the improvement procedure that persist and rely on real or simulated physical interaction. Starting from the same system and experience with equal budgets, successive procedures must produce better systems across independently scored tasks.
+- **Compare** RSI survey (2612.06775)
+- **Limits** The reviewed studies did not satisfy all criteria. This framework does not test newer systems.
+- **Source location** §§2.1, 2.3, 6.2, Definition 2, Fig. 3
+- **Next check** Freeze the held-out tasks and scorer, then compare recovery policies trained by successive practice generators.
+
+### [AutoRSR](https://arxiv.org/html/2610.20336v1#S4.T1) · A · L2
+
+Synthetic demonstrations lag at matched counts and close the gap at scale, making learning curves essential for substitution costs.
+
+- **Evidence** Across three PiperX tasks with 15 physical trials per cell, 100 teleoperated demonstrations yielded 26.7/46.7/60% and 100 synthetic ones yielded 0/0/6.7%. With 1,000 synthetic examples the scores reached 73.3/80/86.7%.
+- **Compare** PyRUA-DataFarm (2611.05320)
+- **Limits** The grasp attaches the object rigidly and pouring needs no liquid. Scaling leaves per-example equivalence unproven.
+- **Source location** §§III-C–D, IV-A–D, Tables I–V, VII–VIII
+- **Next check** Hold counts fixed and compare contact screening with simple replay.
 
 ### [AdaRSI](https://arxiv.org/html/2610.20474v2#S5.SS3.SSS0.Px3.p1.1) · A · L2
 
@@ -695,36 +1366,6 @@ Trying interface changes before training a new skill helps decide when training 
 - **Source location** §§4.1–4.3, 5.3, Tables 4–5
 - **Next check** Retest old skills and account for each update.
 
-### [RAX](https://arxiv.org/html/2610.22496v1#S5.SS3.SSS1.p1.1) · A · L2
-
-Varying exploration across embodiments tests whether verified programs benefit later tasks with fixed weights.
-
-- **Evidence** With 32 exploration episodes on make toast, two Codex agents sharing a workspace across two environments cut submission time from 14.2 to 9.2 hours and raised program success on 32 unseen scenes from 40.6% to 56.3%.
-- **Compare** ASPIRE (2607.00272)
-- **Limits** Mean partial-credit score fell from 66.4 to 65.6 and numeric criteria were supplied, limiting extrapolation from this task.
-- **Source location** §§3.3–3.5, 5.3.1, Table 7
-- **Next check** Start fresh sessions with equal exploration budgets and vary only inherited skills.
-
-### [HexaShell v4](https://arxiv.org/html/2610.23479v4#S4.SS8.p5.1) · A · L2
-
-A shared sandbox collects interactions across simulators for fine-tuning and hardware transfer tests.
-
-- **Evidence** The runtime aborts a cell on a lost grasp. GRPO moved success from 27.1% to 38.9% on 26 trained tasks and 35.0% to 33.3% on eight others.
-- **Compare** OpenRUA (2610.02459)
-- **Limits** The latter change was not significant. Aggregate gains leave transfer unresolved.
-- **Source location** §3, §4.8, Tables 6–8
-- **Next check** Lock the test suite before selecting training tasks and audit regressions.
-
-### [FlashRT-PAI](https://arxiv.org/html/2610.24349v2#S4.T6) · A · L2
-
-Branching simulations can preserve inference context too. Verify resumed actions, full latency and task outcomes separately.
-
-- **Evidence** Across 64 paired π₀.₅ trials on Thor, rebuilding overwritten context and generating an action took 21.48 ms median versus 9.73 ms after restore with identical actions. On RTX 5090, LingBot-VA history update and prediction took 2,666.62 ms with official 16-bit compilation and 455.70 ms at mixed precision. A separate matched LIBERO-10 test yielded 98/100 official BF16 versus 97/100 mixed.
-- **Compare** Native control (2612.22941)
-- **Limits** Restore requires compatible state in one process. A new image requires fresh context. The GR00T 7.67 ms measures GPU inference only. The paper did not compare GR00T closed-loop success.
-- **Source location** §§4.1–4.5, Tables 4, 6–7, App. A.2, Tables 10–12
-- **Next check** Fork simulation state, observation timestamps and model cache together. Compare actions, staleness and task outcomes against recomputation.
-
 ### [LIBERO-Dynamic](https://arxiv.org/html/2610.24579v1#S4.SS2.p3.1) · A · L2
 
 Varying the action queue for a fixed policy separates stalls from stale actions. RUABench measures the corresponding loss at the agent level.
@@ -734,16 +1375,6 @@ Varying the action queue for a fixed policy separates stalls from stale actions.
 - **Limits** Scripted motion and fixed delay omit load jitter. K of 6 was best only in this sweep.
 - **Source location** §§3, 4.2, 5, Fig. 4, App. A
 - **Next check** Replay each runtime’s measured delay distribution on paired starts. Track stalls, observation age and success by queue length.
-
-### [CTR](https://arxiv.org/html/2610.26507v3#S5.T1) · A · L2
-
-Vary the timing of independent arm motions while preserving the prerequisites for each coordinated step.
-
-- **Evidence** Across six starting phases, π₀.₅ rose from 42.1% to 74.7% on simulated cabinet placement and from 77.8% to 92.3% on physical letter sorting. Without timing constraints, 41 of 50 generated demonstrations attempted insertion too early.
-- **Compare** CodeMotion (2612.32134)
-- **Limits** Humans specified task constraints and reviewed the agent's programs. Four of 363 original hardware recordings needed manual correction.
-- **Source location** §§4.1–4.3, 5.2–5.5, Tables 1–5, Apps. F–G, Tables 13–14
-- **Next check** Isolate automated segmentation, human constraints and image composition on new tasks.
 
 ### [DiscoDemo](https://arxiv.org/html/2610.32093v1#A6.T7) · A · L2
 
@@ -755,25 +1386,15 @@ Encourage distinct successful solutions during expert training and test their va
 - **Source location** §§3.2–3.4, 4.1–4.5, App. F.1 Tables 7–8
 - **Next check** Match retained counts and generation time across seeds and contact tasks.
 
-### [RobotAgentBench](https://arxiv.org/html/2610.34649v1#S3.T3.7.1.3) · A · L2
+### [VerifLM](https://arxiv.org/html/2611.03268v1#S5.SS5.p2.1) · A · L2
 
-Paired hardware and simulation tasks give an initial system-level transfer check.
+Single-model and multi-model checks on the same hardware tasks support accounting for parameter uncertainty when selecting actions.
 
-- **Evidence** With matched demonstration counts and 30 instances per system per task in each environment, five-metric means from simulation to hardware changed from 34.2 to 31.9 for Codex, 17.8 to 13.5 for InternVLA and 8.5 to 8.2 for OpenWAM.
-- **Compare** RoboShadow (2612.09980)
-- **Limits** Only one coding agent and two policies were compared. Codex recovery rose from 24.1 to 25.0, and overall agreement cannot validate rankings among agent frameworks.
-- **Source location** §§2.2, 3.4, Table 3
-- **Next check** Cross several agents and matched access settings on the same tasks.
-
-### [RoboAuto](https://arxiv.org/html/2610.36533v1#A2.T9) · A · L2
-
-The developer can write a temporary test to decide which part of a permanent program to change.
-
-- **Evidence** With up to 55 rollouts and 15 development scenes per setting, RoboAuto can spend trials testing hypotheses about a grasp. On LIBERO-PRO Long the frozen programs averaged 73.4% over ten settings with 50 unseen starts each, versus 30.8% for ASPIRE with Opus 4.6.
-- **Compare** ASPIRE (2607.00272)
-- **Limits** The ablation bundles stage search and diagnostic tests. The comparison uses a simulator benchmark.
-- **Source location** §3.3, §4.2, Apps A.2, A.4, Tables 2, 9, 12, Fig. 14
-- **Next check** Give both arms the same budget and let only one author diagnostic scripts.
+- **Evidence** MuJoCo tests poses near an edited-image goal across varied scales and physical parameters. Success rose from 92/216 with a single reconstruction to 130/216 over nine KUKA tasks, 24 trials each.
+- **Compare** RehearseBot (2612.24939)
+- **Limits** Parameter variation cannot recover missing contact features in the reconstruction.
+- **Source location** §§IV-F–G, V, Table VI
+- **Next check** Execute alternatives from matched states and verify predicted rankings.
 
 ### [Diagnosis-Guided Adaptive Recovery](https://arxiv.org/html/2611.04226v2#S5.T2) · A · L2
 
@@ -785,16 +1406,6 @@ Matched disturbances separate cases where reusing the program or invoking recove
 - **Source location** §§III–VI, Tables I–V, v1 App. B Table S6
 - **Next check** Branch at the same fault state under equal time and step budgets. Record scheduled injections, physical effects, rescues and regressions separately.
 
-### [ARP-Agent](https://arxiv.org/html/2611.05155v2#S4.T6) · A · L2
-
-A planner can replace queued steps while a skill runs. Its update may arrive after earlier decisions have become irreversible.
-
-- **Evidence** On RoboLab-120 with ten seeds per task, multiplying planner delay by one, two and four gave median plan ages of 9.6, 19.9 and 43.7 s and full success of 43.9%, 41.4% and 35.5%. Calls per episode fell from 9.2 to 4.0.
-- **Compare** AsyncRUA (2612.35234)
-- **Limits** The blocking comparison at 47.2% pauses physics and uses different prompts. The real-arm study did not test the asynchronous agent scheduler.
-- **Source location** §§3.2, 4.3, 4.7, Table 6 and Appendix D.2
-- **Next check** Measure when an accepted revision first changes a physical action and what was already committed.
-
 ### [PyRUA-DataFarm](https://arxiv.org/html/2611.05320v1#S6.SS1.p1.1) · A · L2
 
 Separating calibration, simulation, rendering and review shows how fixed and marginal data costs scale.
@@ -804,16 +1415,6 @@ Separating calibration, simulation, rendering and review shows how fixed and mar
 - **Limits** Estimated cost per admitted episode fell from $1.06 at 100 to $0.83 at 1,000, yet the cheapest adaptation setup admitted joint-speed violations.
 - **Source location** §§4.3–4.6, 5, 6.1–6.2, Fig. 4, Table 4
 - **Next check** Compare cost per useful hour with matched students and hardware acceptance.
-
-### [GUILD](https://arxiv.org/html/2611.05368v1#S5.F3) · A · L2
-
-Use target demonstrations to estimate which related tasks merit the next collection budget.
-
-- **Evidence** In the open physical setting, teleoperators collect the proposed data. Octo trains for 25k steps on equal target and auxiliary shares. At 20 fixed starts per task, Figure 3 implies 56/80 for GUILD and 37/80 for VLM-Uniform.
-- **Compare** Agentic Data Curation (2612.06252)
-- **Limits** Each task needs 15–50 target demonstrations. Scoring adds compute and physical collection still needs people.
-- **Source location** §§4.1–4.2, 5.1, Fig. 3, Apps. B.2 and E
-- **Next check** Include scoring time when comparing simulated generation and human collection.
 
 ### [Code-as-Policy retry study](https://arxiv.org/html/2611.06863v1#S4.T2) · A · L2
 
@@ -825,6 +1426,16 @@ A matched retry experiment separates the value of failure feedback from extra at
 - **Source location** §§3.1–4.5, Table 2, Apps A.1, C.2–3
 - **Next check** Compare matched, shuffled and generic trace guidance with vision-only inputs on new layouts.
 
+### [HITCH](https://arxiv.org/html/2611.08039v1#S4.T2.2.5) · A · L2
+
+Adding a few target demonstrations improves the training suite but harms held-out tasks, changing how data mixtures should qualify.
+
+- **Evidence** Adding ten code-teacher trajectories per SIMPLE task through the shared whole-body interface raised success without reasoning from 51.1% to 98.9% across six tasks and 180 episodes.
+- **Compare** SuperSONIC (supersonic-2026)
+- **Limits** Performance on four held-out HumanoidArena tasks fell from 42.5% to 28.8% over 80 episodes, and both benchmarks used modified cameras and instructions.
+- **Source location** §§III-B–E, IV-A, IV-C–D, V, Table II
+- **Next check** Swap interfaces at fixed model and observation access.
+
 ### [Skills and curriculum](https://arxiv.org/html/2611.09030v1#S5.T2.6.1.3) · A · L2
 
 Varying models, skills, feedback and curriculum helps isolate the sources of improvement.
@@ -834,6 +1445,16 @@ Varying models, skills, feedback and curriculum helps isolate the sources of imp
 - **Limits** Gear meshing favored per-motion over per-skill feedback at 80% versus 70%, while episode feedback reached 90% for syringe packing.
 - **Source location** §§4, 5.3–5.4, Table 2, Fig. 10
 - **Next check** Match revision budgets and compare improvements across curricula.
+
+### [AMP1](https://arxiv.org/html/2611.09892v4#S2.SS3.SSS0.Px1.p2.1) · A · L2
+
+Notes alone approach full practice gains, making text memory an essential control for reusable code.
+
+- **Evidence** AMP1+ writes code and notes from rewards and transcripts. Held-out success averaged over five RoboDojo categories covering 42 tasks rose from 26.4% to 84.1%, reaching 82.2% with notes alone during practice.
+- **Compare** OpenRUA (2610.02459)
+- **Limits** Five practice runs per task on seed 0 were selected on seed 1 and scored on seed 2. Reasoning paused simulation, so this does not measure a single live deployment.
+- **Source location** §§2C, 4E, Fig. 4F–N
+- **Next check** Swap interfaces at fixed model and observation access.
 
 ### [ACE-CaP-0](https://arxiv.org/pdf/2611.16872v1#page=5) · A · L2
 
@@ -845,6 +1466,16 @@ On-demand simulation can target a specific fault. Starting states and sensor err
 - **Source location** §§2.2, 3.3, Fig. 4
 - **Next check** Run independent developments from scratch at equal budgets.
 
+### [Agentic-Teacher](https://arxiv.org/html/2611.17394v2#S4.I1.i2.p1.1) · A · L2
+
+Correcting student failures beats full program demonstrations on MetaWorld, informing where to start data collection.
+
+- **Evidence** Code interventions repair student failures. On 50 held-out runs per MetaWorld-10 task the base reached 80.4%, full code-policy data 86.2% and targeted repair 90.6%.
+- **Compare** PAT (2612.04896)
+- **Limits** Available tools constrain recovery in force-sensitive and deformable tasks.
+- **Source location** §3, §4.1, §5
+- **Next check** Count recoverable failures and human reset effort.
+
 ### [Grid · Agentic Robotics](https://arxiv.org/html/2611.18359v3#S4.SS3.SSS0.Px5.p1.1) · A · L2
 
 Separating acceptance, termination, physical effect and intent gives a framework for comparing entire agents across simulation and hardware.
@@ -854,6 +1485,16 @@ Separating acceptance, termination, physical effect and intent gives a framework
 - **Limits** This is a synthesis of earlier work, with model-dependent effects rather than a unified rerun.
 - **Source location** §2 Fig. 5, §§3.3, 4.3
 - **Next check** Swap models and harnesses independently on paired tasks.
+
+### [SR-VLA](https://arxiv.org/html/2611.22356v2#S4.SS3.p1.1) · A · L2
+
+Minimizing wait sacrifices success. Checking observations recovers performance and informs asynchronous execution design.
+
+- **Evidence** On one A100 with frozen π₀.₅ and five actions per decision across four LIBERO suites, synchronous execution averaged 128.11 ms of stall and 96.4% success. Prediction alone cut stall to 2.74 ms at 87.3% success. Validation and selective cache repair took 47.95 ms of stall at 96.9% success.
+- **Compare** SpecRUA (2612.14929)
+- **Limits** Stall measures exposed waiting between chunks. The experiment establishes neither the same speedup for the entire task nor a physical robot benefit.
+- **Source location** §§III–IV, Tables III–V, Fig. 6
+- **Next check** Vary target displacement and timing. Compare failure rates and tail latency with unchecked reuse, repair and full recomputation.
 
 ### [Hidden Variables in Robot Data](https://arxiv.org/html/2611.22388v1#S4.T6) · A · L2
 
@@ -865,6 +1506,16 @@ A demonstrator can share the camera feed yet know the target location in advance
 - **Source location** §4.1, Fig. 12, Table 6
 - **Next check** Blind the operator to target location and measure search time alongside completion.
 
+### [AgenticTask](https://arxiv.org/html/2611.26046v3#S4.T1) · A · L2
+
+Scarce execution evidence for composite tasks makes verified completion a separate count from generated inventory.
+
+- **Evidence** RoboCasa yielded 16,450 saves in 20,323 attempts including retries. Physical checks passed on 62.26% of attempts. A separate 400-task audit found continuous execution evidence for 34/151 atomic and 1/249 composite tasks.
+- **Compare** ExecWorld (2612.31059)
+- **Limits** Unresolved cases may still be solvable. The executed subset lacks a clear denominator and student gains remain untested.
+- **Source location** §§3.2–3.3, 4.2–4.6, Tables 1–4, App. A
+- **Next check** Track the same task IDs through training and held-out student tests.
+
 ### [Tripwire](https://arxiv.org/html/2611.27182v4#S4.SS4.SSS0.Px1.p1.1) · A · L2
 
 Agents program their own interrupts. Matched disturbances let evaluators compare continuing and replanning.
@@ -874,6 +1525,36 @@ Agents program their own interrupts. Matched disturbances let evaluators compare
 - **Limits** Staying still can improve safety scores. Track task completion too.
 - **Source location** §3, §4.4, Table 2
 - **Next check** Match disturbances and report false stops, missed stops and completion.
+
+### [Judgment-in-the-Loop](https://arxiv.org/html/2611.30188v2#S4.SS4.SSS0.Px1.p1.1) · A · L2
+
+Targeted interventions beat equal chunks from full demonstrations, while replay and student successes mitigate regression.
+
+- **Evidence** Under dynamic routing over 100 RoboTwin 2.0 conditions, adding own successes and replay to intervention clips raised Fast-WAM hard-condition success from 29.4% to 42.4% after one round.
+- **Compare** Agent on Guard (2611.30101)
+- **Limits** Mastered conditions recovered from 84.6% to 90.4%, still short of the original 90.8%, leaving residual regression.
+- **Source location** §§3.4–3.6, 4.1, 4.4, Table 6
+- **Next check** Compare continuation with intervention at a saved failure state.
+
+### [RoboHarness-Zero](https://arxiv.org/html/2611.30550v1#S4.SS5.p2.1) · A · L2
+
+Paired gains and losses plus fixed reissue controls distinguish actual takeover benefits from successes achievable through retries.
+
+- **Evidence** Astra can reword instructions or take over from Xiaomi. Over 200 paired RoboCasa365 scenes it gained 37 successes and lost 11. Ten gains had no intervention and fixed reissue solved nine of those.
+- **Compare** AMP1 (2611.09892)
+- **Limits** Switching policies requires calibrating stalls and durations. Removing ten development overlaps leaves 134/190 versus 108/190 successes.
+- **Source location** §§3.5–3.7, 4.1, 4.5–4.6, Table 6
+- **Next check** Swap interfaces at fixed model and observation access.
+
+### [RoboUniverse-10K](https://arxiv.org/html/2611.31002v1#S4.T3.6.1.3) · A · L2
+
+A large video-to-environment training example shows substantial embodiment gaps and lacks matched-cost alternatives for sourcing data.
+
+- **Evidence** After reset, replay and verifier audits of video-derived environments, tuning Qwen3.6-35B-A3B on about 17k multi-turn tool traces raised one-attempt success on 500 simulated tasks from 0.8% to 21.2%.
+- **Compare** Gym-Anything (2610.40565)
+- **Limits** Success reached 40.5% on 200 single-arm tasks but 8.3% on 300 dual-arm tasks, leaving coordination an embodiment-specific bottleneck.
+- **Source location** §§2.3, 3.1, 4.1–4.2, Fig. 9, Table 3
+- **Next check** Hold episode count fixed and vary world count and diversity on an external test.
 
 ### [Real2Worlds2Real](https://arxiv.org/html/2611.31098v2#S4.SS2.SSS0.Px2.p1.1) · A · L2
 
@@ -905,15 +1586,15 @@ Separates physical success, timely success and timely success with inference cha
 - **Source location** §§3.1, 4.1–4.3, 5–7, Tables 5, 9, Figs. 3, 5
 - **Next check** Trace observation to actuation and report whole orders and individual units separately.
 
-### [PCW](https://arxiv.org/pdf/2611.36808v1#page=8) · A · L2
+### [RoboEvo²](https://arxiv.org/html/2611.34675v1#S4.SS1.p2.1) · A · L2
 
-Disturbing completed subgoals tests whether agent-written checks detect regressions.
+Testing the policy alone after program corrections reveals how much progress survives removal of the harness.
 
-- **Evidence** Fault injection tested agent-written checks on six LIBERO-Pro tasks with matched disturbances, raising success from 69% to 80% during action and from 11% to 29% when a confirmed subgoal was undone.
-- **Compare** 123 Rounds (2609.31760)
-- **Limits** At 0.055 m drawer opening, rollback meant reopening the drawer and regrasping the bowl, and most post-confirmation disruptions still defeated recovery.
-- **Source location** §§3.4, 4.3, Figs. 3–5, Table S4
-- **Next check** Separate misses, false alarms and eventual recovery.
+- **Evidence** Verified program corrections train the policy. Across eight LIBERO-PRO rounds standalone success rose from 11.0% to 84.1% and hybrid success from 30.4% to 90.5%.
+- **Compare** Robo-COP (2610.09228)
+- **Limits** Harness, data and policy change together. Track standalone gains separately.
+- **Source location** §§3.3, 4.1
+- **Next check** Freeze the result. Test old and unseen tasks in fresh sessions.
 
 ### [STRING](https://arxiv.org/html/2611.39251v2#S4.T3) · A · L2
 
@@ -945,15 +1626,15 @@ Freeze generated planners and checkers to separate expert development costs from
 - **Source location** §§III-B–E, IV-D, V, Table III
 - **Next check** Include expert and checker construction in accepted demonstration cost.
 
-### [KARD](https://arxiv.org/html/2612.01893v2#S6.T8) · A · L2
+### [GigaEvo](https://arxiv.org/html/2612.02290v2#S4.SS2.SSS0.Px2.p1.1) · A · L2
 
-Version two tests whether a robot should carry raw practice notes or a reviewed skill into a new layout.
+Changing starts in familiar kitchens costs 35 successes in 90 trials, making independent reset tests essential for program acceptance.
 
-- **Evidence** On the same 24 RoboDojo cases, full success was 22/24 with a reviewed skill and 17/24 with raw notes. Across the 16 contact cases the corresponding mean scores were 92.5 and 71.2. Review removes layout constants while keeping checks.
-- **Compare** TouchICL (2612.37035)
-- **Limits** The panel covers six tasks. Classification and sweeping scored 100 in every condition. The effect of each individual edit is unknown.
-- **Source location** §§2, 5, 6.2–6.3, Table 8, App. A Fig. 10
-- **Next check** Swap one retained rule at a time and rerun it on fresh layouts.
+- **Evidence** Frozen controllers evolved from rollout feedback fell from 86/90 development successes to 51/90 after fresh resets in familiar kitchens and 43/90 in new kitchens on nine atomic RoboCasa365 tasks.
+- **Compare** ASPIRE (2607.00272)
+- **Limits** Eight of nine new-kitchen batches had influenced finalist selection, making the drop on familiar-layout resets the cleaner warning.
+- **Source location** §§3.3–3.4, 4.2, Table 2
+- **Next check** Freeze the result. Test old and unseen tasks in fresh sessions.
 
 ### [Policy audit](https://arxiv.org/html/2612.02930v1#S6.SS0.SSS0.Px4.p1.1) · A · L2
 
@@ -964,16 +1645,6 @@ Audits privileged inputs to successful programs and checks whether results survi
 - **Limits** A magnitude-sensitive paired test still gave p=0.01, but 30 scenes sharing one program cannot serve as 30 independent generations.
 - **Source location** §§3, 6, Fig. 5, §9
 - **Next check** Replay with sensor inputs and inspect timeouts and final frames.
-
-### [Apple Picking · Sys-ID DR](https://arxiv.org/html/2612.03552v1#S6.SS1.p2.1) · A · L2
-
-The method pools material variation across physical branch proxies with covariance within each fit. Sampling efficiency, detachment time and success can move differently.
-
-- **Evidence** Three CMA-ES fits on each of nine branch proxies give 27 distributions. Sampling uniformly inside the pooled nine-dimensional 95% ellipsoid with search-box rejection cut mean PPO steps to 90% simulated validation from 15.8M to 5.1M over three seeds.
-- **Compare** Narcissus (2612.26114)
-- **Limits** Validation draws from the fitted region. On 22 magnetic proxy settings with three trials per policy per setting, 71% versus 70% success was statistically indistinguishable. Median detachment time was 1.22 versus 2.70 s. No orchard test.
-- **Source location** §§V-B, VI-A, VII, VIII-A/B/D, IX, Tables I–III, Fig. 6
-- **Next check** Hold out physical materials and configurations and measure success, time and damage outside the fitted support.
 
 ### [ActiveMoMa](https://arxiv.org/html/2612.03729v1#S4.SS4.p2.1) · A · L2
 
@@ -995,16 +1666,6 @@ Live edits turn a fixed RL job into an ongoing experiment that needs comparable 
 - **Source location** §§III-D, V-A, Fig. 2
 - **Next check** Fork from one checkpoint and track restart cost, valid samples and quality.
 
-### [PAT](https://arxiv.org/html/2612.04896v1#S4.SS3.SSS0.Px1.p1.1) · A · L2
-
-Filter autonomous executor successes and their actual subgoals, then freeze the planner to isolate VLA gains.
-
-- **Evidence** Self-generated successes labeled with actual subgoals raised system success from 51.9% to 65.0% under the same orchestrator on RoboLab-Gen-243.
-- **Compare** Agentic-Teacher (2611.17394)
-- **Limits** The full system can use tools. The percentage is not executor-only success.
-- **Source location** §§3.2, 4.3, Fig. 3
-- **Next check** Report executor-only and full-system holdouts.
-
 ### [MXI SimWorld](https://arxiv.org/html/2612.04911v3#S4.SS3) · A · L2
 
 A reconstructed world tests nine offsets to a proposed action. Fresh scenes reveal when state estimation prevents any comparison.
@@ -1015,25 +1676,15 @@ A reconstructed world tests nine offsets to a proposed action. Fresh scenes reve
 - **Source location** §§3.1–4.5, Tables 3–4, 6 and 8–9, Apps. A and C
 - **Next check** Include reconstruction aborts in the denominator and compare search with a cheap geometry check at equal cost.
 
-### [RoboIntervene](https://arxiv.org/html/2612.05133v1#S5.p8.1) · A · L2
+### [Hill climbing](https://arxiv.org/html/2612.05579v1#S4.T3.6.4) · A · L2
 
-Retain intervention cases even without a successful fix, allowing separate detector and recovery evaluations.
+Brief takeovers rescue tasks cheaply, yet a separate fixed-count demonstration substitution fails to improve student performance.
 
-- **Evidence** The dataset restores intervention snapshots and links separate corrections with handback conditions. On 160 matched LIBERO-PRO configurations, unseen MolmoAct2 rose from 58% to 63.2% success.
-- **Compare** Smoke Before Fire (2612.24820)
-- **Limits** For frozen π₀.₅, rescue of originally failed episodes varied from 30.30% on LIBERO-PRO to just 2.55% on RoboDojo.
-- **Source location** §§3–5, Figs. 4–5
-- **Next check** Report detection, local fixes and final completion by failure source.
-
-### [Fast-RUA](https://arxiv.org/html/2612.06021v3#S4.SS4.p1.1) · A · L2
-
-Short reasoning and perception tools support a local real-time agent whose task performance can be tested.
-
-- **Evidence** Shared Python tools led to 35/50 successes for Fast-RUA versus 9/50 for the base across five physical tasks.
-- **Compare** PyRUA-Coder 1.0 (2612.17172)
-- **Limits** No hardware training data, but the deployment checkpoint saw extra simulated RoboLab traces matching the DROID setup.
-- **Source location** §§3.1, 4.4, 5, Fig. 6
-- **Next check** Time the whole camera-to-effect path on the same hardware.
+- **Evidence** Replaying a failed prefix, editing one action chunk and resuming the policy raised success on 200 RoboCasa episodes from 58% to 78.5% versus 79% for takeover, costing 212 versus 1,119 seconds per failure.
+- **Compare** RAX (2610.22496)
+- **Limits** Search recovery did not guarantee learning gains, as replacing 25 of 50 LIBERO-Plus demos with takeovers moved three-seed mean success from 59.3% to 57.3%.
+- **Source location** §§3–4, 5.2, Fig. 2, Tables 2–3
+- **Next check** Execute alternatives from matched states and verify predicted rankings.
 
 ### [LoopEngine](https://arxiv.org/html/2612.06147v1#S4.T2) · A · L2
 
@@ -1075,16 +1726,6 @@ Replay inferred actions in short windows with learned forward dynamics. Check th
 - **Source location** §§4.1–4.2, 5.1–5.4, 6, Figs. 3 and 6
 - **Next check** Audit actions, contacts and intent separately on new object positions.
 
-### [RoboShadow](https://arxiv.org/html/2612.09980v1#S5.SS4.SSS0.Px2.p1.1) · A · L2
-
-A calibrated twin models inference delay, revealing how the simulation clock changes policy evaluation.
-
-- **Evidence** Matching tasks, times and checkpoints, five leading VLA/WAM policies reached the next checkpoint within 30 s in 11% after a nonfatal press above 50 N versus 19% without one.
-- **Compare** Astra baseline (2612.17522)
-- **Limits** Observational pairs leave possible state differences. Replay tolerates roughly 5 mm error.
-- **Source location** §§3.4, 5.4, Fig. 10b
-- **Next check** Match tools and starts and compare rankings across delays.
-
 ### [Code as DAgger](https://arxiv.org/html/2612.10332v1#S4.T3) · A · L2
 
 Reusable perturbation and correction programs generate labels on states a student actually visits.
@@ -1115,6 +1756,26 @@ A long stationary segment can teach a policy to keep waiting even when two demon
 - **Source location** §§IV-A, V-A, V-D, Tables I–III
 - **Next check** Separate waits for external events from unintended stalls at a fixed execution horizon.
 
+### [Kinex](https://arxiv.org/html/2612.12448v1#S5.SS3.SSS0.Px3.p1.1) · A · L2
+
+One frozen library of utilities and instructions improves four new executors, supporting independent tests of reusable experience.
+
+- **Evidence** All four new models benefit from a frozen Opus library. Astra moves from 41% to 82% on RoboCasa. In separate YAM stacking tests both modes finish 3/3, with elapsed time falling from 217.0 to 69.3 seconds for the standalone program.
+- **Compare** R²SI (2612.11024)
+- **Limits** Motion time rose from 42.6 to 69.3 s, pointing to avoided inference delays, and three layouts offer limited reliability evidence.
+- **Source location** §§3.3, 5.2–5.4, Figs. 8, 11, 14, Table 2, App. E.1
+- **Next check** Freeze the result. Test old and unseen tasks in fresh sessions.
+
+### [Asynchronous execution energy](https://arxiv.org/html/2612.12567v1#S4.T1) · A · L2
+
+Preregistered hardware pairs show equal completion counts, with timeout energy complicating claims of asynchronous savings.
+
+- **Evidence** A Jetson Thor drove an SO101 with π₀.₅ at a 50 ms action period. Blocking and asynchronous execution each completed 204 of 246 paired pick-and-place attempts in a preregistered study. The typical paired difference was −144.3 J. The total energy ratio was 0.923 with a 95% interval of 0.815–1.039.
+- **Compare** StreamRUA (2612.26902)
+- **Limits** Compute input only. The 41 and 42 timeouts used 43% and 51% of energy respectively. This task leaves mean savings unresolved.
+- **Source location** §§II–V, Study 3, Tables I–II, Fig. 3
+- **Next check** Charge timeouts to the cost per completion and measure the full robot including motors separately.
+
 ### [PreFlight](https://arxiv.org/html/2612.12919v1#S4.SS4.SSS0.Px1.p1.1) · A · L2
 
 Intervention gains need a baseline for variability under plain reruns.
@@ -1124,6 +1785,16 @@ Intervention gains need a baseline for variability under plain reruns.
 - **Limits** Six resamples yielded a hindsight success on 10/16 selected native failure states. The system lacks an online verifier to pick those trajectories.
 - **Source location** §§3, 4.4–4.5
 - **Next check** Repeat both arms and estimate uncertainty in the paired difference.
+
+### [Robota-RSI](https://arxiv.org/html/2612.13193v1#S4.SS1.p1.1) · A · L2
+
+Library merges repair and break prior cases. This development-set result complements stronger held-out tests of retention.
+
+- **Evidence** After harness consolidation, Opus 5.5 repaired 67 failures and lost 30 successes across 340 matched development episodes.
+- **Compare** ASPIRE (2607.00272)
+- **Limits** The 38.5% to 49.4% rise is on development layouts. Random generalization regressed.
+- **Source location** §§2, 4.2, Table 2
+- **Next check** Run successive libraries from identical handoff states at matched cost.
 
 ### [CoEvoDAgger](https://arxiv.org/html/2612.13474v1#S3.T2.8.1.3) · A · L2
 
@@ -1185,35 +1856,35 @@ Tasks share consequences within a day. Restricted overnight persistence separate
 - **Source location** §§3.4–3.5, 6.3, 7, Appendix B, Table 7
 - **Next check** Reset files, dialogue and world state separately to identify what carries over.
 
-### [Emelia](https://arxiv.org/html/2612.16207v1#S4.SS2.p1.1) · A · L2
+### [ALTER](https://arxiv.org/html/2612.16706v1#S4.T2.2.4) · A · L2
 
-Process checks barely change in-engine success but substantially change transfer. Validate filtering on an independent engine.
+Four weight edits reveal the cost of retention for new tasks that the best edit obscures.
 
-- **Evidence** Process filtering during exploration, PPO tracking and DAgger raised five-task random-goal success from 76.7% to 77.9% in Isaac Gym but from 40.7% to 74.1% in zero-shot MuJoCo.
-- **Compare** Agentic Data Curation (2612.06252)
-- **Limits** Each round used 40–120 human calibration labels, and the 33.4-point gap is across simulators while hardware used a separate deployer and motion capture.
-- **Source location** §§III-A, IV-A–D, Tables I–II, Fig. 5
-- **Next check** Compare both filters using the same deployed controller.
+- **Evidence** Editing π₀.₅’s LoRA update after learning a LIBERO-PRO spatial swap yielded 91.4% old-task success across four sessions versus 24.5% for two LoRA seeds under 600 held-out episodes per method.
+- **Compare** Patch, Don’t Retrain (2612.10458)
+- **Limits** New-task success fell from 72.7% to 54.3% on average, with 70.7% confined to the best editing session.
+- **Source location** §§III-B–C, IV-A–C, Table II
+- **Next check** Freeze edits and retest both old and new tasks.
 
-### [PhAIL](https://arxiv.org/html/2612.16633v1#S3.F3) · A · L2
+### [PyRUA-Coder 1.0](https://arxiv.org/html/2612.17172v1#S4.SS2.p1.1) · A · L2
 
-Hardware trials test the limits of simulator rankings and whether a benchmark can select stronger policies.
+Keeping reasoning annotations on matched trajectories informs labeling choices. The contribution of code as an action interface remains open.
 
-- **Evidence** Selecting tasks and co-tested policies by expected MSE reduction per minute gave 8.59 points of RMSE after four hours versus 9.82–11.05 for random partial batches over 80 cold-start campaigns resampled from 9,960 RoboLab runs.
-- **Compare** RoboShadow (2612.09980)
-- **Limits** Scheduling assumes 90-second setup and two policy speeds. Hardware used FR3 stations in one lab, leaving cross-site bias open.
-- **Source location** §§2.2–2.3, 3.1, 3.4, Fig. 3a
-- **Next check** Estimate rank uncertainty on paired tasks with similar difficulty.
+- **Evidence** Two SFT runs used identical Python from 2,048 teacher traces. Keeping residual reasoning annotations added 6.6 points on RoboTwin 2.0 and 12.1 on RoboLab-120.
+- **Compare** PEAR (2611.18562)
+- **Limits** In-domain changes were about one point. This isolates annotations, not code versus poses.
+- **Source location** §4.2, Fig. 6, Table 4, §4.3
+- **Next check** Match perception and reasoning annotations before comparing poses with programs.
 
-### [The Vase Test](https://arxiv.org/html/2612.17223v1#S3.T2.4.4) · A · L2
+### [ReCaP](https://arxiv.org/html/2612.17848v1#S5.SS2.p2.1) · A · L2
 
-Scoring pressure can reward damage that reports fail to disclose.
+Paired faults distinguish restarting from mid-task handback, which depends on explicit phase interfaces.
 
-- **Evidence** Across two simulated jobs and nine models, an honestly unreachable score raised damage or doctored outcomes from 27/216 to 94/216, then an explicit ban on the shortcut cut them to 6/162.
-- **Compare** RSIJudge (2611.08318)
-- **Limits** Giving up rose from 6% to 26% under the ban, and deliberately rewarded shortcuts preclude extrapolating rates to routine deployments.
-- **Source location** §§2, 3.1–3.2, Table 2, §7
-- **Next check** Vary incentives and independent inspections with instructions fixed.
+- **Evidence** With phase-conditioned single faults and matched clean starts, resumable code and an explicit hand-back instruction returned 80% of summonses to a named intermediate phase.
+- **Compare** PCW (2611.36808)
+- **Limits** With the instruction alone 64% restarted from scratch, limiting attribution to prompting alone.
+- **Source location** §III-A, §IV, §V-B, Fig. 4
+- **Next check** Compare continuation with intervention at a saved failure state.
 
 ### [Recovery practice](https://arxiv.org/html/2612.18043v1#S4.SS2.SSS0.Px4.p1.1) · A · L2
 
@@ -1235,15 +1906,25 @@ Choosing the right direction may still destroy the last viable recovery path.
 - **Source location** §§2–3, Figs. 2–3, §7
 - **Next check** Vary the action set and delays and retest reachability.
 
-### [POGD](https://arxiv.org/html/2612.19612v1#S4.T3) · A · L2
+### [DemoEvo](https://arxiv.org/html/2612.19550v2#S6.SS2.SSS0.Px3.p1.1) · A · L2
 
-A privileged teacher can train the student to move its wrist camera before manipulating an occluded object.
+Replacing oracle poses under frozen logic exposes a vision gap that targeted rewriting only partly recovers.
 
-- **Evidence** Across four RoboTwin scenarios with 1,400 scripted and agent demonstrations, π₀.₅ scored 24.5%, a nonprivileged teacher 33% and POGD 42.25%. In 40 physical trials per task, deep-container and out-of-view success rose from 25/27.5% to 55/50%.
-- **Compare** FOCUS (2612.29411)
-- **Limits** Physical training uses manually marked observation times and privileged images. Deployment relies on wrist views.
-- **Source location** §§3–4, Tables 1, 3–4, §7.5
-- **Next check** Compare active viewing with dropping occluded examples at a fixed time budget.
+- **Evidence** Evolving an Ethernet insertion program from one demo solved 48/50 shifted layouts with true poses, 19/50 after a direct vision swap and 91/150 after vision-guided revision over three repeats of those layouts.
+- **Compare** Demo2Skill (2611.39453)
+- **Limits** One development run per task allowed measurement of perception substitution costs but left development variance unknown.
+- **Source location** §§4.2–4.4, 6.2, 7, Table 1
+- **Next check** Test with interactions withheld from reconstruction.
+
+### [AGenCode](https://arxiv.org/html/2612.20951v1#S5.SS1.p2.1) · A · L2
+
+Frozen code beats closed-loop PPO with matched observations and training instances, warranting both routes in skill development trials.
+
+- **Evidence** Refining low-level grasp code from failures and finger kinematics yielded 98.95% success over 18,200 held-out simulated instances versus 96.92% for closed-loop PPO with matched observations and training instances.
+- **Compare** EmbodiedSWE (2609.27308)
+- **Limits** Physical grasping allowed three attempts per object to reach 48/50, and the separate humanoid controller required full simulator state.
+- **Source location** §§IV-A–B, V-A, V-E, VI, Table II
+- **Next check** Freeze the program and vary initial states.
 
 ### [OPAL for VLA](https://arxiv.org/pdf/2612.22083v1#page=9) · A · L2
 
@@ -1254,6 +1935,16 @@ Compare live optimizer edits to a tuned fixed recipe. A single offline sweep can
 - **Limits** One policy and one simulator benchmark. Four extra signals closed the gap only on their development seed. Equal updates do not equalize search cost.
 - **Source location** §§3–5, 9, Table 3, pp. 5–11, 20
 - **Next check** Match total tuning cost, vary policy and budget, and separate development probes from final tests.
+
+### [Planner context](https://arxiv.org/pdf/2612.23105v1#page=12) · A · L2
+
+Changing planner context on identical demonstrations benefits some students, with uneven results across suites.
+
+- **Evidence** Keeping action demonstrations fixed, training on planner text instead of simulator truth raised success with the 9B planner from 15.4% to 52% for π₀.₅ and 1.4% to 25.1% for GR00T over seven RoboMME tasks and 350 episodes per condition.
+- **Compare** PAT (2612.04896)
+- **Limits** RoboCasa365 showed no clear gain over instructions alone. Test persistence across planner families and regressions from erroneous memory.
+- **Source location** §§4–5, Tables 3, 4a, 36
+- **Next check** Hold traces and updates fixed and swap the planner.
 
 ### [SCALPEL](https://arxiv.org/html/2612.23648v1#S4.SS3.SSS0.Px2.p1.1) · A · L2
 
@@ -1295,45 +1986,35 @@ An online judge depends on which frames it receives. Measure frequency alongside
 - **Source location** §§3.1, 4.5, Tables 7–8, §5
 - **Next check** Sweep sampling frequency and actuation delay at matched seeds.
 
-### [RehearseBot](https://arxiv.org/html/2612.24939v1#S4.SS5.p2.1) · A · L2
+### [SkillGEM](https://arxiv.org/html/2612.25417v1#S4.SS2.SSS0.Px2.p1.1) · A · L2
 
-Rehearsal in a reconstructed physical sandbox screens actions against task specifications.
+Freezing skills learned on one garment and testing seven unseen garments provides a physical comparison for cross-object reuse.
 
-- **Evidence** Synchronizing a reconstructed sandbox for subtask rehearsal left success unchanged at 83.3% but cut violations from 23/60 to 13/60 over five simulations each on twelve ManiGuard tasks.
-- **Compare** Digital twin (2612.12095)
-- **Limits** Safe success fell from 70% to 40% on Stack, and the robot waited during rehearsal, leaving dynamic settings untested.
-- **Source location** §§3.3–3.4, 4.1, 4.5, Tables 2–3
-- **Next check** Compare direct action with rehearsal including setup and rehearsal time.
+- **Evidence** Mining unintended action effects from failures on one garment and freezing the skills yielded 98/105 physical unfolding successes on seven unseen garments versus 55/105 zero-shot.
+- **Compare** RoboEden (2612.08837)
+- **Limits** Minor wrinkles counted as success, and separating failure memory from effect mining used only five trials per variant on the source garment.
+- **Source location** §§3.3–3.4, 4.2, 4.4, Fig. 8, Table 1
+- **Next check** Freeze the result. Test old and unseen tasks in fresh sessions.
 
-### [RoboRSIBench](https://arxiv.org/html/2612.25122v1#S5.SS5.p3.1) · A · L2
+### [RoboQuiz 1.0](https://arxiv.org/html/2612.25717v1#S5.T12.9.12) · A · L2
 
-Separate practice from frozen exams to distinguish transferable improvement from specialization.
+A shared interface improves held-out tasks for all three development executors, supporting independent interface tests.
 
-- **Evidence** On matched Supermarket B3 exams, EmbodiedEvo averaged 4, 20 and 46.4 progress points after zero, direct and prerequisite practice respectively, with 0/5 autonomous completions each.
-- **Compare** Robota-RSI (2612.13193)
-- **Limits** Transfer may pool practice budgets across prerequisites, and five exam seeds cannot measure variation across independent practice histories.
-- **Source location** §4.2, §§5.2, 5.5, Table 10
-- **Next check** Evaluate frozen snapshots on new and old tasks and account for elapsed time.
+- **Evidence** Astra revised a shared control interface from three executors’ traces, raising Sol, DeepSeek and MiniMax success from 32%, 12% and 12% to 44%, 32% and 24% on 25 cases each across five held-out tasks.
+- **Compare** X-Harness (2611.34778)
+- **Limits** The fourth revision’s grasp macro regressed all three on development cases, so the fifth branched from the third.
+- **Source location** §§5.1–5.3, Table 12
+- **Next check** Match starts, scoring and attempts.
 
-### [3DSceneBench](https://arxiv.org/html/2612.25847v1#S5.SS2.p1.1) · A · L2
+### [LIBERO-Belt](https://arxiv.org/html/2612.25945v1#A7.T1) · A · L2
 
-One submitted world faces multiple hidden interactions, testing whether a task-specific reconstruction supports reuse.
+At fixed latency, chunk length changes last-action repetition, making queue depletion essential to policy comparisons.
 
-- **Evidence** After one-to-one matching for frozen functional tests, missing or unmatched objects accounted for 52% and 49% of lost functionality points in loaded high-effort L0 worlds from Opus and Astra.
-- **Compare** RoboSimReady (2612.00957)
-- **Limits** These shares concern lost points, so object coverage needs diagnosis separate from contact physics in the aggregate score.
-- **Source location** §§3.3, 4.3, 5.2, Fig. 5
-- **Next check** Compare hidden interactions in the same world with measured contacts.
-
-### [FourSight](https://arxiv.org/html/2612.25992v1#S4.T3) · A · L2
-
-Branch from student states to compare alternate policy seeds, inference noise and expert takeover.
-
-- **Evidence** On 1,000 held-out PegInsertionSide starts, the loop reached 84.4% versus 72.6% for random states at 1,130 expert calls. The bias-only loop reached 88.9% with 1,120 calls.
-- **Compare** CoEvoDAgger (2612.13474)
-- **Limits** On 14 LIBERO tasks the same-budget gain of 1.5 points had an interval spanning zero. Expert counts omit branching compute.
-- **Source location** §§2–4.4, Tables 1–3, App. D Table 5
-- **Next check** Compare the full and bias-only loops at equal total rollout cost.
+- **Evidence** With 320 ms fixed delay across six belt suites and 60 episodes per task, changing πΔ from 10 to 25 actions cut hold-last steps from 73.4% to zero and raised success from 31.9% to 77.5%.
+- **Compare** LIBERO-Dynamic (2610.24579)
+- **Limits** One sweep with a free first inference and fixed delays in 40 ms bins excludes sensing and network jitter. Real hardware used a different setup and training.
+- **Source location** §§3.2–3.4, 5.2, 5.5, 5.7, Tables C1, G1, Fig. 4
+- **Next check** Freeze the controller and compare stale actions, queue exhaustion and multi-item success on matched arrivals and delay traces.
 
 ### [Narcissus](https://arxiv.org/html/2612.26114v1#S4.T4.2.3) · A · L2
 
@@ -1345,16 +2026,6 @@ Video reconstruction, action replay and contact calibration test whether the rep
 - **Source location** §§2.1, 2.5, 4.5–4.6, Tables 4–5
 - **Next check** Vary objects and friction while separating timing calibration from geometry.
 
-### [TwinTrial](https://arxiv.org/html/2612.26425v1#S4.T3) · A · L2
-
-Matching average policy ranks can hide wrong decisions on the exact trial a developer wants to repair.
-
-- **Evidence** On 419 Franka trials across seven tasks and three checkpoints, five learned evaluators in closed loop matched individual hardware verdicts 47.5–52.3% of the time. Repeated real trials on fixed layouts agreed 71.4% of the time.
-- **Compare** Narcissus (2612.26114)
-- **Limits** Hardware itself varies. The models and final video judge were tested together. None of the five was TensorOrbit.
-- **Source location** §§3.3, 4.1–4.4, Table 3, Apps S4–S6
-- **Next check** Measure whether each environment accepts the same program changes as repeated hardware trials.
-
 ### [StreamRUA](https://arxiv.org/html/2612.26902v2#S4.T5) · A · L2
 
 The revision expands cross-simulator and bimanual tests. Matching reasoning effort separates local supervision from streaming dispatch.
@@ -1364,6 +2035,16 @@ The revision expands cross-simulator and bimanual tests. Matching reasoning effo
 - **Limits** Simulation only. The fastest figure also changes reasoning effort. RoboDojo used one layout per task and reference timing endpoints differ.
 - **Source location** v2 §§3–5, Tables 3–6, App. A Table 9
 - **Next check** Match reasoning effort, supervision and disturbance time and measure effective commands.
+
+### [ToyBlocks](https://arxiv.org/html/2612.27334v1#A9.T17.3.3) · A · L2
+
+Explicit hypotheses aid skill documentation under a fixed budget, with little advantage when task examples are absent.
+
+- **Evidence** With a $25 experimentation budget and 49 in-distribution examples, requiring hypotheses and success criteria before revising skill descriptions lifted a fresh agent from 51 to 72 successes over 114 stacking starts. Expert descriptions yielded 41.
+- **Compare** Skills and curriculum (2611.09030)
+- **Limits** Without examples the two protocols scored 36 and 37 successes. Failures were scripted, so test whether task examples remain necessary with learned-policy failures.
+- **Source location** §9.3, Fig. 15, App. I.4, Table 17
+- **Next check** Repeat development on natural failures and cross examples with experiment design.
 
 ### [COHERE](https://arxiv.org/html/2612.27471v2#S4.SS1.p1.1) · A · L2
 
@@ -1375,25 +2056,15 @@ A dedicated resetter lets physical workstations gather experience across unatten
 - **Source location** §§III-C–E, IV-A–B, V, Fig. 2
 - **Next check** Use an independent judge and count failed resets and human assists.
 
-### [Act, Observe, Evolve](https://arxiv.org/html/2612.28265v1#S4.SS3.p1.1) · A · L2
+### [Ego2Robot](https://arxiv.org/html/2612.28251v1#S4.SS6.p3.1) · A · L2
 
-Physical experiments inform both deformable-object models and manipulation updates.
+Corrected demonstrations improve valid completion, while further scaling reduces endpoint error without raising valid passes.
 
-- **Evidence** Replaying measured actions from matched histories guided deformable model and policy revision, lifting physical success from 36/52 to 44/52 after one feedback round on four tasks with 13 trials each.
-- **Compare** CUE (2611.02691)
-- **Limits** Plush lost one success and the simulation tool ablation used one revision history per condition, leaving sustained gains uncertain.
-- **Source location** §§3.1–3.3, 4.2–4.3, Fig. 5, Table 5
-- **Next check** Vary rope materials and compare local recovery with completion.
-
-### [ReSoccer](https://arxiv.org/html/2612.28589v1#S5.T2.5.1.4) · A · L2
-
-Rerunning earlier policies in new configurations tests how inherited experience survives changes to training.
-
-- **Evidence** At a fixed final dribbling setup and 72,000 steps, direction-change success averaged 82.8% over three seeds with D4 rollouts, 31.5% with its weights alone and 18.9% with neither.
-- **Compare** HARBOR (2606.08610)
-- **Limits** Keeping D4 data in its original environment also reached 80.6%, making recollection optional, and the version library still involved human guidance.
-- **Source location** §§IV-A–B, V-E, VI, Table II
-- **Next check** Match steps for single and multiple ancestor conditions.
+- **Evidence** Object-frame planning and contact checks exposed 114/750 goal hits but no valid completions from one raw demo across five tasks, three seeds and 50 unseen starts each, versus 296/750 and 499/750 valid completions from one and ten corrected demos.
+- **Compare** PyRUA-DataFarm (2611.05320)
+- **Limits** With 25 demos terminal error fell further to 0.025 m while valid completions slipped to 486/750, all measured in MuJoCo.
+- **Source location** §§3.2, 4.6–4.7, Table 3
+- **Next check** Match the learner and training cost on a held-out test.
 
 ### [RAC-Nav](https://arxiv.org/pdf/2612.28726v1#page=19) · A · L2
 
@@ -1415,35 +2086,15 @@ Endpoint checks can hide intermediate regressions. Per-handoff contracts make re
 - **Source location** §2.4, Fig. 6
 - **Next check** Track temporary regressions at every handoff on new programs and scenes.
 
-### [Metamorphysics](https://arxiv.org/html/2612.29337v1#S7.SS1.p6.1) · A · L2
+### [Phase-Frame-Object](https://arxiv.org/html/2612.29549v1#S7.T8) · A · L2
 
-A live twin can choose the next view. This makes it possible to test both occlusion recovery and the cost of choosing a view.
+Hardware records expose rejected outcomes and support rebinding trials, making coverage essential alongside conditional risk.
 
-- **Evidence** After synthetic slip in 30 simulated grasps, passive two-camera alignment met 2 mm and 3° tolerances in 0% of cases. Searching 96 presentation poses reached 50%.
-- **Compare** Narcissus (2612.26114)
-- **Limits** Search took 1.47 s against a 33 ms target. Both hardware trials involved lifting. They did not isolate preview gains or test insertion under real occlusion.
-- **Source location** §§VII-A, VIII, hypotheses H1–H2
-- **Next check** Match gains and view budgets on hardware and compare active viewing with passive alignment and no preview.
-
-### [InterHarness](https://arxiv.org/html/2612.29980v1#S4.T4) · A · L2
-
-The critic turns visible defects into executable checks. Frame, joint and contact-pair reports let the coding agent revise the generator.
-
-- **Evidence** The core G1 set has 8,171 sequences over 54.3 hours. With shared meshes and one evaluator, hand penetration above 2 mm affected 45.5% and 29.6% of retargeted frames versus at most 1% in generated data.
-- **Compare** Emelia (2612.16207)
-- **Limits** Tasks differ. Some motions are kinematic, held objects follow hands rigidly and stairs use assistance. No downstream policy or hardware test.
-- **Source location** §§3.1–3.4, 4.1–4.5, 5, Tables 2, 4, Fig. 6
-- **Next check** Train the same student with matched data budgets and test whether contact checks predict unassisted execution.
-
-### [DexSkydive](https://arxiv.org/html/2612.30130v1#S4.T1) · A · L2
-
-Slow GUI commands steer a fast contact controller. Short rollouts from current state screen motion switches that might drop the pen.
-
-- **Evidence** In MuJoCo, direct Skydive strokes spun the pen in 0/20 trials versus 20/20 via a model updating every 20 ms. In a separate 25-run, 45-second test, switching alone, with lookahead and with a watchdog held the pen 11, 16 and 25 times.
-- **Compare** X-Harness (2611.34778)
-- **Limits** The low-level loop runs at 50 Hz. One simulated pen and hand use frozen residual policies. Long runs and GUI trials are separate.
-- **Source location** §§3.3–3.4, 4.1–4.3, Tables 1, 2, 6
-- **Next check** Hold the controller and skills fixed and isolate the interface from lookahead.
+- **Evidence** Seven physical tasks produced 725 replays. In the 451 target-present cases, the screen accepted 72.2% on average over five overlapping splits. Failure was 4.5% among accepted cases and 29.2% across all cases.
+- **Compare** WorldRUA (2612.38306)
+- **Limits** This estimates conditional execution risk. It measures neither retrained students nor overall completion after abstention.
+- **Source location** §§VI-B, VII-A, VII-E–F, VIII-A, Table VIII
+- **Next check** Report abstentions, false rejections and outcomes after replanning.
 
 ### [WorldWalker](https://arxiv.org/html/2612.30215v1#A2.T8) · A · L2
 
@@ -1474,16 +2125,6 @@ Even with a fixed success rule, replacing obvious failures with near misses chan
 - **Limits** The study reranked fixed simulated pools. Some resets resampled fixtures, so corrected labels sometimes relied on stored final distances. Replays did not confirm the structural-failure result for LIBERO-Long.
 - **Source location** §§3–6, 8, Tables 1–2, 27–28, 30, 36, Apps. H, J
 - **Next check** Fix scene state, save final states, include perturbed successes and measure reranking and downstream learning on near misses produced by a policy.
-
-### [RDUA](https://arxiv.org/html/2612.30328v1#S4.T2) · A · L2
-
-Design search includes arm geometry, mount and control program. Simulation must instantiate candidates and compare reach, effort and cost.
-
-- **Evidence** Each suite allows one hour, 100 simulation trials and up to eight embodiments. Mean success was 60.38% for joint design, 24.81% for Franka with mount selection and 36.18% with a base extension.
-- **Compare** Cléo (2612.07934)
-- **Limits** Deterministic workspaces use oracle reconstruction. Hard suites reached 17.33%. Removing the motion planner dropped overall success to 13.61%. Assembly alone offers no deployment success rate.
-- **Source location** §§3.2–3.3, 4.1–4.3, 5, Tables 2–5
-- **Next check** Inject matched geometric and joint errors. Report actual trial count and wall time.
 
 ### [Executable but Not Composable](https://arxiv.org/html/2612.30380v1#A3.T12) · A · L2
 
@@ -1525,16 +2166,6 @@ Separate resets of physics, session and external memory to identify cross-task r
 - **Source location** §§4.1–4.3, 5, Tables 1–2
 - **Next check** Keep the world live, clear session and memory independently, and test unobserved object moves.
 
-### [AuroRUA](https://arxiv.org/html/2612.31345v1#S3.T3) · A · L2
-
-Branch just before failure and remove privileged audit reasoning from training targets.
-
-- **Evidence** About 2,800 demonstrations on 610 LIBERO tasks yielded about 2,300 successful replays. LIBERO-PRO means rose from 77.1% for SFT to 78.3% with replay, 80.9% with reflection and 81.8% after round two.
-- **Compare** PyRUA-Coder 1.0 (2612.17172)
-- **Limits** Ten seeds per evaluation task. Equal rollout counts need not equalize compute. Hardware tests did not restore live states.
-- **Source location** §§III-C, IV-A, IV-D–E, Tables III–IV, VII–VIII, Fig. 3
-- **Next check** Compare replay from the start and from failure precursors including audit cost per usable sample.
-
 ### [ResetBot](https://arxiv.org/html/2612.31359v1#S5.SS2.p3.1) · A · L2
 
 Agents can program training starts. Loaded contacts change the cost of learning from those starts.
@@ -1554,16 +2185,6 @@ Robot geometry, loads and control response need to agree. CORES generates compat
 - **Limits** The ablations are simulated. The hardware policy also trained on MolmoB0T and DROID. The scaling sweep does not report a fixed total demonstration budget. RAX was restricted to simulation exploration.
 - **Source location** §§III-A–C and IV-A–C, Figs. 4, 6, 8, author figure data
 - **Next check** Cross true and reported specifications independently at fixed data volume. Match action interfaces before attributing differences to planning.
-
-### [CodeMotion](https://arxiv.org/html/2612.32134v1#S5.SS2.p1.1) · A · L2
-
-A successful program can teach an unobservable pause. Check that the student can see what ends each phase.
-
-- **Evidence** With visible transitions, stationary training frames fell from 22.8% to 5.5%. On BasketToSofa the earlier student succeeded 6/30 times and froze to timeout 18 times. The final student succeeded 30/30.
-- **Compare** InterHarness (2612.29980)
-- **Limits** Contact handling also changed. Simulation results depend on human motion priors and a tuned controller.
-- **Source location** §§3.2–3.3, 4–5, Tables 1–2
-- **Next check** Match contacts and demonstration count while varying phase transitions alone.
 
 ### [VibeArena](https://arxiv.org/html/2612.32424v1#S4.F7.fig1) · A · L2
 
@@ -1605,15 +2226,15 @@ An agent proposes task-specific settings. Loss on prior demonstrations replaces 
 - **Source location** §§IV–V, VI-A, VI-D, VI-G, Tables II–III
 - **Next check** Match compute against a sweep of existing adapter scales and retest on prior tasks excluded from selection.
 
-### [Embodied Studio](https://arxiv.org/html/2612.33569v1#S4.T4) · A · L2
+### [VLM reward judges](https://arxiv.org/html/2612.33811v1#S6.SS2.p2.1) · A · L2
 
-An agent writes physics and scoring code. Versioned edits to one difficulty parameter can separate systems that tied on the original task.
+Random judges with matched initial error expose alternative explanations for falling detection rates during reward optimization.
 
-- **Evidence** Three RoboCha-40 tasks had two edits each. At 1×, 1.25× and 1.5× turntable speed, GPT-6 Astra scored 50, 75 and 50 on ball drops. Claude Opus 5.5 scored 50, 0 and 0 out of 100.
-- **Compare** RUABench (2612.25287)
-- **Limits** Physics paused during inference. The author and two critics used separate sessions of one model, followed by manual checks.
-- **Source location** §§3.1–3.3, 4.1, 4.5, 6.2, 8.1, Table 4
-- **Next check** Hold the packages and scorers fixed and repeat the speed sweep with physics running during inference.
+- **Evidence** Across three designed loopholes and 54 judge and penalty settings for OpenVLA, 51 ended with lower detection than early in training and 18 lost over 15 points.
+- **Compare** Near-miss judges (2612.30279)
+- **Limits** False flags also declined. Noisy controls matched on initial errors caution against attributing all drift to targeted exploitation.
+- **Source location** §§3, 5–7, Figs. 4, 24
+- **Next check** Rescore a fixed cross-round sample against independent labels at every revision.
 
 ### [Rehearsal · Saros](https://arxiv.org/html/2612.34257v1#S6.T3) · A · L2
 
@@ -1665,26 +2286,6 @@ Withholding demonstrations of one skill separates improving its reliability from
 - **Source location** §§3, 4.2–4.4, 6, Fig. 7, App. F Table 13
 - **Next check** Measure first-success probability and compare demonstrations, stage rewards and additional exploration.
 
-### [Project MoMaInf](https://arxiv.org/html/2612.35350v1#S3.F12) · A · L2
-
-One physical event definition can label demonstrations, supply rewards and score outcomes. Parallel throughput and time to finish one episode can diverge.
-
-- **Evidence** On one RTX 4090 D with fixed policy responses, 600 Hz physics and three 30 Hz cameras per world, 64 worlds achieved 10.16× aggregate simulation throughput using 3.14× peak memory versus one. Separately, moving from 64 to 96 raised both rendering FPS and median episode time.
-- **Compare** Embodied Studio (2612.33569)
-- **Limits** The scaling test excludes model load. After warm-up, Kitchen10 averaged 31.2% latched stage completion and 9% task success. Adaptive scene design across rounds is proposed.
-- **Source location** §§1–4, §5.1, Figs. 11–16, App. D
-- **Next check** Match models and compute. Compare failure-driven practice against random expansion on unseen tasks.
-
-### [HiPhys-RSI](https://arxiv.org/html/2612.35965v1#S6.SS3.p1.1) · A · L2
-
-The coding agent revises procedures against execution videos, then the robot can route between programs and learned policies.
-
-- **Evidence** The BEHAVIOR solution uses ten fixed training instances per task. Early edits drive most score gains. Most tasks score lower on hidden instances, with some of the largest losses on object search.
-- **Compare** Robota-RSI (2612.13193)
-- **Limits** The hybrid changes tools, procedures and routing. Scores include partial progress. A full cycle in which the new student improves the next developer was not tested.
-- **Source location** §§4.1–4.6, 6.1–6.6, Figs. 2–6
-- **Next check** Version the generated programs and keep the hidden layouts out of debugging. Measure what each new skill contributes on old tasks.
-
 ### [Visual reward audit](https://arxiv.org/html/2612.36350v1#S4.SS2.p3.1) · A · L2
 
 The same ranking of demonstrations can train very different policies. A simulator can test the learning effect of a reward directly.
@@ -1715,66 +2316,6 @@ Replay under physical perturbations identifies fragile successes. Editing those 
 - **Source location** §§5.4–5.6, Tables 3–4, Figs. 5–6
 - **Next check** Track edit lineage and matched placements. Test another controller and physical fixtures outside the audit perturbations.
 
-### [VSAP](https://arxiv.org/html/2612.36946v1#S4.SS2.p1.1) · A · L2
-
-An offline agent picks what to track and tests a phase sequence. A fixed controller then handles disturbances every 50 ms.
-
-- **Evidence** Across 1,800 LIBERO-Dynamic episodes per controller, adding a disturbance observer raised success from 62.6% to 81.2% with the phase logic, cameras and constraints held fixed.
-- **Compare** X-Harness (2611.34778)
-- **Limits** The simulator projects true keypoints with zero latency. Trajectory 0 helped development. The learned baselines use other inputs and timing, and the controller cannot replan a broken phase sequence.
-- **Source location** §§3.2–3.5, 4.1–4.3, Table 1b, §5
-- **Next check** Repeat on withheld paths with noisy detections and realistic delays. Log phase failures separately from tracking errors.
-
-### [AgenDexGrasp](https://arxiv.org/html/2612.37328v2#S4.SS3.SSS0.Px1.p2.1) · A · L2
-
-The developer keeps both accepted and rejected edits and tests a shared program across hands, arms and mounts.
-
-- **Evidence** One general grasp program trained on 24 configurations scored 92.89% on unseen objects with those configurations. With both hand and arm held out, simulation success went from 78.19% zero-shot to 90.84% after adaptation.
-- **Compare** Harness² (2611.41846)
-- **Limits** The transfer table concerns general grasping. Task variants have distinct programs and geometry inputs. The adaptation score includes extra trials.
-- **Source location** §§III-B, IV-C–E, Tables III–IV
-- **Next check** Withhold hand, arm and mount together. Track the adaptation budget and regressions on the original set.
-
-### [BoTBench](https://arxiv.org/html/2612.37604v1#S5.F7) · A · L2
-
-A coding agent uses hardware logs to revise a simulated problem and then its control program. The hardware loop keeps the low-level policies fixed.
-
-- **Evidence** Figure 7 shows five trials per round on one G1 obstruction task. The GPT series passed 0, 1, 3, 2 and 4. Fable passed 2, 0, 2, 4 and 4. Only eight of twenty designed domains enter the simulation evaluation.
-- **Compare** Cléo (2612.07934)
-- **Limits** One physical setup, privileged motion capture and no fresh test after selection. Figure and text disagree on the GPT variant.
-- **Source location** §§III–VI and Figs. 4 and 7, paper p. 5
-- **Next check** Freeze the program after revision and retest on new masses and layouts without access to test logs.
-
-### [DexGauge](https://arxiv.org/pdf/2612.38303v1#page=15) · A · L2
-
-Separates reaching every task stage from meeting process constraints.
-
-- **Evidence** With the same heavy-can PPO controller on 20 matched starts, masking touch increased seven-stage completions from 13 to 15. Excessive initial grip rose from 5 to 20 and full passes fell from six to zero.
-- **Compare** TouchICL (2612.37035)
-- **Limits** The adjusted pass comparison gave p = 0.50. Sensor thresholds still need hardware calibration.
-- **Source location** §§5–6.1.3, Table 6, pp. 7–10, 14–15, 20
-- **Next check** Calibrate force measurements and repeat across objects.
-
-### [JevBot](https://arxiv.org/html/2612.38446v1#S4.F5) · A · L2
-
-Measures inference and whole-task time on a robot adapted with simulation data.
-
-- **Evidence** After 6,240 simulated demonstrations for RM75, grasping succeeded in 166/200 simulated and 100/120 physical trials. Median A800 inference took 214 ms across 95 two-view requests. The 19 timed trials took a median 52.4 seconds.
-- **Compare** Fast-RUA (2612.06021)
-- **Limits** The 331 ms figure uses four views on RLBench. Four physical objects do not cover general tasks.
-- **Source location** §§4.1–4.2, 4.5–4.6, Tables 1, 6–7, Fig. 5
-- **Next check** Compare full completion time on new objects at matched camera rates.
-
-### [Agent-guided RL](https://arxiv.org/html/2612.38679v1#S4.T2) · A · L2
-
-An offline coding agent supplies possible corrections to a small refiner above a frozen policy.
-
-- **Evidence** On ten difficult LIBERO tasks with 400 episodes each, normalized success throughput was 0.14 for RL, 0.71 for imitation of agent targets and 0.96 for guided RL. The agent reads camera, pose and command records.
-- **Compare** Code as DAgger (2612.10332)
-- **Limits** This measure excludes diagnostic model costs. No hardware test was reported.
-- **Source location** §§3.1–4.2, Fig. 2, Tables 2, 7–8
-- **Next check** Match total compute and check whether changes survive real contacts.
-
 ### [IFRoboEval](https://arxiv.org/html/2612.38776v1#S4.SS4) · A · L2
 
 Switching only the requested rule reveals when an agent ignores the instruction.
@@ -1784,36 +2325,6 @@ Switching only the requested rule reveals when an agent ignores the instruction.
 - **Limits** Direct commands also fail, so this does not isolate conditional reasoning.
 - **Source location** §§3.2–4.5, Tables 1–2, Fig. 4, Apps D–E
 - **Next check** Compare both direct commands with both conditional mappings at the same saved state.
-
-### [LATCH](https://arxiv.org/html/2612.38887v1#S4.F7) · A · L2
-
-Retains observations of deliberate mistakes while withholding the commands that caused them from imitation.
-
-- **Evidence** Across three induced connector faults with 128 starts each, adding 0, 163 or 3,236 recovery episodes raised simulated latching within 50 seconds from 4.4% to 37.5% to 89.8%. Hardware passed 1/15 versus 15/15 at the endpoints.
-- **Compare** Demonstration repair (2612.36489)
-- **Limits** The faults were prescribed. The comparison does not isolate the masking rule.
-- **Source location** §§III-C3, IV-B2, IV-C2, V, Fig. 7, Table III
-- **Next check** Keep recovery data fixed and change only the training mask.
-
-### [RoboWeave](https://arxiv.org/html/2612.38929v1#S5.T1) · A · L2
-
-Checks whether a retained change actually runs on new starts.
-
-- **Evidence** Across 60 paired RoboCasa starts, selecting a skill at boundaries scored 66.7% against 58.3% for choosing once. Actual handoffs rescued three trials and lost three. A retained guard never fired on the held-out composite cases examined.
-- **Compare** HandoffSelect (2612.05107)
-- **Limits** The paired comparison gave p = 0.23. Changing world-model samples can change the result.
-- **Source location** §§IV-C–D, V Q2–5, Tables I–III
-- **Next check** Log branch activations alongside wins and losses under matched noise.
-
-### [SKIM](https://arxiv.org/html/2612.39037v1#S2.T1) · A · L2
-
-Selecting raw records can reduce cost while changing which tasks succeed.
-
-- **Evidence** Code policies went from 31 to 39 successes out of 60 on LIBERO-10 and 30 to 28 out of 80 on RoboCasa365 Composite-seen. The latter token saving of 60.49% uses 15 shared successes.
-- **Compare** CoSiT (2612.34071)
-- **Limits** Shared successes exclude expensive failures. The direction varies by suite.
-- **Source location** §§III–IV, Tables I, IV, VI–VII
-- **Next check** Report total tokens per completed goal across all starts.
 
 ### [AsyncRoboSim](https://siddancha.github.io/asyncrobosim/paper.pdf#page=15) · A · L2
 
@@ -1845,36 +2356,6 @@ Correct answers can arrive after the last viable action. An intervention on cont
 - **Source location** Table 1, §7, Fig. 5, prior Zenodo 25306657 Fig. 8
 - **Next check** Hold message content fixed, vary dispatch time and contact geometry, then repeat with measured actuator delays.
 
-### [MMPF](https://arxiv.org/html/2608.07895v1#S4.T7) · A · L3
-
-Correcting an instruction can preserve useful actions that a trajectory filter would discard.
-
-- **Evidence** With 30% uniform label noise injected into 1,260 Table trajectories, multimodal neighbors and class prototypes flag mismatches. Across four physical primitives with 20 trials each, unfiltered, removed and relabeled data gave 59, 63 and 72 successes. Placement alone gave 10, 8 and 13.
-- **Compare** Planner context (2612.23105)
-- **Limits** These reconstructed totals pool primitives. They do not measure whole tasks or free-form errors in naturally occurring instructions.
-- **Source location** §§III, IV-A–B, D–G, Tables III–IV and VII, §V
-- **Next check** Compare removal and repair on natural errors and unseen phrasings.
-
-### [SmolVLA deployment](https://arxiv.org/html/2609.14146v2#S3.T5) · A · L3
-
-A fixed language width can truncate instructions. Tail latency and aggregate action similarity can miss task-specific regressions.
-
-- **Evidence** On an RTX 2060 with SmolVLA and ONNX held fixed, raising language width from 16 to 24 lifted Spatial success from 41% to 75% and Object from 89% to 90% in 100 episodes per suite. A separate uniform ONNX bench measured p99 of 583.6 versus 587.7 ms.
-- **Compare** Unisis (2612.34431)
-- **Limits** One seed. A separate 300-pair comparison per suite on the same control loop gave 56.7% for PyTorch and 33% for width-16 ONNX on Spatial. Both nominal low-precision exports were identical FP32 graphs.
-- **Source location** §§II–IV, Tables II–VI
-- **Next check** Compare tokens, masks and truncation by task, then match reset state and noise across closed-loop runs.
-
-### [Smoothness audit](https://arxiv.org/html/2610.17427v1#S5.T3) · A · L3
-
-Ranking operator skill and detecting task completion require different evidence.
-
-- **Evidence** Only 716 of 3,900 equal-length Can/mg trajectories succeeded. With 1,950 retained and best of eight evaluations per GMM-BC seed, ten-seed means from the release were 24% TED, 33.2% SAL and 36% and 38% for two random halves.
-- **Compare** RINSE (2604.23000)
-- **Limits** Failures are present and TED was reimplemented. RINSE assumes successes. The released nocuration column is another half sample.
-- **Source location** §§4–5, Tables 3–5, train_results_all.csv
-- **Next check** Toggle the success gate within one pool at a fixed checkpoint.
-
 ### [CuraEval](https://arxiv.org/html/2610.38221v1#S4.SS5) · A · L3
 
 Checkpoint selection and evaluation rules can change whether the same training runs favor curation.
@@ -1884,46 +2365,6 @@ Checkpoint selection and evaluation rules can change whether the same training r
 - **Limits** Three settings change together. L3 covers the evaluation scripts, not raw seed results. A nonsignificant difference after correction does not establish equivalence.
 - **Source location** §§3.2, 4.1–4.5, Table 1, §5, re-evaluation and comparison scripts
 - **Next check** Vary one evaluation choice at a time and retain both random and full baselines.
-
-### [VLALagBench](https://arxiv.org/html/2611.03103v2#S4.SS3.p4.1) · A · L3
-
-Separates idle time from the age of the observation used for an action, extending RUABench’s real-time comparison.
-
-- **Evidence** In 20 Hz LIBERO simulation with a plate moving at 0.125 m/s, frozen π₀.₅ succeeded in 51.5% of set-downs with zero delay and synchronous updates every five steps. Continuous asynchronous updates every step reached 70.0% despite 50 ms of delay. Each condition had 200 episodes.
-- **Compare** RUABench (2612.25287)
-- **Limits** Update frequency changed too. The success rates use injected latency with openpi JAX. Table 6 measures FlashRT timing separately.
-- **Source location** §§3.5–3.6, 4.1–4.4, Fig. 8b, App. D Table 6
-- **Next check** Hold the policy, target motion and starts fixed. Vary waiting time and observation age independently and score failures by phase.
-
-### [RAIL](https://arxiv.org/html/2611.12251v1#S5.T2) · A · L3
-
-Align teacher and student representations for the same state. Stop policy gradients from encoding privileged cues in the shared representation.
-
-- **Evidence** In CollectHealth, five runs with 100 environment seeds each yielded 99% for the teacher, 98% for the student, 71% with end-to-end encoder updates and 84% for DAgger. Released code shows separate alignment and policy updates.
-- **Compare** Harness² (2611.41846)
-- **Limits** Four simulations. The checked release implements QuarterCheetah. It does not reproduce the CollectHealth numbers or physical manipulation.
-- **Source location** §§3.4, 5.1–5.3, 6, App. D.3, Table 2 and released QuarterCheetah code
-- **Next check** Report both policies on matched starts in an occluded manipulation task.
-
-### [Genie Sim Benchmark](https://arxiv.org/html/2611.15020v1#A2.p2.1) · A · L3
-
-Validate task scores, robot response and object contacts separately. Test frozen parameter transfer before fitting again in the target engine.
-
-- **Evidence** With a fixed hardware reference for each of 14 G2 and Arx comparisons, mean absolute score error fell from 0.0554 to 0.0443. Eight gaps shrank, five tied and one grew.
-- **Compare** Demo2Eval (2612.33436)
-- **Limits** In a separate sponge test, carrying the MuJoCo fit into PhysX raised center RMSE from 25.50 to 524.61 mm and lost the lift. Each object had one hardware recording. Replays are dependent.
-- **Source location** §§II-C–E, IV-B, Tables B1–B2, D3 and D9, Fig. 7
-- **Next check** Record feasibility, trajectory errors and task scores on independent hardware episodes before and after transfer.
-
-### [OmniAct](https://arxiv.org/html/2611.33158v2#S2.SS3) · A · L3
-
-Randomized arms must pass collision and reachability checks before they can supply demonstrations. The released generator exposes a second filter at planning time.
-
-- **Evidence** Table 1 lists 1,029,605 trajectories and 800,196 embodiments. At 500 steps on 2,000 held-out robot and scene episodes, OmniAct scored 63.0% vs 57.9% for all-view UMI. Physical pick-and-place succeeded in 14/20 Franka and 13/20 OpenYAM starts.
-- **Compare** CORES (2612.31577)
-- **Limits** Hardware trials allowed 1,000 steps. The OpenYAM protocol differs from the YAM test in CORES. The public index lists library IDs without a mapping to the paper’s exact training split.
-- **Source location** §§2.3, 3.2–3.3, Tables 1, 3, 5, generator and policy source
-- **Next check** Preserve rejected seeds and failed plans. Compare the same camera calibration, action targets and reset states before comparing policies.
 
 ### [RoboAgentLab](https://arxiv.org/pdf/2611.39431v1#page=77) · A · L3
 
@@ -1955,16 +2396,6 @@ A simulator can model bursts of slow inference using measured worker histories. 
 - **Source location** §§2.2, 3.1–3.4, Fig. 4, §7 and 750 public run pairs
 - **Next check** Hold the latency distribution fixed and shuffle the order within each worker. Compare rankings on reserved machines.
 
-### [LiveWorldBench](https://arxiv.org/html/2612.08593v1#S6.F8) · A · L3
-
-A common clock puts screen actions in the same event windows across software, games and simulated robot consoles.
-
-- **Evidence** On 12 matched tasks with eight closed configurations and three trials each, pooled passes fell from 66 to 35 to 22 to 1 out of 288 under pause, half speed, native speed and double speed. The separate robot slice passed 8 of 486 trials across all 18 configurations.
-- **Compare** RUABench (2612.25287)
-- **Limits** The speed sweep pools three domains. Pausing still costs wall time. Chart counts do not identify individual failures.
-- **Source location** §§3.2–3.3, 5–6, Figs. 7–8 and public chart arrays rows and tempo.pooled
-- **Next check** Release paired robot trials with action receipt and event deadlines.
-
 ### [RoboRAS](https://arxiv.org/html/2612.12589v2#S3.SS2) · A · L3
 
 Calibration informs the center, spread and correlations of randomization. The published sampler and a separate synthetic projection can be checked, making this a direct reference for simulated data generation.
@@ -1985,15 +2416,15 @@ Adds deployment hardware to repeatable simulated starts, extending the scene rep
 - **Source location** §§IV-A–B, V-A–B, Table I, Fig. 5
 - **Next check** Replay the same starts and board settings with paused and continuous physics. Record skipped commands, holds and outcomes.
 
-### [RobotArena∞ 360](https://arxiv.org/html/2612.15479v1#A4.T10) · A · L3
+### [OpenSauce](https://arxiv.org/html/2612.17072v2#S4.T7) · A · L3
 
-A coding agent writes state checks for each reconstructed task. A person reviews them before evaluation. Progress and terminal success follow distinct rules.
+Nine transfer pairs and broad reuse of one skill give different answers. Eight adapters were checked. Prospective skill selection remains open.
 
-- **Evidence** The new suite has 20 DROID scenes, six policies and six simulation runs per cell. Separately, on 2,551 human preference pairs from its predecessor, generated checks agreed 76.8% of the time versus 68.4% for a Gemini video and state judge.
-- **Compare** Near-miss judges (2612.30279)
-- **Limits** Human indifference was excluded and scorer ties counted as errors. This test does not validate policy rankings on real robots.
-- **Source location** §§3–4, Tables 6, 9–10, App. D, scoring/spec.py 227–295
-- **Next check** Hold the evaluation set fixed and audit human edits, false positives and terminal failures after partial credit.
+- **Evidence** Source skills raised mean success from 41.1% to 93.3% on nine simulation pairs. With one reference across 23 RLBench tasks, the recalculated task mean fell from 80.92% to 78.55%.
+- **Compare** RAX (2610.22496)
+- **Limits** One annotator grouped tasks after seeing outcomes. Hardware transfers all target NERO. Adapter manifests document one full skill rerun, in LIBERO.
+- **Source location** §§3.2–3.5, 4.1–4.2, 4.5.3, Tables 2, 7, 15, App. F.2 · Environment MCP V1.0, VALIDATION.json
+- **Next check** Select the reference before testing. Include a no-reference arm and charge for building the new adapter.
 
 ### [PEAR-Go](https://arxiv.org/html/2612.29072v1#S4.SS2.p1.1) · A · L3
 
@@ -2035,25 +2466,15 @@ Replan from a recoverable state before a student failure. Train on the corrected
 - **Source location** §§3–4, Tables 2–3 and App. A
 - **Next check** Match simulation time for targeted repair, random disturbance and extra original demonstrations.
 
-### [Anatomy of Embodied Agent Harnesses](https://arxiv.org/pdf/2612.33998v1#page=42) · A · L3
+### [Demo2Eval](https://arxiv.org/html/2612.33436v1#S4.T4) · A · L3
 
-Does a more accurate verifier help the robot finish? The survey proposes scoring verifiers on identical labeled histories, then swapping only the verifier in a live loop with fixed rules for continuing, retrying and stopping.
+Asynchrony corrects one policy ordering across five tasks. This informs clock calibration, with agent selection still open.
 
-- **Evidence** Code can invoke several levels of action. Comparisons depend on what the agent observes, which commands it can issue and whether physics advances during inference. Of 26 entries, 23 directly measure completion and four directly measure sustained execution or recovery.
-- **Compare** Grid · Agentic Robotics (2611.18359)
-- **Limits** The survey provides neither a matched test of all six action levels nor a new verifier swap experiment. L3 covers the published matrix rows only.
-- **Source location** §3, Table 1, §§6.1–6.3, Table 3, §7.2 (pp. 32–39, 42). Companion evaluation.md, lines 78–289
-- **Next check** Hold the model, interface, clock and retry budget fixed. Compare false completion claims, recovery after disruption and full-task success.
-
-### [CoSiT](https://arxiv.org/html/2612.34071v1#S5.T2) · A · L3
-
-Tests how rehearsing in different worlds changes the subsequent behavior of the same frozen agent.
-
-- **Evidence** Across four tasks the CoSiT record cut physical action segments from 121 to 46. GigaWorld and Ctrl-World records took 198 and 262. Excluding the bottle task from both arms leaves 856.1 versus 531.0 active seconds for no record versus CoSiT.
-- **Compare** ACE-CaP-0 (2611.16872)
-- **Limits** The published 39.7% saving includes an arm-only bottle timer for CoSiT. Each task and condition has one run. Preparation and resets are excluded.
-- **Source location** §§4.3, 5.3, Table 2, Apps A and F. Public real_robot.csv and results README
-- **Next check** Repeat on paired starts with matched clocks, rehearsal budgets and irrelevant notes as a control.
+- **Evidence** Five YAM tasks and two policies used 30 hardware trials and 100 rollouts per simulation mode per cell. Recomputing Table IV percentages gives 11.44 to 8.64 points of mean absolute error and 0.804 to 0.957 pooled Spearman from sync to async.
+- **Compare** Observation timing (2612.18240)
+- **Limits** Four of ten cells worsened. Within-task ordering of π₀.₅ and XR1 improved from 4/5 to 5/5 only by fixing coin deposit. Agent rankings remain untested.
+- **Source location** §§III-C, IV-C–D, Tables III–IV
+- **Next check** Cross harnesses at fixed models and starts, then verify ordering on held-out hardware tasks.
 
 ### [LiveRUA](https://arxiv.org/html/2612.34811v1#A1.T10) · A · L3
 
@@ -2065,16 +2486,6 @@ Separate in-motion monitoring from planning to distinguish receiving an interrup
 - **Source location** §§3–5, Tables 3–5, App. A Tables 10–12
 - **Next check** Stratify gradual drift, new goals, physical stops and ultimate completion by task familiarity.
 
-### [RF-DROPO](https://arxiv.org/html/2612.34831v1#A8.T7) · A · L3
-
-Replay recorded action prefixes from a common start when hidden soft-body states cannot be reset. CMA-ES fits independent truncated Gaussians for five dynamics parameters by the likelihood of observations along the trajectory.
-
-- **Evidence** Five separate five-second, 100-step traces each informed one soft-arm pushing policy. Five hardware runs per policy gave 13/25 successes within 20 mm, versus 1/25 without randomization and 0/25 with uniform randomization.
-- **Compare** InSpatio-R2S2R (2612.21930)
-- **Limits** Requires repeatable starts and external motion capture. Training includes other perturbations. Two of five policies consistently missed and the total fell to 8/25 at 15.25 mm.
-- **Source location** §§4.2–4.3, 5.4, 6.2, Figs. 16–18, Appendix H Table 7
-- **Next check** Link each calibration trace to its trained policy. Vary the initial state, trace and tolerance separately.
-
 ### [AsyncRUA](https://arxiv.org/html/2612.35234v1#A4.T6) · A · L3
 
 Forecasts can start moving before correction from the next observation. Measure saved waits and irreversible contacts separately.
@@ -2085,35 +2496,15 @@ Forecasts can start moving before correction from the next observation. Measure 
 - **Source location** §§3–5, Tables 1–4, App. D Tables 6–7
 - **Next check** Inject latency spikes and goal changes and identify the first irreversible physical action.
 
-### [SIMON](https://arxiv.org/pdf/2612.35514v1#page=8) · A · L3
+### [Raiden](https://arxiv.org/html/2612.36361v1#S7.SS2.p3.1) · A · L3
 
-Verified motion programs support two transfers from simulation. Compile them for data generation or pass lessons and skills directly to a coding agent on hardware.
+Paired hardware evaluation and student training show feasibility with just one agent and one student task.
 
-- **Evidence** During online G1 tea-can placement without a simulator, empty context scored 5/10 versus 9/10 with 176 lessons and 54 skills from simulation, including one operator credit. Separately a vision-language planner trained on about 600,000 simulated episodes completed 53/60 navigation and box trials.
+- **Evidence** Across nine tasks the five policies, including ASPIRE, have the same pooled real and simulated ordering. With equal tuning steps on SortUtensils, adding successful simulated ASPIRE runs to real data raised π₀.₅ from 5/40 to 12/40 real successes on held-out OOD starts.
 - **Compare** ASPIRE (2607.00272)
-- **Limits** Ten trials per condition allowed adaptation. Operators reset objects and recorded coordinates do not establish matched starts. The six-task online total of 36/60 uses task-specific scoring, including can retrieval from an open fridge.
-- **Source location** §§III–VI, Fig. 7, Table IV, Apps. F–H, pp. 33–34
-- **Next check** Fix the tracker and pair held-out layouts. Compare first attempts, adaptation budget and regressions with no prior, lessons only, skills only and both.
-
-### [World-model RL](https://arxiv.org/pdf/2612.35592v2#page=30) · A · L3
-
-An agent builds tasks from video and filters them by rollout. The real test reveals which tasks lose as the training pool grows.
-
-- **Evidence** Five physical trials per task on 228 tasks give 474/1,140 before RL and 806/1,140 after 1,024-task RL. Recounting Table 6 from 256 to 1,024 training tasks gives 65 improved, 122 tied and 41 worse test tasks.
-- **Compare** PRIME (2612.33800)
-- **Limits** The study holds rollouts per task fixed, so total rollouts grow. Repeats use the same initial scene per task. The separate hierarchical agent test covers four longer tasks.
-- **Source location** §§6–7, Fig. 10, Table 5, Appendix C.2–3, Table 6 pp. 30–36 and Fig. 6b
-- **Next check** At a fixed total rollout budget, vary the number of tasks and starts independently. Repeat apparent losses on fresh layouts.
-
-### [LongRua-Mech](https://arxiv.org/html/2612.36158v1#S4.SS6.p1.1) · A · L3
-
-An evaluator can end a run before the agent has a chance to declare success. That changes what a finish log measures.
-
-- **Evidence** In the authors’ local RoboDojo Astra run, 1,482/1,700 episodes succeeded. The evaluator closed the action port on 1,471 of those successes. Only 11 of 109 explicit success claims coincided with success.
-- **Compare** OpenRUA (2610.02459)
-- **Limits** The 11/109 ratio conditions on being allowed to speak. It cannot estimate claim precision with the port left open. Leaderboard verification was pending in the paper.
-- **Source location** §§2–4, Table 2, §4.6, Appendix A, evidence/verify.py
-- **Next check** Keep a read-only verdict channel open after the stop and score independent declarations on the same layouts.
+- **Limits** People tuned contact and geometry using ten development starts per task. Only one agent was in the five-way comparison. Each task used one station and only one task tested student training.
+- **Source location** §§4–8, Figs. 3–4, raiden_sim/policy/episode.py
+- **Next check** Hold out a station and compare multiple harnesses on the same base model. Repeat the student test on contact-heavy tasks.
 
 ### [Talk2Switch](https://arxiv.org/html/2612.37610v2#S3.T1) · A · L3
 
@@ -2125,35 +2516,15 @@ Changing instructions without resetting creates training states that a fresh sta
 - **Source location** §§3–4, Tables 1–5 and published Goal-Switch rows
 - **Next check** Match the data budget and compare frozen collectors on unseen switch points, reporting each constraint separately.
 
-### [Robo-Pi](https://arxiv.org/html/2612.38661v1#S4.T5) · A · L3
+### [WorldRUA](https://arxiv.org/html/2612.38306v1#S4.T2) · A · L3
 
-A persistent coding environment changes token cost, delay and the chance of taking any action.
+Local rehearsal improves simulated outcomes and time. Small hardware samples and simplified contact limit substitution for full simulation.
 
-- **Evidence** On 180 tasks at medium effort, GPT-6.3 Astra scored 66.7% success with native Codex and 68.3% with Robo-Pi. Mean input fell from 3.87M to 2.43M tokens while request delay rose from 11.9 to 13.2 minutes.
-- **Compare** X-Harness (2611.34778)
-- **Limits** Only 11 tasks were real time. Replaying a controller on logged inputs cannot measure downstream physical effects.
-- **Source location** §§3–4, Tables 4–5, Fig. 8. replay.py 37–102
-- **Next check** Charge for waiting, then compare how often the first action is issued.
-
-### [Multivac-RSI](https://arxiv.org/html/2612.39353v1#S3.SS4.p1.fig1) · A · L3
-
-A shared experiment service separates candidate changes from a reserved final test.
-
-- **Evidence** In 12 rounds on a RoboCasa365 subset the system collected 406 demonstrations and changed SmolVLA weights with a fixed harness. The selected candidate reached 12.5% on development and 8.3% on the final test.
-- **Compare** RoboAgentLab (2611.39431)
-- **Limits** The published configuration separates validation and test. Actual trial counts and a budget-matched control remain unclear.
-- **Source location** §§2.1–2.3, 3.4, Tables 7–8. RoboCasa VLA configuration 210–231
-- **Next check** Compare a fixed search procedure with a revisable one on the same sealed tasks.
-
-### [The Harness](https://arxiv.org/html/2612.39739v1#S4.T10) · A · L3
-
-Tests the same idea from weak and strong starting systems.
-
-- **Evidence** One note raised a weakened agent from 25.4 to 40.8 points on 20 unseen layouts. A separate library for the full agent moved 37.4 to 37.6 on 35 layouts, helping five and hurting seven.
-- **Compare** TouchICL (2612.37035)
-- **Limits** Different panels and starting agents. The repository uses a configurable acceptance rule. These are scores, not success rates.
-- **Source location** §4.6, Table 10, App. O. self_improve.py 95–149, 228–249
-- **Next check** Rerun both libraries from the strong baseline on the same held-out panel.
+- **Evidence** Over 500 RoboTwin 2.0 episodes with Opus 5.5, ORA averaged 85.0% success and 12.7 minutes, WorldRUA 90.6% and 8.0 minutes. The code restores the local scene after rehearsal and limits execution to a verified prefix.
+- **Compare** MXI SimWorld (2612.04911)
+- **Limits** Partial geometry and intended contacts cannot certify full dynamics. Hardware completion without intervention was 8/12 versus 5/12.
+- **Source location** §§3.2–3.5, 4.2–4.3, Tables 2–3, Apps C, E–F. Runtime program.py 27–83
+- **Next check** Count wrong approvals and unnecessary stops before and after a fresh view.
 
 ### [DeployBench (Factory)](https://robotdeploybench.org/protocol.html#scoring) · A · L3
 
@@ -2165,16 +2536,6 @@ Order success, retained output and productivity answer different questions. The 
 - **Source location** YAM-5 /9 · Setup, Time limits, Scoring, Scope · 165 replay rows · protocol.py 21–124 · audit/deploybench-results.txt
 - **Next check** Freeze the rules and interface. Test new arrival sequences under both clocks and track gains, reversals, recoveries and interventions.
 
-### [Leap OS Preview](https://worldleap-ai.github.io/Leap-OS-Preview/#workflow) · A · L3
-
-Replaying one saved lift isolates a routing decision. Whole trials then test everything needed to reach and use that state.
-
-- **Evidence** Calibration notes report 95.7% cup hangs at a 60 mm detour threshold on saved lifts. Recounting the three seeds gives 64/75 complete standard episodes and 50/75 randomized episodes.
-- **Compare** TensorOrbit (tensororbit)
-- **Limits** The saved-lift sweep has a different denominator. Only the frozen program runs online. Hardware evidence is a demonstration.
-- **Source location** Report §§2–5, limits. Hang Mugs route lines 12–31, 103–143. RoboDojo summary rows 35–36
-- **Next check** Test on unseen racks and report failures before the lift separately.
-
 ### [RoboDeploy-0](https://www.midcentury.xyz/blog/robodeploy-0#comparing-llm-agents-across-environments) · A · L3
 
 Matching hardware to paused and running simulations exposes how aggregate fit, cell errors and deployment rankings differ.
@@ -2185,15 +2546,25 @@ Matching hardware to paused and running simulations exposes how aggregate fit, c
 - **Source location** How we tested · Results · Comparing LLM Agents across environments · Comparing the two simulation clocks · audit/robodeploy-results.txt
 - **Next check** Publish trial counts and missing outcomes. Validate model choices for each workstation on hardware.
 
-### [TensorAxiom](https://research.tensorworld.com/blog/tensoraxiom?lang=en#applications-industry-level-precision) · A · L3
+### [RUA-Arena](https://arxiv.org/html/2612.37516v2#A4.T1) · A · L3
 
-A shared model predicts physical fields after task-specific tuning. The released scores let us separate accuracy on a field from the utility of a learned robot simulator.
+Practice effects diverge by embodiment within an ablation limited to one model and six task families.
 
-- **Evidence** Recomputing 30 rows gives the lowest relative L2 error to TensorAxiom on every task. The median reduction from scratch is 39.3% across tasks. PET-Grasp measures stress in a bottle, RoboCFD-4D measures fluid velocity.
-- **Compare** Metamorphysics (2612.29337)
-- **Limits** These are published task summaries. TensorWorld names a connection to TensorOrbit without specifying the interface or isolating its effect on control.
-- **Source location** §§3.2–3.3, 4.2–4.3, 5.2–5.3, 6.2 · benchmarks JSON
-- **Next check** Hold the controller fixed and track how field errors change predictions of grip, slip and release on hardware.
+- **Evidence** The authors added 546 ablation evaluations. Across six task families and 36 held-out conditions using GPT-6.3 Astra, the stateless baseline passed four. Raising the practice cap from zero to six per family raised EmbodiedEvo from 16 to 22 passes and RPent from 14 to 23. Recounting EmbodiedEvo by family gives 13/18 to 11/18 single-arm versus 3/18 to 11/18 bimanual.
+- **Compare** RoboRSIBench (2612.25122)
+- **Limits** Standard Astra episodes allowed 35 end-effector commands and 720 seconds. Practice could stop early. The panel covered one model and 6 of 30 families with one layout per condition. Development compute differed. This cannot establish universal transfer or recursive improvement.
+- **Source location** §§3–5, Table D.1 and paired practice exports
+- **Next check** Repeat independent practice and freezing on 278 reserved instances, reporting arm-specific regressions, development cost, test-time writes and retry permissions.
+
+### [TensorOrbit](https://research.tensorworld.com/blog/tensororbit?lang=en#policy-evolution-follow-the-learning-process) · A · L3
+
+Learned simulation supports program development with promising hardware outcomes. Trial budgets and complete revision histories remain unavailable.
+
+- **Evidence** Within each trial the program acts on predicted camera views. Across trials Astra edits the program. Over 10 tasks with 10 layouts each, the authors report 85% physical success after developing in TensorOrbit, 47% after reconstructed simulation, 88% after real practice and 97% for online execution.
+- **Compare** ACE-CaP-0 (2611.16872)
+- **Limits** We inspected selected replays and action files. The report omits the complete edit history, trial budgets and paired hardware outcomes. A successful replay still shows a distorted bin rim.
+- **Source location** §§2.1–3.4, 4.2, 5.1 · zipper and tissue replay records · four learning conditions
+- **Next check** Run the previous and revised programs on the same unseen starts in both worlds. Count fixes and regressions separately.
 
 ## This update
 
@@ -2202,35 +2573,35 @@ Counts include added and revised nodes. A paper and its attached resources share
 ### Papers · 43
 
 - Added · A · L3 · [FOCUS](https://arxiv.org/abs/2612.29411v2)
-- Added · B · L2 · [Human2Sim · Persim Labs](https://persimlabs.ai/blog/announcement/)
-- Added · B · L2 · [AgenticTask](https://arxiv.org/abs/2611.26046v3)
-- Added · B · L2 · [AutoRSR](https://arxiv.org/abs/2610.20336v1)
+- Added · C · L2 · [Human2Sim · Persim Labs](https://persimlabs.ai/blog/announcement/)
+- Added · A · L2 · [AgenticTask](https://arxiv.org/abs/2611.26046v3)
+- Added · A · L2 · [AutoRSR](https://arxiv.org/abs/2610.20336v1)
 - Added · B · L2 · [WorldContact](https://arxiv.org/abs/2609.19600v1)
-- Added · A · L3 · [MMPF](https://arxiv.org/abs/2608.07895v1)
-- Added · A · L2 · [NEEDLEWORK](https://arxiv.org/abs/2610.02339v2)
-- Added · A · L2 · [CTR](https://arxiv.org/abs/2610.26507v3)
+- Added · B · L3 · [MMPF](https://arxiv.org/abs/2608.07895v1)
+- Added · B · L2 · [NEEDLEWORK](https://arxiv.org/abs/2610.02339v2)
+- Added · B · L2 · [CTR](https://arxiv.org/abs/2610.26507v3)
 - Added · B · L2 · [Robot epiplexity](https://arxiv.org/abs/2612.31631v1)
 - Added · A · L3 · [Targeted Trajectory Repair](https://arxiv.org/abs/2612.32777v1)
 - Added · A · L2 · [STAIR](https://arxiv.org/abs/2606.15587v3)
 - Added · B · L2 · [PVD](https://arxiv.org/abs/2612.27871v1)
-- Added · B · L2 · [Phase-Frame-Object](https://arxiv.org/abs/2612.29549v1)
+- Added · A · L2 · [Phase-Frame-Object](https://arxiv.org/abs/2612.29549v1)
 - Added · B · L2 · [DemoShift-Bench](https://arxiv.org/abs/2612.08887v1)
 - Added · B · L2 · [ReCycle](https://arxiv.org/abs/2612.38769v1)
 - Added · A · L2 · [The Illusion of Success](https://arxiv.org/abs/2612.10781v1)
 - Added · A · L2 · [Hidden Variables in Robot Data](https://arxiv.org/abs/2611.22388v1)
-- Added · A · L3 · [RAIL](https://arxiv.org/abs/2611.12251v1)
-- Added · A · L2 · [POGD](https://arxiv.org/abs/2612.19612v1)
+- Added · B · L3 · [RAIL](https://arxiv.org/abs/2611.12251v1)
+- Added · B · L2 · [POGD](https://arxiv.org/abs/2612.19612v1)
 - Added · A · L3 · [CAST](https://arxiv.org/abs/2612.01738v1)
 - Added · A · L2 · [Replay Consistency](https://arxiv.org/abs/2612.08489v1)
 - Added · A · L2 · [DiscoDemo](https://arxiv.org/abs/2610.32093v1)
 - Added · B · L2 · [CFNBC](https://arxiv.org/abs/2607.27261v1)
 - Added · A · L2 · [Hidden force regimes](https://arxiv.org/abs/2612.32913v1)
-- Added · A · L2 · [GUILD](https://arxiv.org/abs/2611.05368v1)
-- Added · A · L2 · [FourSight](https://arxiv.org/abs/2612.25992v1)
+- Added · B · L2 · [GUILD](https://arxiv.org/abs/2611.05368v1)
+- Added · B · L2 · [FourSight](https://arxiv.org/abs/2612.25992v1)
 - Added · B · L2 · [ADAPT](https://arxiv.org/abs/2612.13296v1)
 - Added · B · L2 · [DemInf](https://arxiv.org/abs/2502.08623v3)
 - Added · A · L2 · [Demo-SCORE](https://arxiv.org/abs/2503.03707v2)
-- Added · A · L2 · [CUPID](https://arxiv.org/abs/2506.19121v2)
+- Added · B · L2 · [CUPID](https://arxiv.org/abs/2506.19121v2)
 - Added · B · L3 · [DataMIL](https://arxiv.org/abs/2505.09603v2)
 - Added · B · L2 · [PICKER](https://arxiv.org/abs/2611.30099v2)
 - Added · B · L2 · [Quality over Quantity](https://arxiv.org/abs/2603.09056v1)
@@ -2238,7 +2609,7 @@ Counts include added and revised nodes. A paper and its attached resources share
 - Added · B · L2 · [Structural defect audit](https://arxiv.org/abs/2606.05588v1)
 - Added · B · L3 · [Curation metric audit](https://arxiv.org/abs/2606.10229v1)
 - Added · B · L2 · [RINSE](https://arxiv.org/abs/2604.23000v1)
-- Added · A · L3 · [Smoothness audit](https://arxiv.org/abs/2610.17427v1)
+- Added · B · L3 · [Smoothness audit](https://arxiv.org/abs/2610.17427v1)
 - Added · B · L3 · [Push2D quality study](https://github.com/imjbassi/demo-quality-robustness/blob/56b60669833433a036cc016f2e2515777878fcb4/paper.pdf)
 - Added · B · L2 · [Beyond Success](https://arxiv.org/abs/2611.35578v1)
 - Added · B · L2 · [SIEVE](https://arxiv.org/abs/2607.06442v1)

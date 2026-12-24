@@ -20,9 +20,11 @@ From 01:26 to 01:37 UTC+8 on 25 December we checked public sources, including [e
 
 The [GitHub list](repositories.tsv) has 79 distinct repositories from up to 60 results per query sorted by recent updates. GH1 queried `"demonstration curation" "robot" in:readme`, GH2 queried `"data curation" "imitation learning" in:description` and GH3 queried `"demonstration quality" "robot" in:readme`. GH2 returned zero results. A directory hit alone is insufficient for inclusion. Patch Your Policy remains an existing code record. The [Curated-VLA log](https://github.com/imjbassi/curated-vla/blob/7661164b95f6bb026b752db240036bcda41e39b9/docs/phase3_log.md) did not establish a curated-versus-random student gain. The RoboPAD poster and the smoothness audit are one study. GFC changes the generative model's corruption process, so we left it outside this comparison of demonstration quality.
 
-## Grades and graph
+## Grades and graph at intake
 
-The new priorities are 19 A, 22 B and one C. The [25 earlier papers reassessed today](../../reassessments.tsv) retain their grades. Five already had a FOCUS review this morning. Their entries combine all triggers and preserve earlier reasoning. FOCUS remains A/L3. Its student-input diagnostic complements active observation, physical replay and failure recovery. Its authors did not establish that filtering improves agent-generated data.
+The [later collection review](../scope/README.md) reassesses these papers. Counts in this section describe the [intake release](https://github.com/lylechan42/Robot-Agent-Atlas/tree/a6ee2859791f40a7515885067551082e62500b31).
+
+The new priorities are 19 A, 22 B and one C. The [25 earlier papers reassessed today](https://github.com/lylechan42/Robot-Agent-Atlas/blob/a6ee2859791f40a7515885067551082e62500b31/updates/2026-12-25/reassessments.tsv) retain their grades. Five already had a FOCUS review this morning. Their entries combine all triggers and preserve earlier reasoning. FOCUS remains A/L3. Its student-input diagnostic complements active observation, physical replay and failure recovery. Its authors did not establish that filtering improves agent-generated data.
 
 The reading budgets remain exceeded at 34 S, 171 A and 271 B. Keep the comparisons that change which evidence to collect. For example, timestamp edits, missing sensor cues, load variation and behavior coverage require different interventions. Single-task audits and offline proxies carry narrower claims. The [impact table](../../impact.tsv) records the alternatives considered. No single addition establishes a new direction across tasks and deployments.
 

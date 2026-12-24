@@ -154,6 +154,43 @@ class ReassessmentTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'lacks a trigger'):
             audit_updates(later, self.history).check()
 
+    def test_portfolio_includes_intake_without_rewriting_its_first_grade(self):
+        self.peers['d'] = 'a'
+        self.edition()
+        new = self.snapshot(self.day, {'d': 'added'})
+        self.decide(self.day, 'd', 'B')
+        self.decide(self.day, 'd', 'A', 'regrade')
+        with self.assertRaisesRegex(ValueError, 'requires intake'):
+            audit_updates(new, self.history).check()
+        write_rows(new/'impact.tsv', SCOPE, [
+            dict(trigger_id='@scope', related_ids='a b c d', rationale='Full review')])
+        rows = self.prepare(new)
+        self.assertEqual(rows['d']['before'], 'B')
+        self.complete(new, rows, {'d': 'A'})
+        audit = audit_updates(new, self.history)
+        audit.check()
+        self.assertEqual(audit.current['a']['triggers'], '@scope d')
+        self.assertEqual(audit.localized('zh', {})['d']['history'][0]['triggers'][0]['name'], '全库复评')
+        self.assertEqual(audit.localized('en', {})['d']['history'][0]['after'], 'A')
+        self.prepare(new, {'@scope': 'a b d'})
+        with self.assertRaisesRegex(ValueError, 'Missing direct links to c'):
+            audit_updates(new, self.history).check()
+
+    def test_portfolio_is_closed_to_later_intake(self):
+        self.peers['d'] = 'a'
+        self.edition()
+        new = self.snapshot(self.day, {'d': 'added'})
+        self.decide(self.day, 'd', 'B')
+        write_rows(new/'impact.tsv', SCOPE, [
+            dict(trigger_id='@scope', related_ids='a b c', rationale='Earlier full review')])
+        rows = self.prepare(new)
+        self.assertEqual(set(rows), {'a', 'b', 'c'})
+        self.complete(new, rows)
+        audit_updates(new, self.history).check()
+        self.decide(self.day, 'd', 'B', 'regrade')
+        with self.assertRaisesRegex(ValueError, 'different initial adoption'):
+            audit_updates(new, self.history)
+
     def test_monthly_and_history_persist_without_repeating(self):
         new = self.snapshot('2027-01-08', {})
         rows = self.prepare(new, {'@monthly':'a c'})

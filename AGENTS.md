@@ -26,6 +26,8 @@ Record verification separately for the claim under review. L0 means a search hit
 4. Run `python3 scripts/review.py --prepare --write`. Complete `impact.tsv`. Check both directions of comparisons, resource links and parent works across both snapshots, including a revised paper itself. Look across communities and lower grades for alternatives, replications and counterexamples. Topic matches and citations are leads. Explain each inclusion or absence of related work in `rationale`. Separate `related_ids` with spaces.
 5. The first update of a calendar month adds `@monthly`. Recheck every S paper, possible promotions from A, and areas with substantial change. Record the selections in the impact table.
 6. Run the preparation command again. Review each affected paper once in `reassessments.tsv`, combining all trigger IDs. Supply the date, grades before and after, English and Chinese reasons, a source and a locator. Explain unchanged grades too. Append a new adoption and update the edition for a grade change. Keep the current grade if evidence conflicts and record the test that could resolve it.
+   For an explicit full-library review, add an `@scope` row to `impact.tsv` listing every previously rated study and any studies already adopted that day. Keep this list fixed for later intake. Use `adopt` for changes to earlier batches. If the review changes a first adoption from the same day, append one `regrade` row with the new grade and both the comparison and evidence fields. The original adoption remains in the ledger. Record the transition in the same reassessment table.
+
 7. Build and verify from the repository root.
 
 ```sh

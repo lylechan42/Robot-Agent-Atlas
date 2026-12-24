@@ -1566,7 +1566,7 @@
       "id": "2611.36808",
       "name": "PCW",
       "t": "Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents",
-      "note": "Fault injection tested agent-written checks on six LIBERO-Pro tasks with matched disturbances, raising success from 69% to 80% during action and from 11% to 29% when a confirmed subgoal was undone.",
+      "note": "After a confirmed subgoal is disrupted on six LIBERO-Pro tasks, success is 11% for the baseline, 14% for PCW with runtime predictions disabled and 29% with them enabled. For disruptions during execution, baseline and PCW score 69% and 80%.",
       "k": "Failure diagnosis and recovery",
       "o": [
         2,
@@ -3485,7 +3485,7 @@
       "id": "2612.12448",
       "name": "Kinex",
       "t": "Kinex: One Self-Improving Agent for Every Robot",
-      "note": "With a shared world clock, a simulation-selected standalone program matched interactive Kinex at 3/3 YAM bowl layouts and cut mean wall time from 217.0 to 69.3 s.",
+      "note": "All four new models benefit from a frozen Opus library. Astra moves from 41% to 82% on RoboCasa. In separate YAM stacking tests both modes finish 3/3, with elapsed time falling from 217.0 to 69.3 seconds for the standalone program.",
       "k": "Self-improving skills",
       "o": [
         21
@@ -4331,7 +4331,7 @@
       "id": "2612.17072",
       "name": "OpenSauce",
       "t": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-      "note": "Separating skills from adapters raised mean success from 41.1% to 93.3% on nine simulation pairs and cut adaptation time 33.5%.",
+      "note": "Source skills raised mean success from 41.1% to 93.3% on nine simulation pairs. With one reference across 23 RLBench tasks, the recalculated task mean fell from 80.92% to 78.55%.",
       "k": "Self-improving skills",
       "o": [
         1,
@@ -4350,12 +4350,17 @@
         "catalog"
       ],
       "urls": [
-        "https://arxiv.org/abs/2612.17072"
+        "https://arxiv.org/abs/2612.17072",
+        "https://arxiv.org/html/2612.17072v2#S4.T7",
+        "https://robot-opensauce.com/downloads/environment/mcp/index.json",
+        "https://robot-opensauce.com/docs.html?guide=skill-deployment&doc=en",
+        "https://robot-opensauce.com/skill.html?id=OS-000111&v=1.0.0"
       ],
       "alias": [
         "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills (OpenSauce)"
       ],
-      "resources": []
+      "resources": [],
+      "report": "updates/2026-12-25/opensauce"
     },
     {
       "id": "2612.17172",
@@ -7196,7 +7201,7 @@
       "id": "2612.28879",
       "name": "Native-RUA",
       "t": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-      "note": "Keeping errors as context while masking them from imitation increased LIBERO-Long success from 67% to 72% and LIBERO-PRO from 62.8% to 63.1%.",
+      "note": "The sandbox maintains 3D anchors across turns within a task. The RGB-only 9B model reached 70.8% clean and 55.6% randomized across 50 RoboTwin tasks.",
       "k": "Robot reinforcement learning",
       "o": [
         2,
@@ -13464,7 +13469,7 @@
         "https://arxiv.org/abs/2611.39816"
       ],
       "alias": [],
-      "note": "The agent edits control or gripper design. Across 29 tasks the median time reduction from first to fastest success was 22%.",
+      "note": "The agent can edit the controller or gripper. Across 29 tasks solved at least twice, control steps fell by a median 22% from the first to the shortest successful attempt.",
       "date": "2026.11.29",
       "resources": [
         [
@@ -37378,7 +37383,7 @@
       "k": "代码控制"
     },
     "2611.36808": {
-      "note": "用故障注入检验智能体生成的状态判断，六项 LIBERO-Pro 同种子扰动下，启用通过验证的检查使操作中扰动成功率从 69% 升至 80%，确认后再破坏子目标时从 11% 升至 29%。",
+      "note": "六项 LIBERO-Pro 中，子目标确认后再被破坏，基线成功率 11%，同一套 PCW 程序关闭运行时预测为 14%，启用后为 29%。操作中扰动则由基线的 69% 升至 80%。",
       "k": "失败诊断与恢复"
     },
     "2611.37041": {
@@ -37877,7 +37882,7 @@
       "k": "预演与修复"
     },
     "2612.12448": {
-      "note": "统一世界时钟后将仿真中筛选的独立程序部署到 YAM，叠碗三种布局与交互版均成功 3/3，平均墙钟时间从 217.0 秒降至 69.3 秒。",
+      "note": "将 Opus 开发的技能库冻结后交给四个新模型，均有收益。RoboCasa 上 Astra 的成功率从 41% 升至 82%。另测 YAM 叠碗，两种执行方式各成功 3/3，独立程序的墙钟耗时从 217.0 秒降至 69.3 秒。",
       "k": "技能自演化"
     },
     "2612.12633": {
@@ -38077,7 +38082,7 @@
       "k": "蒸馏与纠错"
     },
     "2612.17072": {
-      "note": "将任务技能与本体适配层分离。九对仿真到仿真任务提供源技能后，平均成功率从 41.1% 到 93.3%，适配时间少 33.5%。",
+      "note": "九对仿真任务中，提供源技能后平均成功率从 41.1% 升至 93.3%。另一组把一份技能用于 23 项 RLBench 任务，按任务等权复算从 80.92% 降到 78.55%。",
       "k": "技能自演化"
     },
     "2612.17172": {
@@ -38831,7 +38836,7 @@
       ]
     },
     "2612.28879": {
-      "note": "保留错误上下文，训练时屏蔽错误动作，只模仿后续修正。与全轮监督相比，LIBERO-Long 从 67% 升至 72%，LIBERO-PRO 从 62.8% 升至 63.1%。",
+      "note": "同一任务内，沙箱在多轮交互间保留三维锚点，9B 模型只用 RGB，在 RoboTwin 2.0 五十项干净与随机场景分别为 70.8%、55.6%。",
       "k": "机器人强化学习",
       "status": "晚间调研",
       "parts": [
@@ -41651,7 +41656,7 @@
     },
     "2611.39816": {
       "k": "记忆与演化",
-      "note": "Agent 可改控制器或夹爪。29 个任务首次成功到最快成功的用时降幅中位数为 22%。",
+      "note": "智能体可以改控制器或夹爪。在至少两次成功的 29 项任务中，以首次成功为基线，最短成功尝试的控制步数降幅中位数为 22%。",
       "resources": [
         [
           316,

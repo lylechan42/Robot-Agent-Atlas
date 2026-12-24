@@ -35,3 +35,4 @@ snapshot	node_id	significance	significance_en
 2026-12-25	2612.01738	把目标域回放有效性和行为覆盖的边际价值放在同一组下游策略实验中比较。	Tests target replay validity and behavior coverage separately and together in a matched student experiment.
 2026-12-25	2610.38221	用同一批训练种子，检查评测规则能否改变数据筛选结论。	Reuses the same training seeds to check whether evaluation choices change the conclusion about filtering.
 2026-12-25	2612.32777	把失败轨迹中用于定位问题的部分和适合学生模仿的部分分开。	Separates the prefix that locates a failure from the suffix suitable for imitation.
+2026-12-25	2612.17072	将技能经验与平台接口分开交付，并对照一份技能跨任务复用产生的负迁移。	It separates the experience supplied to the developer from the target interface and documents negative transfer when one reference is reused broadly.

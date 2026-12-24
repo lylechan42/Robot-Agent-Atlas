@@ -1,0 +1,9 @@
+environment	review_date	verified_source_files	tools	matched	profiles	native_simulator_exercised	complete_skill_episode_rerun	external_perception_inference_tested	fresh_host_installation_tested	sha256	url
+robocasa	2026-12-13	22	54	8	8	1	0	0	0	de04f5ab5b260e2a9fcaf1da17a1883757eb67671d9717daa1f510c9432e9b09	https://robot-opensauce.com/downloads/environment/mcp/robocasa-environment-mcp-V1.0.zip
+rlbench	2026-12-13	18	30	8	8	1	0	0	0	aa2af0aaf55ea9c090388c99a8affa052c64b852580f00d051ffd2c9fb2bb747	https://robot-opensauce.com/downloads/environment/mcp/rlbench-environment-mcp-V1.0.zip
+robodojo	2026-12-13	31	29	8	8	1	0	0	0	d182c3dc64e9ad84649f50dc9b19aed3f009c39855f77eb776544aeb4eec564a	https://robot-opensauce.com/downloads/environment/mcp/robodojo-environment-mcp-V1.0.zip
+robosuite	2026-12-13	12	30	8	8	1	0	0	0	9ecb0b937c4a07e84f29d6ee500cc56e5bfea5de2623d3bcbd1c0305eab1aef9	https://robot-opensauce.com/downloads/environment/mcp/robosuite-environment-mcp-V1.0.zip
+libero	2026-12-13	13	37	8	8	1	1	0	0	128d38f18dce096edf015efb1cea6d0a751c41004c888fdc06c8ef00ded88bc2	https://robot-opensauce.com/downloads/environment/mcp/libero-environment-mcp-V1.0.zip
+maniskill	2026-12-13	13	25	8	8	1	0	0	0	e78374e3d556d3494a04855b9f46d671d129eb57414de90d64c8ed33f79f7029	https://robot-opensauce.com/downloads/environment/mcp/maniskill-environment-mcp-V1.0.zip
+metaworld	2026-12-13	16	25	2	8	1	0	0	0	dec9b23a586e085a8e0f8f5e598306798a8b2d24022133b7bb18b188177354bc	https://robot-opensauce.com/downloads/environment/mcp/metaworld-environment-mcp-V1.0.zip
+robotwin	2026-12-13	13	27	8	8	1	0	0	0	c81c13cc3beac106e149a3cf51266fd9e6baee57b21513d50b63c4ff1844542f	https://robot-opensauce.com/downloads/environment/mcp/robotwin-environment-mcp-V1.0.zip
