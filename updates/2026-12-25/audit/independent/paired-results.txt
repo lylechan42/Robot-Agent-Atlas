@@ -1,0 +1,61 @@
+SkydivetoLab point original versus fixed replay Counter({(False, False): 33, (True, True): 20, (False, True): 1})
+SkydivetoLab label original versus fixed replay Counter({(False, False): 21, (True, True): 17, (True, False): 16})
+Guided cap removal, trials, first open, wins False 36 9 0
+Guided cap removal, trials, first open, wins True 36 36 26
+Goal-only coordinate mismatches 174 674
+Simple-RUA training pool by probe flag Counter({False: 1680, True: 80}) held out Counter({11: 40, 12: 40, 13: 40, 14: 40, 15: 40, 16: 40})
+RoboLumine and OpenVLA combined 300 186 15
+RoboLumine and OpenVLA gain 300 176 217
+RoboLumine and OpenVLA native 1500 1098 1127
+RoboLumine and OpenVLA recovery 100 72 41
+RoboLumine and OpenVLA timed 300 139 8
+RoboLumine and OpenVLA yaw_m30 1500 1056 45
+RoboLumine and OpenVLA yaw_p30 1500 1069 77
+After confirmed drop robolumine 83 70
+After confirmed drop openvla 75 41
+Both dropped 64 Counter({('1', '1'): 31, ('1', '0'): 23, ('0', '1'): 5, ('0', '0'): 5})
+AgentDexter by task and total, HexaShell, Pure AGP, no planner and full [[10, 9, 10, 10], [5, 10, 10, 10], [0, 0, 0, 5], [15, 19, 20, 25]]
+RT-AgentBench rows and episodes 177 3540
+On time by shift 350 {'250': 20, '350': 20, '450': 6, '550': 6, '650': 6, '750': 0, '850': 0} 58
+On time by shift 500 {'250': 11, '350': 11, '450': 11, '550': 0, '650': 0, '750': 0, '850': 0} 33
+IEEF opening threshold 0.15 73 planned=applied 66
+IEEF opening threshold 0.2 71 planned=applied 64
+IEEF tasks, score, calls official_baseline 8 21.875 542
+IEEF tasks, score, calls IEEF 8 76.875 823
+LIBERO-Safety level, safe success and violations Counter({('L2', 'True', 'False'): 158, ('L0', 'True', 'False'): 132, ('L0', 'False', 'False'): 40, ('L2', 'False', 'False'): 38, ('L0', 'False', 'True'): 7, ('L2', 'False', 'True'): 4})
+LIBERO-Safety level, safe success and violations Counter({('L0_development', 'True', 'False'): 200, ('L2', 'True', 'False'): 166, ('L0_heldout', 'True', 'False'): 116, ('L2', 'False', 'False'): 28, ('L0_heldout', 'False', 'False'): 27, ('L0_heldout', 'False', 'True'): 7, ('L2', 'False', 'True'): 6})
+Changed by task Counter({('microwave', ('False', 'False'), ('True', 'False')): 8, ('human_bowl', ('False', 'False'), ('False', 'True')): 2, ('human_bowl', ('False', 'False'), ('True', 'False')): 2, ('book', ('True', 'False'), ('False', 'False')): 1, ('human_bowl', ('True', 'False'), ('False', 'False')): 1})
+C17 reconstructed and reported contact counts and F1 full sim 136 140 0.96324 0.96377
+C17 reconstructed and reported contact counts and F1 full object 136 140 0.96324 0.96377
+Carried frames 1 25
+Carried frames 2 31
+C17 reconstructed and reported contact counts and F1 nocontact sim 132 132 0.97015 0.97015
+C17 reconstructed and reported contact counts and F1 nocontact object 0 0 0.0 0.0
+Carried frames 1 0
+Carried frames 2 0
+C17 perturbation outcomes Counter({'1': 212, '0': 77})
+Qwen4 pm-main locked layouts, total, by 10s, by 12s, holds, wrong lifts 32 256 120 171 147 30
+Qwen4 pm-main old layouts, total, by 10s, by 12s, holds, wrong lifts 32 256 101 139 119 30
+Qwen4 pm-main wait layouts, total, by 10s, by 12s, holds, wrong lifts 32 256 46 105 90 18
+Qwen4 cv-A early layouts, total, by 10s, by 12s, holds, wrong lifts 24 192 95 111 95 35
+Qwen4 cv-A locked layouts, total, by 10s, by 12s, holds, wrong lifts 24 192 69 102 85 45
+Qwen4 cv-A wait layouts, total, by 10s, by 12s, holds, wrong lifts 24 192 53 114 98 10
+Qwen4 accelerated identical 12s and 20s 132 110 114
+Qwen4 accelerated exchange 12s and 20s 132 88 112
+Qwen4 plain identical 12s and 20s 132 92 121
+Qwen4 plain exchange 12s and 20s 132 118 122
+Embodied Bench tasks, accepted, disagreement, literal pass 178 8448 1115 7333
+Embodied Bench tasks, accepted, disagreement, literal pass 178 8899 1499 7400
+Embodied Bench tasks, accepted, disagreement, literal pass 610 30011 8690 21321
+Height-only attempts 489 Counter({'unstable': 254, 'no_bracket': 178, 'placement': 30, 'unsupported': 26, 'goal': 1})
+Embodied Bench original Counter({'timeout': 32987, 'success': 28007, 'passive_settle': 4, 'passive_reset': 2}) screened 13251
+Screened per policy Counter({'pi05': 6995, 'pi0': 6256})
+Successes with entry penetration over 5 mm 9414
+Over 100 kN [(('pro_goal_03', 0, 38, 'pi0'), 'success')]
+Embodied Bench reference Counter({'timeout': 32543, 'success': 27479, 'rejected': 978}) screened 24981
+Screened per policy Counter({'pi05': 13413, 'pi0': 11568})
+Successes with entry penetration over 5 mm 0
+Over 100 kN [(('pro_goal_03', 0, 10, 'pi0'), 'success'), (('pro_goal_03', 0, 37, 'pi05'), 'success')]
+Original wins on rejected starts 158
+Among accepted starts Counter({(False, False): 28291, (True, True): 23597, (True, False): 4252, (False, True): 3882})
+Screened wins by upstream predicate agreement Counter({True: 17916, False: 7065})

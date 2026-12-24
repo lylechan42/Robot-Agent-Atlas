@@ -1,0 +1,42 @@
+Cockpit no_exp {'physical_success': 5, 'macro_calls': 0, 'object_crushed': 1, 'api_steps': 171, 'sim_steps': 171} at or over limit 2
+Cockpit with_exp {'physical_success': 6, 'macro_calls': 6, 'object_crushed': 0, 'api_steps': 122, 'sim_steps': 158} at or over limit 0
+OpenRobotHarness 578 success counts by task Counter({5: 104, 4: 12, 2: 2, 3: 2}) raw 95.54 native 98.45 overridden 19 median sim s 19.4 median wall s 1367.3 median ratio 66.25
+STACK full 12 {'task_success': 11, 'manual_reset': 1, 'skill_calls_total': 41} cold 11 {'task_success': 10} max prompts 8
+STACK no_skill_reuse 12 {'task_success': 6, 'manual_reset': 9, 'skill_calls_total': 0} cold 12 {'task_success': 6} max prompts 8
+SE3 77.55 58 Counter({(True, 'policy_completed'): 56, (False, 'policy_completed'): 39, (False, 'timeout'): 3, (True, 'timeout'): 2}) camera gaps 5 hours 22.93
+ROBODOJO-REAL-03 10 42.5 0
+ROBODOJO-REAL-05 10 51.0 2
+ROBODOJO-REAL-13 10 95.5 9
+ROBODOJO-REAL-17 10 100.0 10
+ROBODOJO-REAL-20 10 66.5 5
+ROBODOJO-REAL-21 10 87.5 7
+ROBODOJO-REAL-28 10 85.0 7
+ROBODOJO-REAL-34 10 53.5 0
+ROBODOJO-REAL-35 10 100.0 10
+ROBODOJO-REAL-39 10 94.0 8
+AirDive diff original 40 {'native': 29, 'retried': 0, 'all_predicates': 24, 'additional_images': 0}
+AirDive diff visual 40 {'native': 29, 'retried': 0, 'all_predicates': 24, 'additional_images': 80}
+AirDive diff proprio 40 {'native': 9, 'retried': 29, 'all_predicates': 5, 'additional_images': 0}
+AirDive diff sham 40 {'native': 9, 'retried': 29, 'all_predicates': 5, 'additional_images': 0}
+rescued 0 lost 20
+AirDive control original 31 {'native': 30, 'retried': 0, 'all_predicates': 23, 'additional_images': 0}
+AirDive control visual 31 {'native': 30, 'retried': 0, 'all_predicates': 23, 'additional_images': 0}
+AirDive control proprio 31 {'native': 30, 'retried': 0, 'all_predicates': 23, 'additional_images': 0}
+AirDive control sham 31 {'native': 30, 'retried': 0, 'all_predicates': 23, 'additional_images': 0}
+rescued 0 lost 0
+AirDive forced review 220 {'success': 0, 'retry': 0}
+AirDive forced review 300 {'success': 0, 'retry': 0}
+AirDive forced feedback 220 {'success': 1, 'retry': 2}
+AirDive forced feedback 300 {'success': 2, 'retry': 2}
+AirDive library 1 29 {'same_commands': 5, 'base_success': 2, 'expanded_success': 25, 'expanded_closed_place': 5}
+AirDive library 0 61 {'same_commands': 61, 'base_success': 26, 'expanded_success': 26, 'expanded_closed_place': 2}
+KARD-Uni Lite 1407 out of 1700 pooled 82.76 macro 83.69
+Skydive-JSON {'steps': 5039, 'hold': 3833, 'passed': 2, 'invites': 136, 'decisions': 133, 'actions': 124} reply ms 688.0 frame to execution ms 1271.59 paired residual ms 555.755
+Skydive-buttons {'steps': 6541, 'hold': 5249, 'passed': 1, 'invites': 156, 'decisions': 140, 'actions': 127} reply ms 671.5 frame to execution ms 1199.45 paired residual ms 510.32
+DeepSeek-JSON {'steps': 7638, 'hold': 5818, 'passed': 0, 'invites': 205, 'decisions': 178, 'actions': 162} reply ms 1015.0 frame to execution ms 1357.185 paired residual ms 315.55
+DeepSeek-buttons {'steps': 9000, 'hold': 6381, 'passed': 0, 'invites': 243, 'decisions': 224, 'actions': 163} reply ms 882.5 frame to execution ms 1203.86 paired residual ms 333.69
+Mosi-AI serial 12 12 medians ms [2108.35, 5998.661, 6604.141, 6902.681] peak old direction mm 168.713
+Mosi-AI stream 12 12 medians ms [2107.285, 4292.202, 4396.391, 4695.851] peak old direction mm 138.7525
+first applied Counter({'stream': 12})
+twin-repeat 8 7 [7374.209500000001, 5701.8895]
+dojo-browser 16 15 [10231.7375, 8728.291000000001]

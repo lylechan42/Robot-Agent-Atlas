@@ -1,5 +1,7 @@
 # What changed in the full collection review
 
+This section records the [705-study release](https://github.com/lylechan42/Robot-Agent-Atlas/tree/c56f27aca7846b0c05036a0ec9ed2c6b2843559c). The [subsequent 44-resource review](../independent/README.md) resolved the candidates below and added 34 studies.
+
 [217 priority changes](changes.tsv) · [705 decisions in English and Chinese](../../reassessments.tsv) · [Source checks](sources.tsv) · [266 resource assessments](resources.tsv) · [OpenSauce](../../opensauce.md)
 
 The 25 December 2026 review used the [previous release](https://github.com/lylechan42/Robot-Agent-Atlas/tree/a6ee2859791f40a7515885067551082e62500b31) as its starting point. We reassessed all 705 papers and technical reports already in the collection. The set of papers, 266 resource nodes, citations, embeddings and eight research communities are unchanged.

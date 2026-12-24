@@ -1,5 +1,56 @@
 [
   {
+    "path": "2026-12-25/independent",
+    "node": "2610.07594",
+    "section": "BiGym 2.0 · AirDive · DexTutor",
+    "en": [
+      "What should a robotics sandbox measure?",
+      "Independent development runs, interventions and physical checks tell different stories about success."
+    ],
+    "zh": [
+      "机器人研发沙箱该测什么？",
+      "重复开发、干预对照和物理验收，分别能看见哪些容易遗漏的失败？"
+    ],
+    "comparison": {
+      "unit": "trials",
+      "scale": 100,
+      "values": [
+        83,
+        1,
+        1,
+        18,
+        16,
+        30
+      ],
+      "en": {
+        "title": "BiGym 2.0 · Loading cups",
+        "caption": "Three independent development sessions per model. Each frozen program runs on 100 test seeds.",
+        "lead": "The best program and the chance of developing another one are separate measurements.",
+        "labels": [
+          "Opus 1",
+          "Opus 2",
+          "Opus 3",
+          "Astra 1",
+          "Astra 2",
+          "Astra 3"
+        ]
+      },
+      "zh": {
+        "title": "BiGym 2.0 · 装杯任务",
+        "caption": "每款模型独立开发三次，每份程序冻结后测试 100 个初态。",
+        "lead": "最好的程序能完成多少次，和重新开发能否再写出这样的程序，需要分别测。",
+        "labels": [
+          "Opus 第一次",
+          "Opus 第二次",
+          "Opus 第三次",
+          "Astra 第一次",
+          "Astra 第二次",
+          "Astra 第三次"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-25/opensauce",
     "node": "2612.17072",
     "section": "OpenSauce",

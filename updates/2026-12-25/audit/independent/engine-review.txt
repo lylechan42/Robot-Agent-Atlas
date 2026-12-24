@@ -1,0 +1,51 @@
+GlideRUA gliderua_preempt RT-1 passes, replacements, stops 5 5 0
+GlideRUA gliderua_preempt RT-2 passes, replacements, stops 5 2 3
+GlideRUA gliderua_preempt RT-3 passes, replacements, stops 4 0 0
+GlideRUA specrua RT-1 passes, replacements, stops 0 0 0
+GlideRUA specrua RT-2 passes, replacements, stops 0 0 0
+GlideRUA specrua RT-3 passes, replacements, stops 0 0 0
+GlideRUA strong_only RT-1 passes, replacements, stops 0 0 0
+GlideRUA strong_only RT-2 passes, replacements, stops 0 0 0
+GlideRUA strong_only RT-3 passes, replacements, stops 0 0 0
+GlideRUA weak_only RT-1 passes, replacements, stops 0 0 0
+GlideRUA weak_only RT-2 passes, replacements, stops 0 0 0
+GlideRUA weak_only RT-3 passes, replacements, stops 0 0 0
+LIBERO seed 0 gliderua 0 of 8
+LIBERO seed 0 specrua 2 of 8
+Robota robota-sd_assets_data_curves.js PEAR steps, equivalent kH100-hours PEAR and Lite 224 4.02158 4.71191
+Robota 35-assets_data_curves.js PEAR steps, equivalent kH100-hours PEAR and Lite 291 4.69806 4.71191
+Robota implied counts in three suites of 500 [196, 150, 162] 508 33.87
+Robota implied counts in three suites of 500 [398, 439, 267] 1104 73.6
+Robota implied counts in three suites of 500 [364, 407, 320] 1091 72.73
+XR-1 over remaining budget StirVegetables-3 2400 1073 False
+XR-1 cases, program sessions 11 17
+XR-1 code and policy outcomes Counter({(True, True): 4, (False, True): 2, (True, False): 1})
+XR-1 policy steps in successful handoffs [1, 8, 21, 33, 374, 1563]
+SafeLIBERO Long 2026-12-22T03:23:57+00:00 312 trial pairs
+completion raw, filtered, added, lost 54 43 17 28
+safe completion raw, filtered, added, lost 5 10 9 4
+collision raw, filtered, added, lost 250 193 26 83
+SafeLIBERO Long 2026-12-22T03:23:57+00:00 96 trial pairs
+completion raw, filtered, added, lost 22 22 9 9
+safe completion raw, filtered, added, lost 1 4 4 1
+collision raw, filtered, added, lost 83 66 4 21
+SafeLIBERO Long 2026-12-22T16:22:00+00:00 312 trial pairs
+completion raw, filtered, added, lost 55 70 39 24
+safe completion raw, filtered, added, lost 5 15 12 2
+collision raw, filtered, added, lost 255 197 23 81
+SafeLIBERO Long 2026-12-22T16:22:00+00:00 288 trial pairs
+completion raw, filtered, added, lost 54 69 39 24
+safe completion raw, filtered, added, lost 5 15 12 2
+collision raw, filtered, added, lost 243 185 18 76
+SafeLIBERO Long 2026-12-24T18:51:55+00:00 312 trial pairs
+completion raw, filtered, added, lost 55 70 39 24
+safe completion raw, filtered, added, lost 5 15 12 2
+collision raw, filtered, added, lost 255 197 23 81
+SafeLIBERO Long 2026-12-24T18:51:55+00:00 288 trial pairs
+completion raw, filtered, added, lost 54 69 39 24
+safe completion raw, filtered, added, lost 5 15 12 2
+collision raw, filtered, added, lost 243 185 18 76
+ApxInf 41-early.md two-view latency and success counts ['54.216 ms', '35.436 ms', '94', '92']
+ApxInf 41-doc_gr00t-n1.7.md two-view latency and success counts ['54.216 ms', '35.436 ms', '94', '92']
+EmbodiInfer operators, distinct promoted runs, evaluation rounds 6 8 16
+Orin same-path means and measured saving (ms) [610.8, 515.0] 95.8

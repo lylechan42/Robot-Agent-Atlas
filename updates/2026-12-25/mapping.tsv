@@ -48,3 +48,48 @@ Smoothness audit · seed scores	smoothness-seeds	Smoothness audit · seed scores
 Push2D · controlled corruptions	push2d-seeds	Push2D · controlled corruptions	added	data	https://github.com/imjbassi/demo-quality-robustness/blob/56b60669833433a036cc016f2e2515777878fcb4/results/results.csv
 CuraEval · comparison script	curaeval-stats	CuraEval · comparison script	added	code	https://github.com/jiuyixu25/CuraEval/blob/bd94bbbd435c1ef55edfe244894e5468f3a5df2b/scripts/compare.py#L55-L93
 RAIL · encoder gradient control	rail-align	RAIL · encoder gradient control	added	code	https://github.com/meraccos/RAIL/blob/d157cbaa5c8172d56082edab6014d8ea7b228ce4/rail/models.py#L151-L175
+SkyGen latency sweep	skygen-latency-sweep	SkyGen latency sweep	added	paper	https://github.com/lllllllama/SkyGen/blob/ca17838c1ad0d1625f6918654a3026a3c9868e90/README.md#L77-L89
+RUA Sim Cockpit · Grasping	cockpit-fragile-grasp	RUA Sim Cockpit · Grasping	added	paper	https://github.com/Yizhizhii/rua-sim-cockpit/blob/8f522282f69bfe27d67fca0bfaceaba668de0b6b/docs/blind_eval_fragile_summary.json
+OpenRobotHarness · RoboLab	openrobotharness-robolab120	OpenRobotHarness · RoboLab	added	paper	https://huggingface.co/datasets/vincentzkz/openroboharness_robolab/blob/639a78dffa226bc9cda9c0a5e9b7abb51dffb890/episode_results.jsonl
+STACK · RoArm	stack-roarm	STACK · RoArm	added	paper	https://github.com/nideaspl/STACK/blob/e05b4a45d5efe567dfa664a9b206202b7e696569/task_experiment_log_full.csv
+SE3 RoboDojo Real	se3-robodojo-real-astra	SE3 RoboDojo Real	added	paper	https://huggingface.co/datasets/se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot/blob/a00b4a03a886e6a5482a06cb5258565b0d542ee7/meta/episodes/chunk-000/file-000.parquet
+OmniDive · Streaming	omnidive-streaming	OmniDive · Streaming	added	paper	https://dex-gem.ai/blog/omnidive-full-duplex-inference/#step-boundary-cancellation-full-noise-cold-replacement
+RoboDive v2 · HexaShell	robodive-v2-hexashell	RoboDive v2 · HexaShell	added	paper	https://github.com/VisionChengzhuo/robodive-v2/blob/5e2b4660894389833456bf3a14dff40891c728cf/README.md#L68-L79
+AirDive	airdive-look-again	AirDive	added	paper	https://github.com/modaxiansheng/AirDive/blob/ebd3febfe902e318a051bef63944667a312badcb/docs/paper/AirDive-TR.pdf#page=37
+RoboParty · Action timing	roboparty-pickup-timing	RoboParty · Action timing	added	paper	https://github.com/Roboparty/skydive-RUA/blob/31199fc2e7154d96ed7731cc0c96e826104120c1/docs/robodojo/timings.csv
+JevStream-RUA	mosi-spoken-corrections	JevStream-RUA	added	paper	https://github.com/Mosi-AI/JevStream-RUA/blob/7d99668a239d219d40edfdb28998cba1b15a6487/docs/data/timings.csv
+Demo2Sim2Target	demo2sim2target-plug	Demo2Sim2Target	added	paper	https://github.com/Wen-HanHsieh/agentic-real2sim2real-dex/blob/583237a6471b98412c5b2b6efff130737e4e2c70/data/site_data.json
+OpenDCAI Robodive	robodive-handover	OpenDCAI Robodive	added	paper	https://github.com/OpenDCAI/Robodive/blob/2e83e77f89ae9e2b78238479fe54f87a2a03fe10/outputs/ablation_rtc_proprio/summary.json
+X5 Tabletop audit	x5-tabletop-audit	X5 Tabletop audit	added	paper	https://github.com/by-luckk/skydive-robot-harness/blob/ecf475a40a99ffee8c6e2edd2f0bc834ea6732bb/tabletop/episodes.csv
+BiGym 2.0	2610.07594	BiGym 2.0	added	paper	https://arxiv.org/abs/2610.07594v3
+DexTutor	dextutor-study	DexTutor	added	paper	https://github.com/dextutor/dextutor.github.io/blob/6a46e6e90994a35e71c45d47964b529c8b150a2f/index.html
+Primitive simulation models	applied-primitive-simulation	Primitive simulation models	added	paper	https://www.appliedintuition.com/research-blog/primitive-simulation-models-for-contact-rich-rl
+SkydivetoLab · Paired trials	skydivetolab-report	SkydivetoLab · Paired trials	added	paper	https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/paired.json
+Simple-RUA	simple-rua-rupo	Simple-RUA	added	paper	https://github.com/Lin-future/simple-rua/blob/22bf5b0c9bb4c38be11eb4635563ed57243bf72b/README.md
+RoboLumine · Robustness	robolumine-robustness	RoboLumine · Robustness	added	paper	https://github.com/eniac-xi-wang/RoboLumine/blob/eaaa93729f78b98b0bce27c4f6002d9d12ac1d3a/docs/data/paired.csv
+AgentDexter	agentdexter-report	AgentDexter	added	paper	https://github.com/AgentDexter-Robotics/agentdexter-robotics.github.io/blob/31b739654e88cc17a56df626e0d9c4dd9df7a8a1/index.html
+RT-AgentBench	rt-agentbench-timing	RT-AgentBench	added	paper	https://github.com/ErinYu/rt-agentbench/blob/3b6c6c0774ac30f968a008495e15d6d389c18a81/examples/sweep.csv
+LIBERO-Safety RSI	libero-safety-rsi-regression	LIBERO-Safety RSI	added	paper	https://github.com/Kitty051201/aspire-rsi/blob/7c6e3678e2f79123e7fb0c4219d4aa02d1944464/results/cases.csv
+Real2Sim Solver · C17	real2sim-c17-contact	Real2Sim Solver · C17	added	paper	https://github.com/SamdianJ/real2sim-solver/blob/9a0eea79b288871a1d543216a18c27771b70dc3c/evidence/C17/audit.json
+VLA Praxis	vla-praxis-replay	VLA Praxis	added	paper	https://github.com/ZIYUEZHANG0731/VLA-Praxis/blob/70d9501d7414bd5e8f599f3cfcc410e433b2127d/README.md
+Qwen4 timing study	qwen4-decision-timing	Qwen4 timing study	added	paper	https://github.com/siddhartha-yz/RUA-research/blob/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo/grace.md
+Embodied Bench MuJoCo	embodied-bench-contact-audit	Embodied Bench MuJoCo	added	paper	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/blob/41966b6c623aa53077974a3365ea6abdc2757f97/docs/physics/scale/all.md
+Robot Success Audit	dunk-test-audit	Robot Success Audit	added	paper	https://github.com/oniani1/robot-success-audit/blob/8ea4998a70c662ad84290b3831125e6153621c85/basketball/paired-test/learning/README.md
+GlideRUA	gliderua-study	GlideRUA	added	paper	https://github.com/SanMumumu/GlideRUA/blob/0c234726e7ca1f159a91144f03fa6c088ece4a9b/logs/iccv_realtime_preempt.json
+GripDeck	gripdeck-study	GripDeck	added	paper	https://github.com/sfliucug-tech/Skydive-GripDeck/blob/4e94e931c6806bfc0042725e0bd8aaea682fbb3e/README.md
+XR-1 recovery	xr1-recovery-study	XR-1 recovery	added	paper	https://huggingface.co/spaces/mobile-agent/xr1-sim-failure-recovery/resolve/9a7cb68188b2cf22be7613e153511050f2603140/index.html
+SafeLIBERO · AEGIS audit	safelibero-aegis-audit	SafeLIBERO · AEGIS audit	added	paper	https://github.com/Shaswat2001/safety-leaderboard/blob/a17e1d60cf74f31df124bdcd6e0eac4e5a7d1429/leaderboard/safelibero_long.json
+Ultrafast-Embodied	ultrafast-embodied-study	Ultrafast-Embodied	added	paper	https://github.com/ultrafast-embodied/ultrafast-embodied/blob/582229304b28c576f6187780c3dbcff95a3f6b34/README.md
+ApxInf · GR00T	apxinf-gr00t-study	ApxInf · GR00T	added	paper	https://github.com/infinigence/ApxInf/blob/28d8d3073a68ff482f35e21c0a661297b21d07c7/doc/gr00t-n1.7.md
+EmbodiInfer · Kernel tuning	embodiinfer-tuning	EmbodiInfer · Kernel tuning	added	paper	https://github.com/BUAA-CI-LAB/EmbodiInfer/blob/3de90b810a0c1ae1b84ea9e8d3a726f8073c490f/docs/proposals/0008-kernel-tuning.md
+OmniDive	repo-omnidive	OmniDive	revised	code	https://dex-gem.ai/blog/omnidive-full-duplex-inference/#step-boundary-cancellation-full-noise-cold-replacement
+AirDive · RGB-D	repo-airdive	AirDive · RGB-D	revised	code	https://github.com/modaxiansheng/AirDive/blob/ebd3febfe902e318a051bef63944667a312badcb/docs/paper/AirDive-TR.pdf#page=37
+KnowinAgent-Uni Lite	repo-knowinagent-uni-lite	KnowinAgent-Uni Lite	revised	code	https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/blob/5255884fcea780e965856141266b4bf87883a1a0/policy/KnowinAgent/model.py#L163-L208
+Skydive StreamRUA	repo-skydive-streamrua	Skydive StreamRUA	revised	code	https://github.com/Mosi-AI/JevStream-RUA/blob/7d99668a239d219d40edfdb28998cba1b15a6487/docs/data/timings.csv
+agentic-real2sim2real-dex	github-wen-hanhsieh-agentic-real2sim2real-dex	agentic-real2sim2real-dex	revised	code	https://github.com/Wen-HanHsieh/agentic-real2sim2real-dex/blob/583237a6471b98412c5b2b6efff130737e4e2c70/data/site_data.json
+SkydivetoLab	skydivetolab	SkydivetoLab	revised	code	https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/paired.json
+RoboDojo 22×50	robodojo-22x50	RoboDojo 22×50	revised	data	https://github.com/lylechan42/Robot-Agent-Atlas/blob/c56f27aca7846b0c05036a0ec9ed2c6b2843559c/updates/2026-12-22/audit/recheck-hf-local.txt
+AgentDexter	agentdexter	AgentDexter	revised	blog	https://github.com/AgentDexter-Robotics/agentdexter-robotics.github.io/blob/31b739654e88cc17a56df626e0d9c4dd9df7a8a1/index.html
+Embodied Bench · Reset	embodied-bench-calibration	Embodied Bench · Reset	revised	code	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/blob/41966b6c623aa53077974a3365ea6abdc2757f97/docs/physics/scale/all.md
+Robota-SD · Earlier name	robota-sd	Robota-SD · Earlier name	revised	data	https://robota-ai.github.io/robota-pd/
+Physical AI Safety · AEGIS	physical-ai-safety	Physical AI Safety · AEGIS	revised	benchmark	https://github.com/Shaswat2001/safety-leaderboard/blob/a17e1d60cf74f31df124bdcd6e0eac4e5a7d1429/leaderboard/safelibero_long.json

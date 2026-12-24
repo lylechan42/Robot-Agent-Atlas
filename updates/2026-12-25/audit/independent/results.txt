@@ -1,0 +1,26 @@
+Plug run 22, development simulator 63 / 64
+Target simulation s15 4 / 8
+Target simulation s16 1 / 8
+Robodive arm0_baseline 11 / 20 gains 0 losses 0 seconds 29.18
+Robodive arm1_rtc 11 / 20 gains 1 losses 1 seconds 30.91
+Robodive arm2_proprio 8 / 20 gains 0 losses 3 seconds 32.18
+Robodive arm3_both 11 / 20 gains 2 losses 2 seconds 28.62
+UR5e offline reconstruction unchanged -0.621 mm False
+UR5e offline reconstruction D 0.086 mm True
+UR5e offline reconstruction DW 0.817 mm True
+X5 drawers 64 open 54 passed 52 open without release ['D54', 'D55']
+BiGym complete session index 420 scored 410
+BiGym load cups astra-s1 18 / 100
+BiGym load cups astra-s2 16 / 100
+BiGym load cups astra-s3 30 / 100
+BiGym load cups opus-s1 83 / 100
+BiGym load cups opus-s2 1 / 100
+BiGym load cups opus-s3 1 / 100
+BiGym scored episodes by model {'GPT-6 Astra': 1742, 'Claude Opus 5.5': 1635}
+Moving cursor paused 9 / 10
+Moving cursor realtime 0 / 10
+DexTutor lid 12 15
+DexTutor marble 3 15
+DexTutor marker 21 36
+DexTutor lego 69 108
+Mean task-relative saving 44.44 %

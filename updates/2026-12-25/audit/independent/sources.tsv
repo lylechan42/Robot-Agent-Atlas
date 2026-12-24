@@ -1,0 +1,278 @@
+﻿number	resource_id	role	date	source	locator	sha256
+1	skygen	evidence	2026-12-17	https://github.com/lllllllama/SkyGen/blob/ca17838c1ad0d1625f6918654a3026a3c9868e90/README.md#L77-L89	README lines 77–89 and 100–105, bench_multilayout_v08.py lines 150–207, 308–324 and 467–486	beea02919605b98d5bac27a3b6fa5cb73ff48ae27713b64c525a335bc4ce89af
+1	skygen	date	2026-12-17	https://github.com/lllllllama/SkyGen/commit/ca17838c1ad0d1625f6918654a3026a3c9868e90		
+1	skygen	support	2026-12-17	https://github.com/lllllllama/SkyGen/blob/ca17838c1ad0d1625f6918654a3026a3c9868e90/examples/bench_multilayout_v08.py#L150-L207		
+1	skygen	support	2026-12-17	https://github.com/lllllllama/SkyGen/blob/ca17838c1ad0d1625f6918654a3026a3c9868e90/examples/bench_multilayout_v08.py#L467-L486		
+1	skygen	support	2026-12-17	https://github.com/lllllllama/SkyGen/blob/ca17838c1ad0d1625f6918654a3026a3c9868e90/README.md#L100-L105		
+1	skygen	support	2026-12-17	https://github.com/lllllllama/SkyGen/blob/ca17838c1ad0d1625f6918654a3026a3c9868e90/examples/bench_multilayout_v08.py#L186-L206		
+2	rua-sim-cockpit	evidence	2026-12-22	https://github.com/Yizhizhii/rua-sim-cockpit/blob/8f522282f69bfe27d67fca0bfaceaba668de0b6b/docs/blind_eval_fragile_summary.json	episodes grouped by task_name, variant, seed and condition, active_experience_cards_used, report §§1–3	5f48dd14c36ab9174381a22bdebf1974ff5496155834485d153bbffe6a226e83
+2	rua-sim-cockpit	date	2026-12-22	https://github.com/Yizhizhii/rua-sim-cockpit/commit/8f522282f69bfe27d67fca0bfaceaba668de0b6b		
+2	rua-sim-cockpit	support	2026-12-22	https://github.com/Yizhizhii/rua-sim-cockpit/blob/8f522282f69bfe27d67fca0bfaceaba668de0b6b/docs/blind_eval_fragile_report.md		
+2	rua-sim-cockpit	support	2026-12-22	https://github.com/Yizhizhii/rua-sim-cockpit/blob/8f522282f69bfe27d67fca0bfaceaba668de0b6b/sim/task_fragile_flask.py#L564-L580		
+2	rua-sim-cockpit	support	2026-12-22	https://github.com/Yizhizhii/rua-sim-cockpit/blob/8f522282f69bfe27d67fca0bfaceaba668de0b6b/sim/task_fragile_cylinder.py#L549-L564		
+3	openrobotharness	evidence	2026-12-18	https://huggingface.co/datasets/vincentzkz/openroboharness_robolab/blob/639a78dffa226bc9cda9c0a5e9b7abb51dffb890/episode_results.jsonl	600 JSONL rows, env_name, episode, success, score, duration, timing.wall_total_s, RoboLab results.py lines 716–747	e3c646ad9771c9ac6dc814405f6e8f6f67ebe92764b9c5373a512f964c244ee0
+3	openrobotharness	date	2026-12-18	https://huggingface.co/datasets/vincentzkz/openroboharness_robolab/commit/639a78dffa226bc9cda9c0a5e9b7abb51dffb890		
+3	openrobotharness	support	2026-12-18	https://huggingface.co/datasets/vincentzkz/openroboharness_robolab/blob/639a78dffa226bc9cda9c0a5e9b7abb51dffb890/README.md		
+3	openrobotharness	support	2026-12-18	https://github.com/NVlabs/RoboLab/blob/364f1b8888b6e15f45a87bc918f815cc5ac845ab/robolab/core/logging/results.py#L716-L747		
+3	openrobotharness	support	2026-12-18	https://huggingface.co/datasets/vincentzkz/openroboharness_robolab/blob/639a78dffa226bc9cda9c0a5e9b7abb51dffb890/ButterAboveRaisinTask/log_0_env0.json		
+4	stack	evidence	2026-04-19	https://github.com/nideaspl/STACK/blob/e05b4a45d5efe567dfa664a9b206202b7e696569/task_experiment_log_full.csv	Both CSV logs filtered to L4, available_skills, skill_calls_total, task_success and manual_reset, logger lines 25–38, 159–164, 199, 238–264 and 338–346	21839ea8a80fc2a488ac2aa5413bfc244198472f832eb67e40eb370ef006ddde
+4	stack	date	2026-04-19	https://github.com/nideaspl/STACK/commit/9022e8e008ac5739b51c1c37ae16778d45ae3a2f		
+4	stack	support	2026-04-19	https://github.com/nideaspl/STACK/blob/e05b4a45d5efe567dfa664a9b206202b7e696569/task_experiment_log_no_skill_reuse.csv		
+4	stack	support	2026-04-19	https://github.com/nideaspl/STACK/blob/e05b4a45d5efe567dfa664a9b206202b7e696569/README.md#L121-L163		
+4	stack	support	2026-04-19	https://github.com/nideaspl/STACK/blob/e05b4a45d5efe567dfa664a9b206202b7e696569/experiment_logging_agent_05.py#L159-L164		
+4	stack	support	2026-04-19	https://github.com/nideaspl/STACK/blob/e05b4a45d5efe567dfa664a9b206202b7e696569/experiment_logging_agent_05.py#L199-L264		
+4	stack	support	2026-04-19	https://github.com/nideaspl/STACK/blob/e05b4a45d5efe567dfa664a9b206202b7e696569/experiment_logging_agent_05.py#L338-L346		
+4	stack	support	2026-04-19	https://github.com/nideaspl/STACK/blob/e05b4a45d5efe567dfa664a9b206202b7e696569/experiment_logging_agent_05.py#L25-L38		
+5	se3-real	evidence	2026-12-16	https://huggingface.co/datasets/se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot/blob/a00b4a03a886e6a5482a06cb5258565b0d542ee7/meta/episodes/chunk-000/file-000.parquet	meta/episodes/chunk-000/file-000.parquet, all 100 rows by benchmark_id, end_condition, success, score and missing_cameras	1e6b1c533d235f243526099f236e012549f9056e385765a84b680f3488e43208
+5	se3-real	date	2026-12-16	https://huggingface.co/datasets/se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot/commit/a00b4a03a886e6a5482a06cb5258565b0d542ee7		
+5	se3-real	support	2026-12-16	https://huggingface.co/datasets/se3labs/real-robodojo-eval-gpt-6-3-astra-zeroshot/blob/a00b4a03a886e6a5482a06cb5258565b0d542ee7/README.md		
+5	se3-real	support	2026-12-16	https://docs.se3labs.ai/tasks/robodojo-real		
+5	se3-real	support	2026-12-16	https://se3labs.ai/benchmark/		
+6	repo-omnidive	evidence	2026-12-19	https://dex-gem.ai/blog/omnidive-full-duplex-inference/#step-boundary-cancellation-full-noise-cold-replacement	System 1, LIBERO-10 control table and held-out validation, BENCHMARKS.md §3, streamed_eval.py lines 420–457 and 575–639	c9cc652589b4e180e8e2eed6ca18404840e878961561cb19d9c3aa8ccbe90f7e
+6	repo-omnidive	date	2026-12-19	https://dex-gem.ai/blog/omnidive-full-duplex-inference/		
+6	repo-omnidive	support	2026-12-19	https://github.com/DexGEM-Lab/OmniDive/blob/b4eea57a299dc8dd1316e13e7e0cd4807bcd2f6b/docs/BENCHMARKS.md#L9-L14		
+6	repo-omnidive	support	2026-12-19	https://github.com/DexGEM-Lab/OmniDive/blob/b4eea57a299dc8dd1316e13e7e0cd4807bcd2f6b/docs/BENCHMARKS.md#L35-L43		
+6	repo-omnidive	support	2026-12-19	https://github.com/DexGEM-Lab/OmniDive/blob/b4eea57a299dc8dd1316e13e7e0cd4807bcd2f6b/demos/demo2_cosmos_libero/streamed_eval.py#L420-L457		
+6	repo-omnidive	support	2026-12-19	https://github.com/DexGEM-Lab/OmniDive/blob/b4eea57a299dc8dd1316e13e7e0cd4807bcd2f6b/demos/demo2_cosmos_libero/streamed_eval.py#L575-L639		
+6	repo-omnidive	support	2026-12-19	https://dex-gem.ai/blog/omnidive-full-duplex-inference/#every-policy-chunk-has-a-clock-and-how-this-relates-to-rtc		
+7	repo-robodive-v2	evidence	2026-12-18	https://github.com/VisionChengzhuo/robodive-v2/blob/5e2b4660894389833456bf3a14dff40891c728cf/README.md#L68-L79	README lines 36–42, 55–65 and 68–79, effort_router.py and liberopro2_stress_server.py header	5a5867bf0936aba8515147b6ce35d680ce42f1b3a3bba43c6f9c2ca51a80ef99
+7	repo-robodive-v2	date	2026-12-18	https://github.com/VisionChengzhuo/robodive-v2/commit/5e2b4660894389833456bf3a14dff40891c728cf		
+7	repo-robodive-v2	support	2026-12-18	https://github.com/VisionChengzhuo/robodive-v2/blob/5e2b4660894389833456bf3a14dff40891c728cf/robodive_v2/duplex/effort_router.py		
+7	repo-robodive-v2	support	2026-12-18	https://github.com/VisionChengzhuo/robodive-v2/blob/5e2b4660894389833456bf3a14dff40891c728cf/robodive_v2/eval/xpl_policy.py#L70-L105		
+7	repo-robodive-v2	support	2026-12-18	https://github.com/VisionChengzhuo/robodive-v2/blob/5e2b4660894389833456bf3a14dff40891c728cf/robodive_v2/eval/liberopro2_stress_server.py#L1-L11		
+8	repo-airdive	evidence	2026-12-20	https://github.com/modaxiansheng/AirDive/blob/ebd3febfe902e318a051bef63944667a312badcb/docs/paper/AirDive-TR.pdf#page=37	Technical report pp. 31, 37–38, main paper Fig. 4, report archive replay/layouts.csv, replay/trials.csv and retry/trials.csv	b785431e973da7ce750ed5da3458c69eb0ee6f2c0f9f343dd2442a071655ee72
+8	repo-airdive	date	2026-12-20	https://github.com/modaxiansheng/AirDive/commit/a340250ea3f1689d86f1c8f36f5382cdca9ed6b8		
+8	repo-airdive	support	2026-12-20	https://github.com/modaxiansheng/AirDive/blob/ebd3febfe902e318a051bef63944667a312badcb/docs/paper/AirDive.pdf		
+8	repo-airdive	support	2026-12-20	https://github.com/modaxiansheng/AirDive/blob/ebd3febfe902e318a051bef63944667a312badcb/docs/paper/AirDive-TR-sources.zip		
+8	repo-airdive	support	2026-12-20	https://github.com/modaxiansheng/AirDive/blob/ebd3febfe902e318a051bef63944667a312badcb/docs/libero90-pairs.csv		
+8	repo-airdive	support	2026-12-20	https://github.com/modaxiansheng/AirDive/blob/ebd3febfe902e318a051bef63944667a312badcb/README.md		
+9	repo-skydive-car-assembly	evidence	2026-12-18	https://github.com/GehaoZhang6/skydive-car-assembly/blob/886ab5dc8fac05adb9b5c92f32e9f5b6e9676d37/assembly/session.py#L145-L178	session.py lines 27 and 145–178, parts.py lines 59–61, fit.py lines 16–40, scene_usd.py lines 363–367, README result and physics sections	9f0013ae4bdf767f7363e8127d81100bca65178c27e3608055a608e3ea3641ed
+9	repo-skydive-car-assembly	date	2026-12-18	https://github.com/GehaoZhang6/skydive-car-assembly/commit/886ab5dc8fac05adb9b5c92f32e9f5b6e9676d37		
+9	repo-skydive-car-assembly	support	2026-12-18	https://github.com/GehaoZhang6/skydive-car-assembly/blob/886ab5dc8fac05adb9b5c92f32e9f5b6e9676d37/README.md#L5-L7		
+9	repo-skydive-car-assembly	support	2026-12-18	https://github.com/GehaoZhang6/skydive-car-assembly/blob/886ab5dc8fac05adb9b5c92f32e9f5b6e9676d37/README.md#L79-L84		
+9	repo-skydive-car-assembly	support	2026-12-18	https://github.com/GehaoZhang6/skydive-car-assembly/blob/886ab5dc8fac05adb9b5c92f32e9f5b6e9676d37/assembly/parts.py#L59-L61		
+9	repo-skydive-car-assembly	support	2026-12-18	https://github.com/GehaoZhang6/skydive-car-assembly/blob/886ab5dc8fac05adb9b5c92f32e9f5b6e9676d37/assembly/fit.py#L16-L40		
+9	repo-skydive-car-assembly	support	2026-12-18	https://github.com/GehaoZhang6/skydive-car-assembly/blob/886ab5dc8fac05adb9b5c92f32e9f5b6e9676d37/assembly/scene_usd.py#L363-L367		
+10	repo-knowinagent-uni-lite	evidence	2026-12-17	https://arxiv.org/html/2612.01893v2#S4.SS1	KARD v2 §4.1 Table 2, repository README lines 20–41 and 46–89, model.py lines 42–47 and 163–208	054e2a8ca6b861ea2e327717de1aa10d5564c8e5cdefd545a7a5260a84eab3d7
+10	repo-knowinagent-uni-lite	date	2026-12-17	https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/blob/5255884fcea780e965856141266b4bf87883a1a0/README.md#L12-L25		
+10	repo-knowinagent-uni-lite	support	2026-12-17	https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/blob/5255884fcea780e965856141266b4bf87883a1a0/README.md#L20-L41		
+10	repo-knowinagent-uni-lite	support	2026-12-17	https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/blob/5255884fcea780e965856141266b4bf87883a1a0/README.md#L46-L89		
+10	repo-knowinagent-uni-lite	support	2026-12-17	https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo/blob/5255884fcea780e965856141266b4bf87883a1a0/policy/KnowinAgent/model.py#L163-L208		
+10	repo-knowinagent-uni-lite	support	2026-12-17	https://github.com/XPolicyLab/XPolicyLab/pull/222		
+10	repo-knowinagent-uni-lite	support	2026-12-17	https://robo-harness.github.io/KnowinAgent-for-RoboDojo/		
+11	repo-roboparty-skydive	evidence	2026-12-16	https://github.com/Roboparty/skydive-RUA/blob/31199fc2e7154d96ed7731cc0c96e826104120c1/docs/robodojo/timings.csv	timings.csv decision_ms and frame_to_execution_ms, episodes.csv invites, actions, steps, hold and final_lift_mm, docs/robodojo/README.md lines 23–38	eb2dd50d77e14e6e1a4cea5ea6d0bb23b2b336d693e6f85bccfcabb274b170a9
+11	repo-roboparty-skydive	date	2026-12-16	https://github.com/Roboparty/skydive-RUA/commit/16b1391e07fe1205379e2750879d69c11cd0a488		
+11	repo-roboparty-skydive	support	2026-12-16	https://github.com/Roboparty/skydive-RUA/blob/31199fc2e7154d96ed7731cc0c96e826104120c1/docs/robodojo/episodes.csv		
+11	repo-roboparty-skydive	support	2026-12-16	https://github.com/Roboparty/skydive-RUA/blob/31199fc2e7154d96ed7731cc0c96e826104120c1/docs/robodojo/README.md#L23-L38		
+11	repo-roboparty-skydive	support	2026-12-16	https://github.com/Roboparty/skydive-RUA/blob/31199fc2e7154d96ed7731cc0c96e826104120c1/rua/policy.py#L599-L632		
+12	repo-skydive-streamrua	evidence	2026-12-17	https://github.com/Mosi-AI/JevStream-RUA/blob/7d99668a239d219d40edfdb28998cba1b15a6487/docs/data/timings.csv	24 timing rows for seeds 16–27, asr_ms, first_move_ms, control_ms and direction_ms, movement.json samples, COMPARISON.md lines 7–56	29e55ac8b081a79a380ba31291b5df1484c1edf24e3281f720eec0c0f247d0cf
+12	repo-skydive-streamrua	date	2026-12-17	https://github.com/Mosi-AI/JevStream-RUA/commit/7d99668a239d219d40edfdb28998cba1b15a6487		
+12	repo-skydive-streamrua	support	2026-12-17	https://github.com/Mosi-AI/JevStream-RUA/blob/7d99668a239d219d40edfdb28998cba1b15a6487/COMPARISON.md		
+12	repo-skydive-streamrua	support	2026-12-17	https://github.com/Mosi-AI/JevStream-RUA/blob/7d99668a239d219d40edfdb28998cba1b15a6487/docs/data/movement.json		
+12	repo-skydive-streamrua	support	2026-12-17	https://github.com/Mosi-AI/JevStream-RUA/blob/7d99668a239d219d40edfdb28998cba1b15a6487/docs/data/comparison.json		
+12	repo-skydive-streamrua	support	2026-12-17	https://github.com/Mosi-AI/JevStream-RUA/blob/7d99668a239d219d40edfdb28998cba1b15a6487/docs/data/other-pairs.json		
+12	repo-skydive-streamrua	support	2026-12-17	https://github.com/Mosi-AI/JevStream-RUA/blob/7d99668a239d219d40edfdb28998cba1b15a6487/streamrua/v04/session.py#L221-L251		
+12	repo-skydive-streamrua	support	2026-12-17	https://github.com/Mosi-AI/JevStream-RUA/commit/02680a4ed349a5a021829ccfadac16075e90e48b		
+13	github-wen-hanhsieh-agentic-real2sim2real-dex	evidence	2026-12-24	https://github.com/Wen-HanHsieh/agentic-real2sim2real-dex/blob/583237a6471b98412c5b2b6efff130737e4e2c70/data/site_data.json	d2s_target.tasks.plug.runs.22, s15–16 · run-22.json r1232, r1239, r1303	f0e26434b464241708be5ae1893c712b25f487071cfd233e06874cf8210fd6df
+13	github-wen-hanhsieh-agentic-real2sim2real-dex	date	2026-12-24	https://github.com/Wen-HanHsieh/agentic-real2sim2real-dex/commit/583237a6471b98412c5b2b6efff130737e4e2c70		
+13	github-wen-hanhsieh-agentic-real2sim2real-dex	support	2026-12-24	https://github.com/Wen-HanHsieh/agentic-real2sim2real-dex/blob/583237a6471b98412c5b2b6efff130737e4e2c70/data/d2s/plug/run-22.json		
+13	github-wen-hanhsieh-agentic-real2sim2real-dex	support	2026-12-24	https://github.com/Wen-HanHsieh/agentic-real2sim2real-dex/blob/583237a6471b98412c5b2b6efff130737e4e2c70/demo2sim2target.html		
+13	github-wen-hanhsieh-agentic-real2sim2real-dex	support	2026-12-24	https://github.com/Wen-HanHsieh/agentic-real2sim2real-dex/blob/583237a6471b98412c5b2b6efff130737e4e2c70/reconstruction-benchmark.html		
+13	github-wen-hanhsieh-agentic-real2sim2real-dex	support	2026-12-24	https://github.com/Wen-HanHsieh/agentic-real2sim2real-dex/blob/583237a6471b98412c5b2b6efff130737e4e2c70/index.html		
+14	github-opendcai-robodive	evidence	2026-12-17	https://github.com/OpenDCAI/Robodive/blob/2e83e77f89ae9e2b78238479fe54f87a2a03fe10/outputs/ablation_rtc_proprio/summary.json	per_task and arms · four-arm protocol, lines 1–47	2885706c02246ccd135af3312ee9da32a65a8b1a7ae05bb94b50cb255ee716e2
+14	github-opendcai-robodive	date	2026-12-17	https://github.com/OpenDCAI/Robodive/commit/2e83e77f89ae9e2b78238479fe54f87a2a03fe10		
+14	github-opendcai-robodive	support	2026-12-17	https://github.com/OpenDCAI/Robodive/blob/2e83e77f89ae9e2b78238479fe54f87a2a03fe10/outputs/ablation_rtc_proprio/summary.md		
+14	github-opendcai-robodive	support	2026-12-17	https://github.com/OpenDCAI/Robodive/blob/2e83e77f89ae9e2b78238479fe54f87a2a03fe10/outputs/benchmark/report.md		
+14	github-opendcai-robodive	support	2026-12-17	https://github.com/OpenDCAI/Robodive/blob/2e83e77f89ae9e2b78238479fe54f87a2a03fe10/README.md		
+15	github-zeric-w-skydive-linux-ur5e	evidence	2026-12-17	https://github.com/Zeric-W/skydive-linux-ur5e/blob/7f775df1132dfbd4e30391fd0334d956034537ef/results/2026-12-17/review/check.json	check.json, added_taps and last · README lines 28–40	19f576b99afd51834e5332445b999b11ae8f490f4889d036742a0e891137044f
+15	github-zeric-w-skydive-linux-ur5e	date	2026-12-17	https://github.com/Zeric-W/skydive-linux-ur5e/commit/7f775df1132dfbd4e30391fd0334d956034537ef		
+15	github-zeric-w-skydive-linux-ur5e	support	2026-12-17	https://github.com/Zeric-W/skydive-linux-ur5e/blob/7f775df1132dfbd4e30391fd0334d956034537ef/README.md		
+15	github-zeric-w-skydive-linux-ur5e	support	2026-12-17	https://github.com/Zeric-W/skydive-linux-ur5e/blob/7f775df1132dfbd4e30391fd0334d956034537ef/results/2026-12-17/result.json		
+15	github-zeric-w-skydive-linux-ur5e	support	2026-12-17	https://github.com/Zeric-W/skydive-linux-ur5e/blob/7f775df1132dfbd4e30391fd0334d956034537ef/results/2026-12-17/review/reconstruct.py		
+16	github-by-luckk-skydive-robot-harness	evidence	2026-12-18	https://github.com/by-luckk/skydive-robot-harness/blob/ecf475a40a99ffee8c6e2edd2f0bc834ea6732bb/tabletop/episodes.csv	episodes.csv D01–D64 and score.py lines 133–145	a6f4dbb92aa6d4bf251358d441fae3c82464cd2f043f30094fd62090aab91ea5
+16	github-by-luckk-skydive-robot-harness	date	2026-12-18	https://github.com/by-luckk/skydive-robot-harness/commit/ecf475a40a99ffee8c6e2edd2f0bc834ea6732bb		
+16	github-by-luckk-skydive-robot-harness	support	2026-12-18	https://github.com/by-luckk/skydive-robot-harness/blob/ecf475a40a99ffee8c6e2edd2f0bc834ea6732bb/tabletop/README.md#L1-L12		
+16	github-by-luckk-skydive-robot-harness	support	2026-12-18	https://github.com/by-luckk/skydive-robot-harness/blob/ecf475a40a99ffee8c6e2edd2f0bc834ea6732bb/tabletop/score.py#L139-L144		
+16	github-by-luckk-skydive-robot-harness	support	2026-12-18	https://github.com/by-luckk/skydive-robot-harness/blob/ecf475a40a99ffee8c6e2edd2f0bc834ea6732bb/tabletop/agent.py		
+17	github-swirl-uk-bigym2	evidence	2026-10-06	https://arxiv.org/html/2610.07594v3#S4.T2	§§III-D–E, IV–VI, Tables II and IV, App. G · manifest.csv and policies.csv	7961791dad91eecf5c93e4b16bfecd872d3e4754267a6cc51a9358bfa270f795
+17	github-swirl-uk-bigym2	date	2026-10-06	https://arxiv.org/abs/2610.07594v3		
+17	github-swirl-uk-bigym2	support	2026-10-06	https://huggingface.co/datasets/SWIRL-Lab/bigym2-agent-rollouts/blob/d996b62535e008cf7a5f77d3899082ae652eed02/manifest.csv		
+17	github-swirl-uk-bigym2	support	2026-10-06	https://huggingface.co/datasets/SWIRL-Lab/bigym2-agent-rollouts/blob/d996b62535e008cf7a5f77d3899082ae652eed02/policies.csv		
+17	github-swirl-uk-bigym2	support	2026-10-06	https://huggingface.co/datasets/SWIRL-Lab/bigym2-agent-rollouts/blob/d996b62535e008cf7a5f77d3899082ae652eed02/README.md		
+17	github-swirl-uk-bigym2	support	2026-10-06	https://github.com/swirl-uk/BiGym2/blob/b46d0903c64c1aca48ff61cc5d8876e285144b38/README.md		
+17	github-swirl-uk-bigym2	support	2026-10-06	https://github.com/swirl-uk/BiGym2/blob/b46d0903c64c1aca48ff61cc5d8876e285144b38/bigym/loco/agent/evaluate.py		
+17	github-swirl-uk-bigym2	support	2026-10-06	https://github.com/swirl-uk/BiGym2/blob/b46d0903c64c1aca48ff61cc5d8876e285144b38/bigym/loco/agent/policy_process.py		
+17	github-swirl-uk-bigym2	support	2026-10-06	https://bigym2.github.io/		
+18	github-tzhazuma-agentic-sim2real-repro	evidence	2026-12-17	https://github.com/tzhazuma/agentic-sim2real-repro/blob/49e5205cf4bddfb670f02a532b8b9862385b5c4d/results/Skydive_RUABench_like/rt_results_v1.json	vlm episodes · report §§3.1–3.4	d2bd499b3e555e446650bb9deffda2ca48096945ba8b8b262e0920966dd75770
+18	github-tzhazuma-agentic-sim2real-repro	date	2026-12-17	https://github.com/tzhazuma/agentic-sim2real-repro/commit/f8d46d97dd7b2eab32f739b8c890c9cfd08e04c5		
+18	github-tzhazuma-agentic-sim2real-repro	support	2026-12-17	https://github.com/tzhazuma/agentic-sim2real-repro/blob/f8d46d97dd7b2eab32f739b8c890c9cfd08e04c5/results/Skydive_RUABench_like/report.md		
+18	github-tzhazuma-agentic-sim2real-repro	support	2026-12-17	https://github.com/tzhazuma/agentic-sim2real-repro/blob/49e5205cf4bddfb670f02a532b8b9862385b5c4d/results/Skydive_RUABench_like/rt_results_nonperiodic.json		
+18	github-tzhazuma-agentic-sim2real-repro	support	2026-12-17	https://github.com/tzhazuma/agentic-sim2real-repro/blob/49e5205cf4bddfb670f02a532b8b9862385b5c4d/skydive_ruabench_like/rt_bench.py		
+19	dextutor	evidence	2026-12-18	https://github.com/dextutor/dextutor.github.io/blob/6a46e6e90994a35e71c45d47964b529c8b150a2f/index.html	Method and Findings 1–4 · index.html lines 300–429 · rl_curves.json	792460b66abdc407e49f4efb2a2496d104780d1068df613d1046faa42b5dd590
+19	dextutor	date	2026-12-18	https://github.com/dextutor/dextutor.github.io/commit/6a46e6e90994a35e71c45d47964b529c8b150a2f		
+19	dextutor	support	2026-12-18	https://dextutor.github.io/		
+19	dextutor	support	2026-12-18	https://github.com/dextutor/dextutor.github.io/blob/6a46e6e90994a35e71c45d47964b529c8b150a2f/data/rl_curves.json		
+19	dextutor	support	2026-12-18	https://dextutor.github.io/#real		
+20	real2prim2real	evidence	2026-12-18	https://www.appliedintuition.com/research-blog/primitive-simulation-models-for-contact-rich-rl	Nut Threading, Gear Meshing, Connector Insertion, Throughput and Batch Capacity	ed522bbe489a01f6cd3e0b551950adaa596dbdbd8ef2847928d57f7f98d6d77e
+21	skydivetolab	evidence	2026-12-23	https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/paired.json	Table 2, paired.json fields method, success, counterfactual, turns, guided and layout	55a4708d2187c5ac2cb40115769f262c1a39b1f6421a287ac9737be5780c8523
+21	skydivetolab	date	2026-12-23	https://github.com/SII-ESILab/SkydivetoLab/commit/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7		
+21	skydivetolab	support	2026-12-23	https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/README.md		
+21	skydivetolab	support	2026-12-23	https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/table1.csv		
+21	skydivetolab	support	2026-12-23	https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/table2.csv		
+21	skydivetolab	support	2026-12-23	https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/citation.bib		
+21	skydivetolab	support	2026-12-23	https://github.com/SII-ESILab/SkydivetoLab/blob/5f080f8b9109bd1a3aa13b14471ad20fcfaee5d7/data/verify.py		
+21	skydivetolab	support	2026-12-23	https://github.com/HaochengWang23/SkydivetoLab/tree/b3a2e20510475f1facd737ebc792aaf1769cd6a1		
+22	simple-rua-onetn	evidence	2026-12-18	https://github.com/Lin-future/simple-rua/blob/22bf5b0c9bb4c38be11eb4635563ed57243bf72b/README.md	README lines 46–90, 142–155 and 213–230, scoring.py lines 8–16, 82–95 and 193–199	5369b9c9763dc7c0c1291f84264996cdfc1eb44a7388dd92a75adf99f36b159e
+22	simple-rua-onetn	date	2026-12-18	https://github.com/Lin-future/simple-rua/blob/22bf5b0c9bb4c38be11eb4635563ed57243bf72b/README.md#L46		
+22	simple-rua-onetn	support	2026-12-18	https://github.com/Lin-future/simple-rua/blob/22bf5b0c9bb4c38be11eb4635563ed57243bf72b/src/simple_rua/eval/scoring.py		
+22	simple-rua-onetn	support	2026-12-18	https://github.com/Lin-future/simple-rua/blob/22bf5b0c9bb4c38be11eb4635563ed57243bf72b/configs/train_pool_libero40.json		
+22	simple-rua-onetn	support	2026-12-18	https://github.com/Lin-future/simple-rua/blob/22bf5b0c9bb4c38be11eb4635563ed57243bf72b/episodes/heldout240.jsonl		
+22	simple-rua-onetn	support	2026-12-18	https://github.com/Lin-future/simple-rua/blob/22bf5b0c9bb4c38be11eb4635563ed57243bf72b/configs/rupo.yaml		
+22	simple-rua-onetn	support	2026-12-18	https://huggingface.co/OneTN/Simple-RUA/blob/70cb0903495604b3a784aab61de3a750d548f7b2/README.md		
+23	robodojo-22x50	evidence	2026-12-22	https://github.com/lylechan42/Robot-Agent-Atlas/blob/c56f27aca7846b0c05036a0ec9ed2c6b2843559c/updates/2026-12-22/audit/recheck-hf-local.txt	22 December archived offline recount, lines beginning RoboDojo and Both scored, plus 21 December paired-22x50.tsv selector6	60748d973c6bb300e38f29fb22b2b48b304306212b24c1463ea4841089adeea5
+23	robodojo-22x50	date	2026-12-22	https://github.com/lylechan42/Robot-Agent-Atlas/blob/c56f27aca7846b0c05036a0ec9ed2c6b2843559c/updates/2026-12-22/audit/inputs-hf.tsv		
+23	robodojo-22x50	support	2026-12-22	https://github.com/lylechan42/Robot-Agent-Atlas/blob/c56f27aca7846b0c05036a0ec9ed2c6b2843559c/updates/2026-12-21/audit/paired-22x50.tsv		
+23	robodojo-22x50	support	2026-12-22	https://github.com/lylechan42/Robot-Agent-Atlas/blob/c56f27aca7846b0c05036a0ec9ed2c6b2843559c/updates/2026-12-21/audit/sensitivity-22x50.tsv		
+23	robodojo-22x50	support	2026-12-22	https://github.com/lylechan42/Robot-Agent-Atlas/blob/c56f27aca7846b0c05036a0ec9ed2c6b2843559c/updates/2026-12-21/audit/recheck-22x50.py		
+23	robodojo-22x50	support	2026-12-22	https://huggingface.co/datasets/YuhengSSS/robodojo-22x50-sys2-sys1-eval/tree/ef8dbc073a88f0126fe416cb59547dd8bd503932/results		
+23	robodojo-22x50	support	2026-12-22	https://huggingface.co/datasets/YuhengSSS/robodojo-22x50-sys2-sys1-eval/tree/ee4950e09edbb24f1bf42d3ae5dfdff02028d5d1		
+24	robolumine	evidence	2026-12-20	https://github.com/eniac-xi-wang/RoboLumine/blob/eaaa93729f78b98b0bce27c4f6002d9d12ac1d3a/docs/data/paired.csv	paired.csv fields group, task, initial, success columns and drop flags, eval.json groups and policies	8703c0267e5cda43ad992f9328f07375299907be658cf6578eaf9e8956f80646
+24	robolumine	date	2026-12-20	https://github.com/eniac-xi-wang/RoboLumine/commit/eaaa93729f78b98b0bce27c4f6002d9d12ac1d3a		
+24	robolumine	support	2026-12-20	https://github.com/eniac-xi-wang/RoboLumine/blob/eaaa93729f78b98b0bce27c4f6002d9d12ac1d3a/docs/data/eval.json		
+24	robolumine	support	2026-12-20	https://github.com/eniac-xi-wang/RoboLumine/blob/eaaa93729f78b98b0bce27c4f6002d9d12ac1d3a/docs/index.html		
+24	robolumine	support	2026-12-20	https://github.com/eniac-xi-wang/RoboLumine/blob/eaaa93729f78b98b0bce27c4f6002d9d12ac1d3a/docs/data/results.json		
+24	robolumine	support	2026-12-20	https://github.com/eniac-xi-wang/RoboLumine/blob/eaaa93729f78b98b0bce27c4f6002d9d12ac1d3a/docs/data/plan.json		
+24	robolumine	support	2026-12-20	https://github.com/eniac-xi-wang/RoboLumine/blob/eaaa93729f78b98b0bce27c4f6002d9d12ac1d3a/docs/data/source.zip		
+25	agentdexter	evidence	2026-12-21	https://github.com/AgentDexter-Robotics/agentdexter-robotics.github.io/blob/31b739654e88cc17a56df626e0d9c4dd9df7a8a1/index.html	Benchmark Results and Component Ablations, Table IV lines 382–425, app.js Table I lines 587–597	81152c27a2d271f700c728986c74a8dd31c5ac5e569ae7c00743ad4de3063b47
+25	agentdexter	date	2026-12-21	https://github.com/AgentDexter-Robotics/agentdexter-robotics.github.io/commit/31b739654e88cc17a56df626e0d9c4dd9df7a8a1		
+25	agentdexter	support	2026-12-21	https://github.com/AgentDexter-Robotics/agentdexter-robotics.github.io/blob/31b739654e88cc17a56df626e0d9c4dd9df7a8a1/app.js		
+26	rt-agentbench	evidence	2026-12-20	https://github.com/ErinYu/rt-agentbench/blob/3b6c6c0774ac30f968a008495e15d6d389c18a81/examples/sweep.csv	examples/sweep.csv hybrid single-shift rows, examples/sweep.py lines 14–44, metrics.py lines 39–49 and 72	585afa25ed5d599473d91b2a3bf639f50e86396d368c67f7ba50436994bcb345
+26	rt-agentbench	date	2026-12-20	https://github.com/ErinYu/rt-agentbench/commit/3b6c6c0774ac30f968a008495e15d6d389c18a81		
+26	rt-agentbench	support	2026-12-20	https://github.com/ErinYu/rt-agentbench/blob/3b6c6c0774ac30f968a008495e15d6d389c18a81/examples/sweep.py		
+26	rt-agentbench	support	2026-12-20	https://github.com/ErinYu/rt-agentbench/tree/3b6c6c0774ac30f968a008495e15d6d389c18a81		
+26	rt-agentbench	support	2026-12-20	https://github.com/ErinYu/rt-agentbench/blob/3b6c6c0774ac30f968a008495e15d6d389c18a81/rt_agentbench/metrics.py		
+26	rt-agentbench	support	2026-12-20	https://github.com/ErinYu/rt-agentbench/blob/3b6c6c0774ac30f968a008495e15d6d389c18a81/rt_agentbench/engine.py		
+26	rt-agentbench	support	2026-12-20	https://github.com/ErinYu/rt-agentbench/blob/3b6c6c0774ac30f968a008495e15d6d389c18a81/rt_agentbench/policies.py		
+27	ieef	evidence	2026-12-20	https://github.com/oj-afraid-student/Temporal-Feedback-for-Robot-Use-Agents/blob/b0c591db8a3181fcc62546384348bec56dcdd4b1/pairs.csv	pairs.csv planned, applied and delta, audit.csv calls and score, execution.py PendingMotion and feedback.py Release.observe	2b0c1a2537851d66139e8052af66bb6cf76cbf025870f1615ddfef0386f6963f
+27	ieef	date	2026-12-20	https://github.com/oj-afraid-student/Temporal-Feedback-for-Robot-Use-Agents		
+27	ieef	support	2026-12-20	https://github.com/oj-afraid-student/Temporal-Feedback-for-Robot-Use-Agents/blob/b0c591db8a3181fcc62546384348bec56dcdd4b1/audit.csv		
+27	ieef	support	2026-12-20	https://github.com/oj-afraid-student/Temporal-Feedback-for-Robot-Use-Agents/blob/b0c591db8a3181fcc62546384348bec56dcdd4b1/TemporalEEF/control/feedback.py		
+27	ieef	support	2026-12-20	https://github.com/oj-afraid-student/Temporal-Feedback-for-Robot-Use-Agents/blob/b0c591db8a3181fcc62546384348bec56dcdd4b1/TemporalEEF/control/execution.py		
+27	ieef	support	2026-12-20	https://github.com/oj-afraid-student/Temporal-Feedback-for-Robot-Use-Agents/tree/b0c591db8a3181fcc62546384348bec56dcdd4b1		
+28	libero-safety-rsi	evidence	2026-12-21	https://github.com/Kitty051201/aspire-rsi/blob/7c6e3678e2f79123e7fb0c4219d4aa02d1944464/results/cases.csv	results/cases.csv matched task and state rows at L2 in revisions 2727ff7 and 7c6e367, README lines 38–68, contactfix-v2 clarification	2788421e648f3d868c8cbf2d584791c6197ec26cff8e9d40a6dfe0cad7f74b8f
+28	libero-safety-rsi	date	2026-12-21	https://github.com/Kitty051201/aspire-rsi/commit/7c6e3678e2f79123e7fb0c4219d4aa02d1944464		
+28	libero-safety-rsi	support	2026-12-21	https://github.com/Kitty051201/aspire-rsi/blob/2727ff79f5d5b7d3959228c9299f6d031fb50a0f/results/cases.csv		
+28	libero-safety-rsi	support	2026-12-21	https://github.com/Kitty051201/aspire-rsi/blob/7c6e3678e2f79123e7fb0c4219d4aa02d1944464/results/tasks.csv		
+28	libero-safety-rsi	support	2026-12-21	https://github.com/Kitty051201/aspire-rsi/tree/7c6e3678e2f79123e7fb0c4219d4aa02d1944464		
+28	libero-safety-rsi	support	2026-12-21	https://github.com/Kitty051201/aspire-rsi/blob/7c6e3678e2f79123e7fb0c4219d4aa02d1944464/source/runtime/libero-safety/safety_bridge.py		
+28	libero-safety-rsi	support	2026-12-21	https://github.com/Kitty051201/aspire-rsi/blob/d91a1e71e2278cfe8199071d946a88f25da6ab1f/README.md#L83		
+29	real2sim-solver	evidence	2026-12-21	https://github.com/SamdianJ/real2sim-solver/blob/9a0eea79b288871a1d543216a18c27771b70dc3c/evidence/C17/audit.json	C17 audit.json full and nocontact events, trace.csv F24–76 and F106–160, PROTOCOL.md gates 1–5	acc887ef38ca153867e2014d470f5a96dc990e53142844ebcdbca1110cc09488
+29	real2sim-solver	date	2026-12-21	https://github.com/SamdianJ/real2sim-solver/commit/9a0eea79b288871a1d543216a18c27771b70dc3c		
+29	real2sim-solver	support	2026-12-21	https://github.com/SamdianJ/real2sim-solver/blob/9a0eea79b288871a1d543216a18c27771b70dc3c/evidence/C17/trace.csv		
+29	real2sim-solver	support	2026-12-21	https://github.com/SamdianJ/real2sim-solver/blob/9a0eea79b288871a1d543216a18c27771b70dc3c/evidence/C17/PROTOCOL.md		
+29	real2sim-solver	support	2026-12-21	https://github.com/SamdianJ/real2sim-solver/blob/9a0eea79b288871a1d543216a18c27771b70dc3c/evidence/C17/perturbation.csv		
+29	real2sim-solver	support	2026-12-21	https://github.com/SamdianJ/real2sim-solver/blob/9a0eea79b288871a1d543216a18c27771b70dc3c/evidence/C17/README.md		
+29	real2sim-solver	support	2026-12-21	https://github.com/SamdianJ/real2sim-solver/blob/9a0eea79b288871a1d543216a18c27771b70dc3c/evidence/C17/extract.py		
+30	vla-praxis	evidence	2026-12-21	https://github.com/ZIYUEZHANG0731/VLA-Praxis/blob/70d9501d7414bd5e8f599f3cfcc410e433b2127d/README.md	README fixed-budget ablation lines 56–75, two-round test lines 17–54 and release limitations lines 83–100	534705faf3c789ad4d63e383643c21335f212aea42aeafb679bbe7c2b8e68261
+30	vla-praxis	date	2026-12-21	https://github.com/ZIYUEZHANG0731/VLA-Praxis/commit/70d9501d7414bd5e8f599f3cfcc410e433b2127d		
+30	vla-praxis	support	2026-12-21	https://github.com/ZIYUEZHANG0731/VLA-Praxis/blob/70d9501d7414bd5e8f599f3cfcc410e433b2127d/CITATION.cff		
+30	vla-praxis	support	2026-12-21	https://github.com/ZIYUEZHANG0731/VLA-Praxis/blob/70d9501d7414bd5e8f599f3cfcc410e433b2127d/REPRODUCE.md		
+30	vla-praxis	support	2026-12-21	https://ziyuezhang0731.github.io/VLA-Praxis/		
+31	qwen4-order	evidence	2026-12-21	https://github.com/siddhartha-yz/RUA-research/blob/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo/grace.md	grace.md paired timing swap and 20-second extension, brief-times.gz plain.identical and plain.exchange, grace.gz, contest_final.md first two rows	e1db7e31d53e539cfdbcf0c884c2f002b05fec6b7298b1c21f74774496dda216
+31	qwen4-order	date	2026-12-21	https://github.com/siddhartha-yz/RUA-research/commit/e089a95f044e28a613e9a4193092d6667098e3ec		
+31	qwen4-order	support	2026-12-21	https://github.com/siddhartha-yz/RUA-research/blob/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo/brief-times.gz		
+31	qwen4-order	support	2026-12-21	https://github.com/siddhartha-yz/RUA-research/blob/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo/grace.gz		
+31	qwen4-order	support	2026-12-21	https://github.com/siddhartha-yz/RUA-research/blob/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo/grace_scores.py		
+31	qwen4-order	support	2026-12-21	https://github.com/siddhartha-yz/RUA-research/blob/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo/contest_final.md		
+31	qwen4-order	support	2026-12-21	https://github.com/siddhartha-yz/RUA-research/blob/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo/cv-A.gz		
+31	qwen4-order	support	2026-12-21	https://github.com/siddhartha-yz/RUA-research/blob/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo/permit_final.md		
+31	qwen4-order	support	2026-12-21	https://github.com/siddhartha-yz/RUA-research/blob/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo/pm-main.gz		
+31	qwen4-order	support	2026-12-21	https://github.com/siddhartha-yz/RUA-research/blob/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo/permit_records.py		
+31	qwen4-order	support	2026-12-21	https://github.com/siddhartha-yz/RUA-research/blob/e089a95f044e28a613e9a4193092d6667098e3ec/results/qwen4-rolling/tempo/permit_plan.md		
+32	embodied-bench-calibration	evidence	2026-12-24	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/blob/41966b6c623aa53077974a3365ea6abdc2757f97/docs/physics/scale/all.md	all.md lines 5–7 and 32–63, all.jsonl episodes fields 0–6, vision.md lines 52–56 and scale_results.py lines 92–135	8f51781a562bedd5740057a47bc457c83fffc0651a08ce7f731700702aa60b22
+32	embodied-bench-calibration	date	2026-12-24	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/commit/41966b6c623aa53077974a3365ea6abdc2757f97		
+32	embodied-bench-calibration	support	2026-12-24	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/blob/41966b6c623aa53077974a3365ea6abdc2757f97/docs/physics/scale/all.jsonl		
+32	embodied-bench-calibration	support	2026-12-24	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/blob/41966b6c623aa53077974a3365ea6abdc2757f97/docs/physics/scale/vision.md		
+32	embodied-bench-calibration	support	2026-12-24	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/blob/41966b6c623aa53077974a3365ea6abdc2757f97/physics/scale_results.py		
+32	embodied-bench-calibration	support	2026-12-24	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/blob/41966b6c623aa53077974a3365ea6abdc2757f97/docs/physics/scale/reset.md		
+32	embodied-bench-calibration	support	2026-12-24	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/blob/768d166868de65ba77f7c476f799a6d79e812e57/docs/physics/scale/reset-v3.jsonl		
+32	embodied-bench-calibration	support	2026-12-24	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/blob/768d166868de65ba77f7c476f799a6d79e812e57/docs/physics/scale/reset-v2.jsonl		
+32	embodied-bench-calibration	support	2026-12-24	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/blob/768d166868de65ba77f7c476f799a6d79e812e57/docs/physics/scale/recovery.jsonl		
+33	robot-success-audit	evidence	2026-12-21	https://github.com/oniani1/robot-success-audit/blob/8ea4998a70c662ad84290b3831125e6153621c85/basketball/paired-test/learning/README.md	Paired learning study, lines 5–29. evaluation.csv by source, fit, layout, success, end, through, clean and total	b036ffba6855a5ad2ee0751358e123e3c5c7ca78bd91b053cf01e5aed2c2e277
+33	robot-success-audit	date	2026-12-21	https://github.com/oniani1/robot-success-audit/commit/56fa2e184cc14b167fc3ed165bfae7368e9975a5		
+33	robot-success-audit	support	2026-12-21	https://github.com/oniani1/robot-success-audit/blob/8ea4998a70c662ad84290b3831125e6153621c85/basketball/paired-test/learning/evaluation.csv		
+33	robot-success-audit	support	2026-12-21	https://github.com/oniani1/robot-success-audit/blob/8ea4998a70c662ad84290b3831125e6153621c85/article/article.md#L41-L70		
+33	robot-success-audit	support	2026-12-21	https://github.com/oniani1/robot-success-audit/blob/8ea4998a70c662ad84290b3831125e6153621c85/article/article.md#L137-L144		
+33	robot-success-audit	support	2026-12-21	https://github.com/oniani1/robot-success-audit/tree/8ea4998a70c662ad84290b3831125e6153621c85/basketball/paired-test/learning		
+34	gliderua	evidence	2026-12-22	https://github.com/SanMumumu/GlideRUA/blob/0c234726e7ca1f159a91144f03fa6c088ece4a9b/logs/iccv_realtime_preempt.json	episodes by method, task and seed. official_success, preempt_replaced and preempt_stopped. Executor lines 534–567, 1219–1251 and 1644–1685	b217e7867543ac7d7d05691f5d13a2ebf374ad224253df1bcd9b8522536fbcaf
+34	gliderua	date	2026-12-22	https://github.com/SanMumumu/GlideRUA/commit/0c234726e7ca1f159a91144f03fa6c088ece4a9b		
+34	gliderua	support	2026-12-22	https://github.com/SanMumumu/GlideRUA/blob/0c234726e7ca1f159a91144f03fa6c088ece4a9b/README.md#L175-L217		
+34	gliderua	support	2026-12-22	https://github.com/SanMumumu/GlideRUA/blob/0c234726e7ca1f159a91144f03fa6c088ece4a9b/logs/iccv_libero_main.json		
+34	gliderua	support	2026-12-22	https://github.com/SanMumumu/GlideRUA/blob/0c234726e7ca1f159a91144f03fa6c088ece4a9b/logs/iccv_libero_pro_ood.json		
+34	gliderua	support	2026-12-22	https://github.com/SanMumumu/GlideRUA/blob/0c234726e7ca1f159a91144f03fa6c088ece4a9b/gliderua/preempt/realtime_executor.py#L1219-L1251		
+34	gliderua	support	2026-12-22	https://github.com/SanMumumu/GlideRUA/blob/0c234726e7ca1f159a91144f03fa6c088ece4a9b/gliderua/preempt/realtime_executor.py#L1644-L1685		
+35	robota-sd	evidence	2026-12-22	https://github.com/robota-ai/robota-pd/blob/39c3a524e66bffc8c09b0a546b3125e23561b0a0/index.html	Lines 115–146, 178, 302–352. Compare Dec 23 lines 309–324. curves.js teacher, student2 and pear endpoints	4eb9e3ef4348841ae4a88e3347ad3a475acba842189df57348f8b10ce072e6ba
+35	robota-sd	date	2026-12-22	https://github.com/robota-ai/robota-pd/commit/befb16e7206bf438a1b636aa1bc9cf61b74709bb		
+35	robota-sd	support	2026-12-22	https://github.com/robota-ai/robota-pd/blob/39c3a524e66bffc8c09b0a546b3125e23561b0a0/assets/data/curves.js		
+35	robota-sd	support	2026-12-22	https://github.com/robota-ai/robota-pd/blob/e7aba556728a79a6d2b3c063b8c1cb9a0b149552/index.html#L309-L324		
+35	robota-sd	support	2026-12-22	https://github.com/robota-ai/robota-pd/blob/75249af12c4cfaf60a6d7f49e49856586636f1c0/index.html#L301-L336		
+35	robota-sd	support	2026-12-22	https://github.com/robota-ai/robota-pd/blob/75249af12c4cfaf60a6d7f49e49856586636f1c0/assets/data/curves.js		
+35	robota-sd	support	2026-12-22	https://robota-ai.github.io/robota-pd/		
+36	skydive-gripdeck	evidence	2026-12-21	https://github.com/sfliucug-tech/Skydive-GripDeck/blob/4e94e931c6806bfc0042725e0bd8aaea682fbb3e/README.md	README lines 35–49 and 86–119. study/metrics.csv stage C by task, seed and digest. study/retention.csv by episode	5590db5e6eefa907c7dcbf23b06fa2b9ffae250005b897398ad1b39896a932ef
+36	skydive-gripdeck	date	2026-12-21	https://github.com/sfliucug-tech/Skydive-GripDeck/commit/988a5e114f5d4603d125990bb3221ef502a98a92		
+36	skydive-gripdeck	support	2026-12-21	https://github.com/sfliucug-tech/Skydive-GripDeck/blob/4e94e931c6806bfc0042725e0bd8aaea682fbb3e/study/metrics.csv		
+36	skydive-gripdeck	support	2026-12-21	https://github.com/sfliucug-tech/Skydive-GripDeck/blob/4e94e931c6806bfc0042725e0bd8aaea682fbb3e/study/retention.csv		
+36	skydive-gripdeck	support	2026-12-21	https://github.com/sfliucug-tech/Skydive-GripDeck/blob/4e94e931c6806bfc0042725e0bd8aaea682fbb3e/study/protocol.md		
+36	skydive-gripdeck	support	2026-12-21	https://github.com/sfliucug-tech/Skydive-GripDeck/blob/4e94e931c6806bfc0042725e0bd8aaea682fbb3e/study/design-C.md		
+37	xr1-sim-recovery	evidence	2026-12-21	https://huggingface.co/spaces/mobile-agent/xr1-sim-failure-recovery/resolve/9a7cb68188b2cf22be7613e153511050f2603140/index.html	Method and criteria lines 178–213. Embedded episodes line 227, attempts, code_in_budget and takeover. Retry and remaining work lines 286–301	b4bb26ccb8d34c9b41021721c82af6162b6597b4b0b8ad801395dce09275879d
+37	xr1-sim-recovery	date	2026-12-21	https://huggingface.co/spaces/mobile-agent/xr1-sim-failure-recovery/blob/9a7cb68188b2cf22be7613e153511050f2603140/index.html#L227		
+37	xr1-sim-recovery	support	2026-12-21	https://huggingface.co/spaces/mobile-agent/xr1-sim-failure-recovery/blob/9a7cb68188b2cf22be7613e153511050f2603140/README.md		
+38	microcosmos-robolab	evidence	2026-12-21	https://huggingface.co/datasets/MicroAGI-Labs/microcosmos-nano-robolab-120-results/resolve/bde4e299ecfdee20d07b02d390d11d64b3df3437/episode_results.jsonl	episode_results.jsonl grouped by task_name and run, success, score and reason. Dataset card, Results Summary	e40570f581615e006e58de6714659ced2b0b50a3633e5fd6bcb7026250a4b3a2
+38	microcosmos-robolab	date	2026-12-21	https://huggingface.co/datasets/MicroAGI-Labs/microcosmos-nano-robolab-120-results/blob/bde4e299ecfdee20d07b02d390d11d64b3df3437/episode_results.jsonl		
+38	microcosmos-robolab	support	2026-12-21	https://huggingface.co/datasets/MicroAGI-Labs/microcosmos-nano-robolab-120-results/blob/bde4e299ecfdee20d07b02d390d11d64b3df3437/README.md		
+39	physical-ai-safety	evidence	2026-12-20	https://github.com/Shaswat2001/safety-leaderboard/blob/a17e1d60cf74f31df124bdcd6e0eac4e5a7d1429/leaderboard/safelibero_long.json	rows and methods.aegis.rows matched by model, task, level and trial. execution_horizon, scenarios.success, unsafe and collision. Exclude random.	6436106300961cbcc705bb987ace37618a5c5f88ccc7fa280ce60bc2bc244ed9
+39	physical-ai-safety	date	2026-12-20	https://github.com/Shaswat2001/safety-leaderboard/commit/cf6a861f220a3276b97af9f03e98d804b01869c0		
+39	physical-ai-safety	support	2026-12-20	https://github.com/Shaswat2001/safety-leaderboard/blob/a17e1d60cf74f31df124bdcd6e0eac4e5a7d1429/README.md#L17-L28		
+39	physical-ai-safety	support	2026-12-20	https://github.com/Shaswat2001/safety-leaderboard/blob/5a518eebdfff831d171491f01a763c5c46c5efb3/leaderboard/safelibero_long.json		
+39	physical-ai-safety	support	2026-12-20	https://github.com/Shaswat2001/safety-leaderboard/blob/077452c0e35322ee47e1319661638082a3e14c71/leaderboard/safelibero_long.json		
+39	physical-ai-safety	support	2026-12-20	https://github.com/Shaswat2001/physical_ai_safety/blob/6408d3e929c7600de6e8a60e3ed444e369d91093/README.md#L55		
+39	physical-ai-safety	support	2026-12-20	https://github.com/Shaswat2001/physical_ai_safety/blob/6408d3e929c7600de6e8a60e3ed444e369d91093/methods/aegis/aegis.py#L42-L102		
+39	physical-ai-safety	support	2026-12-20	https://arxiv.org/abs/2512.11891		
+39	physical-ai-safety	support	2026-12-20	https://github.com/Shaswat2001/physical_ai_safety/blob/6408d3e929c7600de6e8a60e3ed444e369d91093/methods/aegis/control.py		
+40	ultrafast-embodied	evidence	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied/blob/582229304b28c576f6187780c3dbcff95a3f6b34/README.md	README §§1.1–1.2. Website lines 2594, 3420–3436 and 5047–5096. action_gaps.csv, summary.json per_length_ms, action-checks.json and libero10.json	ffdf380a1e46df45e575a2b817673927dbedd6ea846be909c158c4877da66cdf
+40	ultrafast-embodied	date	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied/commit/582229304b28c576f6187780c3dbcff95a3f6b34		
+40	ultrafast-embodied	support	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied.github.io/blob/a0bd1b14ffceeb897ed1a6dc5cd3cae8d3e1de28/index.html#L5047-L5096		
+40	ultrafast-embodied	support	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied.github.io/blob/a0bd1b14ffceeb897ed1a6dc5cd3cae8d3e1de28/index.html#L3420-L3436		
+40	ultrafast-embodied	support	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied.github.io/blob/a0bd1b14ffceeb897ed1a6dc5cd3cae8d3e1de28/index.html#L2594		
+40	ultrafast-embodied	support	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied/blob/582229304b28c576f6187780c3dbcff95a3f6b34/docs/correctness.md#L39-L47		
+40	ultrafast-embodied	support	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied/blob/582229304b28c576f6187780c3dbcff95a3f6b34/VLA/GR00T-N1.7/docs/results/5090/summary.json		
+40	ultrafast-embodied	support	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied/blob/582229304b28c576f6187780c3dbcff95a3f6b34/VLA/GR00T-N1.7/docs/results/5090/action-checks.json		
+40	ultrafast-embodied	support	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied/blob/582229304b28c576f6187780c3dbcff95a3f6b34/VLA/GR00T-N1.7/docs/results/5090/libero10.json		
+40	ultrafast-embodied	support	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied/blob/582229304b28c576f6187780c3dbcff95a3f6b34/RUA/Lento-1.0/benchmarks/results/a800/action_gaps.csv		
+40	ultrafast-embodied	support	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied/blob/582229304b28c576f6187780c3dbcff95a3f6b34/RUA/Lento-1.0/benchmarks/README.md#L15-L25		
+40	ultrafast-embodied	support	2026-12-22	https://github.com/ultrafast-embodied/ultrafast-embodied/tree/582229304b28c576f6187780c3dbcff95a3f6b34		
+41	apxinf-gr00t	evidence	2026-09-28	https://github.com/infinigence/ApxInf/blob/28d8d3073a68ff482f35e21c0a661297b21d07c7/doc/gr00t-n1.7.md	GR00T report lines 201–232 and 263–265. Original Sep 28 document lines 184–212. gr00t_bench.rs lines 40–105	f5fc163800a60e7eb997262133348a20a2945b2d4ce4f2e1dff4e1554981aff2
+41	apxinf-gr00t	date	2026-09-28	https://github.com/infinigence/ApxInf/commit/da5059604ec3b80f1c3944c8374ea62fd87c0a7c		
+41	apxinf-gr00t	support	2026-09-28	https://github.com/infinigence/ApxInf/blob/da5059604ec3b80f1c3944c8374ea62fd87c0a7c/doc/gr00t-n1.7.md#L184-L212		
+41	apxinf-gr00t	support	2026-09-28	https://github.com/infinigence/ApxInf/blob/a3ddd083fb04ffd3b13661670cda21d592b03178/crates/apxinf-model/examples/gr00t_bench.rs#L40-L105		
+41	apxinf-gr00t	support	2026-09-28	https://github.com/infinigence/ApxInf/blob/a3ddd083fb04ffd3b13661670cda21d592b03178/skills/model-port-workflow/SKILL.md#L145-L213		
+41	apxinf-gr00t	support	2026-09-28	https://github.com/infinigence/ApxInf/blob/a3ddd083fb04ffd3b13661670cda21d592b03178/doc/agentic-optimization-workflow.md		
+41	apxinf-gr00t	support	2026-09-28	https://github.com/infinigence/ApxInf/blob/a3ddd083fb04ffd3b13661670cda21d592b03178/crates/apxinf-model/examples/gr00t_bench.rs		
+42	embodiinfer	evidence	2026-10-28	https://github.com/BUAA-CI-LAB/EmbodiInfer/blob/3de90b810a0c1ae1b84ea9e8d3a726f8073c490f/docs/proposals/0008-kernel-tuning.md	Proposal 0008 §§4.4, 6, 9.1–9.3, lines 561–804. orin_pi05_r2/profile.json ops, evidence.run_id and decision.rounds. Benchmark index lines 217–232	1fe3de372dabeea3148dd07ec5b86de43f61fc4afc3d10ed3a81dfb592b823ac
+42	embodiinfer	date	2026-10-28	https://github.com/BUAA-CI-LAB/EmbodiInfer/commit/61ecfedf3eec2d5174c4c9c5c7ef3c4f30a9c5fc		
+42	embodiinfer	support	2026-10-28	https://github.com/BUAA-CI-LAB/EmbodiInfer/blob/3de90b810a0c1ae1b84ea9e8d3a726f8073c490f/embodiinfer/backend/triton/tuned/orin_pi05_r2/profile.json		
+42	embodiinfer	support	2026-10-28	https://github.com/BUAA-CI-LAB/EmbodiInfer/blob/3de90b810a0c1ae1b84ea9e8d3a726f8073c490f/scripts/kernel_tuning/verify.py#L101-L155		
+42	embodiinfer	support	2026-10-28	https://github.com/BUAA-CI-LAB/EmbodiInfer/blob/3de90b810a0c1ae1b84ea9e8d3a726f8073c490f/docs/en/benchmark.md#L217-L232		
+42	embodiinfer	support	2026-10-28	https://github.com/BUAA-CI-LAB/EmbodiInfer/blob/3de90b810a0c1ae1b84ea9e8d3a726f8073c490f/docs/en/benchmark.md#L158-L171		
+42	embodiinfer	support	2026-10-28	https://github.com/BUAA-CI-LAB/EmbodiInfer/blob/61ecfedf3eec2d5174c4c9c5c7ef3c4f30a9c5fc/docs/proposals/0008-kernel-tuning.md#L548-L653		
+43	flashflow-vla	evidence	2026-10-13	https://github.com/ell-hosse/flashflow-vla/blob/4bb657698bf46f195f863068a227c76edde71060/README.md	README Results lines 11–51. results/bench.csv batch 1 with 1 and 4 steps. results/eval.json n, same_action and accuracy	f81c960070a91ab2e1f46d4b5e60e14fc2345ec3cfa21102d262eb16a686475b
+43	flashflow-vla	date	2026-10-13	https://github.com/ell-hosse/flashflow-vla/commit/9214a0b3afafd3826cd25b012be7002548429467		
+43	flashflow-vla	support	2026-10-13	https://github.com/ell-hosse/flashflow-vla/blob/4bb657698bf46f195f863068a227c76edde71060/results/bench.csv		
+43	flashflow-vla	support	2026-10-13	https://github.com/ell-hosse/flashflow-vla/blob/4bb657698bf46f195f863068a227c76edde71060/results/eval.json		
+43	flashflow-vla	support	2026-10-13	https://github.com/ell-hosse/flashflow-vla/blob/4bb657698bf46f195f863068a227c76edde71060/bench.py#L21-L31		
+43	flashflow-vla	support	2026-10-13	https://github.com/ell-hosse/flashflow-vla/blob/4bb657698bf46f195f863068a227c76edde71060/eval.py#L30-L49		
+43	flashflow-vla	support	2026-10-13	https://github.com/ell-hosse/flashflow-vla/blob/4bb657698bf46f195f863068a227c76edde71060/bench.py		
+44	phydive	evidence	2026-12-22	https://github.com/manifoldai-research/phydive/blob/8551edd75aa12a87ed38c430ea9a94b87b83fe90/index.html	Project page lines 137–154 and 165–205. README lines 5–13 distinguish measured endpoints from reconstructed curves and the projection	6fc569da7550cae26d3906e08221f9f13f983b873891af46591fab136dd96d6c
+44	phydive	date	2026-12-22	https://github.com/manifoldai-research/phydive/commit/8551edd75aa12a87ed38c430ea9a94b87b83fe90		
+44	phydive	support	2026-12-22	https://github.com/manifoldai-research/phydive/blob/b4999f425c770128b47b3f59be220ce999471465/README.md#L5-L13		
+44	phydive	support	2026-12-22	https://manifoldai-research.github.io/phydive/		

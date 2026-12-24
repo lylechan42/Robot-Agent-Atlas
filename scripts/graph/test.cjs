@@ -192,9 +192,17 @@ for(const fileName of ['research-graph.html','research-graph-zh.html']){
   assert.equal(await count(),papers.filter(item=>reviews[item.id].depth===level).length,level);
  }
  await set('SA');
- await loc('query').fill('DexTutor');assert.equal(await count(),0);
+ // Use a resource ID for the empty-result test. A project name can also match a graded study.
+ await loc('query').fill('phail-ops');assert.equal(await count(),0);
  await loc('broaden').click();assert.equal(await count(),1);
  await set('all');
+ const independent=inScope('independent');
+ if(independent.length){
+  await loc('scope').selectOption('independent');await ready();
+  assert.equal(await count(),independent.length);
+  assert.ok(independent.every(item=>item.type==='paper'&&reviews[item.id]));
+  await loc('scope').selectOption('all');await ready();
+ }
  for(const q of ['DIME','Mimir']){
   await loc('query').fill(q);assert.ok(await p.locator('#rn-origin option').filter({hasText:'DIME'}).count()>0)
  }

@@ -36,3 +36,8 @@ snapshot	node_id	significance	significance_en
 2026-12-25	2610.38221	用同一批训练种子，检查评测规则能否改变数据筛选结论。	Reuses the same training seeds to check whether evaluation choices change the conclusion about filtering.
 2026-12-25	2612.32777	把失败轨迹中用于定位问题的部分和适合学生模仿的部分分开。	Separates the prefix that locates a failure from the suffix suitable for imitation.
 2026-12-25	2612.17072	将技能经验与平台接口分开交付，并对照一份技能跨任务复用产生的负迁移。	It separates the experience supplied to the developer from the target interface and documents negative transfer when one reference is reused broadly.
+2026-12-25	demo2sim2target-plug	按交付包对齐两个仿真器，发现换本地初态重测仍暴露不了的失败。	Matching the package across two simulators exposes a failure that a fresh local test misses.
+2026-12-25	2610.07594	独立重复开发把产出好程序的概率与冻结后执行的可靠性分开。	Independent development sessions distinguish the chance of producing a good controller from its reliability after freezing.
+2026-12-25	dextutor-study	分别验收判据是否可信、教师是否稳健，以及学生从示范中能学到多少。	Assess the quality of the check, the robustness of the teacher and the learning curve of its student separately.
+2026-12-25	embodied-bench-contact-audit	配对结果说明仿真改动可能使任务得分下降，同时让更多成功轨迹通过接触检查。	The paired results show how a simulator change can reduce task credit while increasing completions that pass contact checks.
+2026-12-25	embodiinfer-tuning	八项可追溯的内核改动连接了智能体提案和整模型实测，揭示逐算子收益相加为何会高估提速。	Eight traceable kernel changes connect agent proposals to whole-policy timing, exposing how operator-level estimates overstate savings.
