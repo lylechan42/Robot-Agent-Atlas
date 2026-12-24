@@ -53,3 +53,5 @@ RoboAgentLab · demonstration replay	ral-demo	RoboAgentLab · demonstration repl
 RUA-Arena · scene registry	arena-usd	RUA-Arena · scene registry	added	data	https://huggingface.co/datasets/XingwuZhang/RUA-Arena-Assets/blob/48bfb4e7bdfe9b0e7ed1a291c0e7e5b75d32ff9b/e0/all.tsv
 HexaShell · local trials	hexa-local	HexaShell · local trials	added	data	https://github.com/HexaFuture/HexaShell/blob/aa1475458998e7daaeb26b7675620429404c56f7/docs/robocoliseum_s2_gpt63_no_skills.csv
 DexGauge · three hand models	dexgauge-data	DexGauge · three hand models	added	data	https://huggingface.co/datasets/luban-arena/DexGaugeDataset/blob/1d4921a78ae6c11d276dd614585c7e056c91e504/manifest.json
+Anatomy of Embodied Agent Harnesses	2612.33998	Anatomy of Embodied Agent Harnesses	revised	paper	https://arxiv.org/abs/2612.33998v1
+Embodied Agent Harnesses · evaluation matrix	harness-audit-matrix	Embodied Agent Harnesses · evaluation matrix	added	data	https://github.com/xiarunyang/awesome-Rua-Harness/blob/2c7da233c823c838f24340b8ebd651eabe9789f4/evaluation.md#L78-L289

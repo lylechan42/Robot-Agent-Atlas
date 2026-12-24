@@ -4,6 +4,8 @@
 
 These notes follow the questions that changed during each review. Each English entry links to the evidence and to a longer Chinese account. Counts and grades describe what was known on the listed date. The [current reviews](../data/paper-reviews.tsv) incorporate later reassessments.
 
+The [24 December evaluation audit](2026-12-24/audit/harness/README.md) explains why the embodied harness survey moved to A and checks the authors’ 26 entries.
+
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
 | 24 Dec 2026 | [Which parts of a robot task are worth simulating?](2026-12-24/rehearsal.md) | [机器人做任务，哪些环节值得先仿真？](2026-12-24/rehearsal-zh.md) |

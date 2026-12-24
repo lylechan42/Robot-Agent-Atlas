@@ -2,22 +2,23 @@
 
 [Research notes](../updates/README.md) · [Decisions](decisions.tsv) · [Review guide](../AGENTS.md)
 
-662 papers and reports · 259 related resources · 0 unrated papers
+662 papers and reports · 260 related resources · 0 unrated papers
 
-S 34 · A 150 · B 250 · C 228
+S 34 · A 151 · B 249 · C 228
 
-54 updates · 0 awaiting review (0 papers)
+56 updates · 0 awaiting review (0 papers)
 
 - S exceeds the suggested reading budget by 14. Check for overlapping work.
-- A exceeds the suggested reading budget by 90. Check for overlapping work.
-- B exceeds the suggested reading budget by 100. Check for overlapping work.
+- A exceeds the suggested reading budget by 91. Check for overlapping work.
+- B exceeds the suggested reading budget by 99. Check for overlapping work.
 
 ## Reassessments
 
-2 changed, 80 unchanged, 0 unresolved.
+3 changed, 85 unchanged, 0 unresolved.
 
 - **KARD** · C → A · Promote C to A. Version two adds a 24-case comparison of reviewed skills and raw notes, plus an audit of premature stops. (2026-12-24 · Triggered by 2612.01893 2612.34071 2612.39739 · [§§2, 5, 6.2–6.3, Table 8, App. A Fig. 10](https://arxiv.org/html/2612.01893v2#S6.T8))
 - **R²SI** · C → B · Promote C to B. Checking all three paired removals in version two makes this a useful counterexample to relying on an unchanged mean. (2026-12-24 · Triggered by 2612.11024 · [§§4.1–4.5, Table 3 and transfer results](https://arxiv.org/html/2612.11024v2#S4.T3))
+- **Anatomy of Embodied Agent Harnesses** · B → A · Promote B to A. The earlier review focused on action levels. Section 7.2 separates verifier accuracy on labeled histories from the effect of swapping it into a fixed decision loop. We checked 26 matrix rows. The proposed intervention remains untested here. (2026-12-24 · Triggered by 2612.33998 harness-audit-matrix · [§3, Table 1, §§6.1–6.3, Table 3, §7.2 (pp. 32–39, 42). Companion evaluation.md, lines 78–289](https://arxiv.org/pdf/2612.33998v1#page=42))
 - **ENPIRE** · S → S · Automatic hardware practice depends on reliable resets. Litchi adds a separate human review of new physics. (2026-12-24 · Triggered by 2612.38163 · [§§2.1–2.2, 3.1–3.3, 4, Fig. 7](https://arxiv.org/html/2606.19980v2#S3.SS1.SSS0.Px1.p1.1))
 - **SHAPER** · C → C · Its text-then-code sequence is useful context. Four custom groups leave component effects unresolved. (2026-12-24 · Triggered by 2612.11024 · [§§3.2–3.3, 4.1–4.2, Tables 1–2, §4.4](https://arxiv.org/html/2608.11350v2#S4.SS2.SSS0.Px1.p1.1))
 - **123 Rounds** · S → S · Neither solver reuse nor supervised bench iteration resolves the gap between passing a stage and finishing a task. (2026-12-24 · Triggered by 2610.13376 2612.38163 · [§§2–3, 6–7, Figs. 1, 5, Table 5](https://arxiv.org/pdf/2609.31760v1#page=18))
@@ -30,9 +31,12 @@ S 34 · A 150 · B 250 · C 228
 - **HexaShell v4** · A → A · Local results are auditable. Different models and aggregation prevent a claim about removing skills. (2026-12-24 · Triggered by hexa-local · [§3, §4.8, Tables 6–8](https://arxiv.org/html/2610.23479v4#S4.SS8.p5.1))
 - **Compile Once, Run Cheap** · B → B · Hidden-layout compilation cost remains informative without a matched estimate of variability over repeated deployments. (2026-12-24 · Triggered by 2612.07080 · [§§3.2–3.3, 7.4, Tables 6–7, §9](https://arxiv.org/html/2610.25114v1#S7.SS4.p3.1))
 - **RoboAuto** · A → A · Diagnostic code spends trials. Restoring state changes the number of opportunities in a separate way. (2026-12-24 · Triggered by 2612.34417 · [§3.3, §4.2, Apps A.2, A.4, Tables 2, 9, 12, Fig. 14](https://arxiv.org/html/2610.36533v1#A2.T9))
-- **RSIJudge** · S → S · Separate test access is helpful. Holding executor and rounds fixed still isolates the developer better. (2026-12-24 · Triggered by 2612.39353 harness-validation · [§§3.1–3.4, 4.2, 5, Table 1, Fig. 5](https://arxiv.org/html/2611.08318v1#S4.SS2.SSS1.Px2.p1.1))
+- **RSIJudge** · S → S · Separate test access is helpful. Holding executor and rounds fixed still isolates the developer better. Rescoring reveals sensitivity to the rubric. Swapping a verifier during execution can also change subsequent decisions. The two tests answer different questions. (2026-12-24 · Triggered by 2612.33998 2612.39353 harness-validation · [§§3.1–3.4, 4.2, 5, Table 1, Fig. 5](https://arxiv.org/html/2611.08318v1#S4.SS2.SSS1.Px2.p1.1))
 - **AMP1** · B → B · KARD varies note review. Reward-driven updates to code and notes remain a distinct comparison. (2026-12-24 · Triggered by 2612.01893 · [§§2C, 4E, Fig. 4F–N](https://arxiv.org/html/2611.09892v4#S2.SS3.SSS0.Px1.p2.1))
+- **Embodied First Exam** · S → S · The 391 paired tasks directly test observation and retry permissions. Reset and snapshot access remain bundled, so the separate effects are unresolved. (2026-12-24 · Triggered by 2612.33998 · [§§2.1, 3.2, Fig. 11(a), Appendix G, Table 5](https://arxiv.org/html/2611.12177v1#S3.SS2.p3.1))
+- **JustRUA** · B → B · Its configuration comparisons remain useful, but selection and reporting on the same evaluation set leave the gain on independent tasks unknown. (2026-12-24 · Triggered by 2612.33998 · [§§2.4, 3.4, 8](https://arxiv.org/html/2611.16009v1#S3.SS4.p2.1))
 - **ACE-CaP-0** · A → A · CoSiT varies the record. The charger test varies when to call simulation, with just one development run per condition. (2026-12-24 · Triggered by 2612.34071 cosit-trials · [§§2.2, 3.3, Fig. 4](https://arxiv.org/pdf/2611.16872v1#page=5))
+- **Grid · Agentic Robotics** · A → A · Grid distinguishes acceptance, termination, physical effect and intent. These distinctions specify what a verifier should judge before the proposed comparison can begin. (2026-12-24 · Triggered by 2612.33998 · [§2 Fig. 5, §§3.3, 4.3](https://arxiv.org/html/2611.18359v3#S4.SS3.SSS0.Px5.p1.1))
 - **NavRSI** · B → B · Keeping simulation diagnostics with the designer and away from the navigator remains a useful control. (2026-12-24 · Triggered by 2612.11024 · [§§3.2–3.4, 4.3, Tables 7–9](https://arxiv.org/html/2611.27499v1#S4.SS3.SSS0.Px1.p1.1))
 - **Embodied-Harness** · C → C · The spatial and long-horizon gap remains descriptive without a separate memory removal test. (2026-12-24 · Triggered by 2612.11024 · [§§3.3, 4.1–4.2, Tables 2–3](https://arxiv.org/html/2611.27689v2#S4.SS2.p3.1))
 - **RUIBench** · A → A · Model dependence in Robo-Pi makes the broader interface comparison valuable. (2026-12-24 · Triggered by 2612.38661 · [§§4.1–4.2, 5.1–5.2, Table 3](https://arxiv.org/html/2611.31115v1#S5.SS1.SSS0.Px2.p1.1))
@@ -54,6 +58,7 @@ S 34 · A 150 · B 250 · C 228
 - **Kinex** · C → C · Standalone deployment measures execution cost. Three layouts leave cross-task library gains unclear. (2026-12-24 · Triggered by 2612.11024 · [§§3.3, 5.4, Fig. 14, Table 2](https://arxiv.org/html/2612.12448v1#S5.SS4.SSS0.Px2.p1.1))
 - **RoboRAS** · A → A · F4R selects variables from failure. RoboRAS derives distributions from calibration, a complementary control. (2026-12-24 · Triggered by 2609.35575 · [v2 §§3.1–3.2, Eqs. 3–8, Fig. 1d, Tables 2–3, §§4–6 · af4e386d1 · audit/roboras/saep-results.txt](https://arxiv.org/html/2612.12589v2#S3.SS2))
 - **Robota-RSI** · S → S · R²SI shows cancellation across categories. Robota-RSI counts individual gains and losses. (2026-12-24 · Triggered by 2612.11024 · [§§2, 4.2, Table 2](https://arxiv.org/html/2612.13193v1#S4.SS1.p1.1))
+- **RoboEscape test** · C → C · Replacing a planner or executor changes future states. One plan per scenario provides little evidence about the repeatability of each component’s contribution. (2026-12-24 · Triggered by 2612.33998 · [§§3.3, 5.2, Tables 3–4, Fig. 6](https://arxiv.org/html/2612.14646v1#S5.SS2.p2.1))
 - **SAFARI** · C → C · The new project link leaves both functional-region search ablations unchanged. (2026-12-24 · Triggered by 2612.18237 2612.25045 · [§§3.2–3.4, 4.1, 4.3, Table 2](https://arxiv.org/html/2612.18237v2#S3.T3.fig1.1.5))
 - **TERN** · C → C · Pixel targets reduce calls but reliance on a geometric executor limits attribution. (2026-12-24 · Triggered by 2612.27944 · [§§3.2–3.3, 4.4–4.5, 4.8, Table 3](https://arxiv.org/html/2612.18284v2#S4.SS4.p5.1))
 - **Visual Thought** · C → C · The reward table still leaves three tasks unsolved in version two, a useful boundary for visual rewards. (2026-12-24 · Triggered by 2612.19032 · [§§IV-A, V-I, Table VII](https://arxiv.org/html/2612.19032v2#S5.T7.4.1))
@@ -64,7 +69,7 @@ S 34 · A 150 · B 250 · C 228
 - **RehearseBot** · A → A · Process constraints, instruction following and geometric feasibility remain distinct outcomes. (2026-12-24 · Triggered by 2612.38303 2612.38306 2612.38776 worldrua-runtime · [§§3.3–3.4, 4.1, 4.5, Tables 2–3](https://arxiv.org/html/2612.24939v1#S4.SS5.p2.1))
 - **NavMoments** · C → C · Acknowledgments changed. Static ranking agreement still cannot measure recovery during navigation. (2026-12-24 · Triggered by 2612.18237 2612.25045 · [§§3.1–3.3, 4.5, 5, App. S7.4](https://arxiv.org/html/2612.25045v2#S4.SS5.p1.1))
 - **RoboRSIBench** · A → A · The scene inventory is inspectable. Practice budgets and prerequisite transfer still need their own paired controls. (2026-12-24 · Triggered by rua-arena · [§4.2, §§5.2, 5.5, Table 10](https://arxiv.org/html/2612.25122v1#S5.SS5.p3.1))
-- **RUABench** · S → S · JevBot separates timers. The paused versus live comparison still directly tests consequences of latency. (2026-12-24 · Triggered by 2612.38446 · [v2 §§5.1–5.3, 6.1, App. C.3, Tables 2, 13](https://arxiv.org/html/2612.25287v2#S5.T2))
+- **RUABench** · S → S · JevBot separates timers. The paused versus live comparison still directly tests consequences of latency. The survey calls for clock disclosure. RUABench measures the performance change when the clock changes within the same harness. (2026-12-24 · Triggered by 2612.33998 2612.38446 · [v2 §§5.1–5.3, 6.1, App. C.3, Tables 2, 13](https://arxiv.org/html/2612.25287v2#S5.T2))
 - **Narcissus** · A → A · Sampling around a failure complements calibration of contact, resets and complete execution. (2026-12-24 · Triggered by 2609.35575 · [§§2.1, 2.5, 4.5–4.6, Tables 4–5](https://arxiv.org/html/2612.26114v1#S4.T4.2.3))
 - **RoboRookie** · C → C · The revised discussion still changes hidden counts and positions together, leaving attribution limited. (2026-12-24 · Triggered by 2612.26252 · [§§3.1, 4.2–4.4, 5.3, Table 4](https://arxiv.org/html/2612.26252v2#S5.SS3.SSS0.Px2.p1.1))
 - **TwinTrial** · A → A · Four fixed replays add repeatability evidence. Closed-loop agreement still needs a repeated hardware reference. (2026-12-24 · Triggered by 2612.39173 dreamtamer-return · [§§3.3, 4.1–4.4, Table 3, Apps S4–S6](https://arxiv.org/html/2612.26425v1#S4.T3))
@@ -83,6 +88,7 @@ S 34 · A 150 · B 250 · C 228
 - **Rehearsal · Saros** · A → A · The corrected pooled correlation leaves the reversal under a fixed learning algorithm intact. (2026-12-24 · Triggered by 2612.35592 · [§§4.1, 5, 6.2.4, 6.4–5, Tables 1, 3, 5](https://arxiv.org/html/2612.34257v1#S6.T3))
 - **TreeHarness** · A → A · The use notice changed. Restoration and privileged judgment still give distinct controls for offline debugging. (2026-12-24 · Triggered by 2612.34417 leap-os leap-results · [§§3–4, Tables 1–3, App. A](https://arxiv.org/html/2612.34417v2#S4.T1))
 - **LiveRUA** · A → A · Speech interruptions and robot switches both require checking when the action changes after a request. (2026-12-24 · Triggered by 2612.32416 2612.37610 · [§§3–5, Tables 3–5, App. A Tables 10–12](https://arxiv.org/html/2612.34811v1#A1.T10))
+- **Cross-Embodiment Agent** · B → B · Receipts distinguish delivery from physical effect. Unknown outcomes leave too many cases unlabeled to score verifier accuracy directly. (2026-12-24 · Triggered by 2612.33998 · [§§3–5, Tables 2–4, §5.5](https://arxiv.org/html/2612.35138v1#S5.SS3.p2.1))
 - **RoboNemesis** · S → S · Resolving asset paths does not test whether injected defects are detected. The mutation study remains important. (2026-12-24 · Triggered by rua-arena · [§§III–VI, Table I, Figs. 3–4](https://arxiv.org/html/2612.35259v1#S5.T1))
 - **World-model RL** · A → A · Figure 6b revises pooled skill-policy correlation from 0.76 to 0.69. The physical task table still supports the scaling comparison. (2026-12-24 · Triggered by 2612.35592 · [§§6–7, Fig. 10, Table 5, Appendix C.2–3, Table 6 pp. 30–36 and Fig. 6b](https://arxiv.org/pdf/2612.35592v2#page=30))
 - **MiniSkydive** · B → B · Voice interruption leaves continuous game feedback untested. It remains a cross-domain timing reference. (2026-12-24 · Triggered by 2612.32416 · [§§3–5, Tables 4, 6 and 9, arena robot simulation.js lines 302–366](https://arxiv.org/html/2612.35593v1#A2.T9))
@@ -197,6 +203,9 @@ S 34 · A 150 · B 250 · C 228
 - **RUA-Arena · scene registry** (arena-usd) · Reviewed rua-arena
 - **HexaShell · local trials** (hexa-local) · Reviewed 2610.23479, 2611.34778
 - **DexGauge · three hand models** (dexgauge-data) · Reviewed 2612.37035
+- **Anatomy of Embodied Agent Harnesses** (2612.33998) · Reviewed 2611.08318, 2611.12177, 2611.16009, 2611.18359, 2612.14646, 2612.25287, 2612.33998, 2612.35138
+  - Additional leads · ENPIRE (2606.19980, S), ASPIRE (2607.00272, S), 123 Rounds (2609.31760, S), X-Harness (2611.34778, S), Cléo (2612.07934, S), Robota-RSI (2612.13193, S), PyRUA-Coder 1.0 (2612.17172, S), Smoke Before Fire (2612.24820, S), Zetta ζ (2608.16590, A), HexaShell v4 (2610.23479, A), VLALagBench (2611.03103, A), Tripwire (2611.27182, A), RoboAgentLab (2611.39431, A), Policy audit (2612.02930, A), ActiveMoMa (2612.03729, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), BennuFork (2612.07080, A), EmbRSI-Bench (2612.08379, A), RoboShadow (2612.09980, A), Code as DAgger (2612.10332, A), PreFlight (2612.12919, A), CoEvoDAgger (2612.13474, A), VLA-HIL (2612.13613, A), CaP-Safe (2612.13899, A), RoboExam (2612.15228, A), Robot Daily Exam (2612.15352, A), PhAIL (2612.16633, A), The Vase Test (2612.17223, A), Recovery practice (2612.18043, A), Observation timing (2612.18240, A), SCALPEL (2612.23648, A), Online grading (2612.24607, A), RehearseBot (2612.24939, A), RoboRSIBench (2612.25122, A), CaP-X (2603.22435, B), Guava (2606.18363, B), RoboHarness memory (2607.18060, B), BATON (2608.16889, B), FlashVLA (2608.27384, B), Astra trials (2609.24170, B), URAI (2609.39018, B), PyRUA-Lean (2610.01939, B), Robo-COP (2610.09228, B), Who Improves the Robot? (2610.18842, B), Compile Once, Run Cheap (2610.25114, B), EmbodiedLab (2610.35385, B), LEASH (2611.14115, B), InteractVLA (2611.22584, B), Contact Harness (2611.29377, B), RA-RT (2611.40946, B), TouchMem (2612.01109, B), SCAR (2612.01225, B), RoboEscape tasks (2612.02012, B), Online distillation (2612.03077, B), InSync (2612.04415, B), ManipISA (2612.05002, B), SnowBall (2612.05284, B), Trajectory diagnosis (2612.05648, B), RSI survey (2612.06775, B), RoboMetriX (2612.08560, B), CARIO (2612.10357, B), e2RUA (2612.10501, B), ToaSt (2612.10533, B), RoboDeliberator (2612.10561, B), Digital twin (2612.12095, B), Asynchronous execution energy (2612.12567, B), FlashRUA (2612.13580, B), SpecRUA (2612.14929, B), Unified-RUA (2612.16356, B), OpenSauce (2612.17072, B), ReCaP (2612.17848, B), CoGrow (2612.18192, B), Lento 1.0 (2612.18627, B), PLAMI (2612.19034, B), CurrentDojo (2612.19531, B), DemoEvo (2612.19550, B), Self-demonstration (2612.20074, B), RTGR (2612.20904, B), Memory evaluation (2612.21549, B), Emerge-Harness (2612.22178, B), Uni-MapX (2612.22483, B), Bayesian-RUA (2612.22791, B), FleetAlign (2612.23083, B), Think SteerACT Verify (2612.24688, B), MiniSkydive (2612.35593, B), EmbodiedBench (2502.09560, C), Agentic Robot (2505.23450, C), Robot autonomy review (2508.05294, C), ALRM (2601.19510, C), Agentic robot control (2602.13081, C), Embodied robot cognition (2603.03148, C), Robot middleware (2606.09416, C), GaP (2607.05369, C), Harness VLA (2607.08448, C), PhyAgentOS (2607.16636, C), SHAPER (2608.11350, C), RegenHarness (2609.27612, C), LIBERO-Agent (2609.39507, C), DynaHarness (2609.40306, C), Embodied Skill Bench (2610.16238, C), Agent survey (2610.20442, C), The Bitter Lesson (2610.25287, C), PAPAV (2610.30108, C), Uni-Robot-Agent (2611.01560, C), Reins · real arms (2611.16632, C), Physical-world testing (2611.22291, C), Agent functions (2611.39572, C), EVA (2611.39809, C), Agentic embodiment survey (2611.40518, C), HarnessNav-0 (2612.01281, C), Long-horizon agent study (2612.01746, C), KARD (2612.01893, C), GigaEvo (2612.02290, C), ReSOAR (2612.02952, C), ANCHOR (2612.02981, C), EmbodiEvo (2612.03276, C), HandoffSelect (2612.05107, C), CARE-VLA (2612.05148, C), LoEI (2612.05701, C), Agentic Policies (2612.06301, C), Task recovery (2612.06597, C), DrillMem (2612.06747, C), Genie (2612.06958, C), SteeringRSI (2612.08756, C), Social Harness (2612.08766, C), RoboEden (2612.08837, C), LoopVLN (2612.08956, C), DexRUA-Zero (2612.10606, C), R²SI (2612.11024, C), ELLSA-Bench (2612.11226, C), Kinex (2612.12448, C), Geometry and VLA (2612.12633, C), Progress estimates (2612.13848, C), MobileRUA (2612.14377, C), PRUDENT-Nav (2612.14496, C), BodyHarness (2612.16041, C), VENOM (2612.18131, C), Thinker-RSI (2612.18668, C), Nav-RUA (2612.20497, C), APXInf-RACE (2612.20788, C), Sustained tasks (2612.21816, C), Emerge-ICL (2612.22199, C), LinkAgent 1.0 (2612.22771, C), AtomHarness (2612.22959, C), CapabilityBench (2612.23203, C), ARISE (2612.24235, C), Mind the Cache (2612.24836, C)
+- **Embodied Agent Harnesses · evaluation matrix** (harness-audit-matrix) · Reviewed 2612.33998
 
 ## Proposals
 
@@ -1894,6 +1903,16 @@ Generated programs may rely on the solver seen during development despite a stab
 - **Source location** §§III–V, Tables II–III, Fig. 4
 - **Next check** Cross development and evaluation backends. Replay the first divergent solver reply and trace its downstream effects.
 
+### [Anatomy of Embodied Agent Harnesses](https://arxiv.org/pdf/2612.33998v1#page=42) · A · L3
+
+Does a more accurate verifier help the robot finish? The survey proposes scoring verifiers on identical labeled histories, then swapping only the verifier in a live loop with fixed rules for continuing, retrying and stopping.
+
+- **Evidence** Code can invoke several levels of action. Comparisons depend on what the agent observes, which commands it can issue and whether physics advances during inference. Of 26 entries, 23 directly measure completion and four directly measure sustained execution or recovery.
+- **Compare** Grid · Agentic Robotics (2611.18359)
+- **Limits** The survey provides neither a matched test of all six action levels nor a new verifier swap experiment. L3 covers the published matrix rows only.
+- **Source location** §3, Table 1, §§6.1–6.3, Table 3, §7.2 (pp. 32–39, 42). Companion evaluation.md, lines 78–289
+- **Next check** Hold the model, interface, clock and retry budget fixed. Compare false completion claims, recovery after disruption and full-task success.
+
 ### [CoSiT](https://arxiv.org/html/2612.34071v1#S5.T2) · A · L3
 
 Tests how rehearsing in different worlds changes the subsequent behavior of the same frozen agent.
@@ -2048,7 +2067,7 @@ A shared model predicts physical fields after task-specific tuning. The released
 
 Counts include added and revised nodes. A paper and its attached resources share one grade.
 
-### Papers · 40
+### Papers · 41
 
 - Added · S · L2 · [Litchi](https://arxiv.org/abs/2612.38163v1)
 - Added · S · L3 · [WorldRUA](https://arxiv.org/abs/2612.38306v1)
@@ -2090,8 +2109,9 @@ Counts include added and revised nodes. A paper and its attached resources share
 - Revised · C · L2 · [RoboRookie](https://arxiv.org/abs/2612.26252v2)
 - Revised · C · L2 · [SAFARI](https://arxiv.org/abs/2612.18237v2)
 - Revised · C · L2 · [Visual Thought](https://arxiv.org/abs/2612.19032v2)
+- Revised · A · L3 · [Anatomy of Embodied Agent Harnesses](https://arxiv.org/abs/2612.33998v1)
 
-### Other resources · 14
+### Other resources · 15
 
 - Added · Attached to CoSiT · [CoSiT · physical trials](https://github.com/cyw-3d/CoSiT/blob/92f778913119375b76ea012ac83f6d817b5c6e1d/results/real_robot.csv)
 - Added · Attached to Leap OS Preview · [Leap OS · clearance rule](https://github.com/worldleap-ai/Leap-OS-Preview/blob/3d3447b3f69a587eaf79cf39292a7933667f4272/code_policy/hang_mugs/V4R/rdskills/scripts/_hang_mugs_rl4.py#L12-L31)
@@ -2107,3 +2127,4 @@ Counts include added and revised nodes. A paper and its attached resources share
 - Added · Attached to RUA-Arena · [RUA-Arena · scene registry](https://huggingface.co/datasets/XingwuZhang/RUA-Arena-Assets/blob/48bfb4e7bdfe9b0e7ed1a291c0e7e5b75d32ff9b/e0/all.tsv)
 - Added · Attached to HexaShell v4 · [HexaShell · local trials](https://github.com/HexaFuture/HexaShell/blob/aa1475458998e7daaeb26b7675620429404c56f7/docs/robocoliseum_s2_gpt63_no_skills.csv)
 - Added · Attached to DexGauge · [DexGauge · three hand models](https://huggingface.co/datasets/luban-arena/DexGaugeDataset/blob/1d4921a78ae6c11d276dd614585c7e056c91e504/manifest.json)
+- Added · Attached to Anatomy of Embodied Agent Harnesses · [Embodied Agent Harnesses · evaluation matrix](https://github.com/xiarunyang/awesome-Rua-Harness/blob/2c7da233c823c838f24340b8ebd651eabe9789f4/evaluation.md#L78-L289)

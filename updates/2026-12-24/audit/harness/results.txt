@@ -1,0 +1,14 @@
+Dimension  Direct  Partial  Absent
+TC             23        2       1
+ER              4        6      16
+EU              7        4      15
+EE              5       13       8
+SC              4        0      22
+
+Direct ER entries
+EmbodiedGovBench, MemTransfer, RoboRecover, vla-eval
+
+Atlas intersections of direct coverage
+ER + EU  1 MemTransfer
+ER + EE  0
+EU + SC  0

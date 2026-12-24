@@ -12,11 +12,13 @@ Public discovery on 24 December from 16:45 to 16:58 UTC+8. The snapshot uses the
 - A review of [CoSiT's released table](https://github.com/cyw-3d/CoSiT/blob/92f778913119375b76ea012ac83f6d817b5c6e1d/results/real_robot.csv) is the fifteenth study revision. The paper remains at v1. Its A grade stays in place and verification rises to L3 for the released rows. The author repository contains examples, configuration and results, without a complete runnable simulation and deployment system.
 - EndoForge is the name in the [version two manuscript](https://arxiv.org/html/2610.13376v2#Sx2.T1). Its arXiv metadata still uses EndoRSI. The graph retains that alias. KARD keeps the former KnowinAgent record. WorldRUA and HERON-WorldRUA are independent projects. Leap OS Preview predates this search and is distinct from LEAP. Its frozen local tests have different development permissions from the online agent track.
 
+A follow-up at 22:23 UTC+8 checked the [embodied harness evaluation matrix](harness/README.md). This sixteenth revised review keeps the original v1 manuscript and adds a separate, versioned source for the 26 rows. The counts and intersections have their own [reproduction script](harness/recount.py).
+
 ## Decisions and comparisons
 
-The batch adds 25 studies and 14 associated resources, revises 15 studies and [reassesses 82 earlier studies](../reassessments.tsv). The [impact table](../impact.tsv) covers direct comparisons, linked resources and selected counterexamples. Two grades changed. KARD rises from C to A because version two directly varies whether prior practice is reviewed. R²SI rises from C to B after checking how its aggregate conceals opposite movements in paired ablations. The other 80 retain their previous priorities.
+The batch adds 25 studies and 15 associated resources, revises 16 studies and [reassesses 88 earlier studies](../reassessments.tsv). The [impact table](../impact.tsv) covers direct comparisons, linked resources and selected counterexamples. Three grades changed. KARD rises from C to A because version two directly varies whether prior practice is reviewed. R²SI rises from C to B after checking how its aggregate conceals opposite movements in paired ablations. Anatomy of Embodied Agent Harnesses rises from B to A for separating verifier accuracy from the effect of verifier judgments on subsequent execution. Grid defines the outcomes to distinguish. The harness survey explains how to test the difference. The other 85 retain their previous priorities.
 
-The resulting 34 S, 150 A and 250 B records exceed the suggested budgets. Read the two new S entries and Leap OS first. Each of these changes a different decision. L3 marks code or individual records examined here, never an independent replication of the headline result.
+The resulting 34 S, 151 A and 249 B records exceed the suggested budgets. Read the two new S entries and Leap OS first. Each of these changes a different decision. L3 marks code or individual records examined here, never an independent replication of the headline result.
 
 | Priority | New studies | Why keep these comparisons |
 | --- | --- | --- |
