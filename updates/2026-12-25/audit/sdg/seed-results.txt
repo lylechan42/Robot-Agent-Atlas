@@ -1,0 +1,53 @@
+LIBERO    Three seeds per metric, 30 trials per seed
+Metric                  AUROC   Mean success   Kept clean
+smoothness             0.4467        63.33%          15
+entropy                0.2800        77.78%          11
+gripper_timing         0.8042        13.33%          19
+isolation_forest       0.4400         3.33%          15
+ensemble               0.7608        91.11%          17
+kNN                    0.7117        58.89%          18
+trajectory_alignment   0.6375        90.00%          16
+Spearman rho from unrounded values = +0.07143
+Manuscript reports 16 clean examples, code specifies 20, largest selected count is 19.
+
+Smoothness    Per-seed best score, nocuration is a second random half
+GMM-BC / jerk                       10 seeds    33.20%
+GMM-BC / nocuration                 10 seeds    38.00%
+GMM-BC / oracle                     10 seeds    89.20%
+GMM-BC / path_len                   10 seeds    31.00%
+GMM-BC / random                     10 seeds    36.00%
+GMM-BC / sal                        10 seeds    33.20%
+GMM-BC / ted                        10 seeds    24.00%
+diffusion / jerk                     5 seeds    21.20%
+diffusion / nocuration               5 seeds    12.00%
+diffusion / oracle                   5 seeds    54.40%
+diffusion / random                   5 seeds    11.60%
+diffusion / ted                      5 seeds     9.20%
+
+Push2D    MLP only, zero-corruption controls counted once
+accidental_success / 0.25           10 seeds    93.30%
+accidental_success / 0.5            10 seeds    93.90%
+accidental_success / 0.75           10 seeds    91.70%
+accidental_success / 0.9            10 seeds    66.60%
+accidental_success / 1.0            10 seeds     0.95%
+clean / 0.0                         10 seeds    94.90%
+flailing / 0.25                     10 seeds    95.20%
+flailing / 0.5                      10 seeds    96.30%
+flailing / 0.75                     10 seeds    96.35%
+flailing / 0.9                      10 seeds    95.65%
+flailing / 1.0                      10 seeds    96.55%
+inconsistent_strategy / 0.25        10 seeds    97.95%
+inconsistent_strategy / 0.5         10 seeds    93.40%
+inconsistent_strategy / 0.75        10 seeds    64.55%
+inconsistent_strategy / 0.9         10 seeds    38.30%
+inconsistent_strategy / 1.0         10 seeds    22.95%
+occlusion / 0.25                    10 seeds    93.20%
+occlusion / 0.5                     10 seeds    90.55%
+occlusion / 0.75                    10 seeds    90.00%
+occlusion / 0.9                     10 seeds    88.30%
+occlusion / 1.0                     10 seeds    86.60%
+truncation / 0.25                   10 seeds    97.00%
+truncation / 0.5                    10 seeds    94.00%
+truncation / 0.75                   10 seeds    96.60%
+truncation / 0.9                    10 seeds    95.45%
+truncation / 1.0                    10 seeds    96.25%

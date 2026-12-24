@@ -38,6 +38,7 @@ const briefNames=new Map([
  ['RUA orchestration & post-training',tr('任务编排','Orchestration')],
  ['Experience reuse & self-evolution',tr('自演化','Self-evolution')],
  ['World reconstruction & sim-to-real transfer',tr('仿真迁移','Sim-to-real')],
+ ['Demonstration quality & learnability',tr('示范与可学习性','Demo quality')],
  ['Navigation & spatial reasoning',tr('导航','Navigation')],
  ['Whole-body control & humanoid manipulation',tr('全身控制','Whole-body control')],
  ['Inference deployment & execution monitoring',tr('推理与部署','Runtime systems')]

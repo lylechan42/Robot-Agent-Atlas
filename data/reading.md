@@ -2,25 +2,45 @@
 
 [Research notes](../updates/README.md) · [Decisions](decisions.tsv) · [Review guide](../AGENTS.md)
 
-663 papers and reports · 261 related resources · 0 unrated papers
+705 papers and reports · 266 related resources · 0 unrated papers
 
-S 34 · A 152 · B 249 · C 228
+S 34 · A 171 · B 271 · C 229
 
-2 updates · 0 awaiting review (0 papers)
+49 updates · 0 awaiting review (0 papers)
 
 - S exceeds the suggested reading budget by 14. Check for overlapping work.
-- A exceeds the suggested reading budget by 92. Check for overlapping work.
-- B exceeds the suggested reading budget by 99. Check for overlapping work.
+- A exceeds the suggested reading budget by 111. Check for overlapping work.
+- B exceeds the suggested reading budget by 121. Check for overlapping work.
 
 ## Reassessments
 
-0 changed, 5 unchanged, 0 unresolved.
+0 changed, 25 unchanged, 0 unresolved.
 
-- **EmbodiedSmith** · B → B · Under a fixed demonstration budget, changing layout mix helps randomized layouts and hurts simple ones. FOCUS leaves the coverage of difficult layouts after filtering unresolved. (2026-12-25 · Triggered by 2612.29411 focus-task-results · [§§4.2–4.3, Tables 3–4](https://arxiv.org/html/2610.07969v1#S4.T4))
-- **Agentic Data Curation** · S → S · Student failures can guide edits to a demonstration generator. FOCUS selects from a fixed pool. It leaves open how much of the gain from generator edits comes from training changes or repeated access to held-out scores. (2026-12-25 · Triggered by 2612.29411 · [§§3.2–3.4, 4.2, Tables 2–4, Fig. 4](https://arxiv.org/html/2612.06252v2#S4.SS2.SSS0.Px1.p1.1))
-- **Thinker-RSI** · C → C · Thinker-RSI flags abrupt joint commands for review. A downstream test of observability filtering cannot establish the value of that separate motion check. (2026-12-25 · Triggered by 2612.29411 · [v4 §§3.3.2, 4.2, Eqs. 5–7, Table 2](https://arxiv.org/html/2612.18668v4#S3.SS3.SSS2.Px1.p1.2))
-- **CodeMotion** · A → A · CodeMotion makes phase changes visible during generation. FOCUS screens existing trajectories and cannot isolate the effect of the concurrent contact changes in CodeMotion. (2026-12-25 · Triggered by 2612.29411 · [§§3.2–3.3, 4–5, Tables 1–2](https://arxiv.org/html/2612.32134v1#S5.SS2.p1.1))
-- **Demonstration repair** · A → A · The matched comparison of 531 demonstrations still tests repair against removal. Visibility of action cues cannot establish physical robustness to perturbations. (2026-12-25 · Triggered by 2612.29411 focus-task-results · [§§5.4–5.6, Tables 3–4, Figs. 5–6](https://arxiv.org/html/2612.36489v1#S5.SS6.SSS0.Px1.p2.1))
+- **RoboClaw** · B → B · Automatic resets expand collection. They leave the visibility of operator cues unresolved. (2026-12-25 · Triggered by 2611.22388 · [§§3.2, 4.2, 4.4, Tables 2–3](https://arxiv.org/html/2603.11558v3#S3.T3.2.2))
+- **CaP-X** · B → B · CaP-X tests rewards for code policies. The diversity study changes expert generation without retesting that interface. (2026-12-25 · Triggered by 2610.32093 · [§§2.1, 5, Table 4](https://arxiv.org/html/2603.22435v2#S5.T4.6.1.4))
+- **Astra trials** · B → B · The early RoboDojo baseline uses different tasks from the video ablations and remains a historical comparator. (2026-12-25 · Triggered by 2612.08887 · [§§3–4, Table 1, §7](https://arxiv.org/html/2609.24170v3#S7.p1.1))
+- **DexAgent** · C → C · Human2Sim also retargets video. Single runs cannot resolve the contribution of the tool library across DexAgent tasks. (2026-12-25 · Triggered by human2sim-persim · [§§III-A, III-E, V-B, VI, Tables III–IV](https://arxiv.org/html/2609.35318v2#S4.T4.4.1.4))
+- **PneuTac** · B → B · PneuTac compares tactile augmentation at matched counts. Larger bag-lift pools and altered loads do not isolate tactile rendering. (2026-12-25 · Triggered by 2609.19600 2612.32913 · [§§III-C, IV-C, V-B–C, Fig. 2, Table III](https://arxiv.org/html/2609.38418v1#S5.T3))
+- **EmbodiedSmith** · B → B · Under a fixed demonstration budget, changing layout mix helps randomized layouts and hurts simple ones. FOCUS leaves the coverage of difficult layouts after filtering unresolved. CAST adds target labels to coverage. It cannot isolate the effect of the layout mix. (2026-12-25 · Triggered by 2506.19121 2603.11634 2607.06442 2610.38221 2611.05368 2612.01738 2612.29411 focus-task-results · [§§4.2–4.3, Tables 3–4](https://arxiv.org/html/2610.07969v1#S4.T4))
+- **PyRUA-DataFarm** · A → A · Matched counts help isolate rendering. AutoRSR scales volume and CAST adds target replay costs. (2026-12-25 · Triggered by 2610.20336 2612.01738 · [§§4.3–4.6, 5, 6.1–6.2, Fig. 4, Table 4](https://arxiv.org/html/2611.05320v1#S6.SS1.p1.1))
+- **RoboUniverse-10K** · S → S · Reset and scoring audits across a video-derived task bank retain value. Five sequential edits do not establish reliability across scenes. (2026-12-25 · Triggered by human2sim-persim · [§§2.3, 3.1, 4.1–4.2, Fig. 9, Table 3](https://arxiv.org/html/2611.31002v1#S4.T3.6.1.3))
+- **Harness²** · S → S · Representation alignment, active observation and offline errors lack a common handoff test. The staged student replacements retain their value. (2026-12-25 · Triggered by 2611.12251 2612.19325 2612.19612 2612.31631 rail-align · [§§3.3–3.4, p.9 Table 4](https://arxiv.org/pdf/2611.41846v2#page=9))
+- **ORCAs** · A → A · Frozen programs expose production costs. The diverse expert study fixes accepted counts but leaves generation time unmatched. (2026-12-25 · Triggered by 2607.06442 2610.20336 2610.32093 2611.26046 · [§§III-B–E, IV-D, V, Table III](https://arxiv.org/html/2612.00846v1#S4.SS4.p2.1))
+- **Agentic Data Curation** · S → S · Student failures can guide edits to a demonstration generator. FOCUS selects from a fixed pool. It leaves open how much of the gain from generator edits comes from training changes or repeated access to held-out scores. New selectors and repairs leave program edits, compute and repeated holdout feedback intertwined. (2026-12-25 · Triggered by 2503.03707 2505.09603 2610.38221 2611.05368 2611.30099 2612.29411 2612.32777 curaeval-stats · [§§3.2–3.4, 4.2, Tables 2–4, Fig. 4](https://arxiv.org/html/2612.06252v2#S4.SS2.SSS0.Px1.p1.1))
+- **Code as DAgger** · A → A · Executable correction code and repaired suffixes teach recovery differently. The paired physical stacking evaluation remains informative. (2026-12-25 · Triggered by 2612.13296 2612.27871 2612.32777 · [§§3.2–3.4, 4.3, 4.6, Tables 2–3](https://arxiv.org/html/2612.10332v1#S4.T3))
+- **StED** · S → S · FourSight counts expert calls. StED matches simulator interactions, preserving the comparison of supervision per interaction. (2026-12-25 · Triggered by 2612.13296 2612.25992 · [§§4.2–4.4, 5.1, 5.3, 5.5, Tables 3–4, §6](https://arxiv.org/html/2612.12927v1#S5.SS3.p2.1))
+- **CoEvoDAgger** · A → A · Suffix repair and denoising targets leave the explicit handback to the student untested. (2026-12-25 · Triggered by 2610.02339 2612.25992 2612.27871 2612.32777 · [§§III-B–E, IV-B, V, Table II](https://arxiv.org/html/2612.13474v1#S3.T2.8.1.3))
+- **Emelia** · A → A · Cross-engine differences test process screening beyond what pixel or state replay can establish. (2026-12-25 · Triggered by 2609.19600 2611.12251 2612.08489 2612.38769 · [§§III-A, IV-A–D, Tables I–II, Fig. 5](https://arxiv.org/html/2612.16207v1#S4.SS2.p1.1))
+- **Bimanual costs** · C → C · Retiming tests coordination constraints. It does not settle the robustness of learned symbolic costs across budgets. (2026-12-25 · Triggered by 2610.26507 · [§§II-B, III-C–D, Figs. 2–3, Table IV](https://arxiv.org/html/2612.18632v1#S3.SS4.p1.1))
+- **Thinker-RSI** · C → C · Thinker-RSI flags abrupt joint commands for review. A downstream test of observability filtering cannot establish the value of that separate motion check. Mixed failures narrow the interpretation of smoothness scores. The effect of the joint-motion gate alone remains unknown. (2026-12-25 · Triggered by 2604.23000 2606.05588 2606.10229 2610.17427 2611.35578 2612.29411 libero-filter-check smoothness-seeds · [v4 §§3.3.2, 4.2, Eqs. 5–7, Table 2](https://arxiv.org/html/2612.18668v4#S3.SS3.SSS2.Px1.p1.2))
+- **Planner context** · S → S · Label repair and missing videos affect behavior. Training on actual planner requests still tests a separate distribution shift. (2026-12-25 · Triggered by 2608.07895 2612.08887 · [§§4–5, Tables 3, 4a, 36](https://arxiv.org/pdf/2612.23105v1#page=12))
+- **INVAR** · A → A · Paired rendering supports both invariance and sensitive-window selection. Simulated window tests leave physical encoder transfer open. (2026-12-25 · Triggered by 2607.27261 2612.38769 · [§§3–5, Tables 1, 5–7, 13, Appendices A and B.2](https://arxiv.org/html/2612.23888v1#S4.T1))
+- **ExecWorld** · A → A · The gap between saved and executed tasks reinforces functional checks. The matched feedback ablation still isolates what static inspection misses. (2026-12-25 · Triggered by 2611.26046 · [§§2–4, Tables 1–3](https://arxiv.org/html/2612.31059v1#S4.T3))
+- **CodeMotion** · A → A · CodeMotion makes phase changes visible during generation. FOCUS screens existing trajectories and cannot isolate the effect of the concurrent contact changes in CodeMotion. Stall removal and arm retiming support checking phase transitions. Neither disentangles the original change in contact handling. (2026-12-25 · Triggered by 2502.08623 2503.03707 2604.23000 2606.15587 2610.26507 2611.22388 2612.10781 2612.19612 2612.29411 · [§§3.2–3.3, 4–5, Tables 1–2](https://arxiv.org/html/2612.32134v1#S5.SS2.p1.1))
+- **Demo2Eval** · S → S · Demonstration pauses and time advancing during inference are distinct. Paired simulation and hardware timing retains its value. (2026-12-25 · Triggered by 2612.01738 2612.10781 · [§§III-C, IV-C–D, Tables III–IV](https://arxiv.org/html/2612.33436v1#S4.T4))
+- **Demonstration repair** · A → A · The matched comparison of 531 demonstrations still tests repair against removal. Visibility of action cues cannot establish physical robustness to perturbations. State checks, relabeling and local rewriting address additional defects. Matched physical repair still tests the value of retaining hard states. (2026-12-25 · Triggered by 2506.19121 2603.09056 2606.10229 2610.02339 2610.38221 2612.08489 2612.10781 2612.29411 2612.32777 focus-task-results push2d-quality push2d-seeds · [§§5.4–5.6, Tables 3–4, Figs. 5–6](https://arxiv.org/html/2612.36489v1#S5.SS6.SSS0.Px1.p2.1))
+- **WorldRUA** · S → S · PFO measures outcomes of rejected replays. WorldRUA studies when a running program should stop to look again. (2026-12-25 · Triggered by 2612.29549 · [§§3.2–3.5, 4.2–4.3, Tables 2–3, Apps C, E–F. Runtime program.py 27–83](https://arxiv.org/html/2612.38306v1#S4.T2))
+- **LATCH** · A → A · Load coverage and slower demonstrations aid recovery but do not isolate masking failed actions while retaining their observations. (2026-12-25 · Triggered by 2606.15587 2612.32913 · [§§III-C3, IV-B2, IV-C2, V, Fig. 7, Table III](https://arxiv.org/html/2612.38887v1#S4.F7))
 
 ### Review scope
 
@@ -29,6 +49,95 @@ S 34 · A 152 · B 249 · C 228
 - **FOCUS** (2612.29411) · Reviewed 2610.07969, 2612.06252, 2612.18668, 2612.32134, 2612.36489
   - Additional leads · StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
 - **FOCUS · per-task success rates** (focus-task-results) · Reviewed 2610.07969, 2612.36489
+- **Human2Sim · Persim Labs** (human2sim-persim) · Reviewed 2609.35318, 2611.31002
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **AgenticTask** (2611.26046) · Reviewed 2612.00846, 2612.31059
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **AutoRSR** (2610.20336) · Reviewed 2611.05320, 2612.00846
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), OmniAct (2611.33158, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **WorldContact** (2609.19600) · Reviewed 2609.38418, 2612.16207
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **MMPF** (2608.07895) · Reviewed 2612.23105
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **NEEDLEWORK** (2610.02339) · Reviewed 2612.13474, 2612.36489
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **CTR** (2610.26507) · Reviewed 2612.18632, 2612.32134
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Robot epiplexity** (2612.31631) · Reviewed 2611.41846
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Targeted Trajectory Repair** (2612.32777) · Reviewed 2612.06252, 2612.10332, 2612.13474, 2612.36489
+  - Additional leads · StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), RoboRAS (2612.12589, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **STAIR** (2606.15587) · Reviewed 2612.32134, 2612.38887
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **PVD** (2612.27871) · Reviewed 2612.10332, 2612.13474
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), RoboRAS (2612.12589, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Phase-Frame-Object** (2612.29549) · Reviewed 2612.38306
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **DemoShift-Bench** (2612.08887) · Reviewed 2609.24170, 2612.23105
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **ReCycle** (2612.38769) · Reviewed 2612.16207, 2612.23888
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **The Illusion of Success** (2612.10781) · Reviewed 2612.32134, 2612.33436, 2612.36489
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Hidden Variables in Robot Data** (2611.22388) · Reviewed 2603.11558, 2612.32134
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **RAIL** (2611.12251) · Reviewed 2611.41846, 2612.16207
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **POGD** (2612.19612) · Reviewed 2611.41846, 2612.32134
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **CAST** (2612.01738) · Reviewed 2610.07969, 2611.05320, 2612.33436
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Replay Consistency** (2612.08489) · Reviewed 2612.16207, 2612.36489
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **DiscoDemo** (2610.32093) · Reviewed 2603.22435, 2612.00846
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **CFNBC** (2607.27261) · Reviewed 2612.23888
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Hidden force regimes** (2612.32913) · Reviewed 2609.38418, 2612.38887
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **GUILD** (2611.05368) · Reviewed 2610.07969, 2612.06252
+  - Additional leads · StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **FourSight** (2612.25992) · Reviewed 2612.12927, 2612.13474
+  - Additional leads · Agentic Data Curation (2612.06252, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **ADAPT** (2612.13296) · Reviewed 2612.10332, 2612.12927
+  - Additional leads · Agentic Data Curation (2612.06252, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **DemInf** (2502.08623) · Reviewed 2612.32134
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Demo-SCORE** (2503.03707) · Reviewed 2612.06252, 2612.32134
+  - Additional leads · StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **CUPID** (2506.19121) · Reviewed 2610.07969, 2612.36489
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **DataMIL** (2505.09603) · Reviewed 2612.06252
+  - Additional leads · StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **PICKER** (2611.30099) · Reviewed 2612.06252
+  - Additional leads · StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Quality over Quantity** (2603.09056) · Reviewed 2612.36489
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **CuraEval** (2610.38221) · Reviewed 2610.07969, 2612.06252, 2612.36489
+  - Additional leads · StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Structural defect audit** (2606.05588) · Reviewed 2612.18668
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Curation metric audit** (2606.10229) · Reviewed 2612.18668, 2612.36489
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **RINSE** (2604.23000) · Reviewed 2612.18668, 2612.32134
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Smoothness audit** (2610.17427) · Reviewed 2612.18668
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Push2D quality study** (push2d-quality) · Reviewed 2612.36489
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Beyond Success** (2611.35578) · Reviewed 2612.18668
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **SIEVE** (2607.06442) · Reviewed 2610.07969, 2612.00846
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Offline observability diagnostics** (2612.19325) · Reviewed 2611.41846
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **FAKTUAL** (2603.11634) · Reviewed 2610.07969
+  - Additional leads · Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **LIBERO · filter and seed results** (libero-filter-check) · Reviewed 2612.18668
+- **Smoothness audit · seed scores** (smoothness-seeds) · Reviewed 2612.18668
+- **Push2D · controlled corruptions** (push2d-seeds) · Reviewed 2612.36489
+- **CuraEval · comparison script** (curaeval-stats) · Reviewed 2612.06252
+- **RAIL · encoder gradient control** (rail-align) · Reviewed 2611.41846
 
 ## Proposals
 
@@ -376,6 +485,26 @@ A coding agent can develop a reusable robot program in a learned scene initializ
 - **Source location** §§2.1–3.4, 4.2, 5.1 · zipper and tissue replay records · four learning conditions
 - **Next check** Run the previous and revised programs on the same unseen starts in both worlds. Count fixes and regressions separately.
 
+### [Demo-SCORE](https://arxiv.org/html/2503.03707v2#S5.T3) · A · L2
+
+Learn which successful expert behaviors suit the student by scoring its own trial outcomes.
+
+- **Evidence** All scripted ALOHA insertion examples succeed, but some grasps obscure the camera. With 100 rollouts at each of four ACT checkpoints to train the filter, the mean over mixtures rose from 58.9% to 90.8%. Ten per checkpoint yielded 87.7%.
+- **Compare** FOCUS (2612.29411)
+- **Limits** The simulator reports the best of repeated 256-episode evaluations. Complete failure gives the binary scorer no positives.
+- **Source location** §§IV, V-A–D, Tables I and III, Apps. A-A, A-F
+- **Next check** Freeze the checkpoint rule and compare binary and progress labels at equal rollout cost.
+
+### [CUPID](https://arxiv.org/html/2506.19121v2#S6.SS2) · A · L2
+
+Trial outcomes can reveal strategies that vary more yet handle hidden physical changes at deployment.
+
+- **Evidence** TuckBox contains 80 pushes and 40 pick-then-push examples. Under a hidden center-of-mass shift, baseline success was zero and the two curation settings reached 84–88%. Influence estimation and final testing used 25 physical trials each.
+- **Compare** DemInf (2502.08623)
+- **Limits** Filtering and addition start from different subsets. The observed shift determines the scores and interactions between examples remain unresolved.
+- **Source location** §5, §§6.1–6.3, Fig. 4b, §§7.2 and 9, App. B.3
+- **Next check** Test selected grasps under another mass shift at equal counts.
+
 ### [HARBOR](https://arxiv.org/html/2606.08610v1#S4.T3.6.1.8) · A · L2
 
 Starting from simulator code and a task spec, an agent designs rewards and tunes RL. This makes end-to-end development cost measurable.
@@ -385,6 +514,16 @@ Starting from simulator code and a task spec, an agent designs rewards and tunes
 - **Limits** These are stage counts, and ungated RL integration reported 10/10 despite a rendering defect, limiting inference about complete training jobs.
 - **Source location** §§3, 4.3, 5, Table 3
 - **Next check** Rerun policies independently and charge integration failures and retries.
+
+### [STAIR](https://arxiv.org/html/2606.15587v3#A1.T7) · A · L2
+
+Cross slower collection with deliberate, recoverable deviations to isolate two decisions about demonstrations.
+
+- **Evidence** In a separate π₀.₅ data study on a bimanual PiperX, six tasks used 100 demonstrations and 15 tests per task and condition. Smooth demonstrations yielded 52.2%, slowing alone 58.9%, corrections alone 64.4% and both 67.8%.
+- **Compare** LATCH (2612.38887)
+- **Limits** Counts and training budgets match, frame counts differ. This ablation isolates data choices within π₀.₅ and does not measure the STAIR architecture.
+- **Source location** §§4.1–4.2, 6 and App. A.3, Table 7
+- **Next check** Match frames in critical phases and test recovery from new deviations.
 
 ### [Zetta ζ](https://arxiv.org/html/2608.16590v1#S4.SS6.SSS0.Px2.p1.1) · A · L2
 
@@ -445,6 +584,16 @@ Separate intervention during training from runtime rescue to isolate policy lear
 - **Limits** For collection intervention rates a verified recovery ended the episode, resumed execution counted separately and operator-discarded episodes were excluded.
 - **Source location** §§3.1–3.4, 4.2, Table 3, Fig. 4
 - **Next check** Measure continuous tasks including discarded runs and restarts.
+
+### [NEEDLEWORK](https://arxiv.org/html/2610.02339v2#S4.F12) · A · L2
+
+A short inverse-dynamics bridge with a reachability check can salvage useful parts of inefficient or failed episodes.
+
+- **Evidence** At matched bridge counts per stage, Transport reached 53.2% with verification versus 20.4% without it. In separate physical tests of folding and dish racking, 50 trials each, the full method beat the strongest baseline by 24 and 18 points.
+- **Compare** Demonstration repair (2612.36489)
+- **Limits** Simulation uses best checkpoints on repeated starts. Hardware tests compare whole methods. Long contacts can exceed the short bridge horizon.
+- **Source location** §§3.2–3.4, 4.1–4.6, Figs. 4, 7, 12, App. A.2
+- **Next check** Use fresh test starts and score dropped grasps separately from pose errors.
 
 ### [OpenRUA](https://arxiv.org/html/2610.02459v1#S4.SS2.p2.1) · A · L2
 
@@ -586,6 +735,26 @@ Varying the action queue for a fixed policy separates stalls from stale actions.
 - **Source location** §§3, 4.2, 5, Fig. 4, App. A
 - **Next check** Replay each runtime’s measured delay distribution on paired starts. Track stalls, observation age and success by queue length.
 
+### [CTR](https://arxiv.org/html/2610.26507v3#S5.T1) · A · L2
+
+Vary the timing of independent arm motions while preserving the prerequisites for each coordinated step.
+
+- **Evidence** Across six starting phases, π₀.₅ rose from 42.1% to 74.7% on simulated cabinet placement and from 77.8% to 92.3% on physical letter sorting. Without timing constraints, 41 of 50 generated demonstrations attempted insertion too early.
+- **Compare** CodeMotion (2612.32134)
+- **Limits** Humans specified task constraints and reviewed the agent's programs. Four of 363 original hardware recordings needed manual correction.
+- **Source location** §§4.1–4.3, 5.2–5.5, Tables 1–5, Apps. F–G, Tables 13–14
+- **Next check** Isolate automated segmentation, human constraints and image composition on new tasks.
+
+### [DiscoDemo](https://arxiv.org/html/2610.32093v1#A6.T7) · A · L2
+
+Encourage distinct successful solutions during expert training and test their value at fixed demonstration count.
+
+- **Evidence** With 3,000 successes per task and the same π₀.₅-DROID student recipe, the P-RFCL control without the diversity objective scored 31/80 across four FR3 tasks versus 62/80 with it, 20 trials per task.
+- **Compare** ORCAs (2612.00846)
+- **Limits** Hardware uses the first preselected training seed. Expert generation needs privileged state, resets and explicit success checks.
+- **Source location** §§3.2–3.4, 4.1–4.5, App. F.1 Tables 7–8
+- **Next check** Match retained counts and generation time across seeds and contact tasks.
+
 ### [RobotAgentBench](https://arxiv.org/html/2610.34649v1#S3.T3.7.1.3) · A · L2
 
 Paired hardware and simulation tasks give an initial system-level transfer check.
@@ -636,6 +805,16 @@ Separating calibration, simulation, rendering and review shows how fixed and mar
 - **Source location** §§4.3–4.6, 5, 6.1–6.2, Fig. 4, Table 4
 - **Next check** Compare cost per useful hour with matched students and hardware acceptance.
 
+### [GUILD](https://arxiv.org/html/2611.05368v1#S5.F3) · A · L2
+
+Use target demonstrations to estimate which related tasks merit the next collection budget.
+
+- **Evidence** In the open physical setting, teleoperators collect the proposed data. Octo trains for 25k steps on equal target and auxiliary shares. At 20 fixed starts per task, Figure 3 implies 56/80 for GUILD and 37/80 for VLM-Uniform.
+- **Compare** Agentic Data Curation (2612.06252)
+- **Limits** Each task needs 15–50 target demonstrations. Scoring adds compute and physical collection still needs people.
+- **Source location** §§4.1–4.2, 5.1, Fig. 3, Apps. B.2 and E
+- **Next check** Include scoring time when comparing simulated generation and human collection.
+
 ### [Code-as-Policy retry study](https://arxiv.org/html/2611.06863v1#S4.T2) · A · L2
 
 A matched retry experiment separates the value of failure feedback from extra attempts and useful task hints.
@@ -675,6 +854,16 @@ Separating acceptance, termination, physical effect and intent gives a framework
 - **Limits** This is a synthesis of earlier work, with model-dependent effects rather than a unified rerun.
 - **Source location** §2 Fig. 5, §§3.3, 4.3
 - **Next check** Swap models and harnesses independently on paired tasks.
+
+### [Hidden Variables in Robot Data](https://arxiv.org/html/2611.22388v1#S4.T6) · A · L2
+
+A demonstrator can share the camera feed yet know the target location in advance. Looking first exposes the cue for arm choice.
+
+- **Evidence** In 30 hardware trials per π₀.₅ protocol, direct sight, a camera feed with prior knowledge and explicit search yielded correct arm choices of 50%, 53% and 100%. Full pick-and-place reached 33%, 40% and 60%.
+- **Compare** FOCUS (2612.29411)
+- **Limits** This comparison covers 90 trials. A correct arm choice still leaves execution failures.
+- **Source location** §4.1, Fig. 12, Table 6
+- **Next check** Blind the operator to target location and measure search time alongside completion.
 
 ### [Tripwire](https://arxiv.org/html/2611.27182v4#S4.SS4.SSS0.Px1.p1.1) · A · L2
 
@@ -876,6 +1065,16 @@ Budgeted transfer tests and frozen-plan replay separate reusable plans from miss
 - **Source location** §§2.2, 3.1, 3.3, 5.2, Table 3, §6
 - **Next check** Match verifier calls with a static repair baseline before physical regression.
 
+### [Replay Consistency](https://arxiv.org/html/2612.08489v1#S5.F3) · A · L2
+
+Replay inferred actions in short windows with learned forward dynamics. Check the predicted robot state against the video.
+
+- **Evidence** Across three RoboCasa365 tasks with 20 demonstrations each and 50 tests per seed for five seeds, success averaged 51% with original data, 41% with all 50 synthetic additions, 67% with 25 selected by state replay and 41% with pixel checks.
+- **Compare** Demonstration repair (2612.36489)
+- **Limits** Generation uses the test object positions. Robot-state consistency can miss object physics and instruction errors.
+- **Source location** §§4.1–4.2, 5.1–5.4, 6, Figs. 3 and 6
+- **Next check** Audit actions, contacts and intent separately on new object positions.
+
 ### [RoboShadow](https://arxiv.org/html/2612.09980v1#S5.SS4.SSS0.Px2.p1.1) · A · L2
 
 A calibrated twin models inference delay, revealing how the simulation clock changes policy evaluation.
@@ -905,6 +1104,16 @@ Separate coding agents that optimize robot inference from agents that update the
 - **Limits** Engineers revised the verifier through 19 versions for the speed comparison. An agent-written rule corrected two omissions and preserved six valid decisions in offline replay with human approval. The 920.9 ms result is from another experiment.
 - **Source location** §§1, 3.2–3.4, 4.1–4.4, Fig. 3, Table 5, App. B
 - **Next check** Freeze acceptance criteria and match development budgets, then compare runtime speed and closed-loop regressions on unseen models.
+
+### [The Illusion of Success](https://arxiv.org/html/2612.10781v1#S4.T1) · A · L2
+
+A long stationary segment can teach a policy to keep waiting even when two demonstrations have equal duration.
+
+- **Evidence** On LIBERO-Goal with π₀.₅ under Std500, uniformly slowing to twice the duration gave 46.2%, inserting stalls gave 4.4% and trimming them gave 57.8%. The separate FR3 test with GR00T N1.7 went from 7/40 to 16/40.
+- **Compare** CodeMotion (2612.32134)
+- **Limits** The hardware arm tests stall trimming only. Some tasks require intentional waiting.
+- **Source location** §§IV-A, V-A, V-D, Tables I–III
+- **Next check** Separate waits for external events from unintended stalls at a fixed execution horizon.
 
 ### [PreFlight](https://arxiv.org/html/2612.12919v1#S4.SS4.SSS0.Px1.p1.1) · A · L2
 
@@ -1026,6 +1235,16 @@ Choosing the right direction may still destroy the last viable recovery path.
 - **Source location** §§2–3, Figs. 2–3, §7
 - **Next check** Vary the action set and delays and retest reachability.
 
+### [POGD](https://arxiv.org/html/2612.19612v1#S4.T3) · A · L2
+
+A privileged teacher can train the student to move its wrist camera before manipulating an occluded object.
+
+- **Evidence** Across four RoboTwin scenarios with 1,400 scripted and agent demonstrations, π₀.₅ scored 24.5%, a nonprivileged teacher 33% and POGD 42.25%. In 40 physical trials per task, deep-container and out-of-view success rose from 25/27.5% to 55/50%.
+- **Compare** FOCUS (2612.29411)
+- **Limits** Physical training uses manually marked observation times and privileged images. Deployment relies on wrist views.
+- **Source location** §§3–4, Tables 1, 3–4, §7.5
+- **Next check** Compare active viewing with dropping occluded examples at a fixed time budget.
+
 ### [OPAL for VLA](https://arxiv.org/pdf/2612.22083v1#page=9) · A · L2
 
 Compare live optimizer edits to a tuned fixed recipe. A single offline sweep can win at the same update count.
@@ -1105,6 +1324,16 @@ One submitted world faces multiple hidden interactions, testing whether a task-s
 - **Limits** These shares concern lost points, so object coverage needs diagnosis separate from contact physics in the aggregate score.
 - **Source location** §§3.3, 4.3, 5.2, Fig. 5
 - **Next check** Compare hidden interactions in the same world with measured contacts.
+
+### [FourSight](https://arxiv.org/html/2612.25992v1#S4.T3) · A · L2
+
+Branch from student states to compare alternate policy seeds, inference noise and expert takeover.
+
+- **Evidence** On 1,000 held-out PegInsertionSide starts, the loop reached 84.4% versus 72.6% for random states at 1,130 expert calls. The bias-only loop reached 88.9% with 1,120 calls.
+- **Compare** CoEvoDAgger (2612.13474)
+- **Limits** On 14 LIBERO tasks the same-budget gain of 1.5 points had an interval spanning zero. Expert counts omit branching compute.
+- **Source location** §§2–4.4, Tables 1–3, App. D Table 5
+- **Next check** Compare the full and bias-only loops at equal total rollout cost.
 
 ### [Narcissus](https://arxiv.org/html/2612.26114v1#S4.T4.2.3) · A · L2
 
@@ -1356,6 +1585,16 @@ A simulator can fork before the goal is known and test which early actions leave
 - **Source location** §§IV–VII, Tables VI, VIII, XI and §V replay audit
 - **Next check** Audit simulator, controller, queue and policy state before comparing timed branches.
 
+### [Hidden force regimes](https://arxiv.org/html/2612.32913v1#S5.F5) · A · L2
+
+A visually identical contact task can conceal missing resistance regimes.
+
+- **Evidence** Replacing two of 20 nominal 6 N demonstrations with 18 N examples on a physical extraction task lifted ACT success from 11.1% to 82.2% at 12 N and from zero to 46.7% at 18 N. Three training seeds used 30 tests each per regime.
+- **Compare** LATCH (2612.38887)
+- **Limits** The forces are motor-side references. Pull durations differ and the separate duration control has one seed.
+- **Source location** §§IV, V-B–C, VI, Fig. 5 and Table III
+- **Next check** Match time under load and test unseen resistance with overload monitoring.
+
 ### [CHEF](https://arxiv.org/html/2612.33472v1#S6.T2) · A · L2
 
 An agent proposes task-specific settings. Loss on prior demonstrations replaces old-task rollouts during selection, while new-task probes still run in simulation.
@@ -1606,6 +1845,16 @@ Correct answers can arrive after the last viable action. An intervention on cont
 - **Source location** Table 1, §7, Fig. 5, prior Zenodo 25306657 Fig. 8
 - **Next check** Hold message content fixed, vary dispatch time and contact geometry, then repeat with measured actuator delays.
 
+### [MMPF](https://arxiv.org/html/2608.07895v1#S4.T7) · A · L3
+
+Correcting an instruction can preserve useful actions that a trajectory filter would discard.
+
+- **Evidence** With 30% uniform label noise injected into 1,260 Table trajectories, multimodal neighbors and class prototypes flag mismatches. Across four physical primitives with 20 trials each, unfiltered, removed and relabeled data gave 59, 63 and 72 successes. Placement alone gave 10, 8 and 13.
+- **Compare** Planner context (2612.23105)
+- **Limits** These reconstructed totals pool primitives. They do not measure whole tasks or free-form errors in naturally occurring instructions.
+- **Source location** §§III, IV-A–B, D–G, Tables III–IV and VII, §V
+- **Next check** Compare removal and repair on natural errors and unseen phrasings.
+
 ### [SmolVLA deployment](https://arxiv.org/html/2609.14146v2#S3.T5) · A · L3
 
 A fixed language width can truncate instructions. Tail latency and aggregate action similarity can miss task-specific regressions.
@@ -1616,6 +1865,26 @@ A fixed language width can truncate instructions. Tail latency and aggregate act
 - **Source location** §§II–IV, Tables II–VI
 - **Next check** Compare tokens, masks and truncation by task, then match reset state and noise across closed-loop runs.
 
+### [Smoothness audit](https://arxiv.org/html/2610.17427v1#S5.T3) · A · L3
+
+Ranking operator skill and detecting task completion require different evidence.
+
+- **Evidence** Only 716 of 3,900 equal-length Can/mg trajectories succeeded. With 1,950 retained and best of eight evaluations per GMM-BC seed, ten-seed means from the release were 24% TED, 33.2% SAL and 36% and 38% for two random halves.
+- **Compare** RINSE (2604.23000)
+- **Limits** Failures are present and TED was reimplemented. RINSE assumes successes. The released nocuration column is another half sample.
+- **Source location** §§4–5, Tables 3–5, train_results_all.csv
+- **Next check** Toggle the success gate within one pool at a fixed checkpoint.
+
+### [CuraEval](https://arxiv.org/html/2610.38221v1#S4.SS5) · A · L3
+
+Checkpoint selection and evaluation rules can change whether the same training runs favor curation.
+
+- **Evidence** On Square, a state-based diffusion policy kept the shortest 75%. Across the same three training seeds, full and selected scored 76.7% and 86.7%. Rechecking the final checkpoint over 200 episodes with shared evaluation seeds gave 80.5% and 79.5%.
+- **Compare** CUPID (2506.19121)
+- **Limits** Three settings change together. L3 covers the evaluation scripts, not raw seed results. A nonsignificant difference after correction does not establish equivalence.
+- **Source location** §§3.2, 4.1–4.5, Table 1, §5, re-evaluation and comparison scripts
+- **Next check** Vary one evaluation choice at a time and retain both random and full baselines.
+
 ### [VLALagBench](https://arxiv.org/html/2611.03103v2#S4.SS3.p4.1) · A · L3
 
 Separates idle time from the age of the observation used for an action, extending RUABench’s real-time comparison.
@@ -1625,6 +1894,16 @@ Separates idle time from the age of the observation used for an action, extendin
 - **Limits** Update frequency changed too. The success rates use injected latency with openpi JAX. Table 6 measures FlashRT timing separately.
 - **Source location** §§3.5–3.6, 4.1–4.4, Fig. 8b, App. D Table 6
 - **Next check** Hold the policy, target motion and starts fixed. Vary waiting time and observation age independently and score failures by phase.
+
+### [RAIL](https://arxiv.org/html/2611.12251v1#S5.T2) · A · L3
+
+Align teacher and student representations for the same state. Stop policy gradients from encoding privileged cues in the shared representation.
+
+- **Evidence** In CollectHealth, five runs with 100 environment seeds each yielded 99% for the teacher, 98% for the student, 71% with end-to-end encoder updates and 84% for DAgger. Released code shows separate alignment and policy updates.
+- **Compare** Harness² (2611.41846)
+- **Limits** Four simulations. The checked release implements QuarterCheetah. It does not reproduce the CollectHealth numbers or physical manipulation.
+- **Source location** §§3.4, 5.1–5.3, 6, App. D.3, Table 2 and released QuarterCheetah code
+- **Next check** Report both policies on matched starts in an occluded manipulation task.
 
 ### [Genie Sim Benchmark](https://arxiv.org/html/2611.15020v1#A2.p2.1) · A · L3
 
@@ -1655,6 +1934,16 @@ Raised from B to A. The paper separates acting, building and reuse. Later code c
 - **Limits** Code mode also gained depth, calibration and absolute pose control. The later gate was absent from the paper revision. The releases do not link revisions to independent held-out gains.
 - **Source location** §6 p.34, Fig.13 p.35, App. B.1–B.3 pp.76–77 · 908d969e8 vs 04b86412e · HF 4583ac36 / 878e701a · roboagentlab-zh.md
 - **Next check** Freeze the artifact and verifier. Compare gains, losses and complete task outcomes on starts withheld from development.
+
+### [CAST](https://arxiv.org/html/2612.01738v1#S5.T4) · A · L3
+
+Select source successes that replay in the target domain while retaining a range of behaviors.
+
+- **Evidence** At half retention on four MuJoCo tasks, matched diffusion policy training and 30 FR3 trials per task gave inferred totals of 33/120 full, 38 random, 46 validity alone, 52 coverage alone and 74 combined.
+- **Compare** CUPID (2506.19121)
+- **Limits** Half of each pool is deliberately stressed. The ten-label test concerns discrimination. Downstream selection uses 64, 51, 27 and 23 target replays. L3 covers table rows.
+- **Source location** §§IV–V, §V-A5, Tables II–IV
+- **Next check** Hold target replay cost fixed and evaluate natural failures across layouts.
 
 ### [LAGEN](https://arxiv.org/html/2612.08038v1#S3.F4) · A · L3
 
@@ -1735,6 +2024,16 @@ Generated programs may rely on the solver seen during development despite a stab
 - **Limits** One model and two simulated tasks. A separate solver scaling change had no significant interaction. No matched handwritten programs establish that the effect is specific to generated code.
 - **Source location** §§III–V, Tables II–III, Fig. 4
 - **Next check** Cross development and evaluation backends. Replay the first divergent solver reply and trace its downstream effects.
+
+### [Targeted Trajectory Repair](https://arxiv.org/html/2612.32777v1#Sx4.T3) · A · L3
+
+Replan from a recoverable state before a student failure. Train on the corrected suffix without copying the failed approach.
+
+- **Evidence** On an FR3, six tasks each used nine positions and three repeats. With 310 final trajectories per task, the rounded Table 3 rates imply 139/162 successes for TTR, 101/162 for DemoGen and 69/162 for MimicGen.
+- **Compare** Code as DAgger (2612.10332)
+- **Limits** Repairs are capped at 100 suffixes per task. The failed-prefix ablation is in simulation. Total generation cost is unmatched.
+- **Source location** §§3–4, Tables 2–3 and App. A
+- **Next check** Match simulation time for targeted repair, random disturbance and extra original demonstrations.
 
 ### [Anatomy of Embodied Agent Harnesses](https://arxiv.org/pdf/2612.33998v1#page=42) · A · L3
 
@@ -1900,10 +2199,57 @@ A shared model predicts physical fields after task-specific tuning. The released
 
 Counts include added and revised nodes. A paper and its attached resources share one grade.
 
-### Papers · 1
+### Papers · 43
 
 - Added · A · L3 · [FOCUS](https://arxiv.org/abs/2612.29411v2)
+- Added · B · L2 · [Human2Sim · Persim Labs](https://persimlabs.ai/blog/announcement/)
+- Added · B · L2 · [AgenticTask](https://arxiv.org/abs/2611.26046v3)
+- Added · B · L2 · [AutoRSR](https://arxiv.org/abs/2610.20336v1)
+- Added · B · L2 · [WorldContact](https://arxiv.org/abs/2609.19600v1)
+- Added · A · L3 · [MMPF](https://arxiv.org/abs/2608.07895v1)
+- Added · A · L2 · [NEEDLEWORK](https://arxiv.org/abs/2610.02339v2)
+- Added · A · L2 · [CTR](https://arxiv.org/abs/2610.26507v3)
+- Added · B · L2 · [Robot epiplexity](https://arxiv.org/abs/2612.31631v1)
+- Added · A · L3 · [Targeted Trajectory Repair](https://arxiv.org/abs/2612.32777v1)
+- Added · A · L2 · [STAIR](https://arxiv.org/abs/2606.15587v3)
+- Added · B · L2 · [PVD](https://arxiv.org/abs/2612.27871v1)
+- Added · B · L2 · [Phase-Frame-Object](https://arxiv.org/abs/2612.29549v1)
+- Added · B · L2 · [DemoShift-Bench](https://arxiv.org/abs/2612.08887v1)
+- Added · B · L2 · [ReCycle](https://arxiv.org/abs/2612.38769v1)
+- Added · A · L2 · [The Illusion of Success](https://arxiv.org/abs/2612.10781v1)
+- Added · A · L2 · [Hidden Variables in Robot Data](https://arxiv.org/abs/2611.22388v1)
+- Added · A · L3 · [RAIL](https://arxiv.org/abs/2611.12251v1)
+- Added · A · L2 · [POGD](https://arxiv.org/abs/2612.19612v1)
+- Added · A · L3 · [CAST](https://arxiv.org/abs/2612.01738v1)
+- Added · A · L2 · [Replay Consistency](https://arxiv.org/abs/2612.08489v1)
+- Added · A · L2 · [DiscoDemo](https://arxiv.org/abs/2610.32093v1)
+- Added · B · L2 · [CFNBC](https://arxiv.org/abs/2607.27261v1)
+- Added · A · L2 · [Hidden force regimes](https://arxiv.org/abs/2612.32913v1)
+- Added · A · L2 · [GUILD](https://arxiv.org/abs/2611.05368v1)
+- Added · A · L2 · [FourSight](https://arxiv.org/abs/2612.25992v1)
+- Added · B · L2 · [ADAPT](https://arxiv.org/abs/2612.13296v1)
+- Added · B · L2 · [DemInf](https://arxiv.org/abs/2502.08623v3)
+- Added · A · L2 · [Demo-SCORE](https://arxiv.org/abs/2503.03707v2)
+- Added · A · L2 · [CUPID](https://arxiv.org/abs/2506.19121v2)
+- Added · B · L3 · [DataMIL](https://arxiv.org/abs/2505.09603v2)
+- Added · B · L2 · [PICKER](https://arxiv.org/abs/2611.30099v2)
+- Added · B · L2 · [Quality over Quantity](https://arxiv.org/abs/2603.09056v1)
+- Added · A · L3 · [CuraEval](https://arxiv.org/abs/2610.38221v1)
+- Added · B · L2 · [Structural defect audit](https://arxiv.org/abs/2606.05588v1)
+- Added · B · L3 · [Curation metric audit](https://arxiv.org/abs/2606.10229v1)
+- Added · B · L2 · [RINSE](https://arxiv.org/abs/2604.23000v1)
+- Added · A · L3 · [Smoothness audit](https://arxiv.org/abs/2610.17427v1)
+- Added · B · L3 · [Push2D quality study](https://github.com/imjbassi/demo-quality-robustness/blob/56b60669833433a036cc016f2e2515777878fcb4/paper.pdf)
+- Added · B · L2 · [Beyond Success](https://arxiv.org/abs/2611.35578v1)
+- Added · B · L2 · [SIEVE](https://arxiv.org/abs/2607.06442v1)
+- Added · C · L2 · [Offline observability diagnostics](https://arxiv.org/abs/2612.19325v1)
+- Added · B · L2 · [FAKTUAL](https://arxiv.org/abs/2603.11634v2)
 
-### Other resources · 1
+### Other resources · 6
 
 - Added · Attached to FOCUS · [FOCUS · per-task success rates](https://github.com/focus-observability/focus-observability.github.io/blob/0e5d44389553a4fc2d29359bbcfea8f543b0f467/index.html#L1009-L1059)
+- Added · Attached to Curation metric audit · [LIBERO · filter and seed results](https://github.com/aaravbedi/structural-defect-curation/blob/388279b61db923301f2e19c1c8a4141e45cc3744/results/libero_curation_results.json)
+- Added · Attached to Smoothness audit · [Smoothness audit · seed scores](https://github.com/imjbassi/smoothness-metric-audit/blob/8216e00b463df2eeec703545d9e308c1f69b3184/results/train_results_all.csv)
+- Added · Attached to Push2D quality study · [Push2D · controlled corruptions](https://github.com/imjbassi/demo-quality-robustness/blob/56b60669833433a036cc016f2e2515777878fcb4/results/results.csv)
+- Added · Attached to CuraEval · [CuraEval · comparison script](https://github.com/jiuyixu25/CuraEval/blob/bd94bbbd435c1ef55edfe244894e5468f3a5df2b/scripts/compare.py#L55-L93)
+- Added · Attached to RAIL · [RAIL · encoder gradient control](https://github.com/meraccos/RAIL/blob/d157cbaa5c8172d56082edab6014d8ea7b228ce4/rail/models.py#L151-L175)

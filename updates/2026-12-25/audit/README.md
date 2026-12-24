@@ -2,6 +2,8 @@
 
 On 25 December 2026, 00:49–00:54 UTC+8, we checked [arXiv v2](https://arxiv.org/html/2612.29411v2#S5.F4) and the [authors’ project plots](https://focus-observability.github.io/#experiments). This was a targeted backfill. The [18 December note](../../2026-12-18/evening/brief-zh.md) discussed v1. The [24 December screen](../../2026-12-24/audit/screen.tsv) had no graded entry. The paper first appeared on 17 December and was revised on 22 December. The data entry uses the date of the checked project revision, 18 December.
 
+The [second review on 25 December](sdg/README.md) extends this snapshot with studies of demonstration quality and learnability. Counts below refer to the initial FOCUS review.
+
 ## What changed
 
 The Atlas adds one A/L3 paper and its ungraded table of task scores. [Five prior ratings](../reassessments.tsv) are unchanged. The 34 S, 152 A and 249 B entries exceed the suggested reading budgets. FOCUS merits a separate A because it measures the effect of selecting demonstrations for a particular student's inputs with an equal-size random control and downstream policy tests. There is no test of autonomous edits to a demonstration generator.

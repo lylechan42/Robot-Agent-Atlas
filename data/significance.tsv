@@ -32,3 +32,6 @@ snapshot	node_id	significance	significance_en
 2026-12-24	2612.34071	固定同一智能体，更换仿真练习来源，比较真机上接下来怎样做。	Tests how rehearsing in different worlds changes the subsequent behavior of the same frozen agent.
 2026-12-24	2612.33998	把验证器是否判对和机器人能否据此完成任务分开检验。	Separates the accuracy of a verifier’s judgments from the effect of those judgments on task completion.
 2026-12-25	2612.29411	把示范质量和学生能看到的线索联系起来。相同的成功轨迹对不同观测条件的学生可能有不同价值。	Relates demonstration quality to the cues available to the student. The same successful trajectory can be easier to imitate with a different observation history.
+2026-12-25	2612.01738	把目标域回放有效性和行为覆盖的边际价值放在同一组下游策略实验中比较。	Tests target replay validity and behavior coverage separately and together in a matched student experiment.
+2026-12-25	2610.38221	用同一批训练种子，检查评测规则能否改变数据筛选结论。	Reuses the same training seeds to check whether evaluation choices change the conclusion about filtering.
+2026-12-25	2612.32777	把失败轨迹中用于定位问题的部分和适合学生模仿的部分分开。	Separates the prefix that locates a failure from the suffix suitable for imitation.

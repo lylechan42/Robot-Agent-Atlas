@@ -1,0 +1,53 @@
+Integer counts are inferred from rounded task rates and the reported budgets.
+No trial logs or policies were used.
+
+CAST   Table IV   Physical transfer, 30 trials per task
+Task order   Cube Stack / Open Drawer / Pen in Cup / Cup Stack
+Full                 [7, 11, 5, 10]              33/120   27.50%
+Random               [8, 14, 4, 12]              38/120   31.67%
+IWR                  [13, 10, 9, 13]             45/120   37.50%
+DemInf               [3, 17, 12, 11]             43/120   35.83%
+CUPID                [15, 17, 5, 14]             51/120   42.50%
+CAST (Ours)          [21, 20, 16, 17]            74/120   61.67%
+OT                   [16, 14, 9, 13]             52/120   43.33%
+Only-V               [13, 10, 14, 9]             46/120   38.33%
+
+MMPF   Table VII   Table dataset, 20 trials per primitive
+Primitive order   Focus / Nav. / Pick / Place
+filter Unfilt.       [19, 17, 13, 10]            59/80   73.75%
+filter CL            [17, 16, 9, 12]             54/80   67.50%
+filter MMPF (ours)   [20, 20, 15, 8]             63/80   78.75%
+relabel Unfilt.      [19, 17, 13, 10]            59/80   73.75%
+relabel CL           [20, 20, 20, 8]             68/80   85.00%
+relabel MMPF (ours)  [20, 20, 19, 13]            72/80   90.00%
+The unfiltered reference repeats. These are primitive-level totals. Whole episodes were not counted.
+
+DataMIL   Appendix C.7, Table 1   LIBERO only
+Method             Ten-task mean   Printed mean
+Target-Only                21.50          21.50
+All-Data                   27.72          27.72
+AR                         30.53          30.52
+BR                         36.40          36.40
+Flow                       35.42          35.42
+STRAP                      34.96          34.96
+DataMIL (ours)             37.76          37.76
+DataMIL strictly highest on 2/10 tasks   Cream-Butter, Soup-Cheese
+The AR mean differs by 0.01 point. Unrounded values are unavailable here.
+
+What Demonstration Curation Metrics Do to Your Policy   Table II
+Method                 AUROC    Success (%)    Rank difference
+ensemble                0.761           91.1                 -1
+trajectory alignment    0.638           90.0                 -2
+entropy                 0.280           77.8                 -4
+smoothness              0.447           63.3                 -1
+kNN                     0.712           58.9                 +2
+gripper_timing          0.804           13.3                 +5
+isolation forest        0.440            3.3                 +1
+Squared rank differences sum to 52. Spearman rho = +0.07143.
+Section V-B reports -0.14. Both estimates are near zero but the signs differ.
+
+TTR   Table 3   Real robot, 27 trials per task
+Task order   Cup Hanging / Flower Insertion / StackCube / Pick Banana to Plate / Ring Placement / Drawer Pull-and-Place
+MG                   [10, 10, 12, 19, 14, 4]     69/162   42.59%
+DG                   [17, 18, 11, 24, 21, 10]   101/162   62.35%
+TTR                  [24, 22, 23, 27, 24, 19]   139/162   85.80%

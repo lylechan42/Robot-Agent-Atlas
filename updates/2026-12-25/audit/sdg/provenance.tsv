@@ -1,0 +1,43 @@
+﻿id	name	status	locator	grade	verification
+human2sim-persim	Human2Sim · Persim Labs	prior substantive review	updates/2026-12-18/cross-source/evidence.tsv#L13	B	L2
+2611.26046	AgenticTask	prior full text retrieved	updates/2026-12-23/deploybench-peer-screen.tsv#L39	B	L2
+2610.20336	AutoRSR	prior full text retrieved	updates/2026-12-23/audit/roboras/dr-peer-screen.tsv#L34	B	L2
+2609.19600	WorldContact	prior full text retrieved	updates/2026-12-23/audit/roboras/dr-peer-screen.tsv#L30	B	L2
+2608.07895	MMPF	prior abstract	updates/2026-12-23/audit/roboras/dr-peer-screen.tsv#L26	A	L3
+2610.02339	NEEDLEWORK	prior screen	updates/2026-12-22/arxiv-screen.tsv#L221	A	L2
+2610.26507	CTR	prior screen	updates/2026-12-22/arxiv-screen.tsv#L304	A	L2
+2612.31631	Robot epiplexity	prior screen	updates/2026-12-22/arxiv-screen.tsv#L63	B	L2
+2612.32777	Targeted Trajectory Repair	prior screen	updates/2026-12-22/arxiv-screen.tsv#L201	A	L3
+2606.15587	STAIR	prior screen	updates/2026-12-24/audit/screen.tsv#L50	A	L2
+2612.27871	PVD	prior screen	updates/2026-12-18/evening/arxiv.tsv#L92	B	L2
+2612.29549	Phase-Frame-Object	prior screen	updates/2026-12-21/arxiv-screen.tsv#L82	B	L2
+2612.08887	DemoShift-Bench	prior screen	updates/2026-12-23/audit/iteration/screen.tsv#L537	B	L2
+2612.38769	ReCycle	prior screen	updates/2026-12-24/audit/screen.tsv#L656	B	L2
+2612.10781	The Illusion of Success	new search or citation follow-up	https://arxiv.org/html/2612.10781v1#S4.T1	A	L2
+2611.22388	Hidden Variables in Robot Data	new search or citation follow-up	https://arxiv.org/html/2611.22388v1#S4.T6	A	L2
+2611.12251	RAIL	new search or citation follow-up	https://arxiv.org/html/2611.12251v1#S5.T2	A	L3
+2612.19612	POGD	new search or citation follow-up	https://arxiv.org/html/2612.19612v1#S4.T3	A	L2
+2612.01738	CAST	new search or citation follow-up	https://arxiv.org/html/2612.01738v1#S5.T4	A	L3
+2612.08489	Replay Consistency	new search or citation follow-up	https://arxiv.org/html/2612.08489v1#S5.F3	A	L2
+2610.32093	DiscoDemo	new search or citation follow-up	https://arxiv.org/html/2610.32093v1#A6.T7	A	L2
+2607.27261	CFNBC	new search or citation follow-up	https://arxiv.org/html/2607.27261v1#A4.T4	B	L2
+2612.32913	Hidden force regimes	prior screen	updates/2026-12-22/arxiv-screen.tsv#L56	A	L2
+2611.05368	GUILD	new search or citation follow-up	https://arxiv.org/html/2611.05368v1#S5.F3	A	L2
+2612.25992	FourSight	new search or citation follow-up	https://arxiv.org/html/2612.25992v1#S4.T3	A	L2
+2612.13296	ADAPT	new search or citation follow-up	https://arxiv.org/html/2612.13296v1#S4.F3	B	L2
+2502.08623	DemInf	named FOCUS baseline	https://arxiv.org/html/2612.29411v2#bib.bib11	B	L2
+2503.03707	Demo-SCORE	FOCUS bibliography	https://arxiv.org/html/2612.29411v2#bib.bib4	A	L2
+2506.19121	CUPID	FOCUS bibliography	https://arxiv.org/html/2612.29411v2#bib.bib1	A	L2
+2505.09603	DataMIL	FOCUS bibliography	https://arxiv.org/html/2612.29411v2#bib.bib6	B	L3
+2611.30099	PICKER	new search or citation follow-up	https://arxiv.org/html/2611.30099v2#S5.T1	B	L2
+2603.09056	Quality over Quantity	FOCUS bibliography	https://arxiv.org/html/2612.29411v2#bib.bib19	B	L2
+2610.38221	CuraEval	new search or citation follow-up	https://arxiv.org/html/2610.38221v1#S4.SS5	A	L3
+2606.05588	Structural defect audit	new search or citation follow-up	https://arxiv.org/html/2606.05588v1#S4.T4	B	L2
+2606.10229	Curation metric audit	new search or citation follow-up	https://arxiv.org/html/2606.10229v1#S5.T2	B	L3
+2604.23000	RINSE	FOCUS bibliography	https://arxiv.org/html/2612.29411v2#bib.bib17	B	L2
+2610.17427	Smoothness audit	new search or citation follow-up	https://arxiv.org/html/2610.17427v1#S5.T3	A	L3
+push2d-quality	Push2D quality study	new search or citation follow-up	https://github.com/imjbassi/demo-quality-robustness/blob/56b60669833433a036cc016f2e2515777878fcb4/paper.tex#L254-L379	B	L3
+2611.35578	Beyond Success	new search or citation follow-up	https://arxiv.org/html/2611.35578v1#S5.T1	B	L2
+2607.06442	SIEVE	FOCUS bibliography	https://arxiv.org/html/2612.29411v2#bib.bib36	B	L2
+2612.19325	Offline observability diagnostics	new search or citation follow-up	https://arxiv.org/html/2612.19325v1#S5.T8	C	L2
+2603.11634	FAKTUAL	FOCUS bibliography	https://arxiv.org/html/2612.29411v2#bib.bib28	B	L2

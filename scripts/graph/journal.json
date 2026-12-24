@@ -1,5 +1,53 @@
 [
   {
+    "path": "2026-12-25/sdg",
+    "node": "2612.01738",
+    "section": "CAST · FOCUS · CuraEval",
+    "en": [
+      "Which demonstrations help a policy learn?",
+      "Check what the student sees, what transfers to hardware and which behaviors survive filtering."
+    ],
+    "zh": [
+      "什么样的示范，学生策略才学得会？",
+      "检查学生看得见的线索、真机重放的效果，以及筛选后保留的动作。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        27.5,
+        31.7,
+        38.3,
+        43.3,
+        61.7
+      ],
+      "en": {
+        "title": "Physical success across four tasks",
+        "caption": "CAST · 120 FR3 trials per method. Each selection keeps half the data.",
+        "lead": "Select source successes that replay in the target domain while retaining a range of behaviors.",
+        "labels": [
+          "All data",
+          "Random",
+          "Replay validity",
+          "Coverage",
+          "Both"
+        ]
+      },
+      "zh": {
+        "title": "四项真机任务的成功率",
+        "caption": "CAST · 每组真机 120 次。四种筛法各留一半示范。",
+        "lead": "仿真成功轨迹转到目标域后，既要看能否重放，也要保留多种完成方式。",
+        "labels": [
+          "全量训练",
+          "随机筛选",
+          "回放有效性",
+          "行为覆盖",
+          "二者结合"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-25/focus",
     "node": "2612.29411",
     "section": "FOCUS · SDG",

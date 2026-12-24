@@ -8,6 +8,7 @@ The [24 December evaluation audit](2026-12-24/audit/harness/README.md) explains 
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 25 Dec 2026 | [Which demonstrations help a policy learn?](2026-12-25/sdg.md) | [什么样的示范，学生策略才学得会？](2026-12-25/sdg-zh.md) |
 | 25 Dec 2026 | [Can the student see why the robot moved?](2026-12-25/focus.md) | [学生能看出机器人为什么这样动吗？](2026-12-25/focus-zh.md) |
 | 24 Dec 2026 | [Which parts of a robot task are worth simulating?](2026-12-24/rehearsal.md) | [机器人做任务，哪些环节值得先仿真？](2026-12-24/rehearsal-zh.md) |
 | 23 Dec 2026 | [Can an agent debug robot code in a learned world?](2026-12-23/orbit.md) | [智能体能在世界模型里调好机器人程序吗？](2026-12-23/orbit-zh.md) |

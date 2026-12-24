@@ -1,3 +1,50 @@
 ﻿intake	id	node	action	type	source
 FOCUS	2612.29411	FOCUS	added	paper	https://arxiv.org/abs/2612.29411v2
 FOCUS · per-task success rates	focus-task-results	FOCUS · per-task success rates	added	data	https://github.com/focus-observability/focus-observability.github.io/blob/0e5d44389553a4fc2d29359bbcfea8f543b0f467/index.html#L1009-L1059
+Human2Sim · Persim Labs	human2sim-persim	Human2Sim · Persim Labs	added	paper	https://persimlabs.ai/blog/announcement/
+AgenticTask	2611.26046	AgenticTask	added	paper	https://arxiv.org/abs/2611.26046v3
+AutoRSR	2610.20336	AutoRSR	added	paper	https://arxiv.org/abs/2610.20336v1
+WorldContact	2609.19600	WorldContact	added	paper	https://arxiv.org/abs/2609.19600v1
+MMPF	2608.07895	MMPF	added	paper	https://arxiv.org/abs/2608.07895v1
+NEEDLEWORK	2610.02339	NEEDLEWORK	added	paper	https://arxiv.org/abs/2610.02339v2
+CTR	2610.26507	CTR	added	paper	https://arxiv.org/abs/2610.26507v3
+Robot epiplexity	2612.31631	Robot epiplexity	added	paper	https://arxiv.org/abs/2612.31631v1
+Targeted Trajectory Repair	2612.32777	Targeted Trajectory Repair	added	paper	https://arxiv.org/abs/2612.32777v1
+STAIR	2606.15587	STAIR	added	paper	https://arxiv.org/abs/2606.15587v3
+PVD	2612.27871	PVD	added	paper	https://arxiv.org/abs/2612.27871v1
+Phase-Frame-Object	2612.29549	Phase-Frame-Object	added	paper	https://arxiv.org/abs/2612.29549v1
+DemoShift-Bench	2612.08887	DemoShift-Bench	added	paper	https://arxiv.org/abs/2612.08887v1
+ReCycle	2612.38769	ReCycle	added	paper	https://arxiv.org/abs/2612.38769v1
+The Illusion of Success	2612.10781	The Illusion of Success	added	paper	https://arxiv.org/abs/2612.10781v1
+Hidden Variables in Robot Data	2611.22388	Hidden Variables in Robot Data	added	paper	https://arxiv.org/abs/2611.22388v1
+RAIL	2611.12251	RAIL	added	paper	https://arxiv.org/abs/2611.12251v1
+POGD	2612.19612	POGD	added	paper	https://arxiv.org/abs/2612.19612v1
+CAST	2612.01738	CAST	added	paper	https://arxiv.org/abs/2612.01738v1
+Replay Consistency	2612.08489	Replay Consistency	added	paper	https://arxiv.org/abs/2612.08489v1
+DiscoDemo	2610.32093	DiscoDemo	added	paper	https://arxiv.org/abs/2610.32093v1
+CFNBC	2607.27261	CFNBC	added	paper	https://arxiv.org/abs/2607.27261v1
+Hidden force regimes	2612.32913	Hidden force regimes	added	paper	https://arxiv.org/abs/2612.32913v1
+GUILD	2611.05368	GUILD	added	paper	https://arxiv.org/abs/2611.05368v1
+FourSight	2612.25992	FourSight	added	paper	https://arxiv.org/abs/2612.25992v1
+ADAPT	2612.13296	ADAPT	added	paper	https://arxiv.org/abs/2612.13296v1
+DemInf	2502.08623	DemInf	added	paper	https://arxiv.org/abs/2502.08623v3
+Demo-SCORE	2503.03707	Demo-SCORE	added	paper	https://arxiv.org/abs/2503.03707v2
+CUPID	2506.19121	CUPID	added	paper	https://arxiv.org/abs/2506.19121v2
+DataMIL	2505.09603	DataMIL	added	paper	https://arxiv.org/abs/2505.09603v2
+PICKER	2611.30099	PICKER	added	paper	https://arxiv.org/abs/2611.30099v2
+Quality over Quantity	2603.09056	Quality over Quantity	added	paper	https://arxiv.org/abs/2603.09056v1
+CuraEval	2610.38221	CuraEval	added	paper	https://arxiv.org/abs/2610.38221v1
+Structural defect audit	2606.05588	Structural defect audit	added	paper	https://arxiv.org/abs/2606.05588v1
+Curation metric audit	2606.10229	Curation metric audit	added	paper	https://arxiv.org/abs/2606.10229v1
+RINSE	2604.23000	RINSE	added	paper	https://arxiv.org/abs/2604.23000v1
+Smoothness audit	2610.17427	Smoothness audit	added	paper	https://arxiv.org/abs/2610.17427v1
+Push2D quality study	push2d-quality	Push2D quality study	added	paper	https://github.com/imjbassi/demo-quality-robustness/blob/56b60669833433a036cc016f2e2515777878fcb4/paper.pdf
+Beyond Success	2611.35578	Beyond Success	added	paper	https://arxiv.org/abs/2611.35578v1
+SIEVE	2607.06442	SIEVE	added	paper	https://arxiv.org/abs/2607.06442v1
+Offline observability diagnostics	2612.19325	Offline observability diagnostics	added	paper	https://arxiv.org/abs/2612.19325v1
+FAKTUAL	2603.11634	FAKTUAL	added	paper	https://arxiv.org/abs/2603.11634v2
+LIBERO · filter and seed results	libero-filter-check	LIBERO · filter and seed results	added	data	https://github.com/aaravbedi/structural-defect-curation/blob/388279b61db923301f2e19c1c8a4141e45cc3744/results/libero_curation_results.json
+Smoothness audit · seed scores	smoothness-seeds	Smoothness audit · seed scores	added	data	https://github.com/imjbassi/smoothness-metric-audit/blob/8216e00b463df2eeec703545d9e308c1f69b3184/results/train_results_all.csv
+Push2D · controlled corruptions	push2d-seeds	Push2D · controlled corruptions	added	data	https://github.com/imjbassi/demo-quality-robustness/blob/56b60669833433a036cc016f2e2515777878fcb4/results/results.csv
+CuraEval · comparison script	curaeval-stats	CuraEval · comparison script	added	code	https://github.com/jiuyixu25/CuraEval/blob/bd94bbbd435c1ef55edfe244894e5468f3a5df2b/scripts/compare.py#L55-L93
+RAIL · encoder gradient control	rail-align	RAIL · encoder gradient control	added	code	https://github.com/meraccos/RAIL/blob/d157cbaa5c8172d56082edab6014d8ea7b228ce4/rail/models.py#L151-L175

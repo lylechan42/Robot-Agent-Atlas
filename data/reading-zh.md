@@ -2,31 +2,140 @@
 
 [研究简报](../updates/README.md) · [判断记录](decisions.tsv) · [阅读规则](../AGENTS.md)
 
-共 663 篇论文及报告，261 项关联资料，0 篇论文尚无分级记录。
+共 705 篇论文及报告，266 项关联资料，0 篇论文尚无分级记录。
 
-S 34 · A 152 · B 249 · C 228
+S 34 · A 171 · B 271 · C 229
 
-本轮 2 条增量中，0 条待判断或复核，其中论文 0 篇。
+本轮 49 条增量中，0 条待判断或复核，其中论文 0 篇。
 
 - S 超出建议预算 14 项。复查同题工作是否仍值得独立阅读。
-- A 超出建议预算 92 项。复查同题工作是否仍值得独立阅读。
-- B 超出建议预算 99 项。复查同题工作是否仍值得独立阅读。
+- A 超出建议预算 111 项。复查同题工作是否仍值得独立阅读。
+- B 超出建议预算 121 项。复查同题工作是否仍值得独立阅读。
 
 ## 关联复评
 
-评级变化 0 篇，复评维持 5 篇，待处理 0 项。
+评级变化 0 篇，复评维持 25 篇，待处理 0 项。
 
-- **EmbodiedSmith** · B → B · 相同的示范时长下，调整布局比例对简单场景和随机场景有相反影响。FOCUS 没有单独测量筛掉遮挡样本后困难布局的覆盖。 (2026-12-25 · 触发项 2612.29411 focus-task-results · [§§4.2–4.3, Tables 3–4](https://arxiv.org/html/2610.07969v1#S4.T4))
-- **Agentic Data Curation** · S → S · 学生在留出场景的失败可以指导智能体改写示范生成程序。FOCUS 只在既有示范里筛选，没有测试自动修订或隔离训练预算的影响。 (2026-12-25 · 触发项 2612.29411 · [§§3.2–3.4, 4.2, Tables 2–4, Fig. 4](https://arxiv.org/html/2612.06252v2#S4.SS2.SSS0.Px1.p1.1))
-- **Thinker-RSI** · C → C · Thinker-RSI 标出关节指令突变供复查。FOCUS 有下游策略对照，仍不能证明筛查动作突变本身的收益。 (2026-12-25 · 触发项 2612.29411 · [v4 §§3.3.2, 4.2, Eqs. 5–7, Table 2](https://arxiv.org/html/2612.18668v4#S3.SS3.SSS2.Px1.p1.2))
-- **CodeMotion** · A → A · CodeMotion 在生成时就把动作切换绑定到学生可见的事件。FOCUS 能筛出线索不足的示范，无法单独解释 CodeMotion 同时修改接触处理带来的收益。 (2026-12-25 · 触发项 2612.29411 · [§§3.2–3.3, 4–5, Tables 1–2](https://arxiv.org/html/2612.32134v1#S5.SS2.p1.1))
-- **Demonstration repair** · A → A · 扰动下的物理稳定性和学生能否看到关键线索是两个问题。等量 531 条示范的对照仍支持比较修复和筛除。 (2026-12-25 · 触发项 2612.29411 focus-task-results · [§§5.4–5.6, Tables 3–4, Figs. 5–6](https://arxiv.org/html/2612.36489v1#S5.SS6.SSS0.Px1.p2.1))
+- **RoboClaw** · B → B · 自动复位能扩展采集次数，但相机能否看到操作者线索仍独立于复位成功率。 (2026-12-25 · 触发项 2611.22388 · [§§3.2, 4.2, 4.4, Tables 2–3](https://arxiv.org/html/2603.11558v3#S3.T3.2.2))
+- **CaP-X** · B → B · 代码接口提供可验证奖励，DiscoDemo 比较成功数据多样性，未复测同一组代码策略。 (2026-12-25 · 触发项 2610.32093 · [§§2.1, 5, Table 4](https://arxiv.org/html/2603.22435v2#S5.T4.6.1.4))
+- **Astra trials** · B → B · RoboDojo 提供早期运行基线，视频遮蔽实验使用不同任务，无法直接改写这条基线。 (2026-12-25 · 触发项 2612.08887 · [§§3–4, Table 1, §7](https://arxiv.org/html/2609.24170v3#S7.p1.1))
+- **DexAgent** · C → C · Human2Sim 同样用视频重定向，但一次完整测试无法替代 DexAgent 多任务试验，也没有隔离工具库的贡献。 (2026-12-25 · 触发项 human2sim-persim · [§§III-A, III-E, V-B, VI, Tables III–IV](https://arxiv.org/html/2609.35318v2#S4.T4.4.1.4))
+- **PneuTac** · B → B · PneuTac 固定扩增条数的触觉比较仍有价值。提袋扩量与负载变化无法拆出触觉渲染效应。 (2026-12-25 · 触发项 2609.19600 2612.32913 · [§§III-C, IV-C, V-B–C, Fig. 2, Table III](https://arxiv.org/html/2609.38418v1#S5.T3))
+- **EmbodiedSmith** · B → B · 相同的示范时长下，调整布局比例对简单场景和随机场景有相反影响。FOCUS 没有单独测量筛掉遮挡样本后困难布局的覆盖。覆盖和有效性都值得控制，CAST 还加入了目标域标签，不能直接估计布局比例效应。 (2026-12-25 · 触发项 2506.19121 2603.11634 2607.06442 2610.38221 2611.05368 2612.01738 2612.29411 focus-task-results · [§§4.2–4.3, Tables 3–4](https://arxiv.org/html/2610.07969v1#S4.T4))
+- **PyRUA-DataFarm** · A → A · 等量示范下真实渲染仍是有用对照，AutoRSR 的扩大规模和 CAST 的目标回放引入额外预算。 (2026-12-25 · 触发项 2610.20336 2612.01738 · [§§4.3–4.6, 5, 6.1–6.2, Fig. 4, Table 4](https://arxiv.org/html/2611.05320v1#S6.SS1.p1.1))
+- **RoboUniverse-10K** · S → S · 视频重建后能否独立重置、验收并批量训练仍是独特证据。五次依次修改没有测试跨场景可靠性。 (2026-12-25 · 触发项 human2sim-persim · [§§2.3, 3.1, 4.1–4.2, Fig. 9, Table 3](https://arxiv.org/html/2611.31002v1#S4.T3.6.1.3))
+- **Harness²** · S → S · 学生何时接手仍需逐段实测。对齐表示、主动观察和离线预测误差尚未在同一套交接起点上比较。 (2026-12-25 · 触发项 2611.12251 2612.19325 2612.19612 2612.31631 rail-align · [§§3.3–3.4, p.9 Table 4](https://arxiv.org/pdf/2611.41846v2#page=9))
+- **ORCAs** · A → A · 冻结程序后计量合格示范成本仍有必要。多样化专家固定成功条数，未固定生成耗时。 (2026-12-25 · 触发项 2607.06442 2610.20336 2610.32093 2611.26046 · [§§III-B–E, IV-D, V, Table III](https://arxiv.org/html/2612.00846v1#S4.SS4.p2.1))
+- **Agentic Data Curation** · S → S · 学生在留出场景的失败可以指导智能体改写示范生成程序。FOCUS 只在既有示范里筛选，没有测试自动修订或隔离训练预算的影响。新工作扩展了选样与修复方式，仍未同时隔离程序修订、预算和留出集反馈。 (2026-12-25 · 触发项 2503.03707 2505.09603 2610.38221 2611.05368 2611.30099 2612.29411 2612.32777 curaeval-stats · [§§3.2–3.4, 4.2, Tables 2–4, Fig. 4](https://arxiv.org/html/2612.06252v2#S4.SS2.SSS0.Px1.p1.1))
+- **Code as DAgger** · A → A · 用偏离状态生成可执行纠正代码和只学重规划后缀是两种可独立比较的教学办法。 (2026-12-25 · 触发项 2612.13296 2612.27871 2612.32777 · [§§3.2–3.4, 4.3, 4.6, Tables 2–3](https://arxiv.org/html/2612.10332v1#S4.T3))
+- **StED** · S → S · FourSight 计专家调用，StED 计仿真交互，同预算分叉对照仍能回答每步监督价值。 (2026-12-25 · 触发项 2612.13296 2612.25992 · [§§4.2–4.4, 5.1, 5.3, 5.5, Tables 3–4, §6](https://arxiv.org/html/2612.12927v1#S5.SS3.p2.1))
+- **CoEvoDAgger** · A → A · 新研究改善局部修复或求解器标签，尚未替代修复后把控制权交还学生的直接对照。 (2026-12-25 · 触发项 2610.02339 2612.25992 2612.27871 2612.32777 · [§§III-B–E, IV-B, V, Table II](https://arxiv.org/html/2612.13474v1#S3.T2.8.1.3))
+- **Emelia** · A → A · 生成轨迹的状态一致性仍需独立检验。训练引擎和另一个引擎的差距不能由像素或回放筛查代替。 (2026-12-25 · 触发项 2609.19600 2611.12251 2612.08489 2612.38769 · [§§III-A, IV-A–D, Tables I–II, Fig. 5](https://arxiv.org/html/2612.16207v1#S4.SS2.p1.1))
+- **Bimanual costs** · C → C · 双臂时序重排说明同步约束重要，未验证学得的符号代价能否跨预算稳定胜出。 (2026-12-25 · 触发项 2610.26507 · [§§II-B, III-C–D, Figs. 2–3, Table IV](https://arxiv.org/html/2612.18632v1#S3.SS4.p1.1))
+- **Thinker-RSI** · C → C · Thinker-RSI 标出关节指令突变供复查。FOCUS 有下游策略对照，仍不能证明筛查动作突变本身的收益。混合失败的实验进一步限制平滑度的解释，尚无隔离关节突变筛查对学生作用的证据。 (2026-12-25 · 触发项 2604.23000 2606.05588 2606.10229 2610.17427 2611.35578 2612.29411 libero-filter-check smoothness-seeds · [v4 §§3.3.2, 4.2, Eqs. 5–7, Table 2](https://arxiv.org/html/2612.18668v4#S3.SS3.SSS2.Px1.p1.2))
+- **Planner context** · S → S · 示范错标和上下文缺失能损害动作。真实规划器输出与理想指令的配对训练仍是独立问题。 (2026-12-25 · 触发项 2608.07895 2612.08887 · [§§4–5, Tables 3, 4a, 36](https://arxiv.org/pdf/2612.23105v1#page=12))
+- **INVAR** · A → A · 同状态渲染既能训练不变性也能挑敏感窗口。后者只做仿真，未替代跨真机的编码器评测。 (2026-12-25 · 触发项 2607.27261 2612.38769 · [§§3–5, Tables 1, 5–7, 13, Appendices A and B.2](https://arxiv.org/html/2612.23888v1#S4.T1))
+- **ExecWorld** · A → A · 生成场景保存率与回放成功率的落差加强了功能验收的理由，原有同场景反馈消融仍不可替代。 (2026-12-25 · 触发项 2611.26046 · [§§2–4, Tables 1–3](https://arxiv.org/html/2612.31059v1#S4.T3))
+- **CodeMotion** · A → A · CodeMotion 在生成时就把动作切换绑定到学生可见的事件。FOCUS 能筛出线索不足的示范，无法单独解释 CodeMotion 同时修改接触处理带来的收益。停顿裁剪和双臂重排都支持检查阶段切换，但没有拆开原研究同时修改的接触逻辑。 (2026-12-25 · 触发项 2502.08623 2503.03707 2604.23000 2606.15587 2610.26507 2611.22388 2612.10781 2612.19612 2612.29411 · [§§3.2–3.3, 4–5, Tables 1–2](https://arxiv.org/html/2612.32134v1#S5.SS2.p1.1))
+- **Demo2Eval** · S → S · 示范中的停顿与推理期间物理推进会分别改变结果。仿真与真机配对计时仍有独立价值。 (2026-12-25 · 触发项 2612.01738 2612.10781 · [§§III-C, IV-C–D, Tables III–IV](https://arxiv.org/html/2612.33436v1#S4.T4))
+- **Demonstration repair** · A → A · 扰动下的物理稳定性和学生能否看到关键线索是两个问题。等量 531 条示范的对照仍支持比较修复和筛除。动作回放、标签纠正与局部重写补充了故障类型，等量物理修复仍直接检验保留困难状态的价值。 (2026-12-25 · 触发项 2506.19121 2603.09056 2606.10229 2610.02339 2610.38221 2612.08489 2612.10781 2612.29411 2612.32777 focus-task-results push2d-quality push2d-seeds · [§§5.4–5.6, Tables 3–4, Figs. 5–6](https://arxiv.org/html/2612.36489v1#S5.SS6.SSS0.Px1.p2.1))
+- **WorldRUA** · S → S · PFO 给出了被拒轨迹的实测结果，WorldRUA 则研究执行中何时停下补看，两个判断的时机不同。 (2026-12-25 · 触发项 2612.29549 · [§§3.2–3.5, 4.2–4.3, Tables 2–3, Apps C, E–F. Runtime program.py 27–83](https://arxiv.org/html/2612.38306v1#S4.T2))
+- **LATCH** · A → A · 负载覆盖和慢速示范能改善恢复，未独立测试保留失败观测但屏蔽错误动作标签的作用。 (2026-12-25 · 触发项 2606.15587 2612.32913 · [§§III-C3, IV-B2, IV-C2, V, Fig. 7, Table III](https://arxiv.org/html/2612.38887v1#S4.F7))
 
 ### 本轮关联范围
 
-- **FOCUS** (2612.29411) · 复评 2610.07969, 2612.06252, 2612.18668, 2612.32134, 2612.36489　对照生成时的可见线索、物理修复和学生反馈。另查布局覆盖与关节指令筛选，区分对可观测性的直接证据和其他质量指标。
+- **FOCUS** (2612.29411) · 复评 2610.07969, 2612.06252, 2612.18668, 2612.32134, 2612.36489　对照生成时的可见线索、物理修复和学生反馈。另查布局覆盖与关节指令筛选，区分对可观测性的直接证据和其他质量指标。补查原文八项参照和直接替代方案，比较当前观测、姿态选择以及协议敏感性。
   - 补查线索　StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
 - **FOCUS · per-task success rates** (focus-task-results) · 复评 2610.07969, 2612.36489　逐任务结果显示平均值会掩盖退化。复查等量示范修复与不同布局混合的对照，检查删样本可能损失的覆盖。
+- **Human2Sim · Persim Labs** (human2sim-persim) · 复评 2609.35318, 2611.31002　核查从视频重建环境、动作重定向和真机分阶段修改分别有何证据。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **AgenticTask** (2611.26046) · 复评 2612.00846, 2612.31059　区分保存、功能可用和实际产出训练轨迹的分母。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **AutoRSR** (2610.20336) · 复评 2611.05320, 2612.00846　固定条数与扩大采样的结果不同，复查相机渲染与生成成本。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), OmniAct (2611.33158, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **WorldContact** (2609.19600) · 复评 2609.38418, 2612.16207　回放筛查和动力学扩增同时改变，复查等量和跨引擎证据。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **MMPF** (2608.07895) · 复评 2612.23105　纠正错标与匹配部署时规划器的措辞涉及不同误差。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **NEEDLEWORK** (2610.02339) · 复评 2612.13474, 2612.36489　比较离线拼接的局部可达性、物理修复与接管后的接续。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **CTR** (2610.26507) · 复评 2612.18632, 2612.32134　检查时序依赖、可见触发事件和双臂控制代价之间的边界。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Robot epiplexity** (2612.31631) · 复评 2611.41846　用逐阶段闭环测试对照动作可预测性和部署可学性。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Targeted Trajectory Repair** (2612.32777) · 复评 2612.06252, 2612.10332, 2612.13474, 2612.36489　比较失败状态来源、前缀用途、重规划控制权和最终学生验收。
+  - 补查线索　StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), RoboRAS (2612.12589, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **STAIR** (2606.15587) · 复评 2612.32134, 2612.38887　区分有用的减速、无意停顿和受控恢复偏差。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **PVD** (2612.27871) · 复评 2612.10332, 2612.13474　对照学生访问的物理状态与去噪求解器状态上的两类纠正标签。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), RoboRAS (2612.12589, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Phase-Frame-Object** (2612.29549) · 复评 2612.38306　检查拒绝哪些候选以及被拒项是否也有物理结果。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **DemoShift-Bench** (2612.08887) · 复评 2609.24170, 2612.23105　对照指令与视频依赖，检查不同评测套件能否共用基线。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **ReCycle** (2612.38769) · 复评 2612.16207, 2612.23888　比较动力学覆盖、视觉不变性和跨引擎转移。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **The Illusion of Success** (2612.10781) · 复评 2612.32134, 2612.33436, 2612.36489　检查数据中的停顿与部署时钟的区别，并核对学生退化是否可逆。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Hidden Variables in Robot Data** (2611.22388) · 复评 2603.11558, 2612.32134　复查人为信息优势与自动采集时的可见线索。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **RAIL** (2611.12251) · 复评 2611.41846, 2612.16207　核对教师可模仿性、对齐梯度和技能交接损失。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **POGD** (2612.19612) · 复评 2611.41846, 2612.32134　比较主动找视角、教师蒸馏和学生可见的动作触发条件。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **CAST** (2612.01738) · 复评 2610.07969, 2611.05320, 2612.33436　目标回放校准与行为覆盖联合优化，重查采样比例、真机预算和计时。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Replay Consistency** (2612.08489) · 复评 2612.16207, 2612.36489　检查状态回放能否覆盖物体错误、接触异常与学生收益。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **DiscoDemo** (2610.32093) · 复评 2603.22435, 2612.00846　复查程序专家与多样化强化学习专家在固定成功条数下的比较。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **CFNBC** (2607.27261) · 复评 2612.23888　同状态重渲染用于挑选敏感状态或学习不变性，核查标签有效性。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Hidden force regimes** (2612.32913) · 复评 2609.38418, 2612.38887　检查负载覆盖、触觉输入和纠偏监督的增量是否可分离。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **GUILD** (2611.05368) · 复评 2610.07969, 2612.06252　对照把反馈用于选择采什么、修改生成器还是改变布局比例。
+  - 补查线索　StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **FourSight** (2612.25992) · 复评 2612.12927, 2612.13474　按分支、专家与总交互预算核对学生状态上的恢复监督。
+  - 补查线索　Agentic Data Curation (2612.06252, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **ADAPT** (2612.13296) · 复评 2612.10332, 2612.12927　比较选择接续偏好、生成纠正程序和估计动作价值的不同终点。
+  - 补查线索　Agentic Data Curation (2612.06252, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **DemInf** (2502.08623) · 复评 2612.32134　高可预测性也可能奖励停顿，核对学生是否看得到切换条件。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Demo-SCORE** (2503.03707) · 复评 2612.06252, 2612.32134　对照学生反馈驱动已有数据筛选与修改生成器。
+  - 补查线索　StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **CUPID** (2506.19121) · 复评 2610.07969, 2612.36489　部署偏移下重新评估碰巧成功、动作变化与覆盖的价值。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **DataMIL** (2505.09603) · 复评 2612.06252　检查目标示范损失与留出任务真正成功的距离。
+  - 补查线索　StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **PICKER** (2611.30099) · 复评 2612.06252　对照低成本的前向筛选与实际学生试验，分开计算两类预算。
+  - 补查线索　StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Quality over Quantity** (2603.09056) · 复评 2612.36489　比较按验证集挑选和修复物理脆弱示范对困难样本覆盖的影响。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **CuraEval** (2610.38221) · 复评 2610.07969, 2612.06252, 2612.36489　核查随机子集、全量训练、固定检查点和重复使用验证反馈。
+  - 补查线索　StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Structural defect audit** (2606.05588) · 复评 2612.18668　用受控的提前松手对照关节突变标记能否发现结构错误。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Curation metric audit** (2606.10229) · 复评 2612.18668, 2612.36489　核对评分指标与下游成功排名分离以及实验总数不一致的影响。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **RINSE** (2604.23000) · 复评 2612.18668, 2612.32134　比较平滑度与停顿，以及是否事先排除失败。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Smoothness audit** (2610.17427) · 复评 2612.18668　成功和失败混合时，复查动作平滑性筛选的适用条件。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Push2D quality study** (push2d-quality) · 复评 2612.36489　核对偶然成功和带纠偏轨迹的差异能否跨任务成立。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Beyond Success** (2611.35578) · 复评 2612.18668　运动质量分组相关仍不足以给出筛选后的学生成功率。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **SIEVE** (2607.06442) · 复评 2610.07969, 2612.00846　复查动作切换和布局多样性的训练收益。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **Offline observability diagnostics** (2612.19325) · 复评 2611.41846　离线误差只作诊断，和闭环交接对照。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), EmbodiedSmith (2610.07969, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **FAKTUAL** (2603.11634) · 复评 2610.07969　比较轨迹多样性和场景多样性的独立影响。
+  - 补查线索　Agentic Data Curation (2612.06252, S), StED (2612.12927, S), EmbodiedSWE (2609.27308, A), RoboRender (2610.09254, A), PyRUA-DataFarm (2611.05320, A), OmniAct (2611.33158, A), ORCAs (2612.00846, A), PAT (2612.04896, A), RoboIntervene (2612.05133, A), Code as DAgger (2612.10332, A), RoboRAS (2612.12589, A), CoEvoDAgger (2612.13474, A), Emelia (2612.16207, A), INVAR (2612.23888, A), InterHarness (2612.29980, A), CORES (2612.31577, A), CodeMotion (2612.32134, A), Project MoMaInf (2612.35350, A), Demonstration repair (2612.36489, A), MolmoB0T (2603.16861, B), VLK (2606.30645, B), H2E (2611.16246, B), Agentic-Teacher (2611.17394, B), Conditional teaching (2612.21809, B), Ego2Robot (2612.28251, B), ARSTAG (2609.24563, C), DemoFoundry (2611.34671, C), OrganizeIt (2612.04581, C)
+- **LIBERO · filter and seed results** (libero-filter-check) · 复评 2612.18668　按脚本配置与逐种子汇总复查筛选指标的证据边界。
+- **Smoothness audit · seed scores** (smoothness-seeds) · 复评 2612.18668　两组随机对照均为半量，不能当作全量参照。
+- **Push2D · controlled corruptions** (push2d-seeds) · 复评 2612.36489　排除重复的零污染对照后重算十个配对种子。
+- **CuraEval · comparison script** (curaeval-stats) · 复评 2612.06252　核对等量和全量两组假设与留出集复用的判断。
+- **RAIL · encoder gradient control** (rail-align) · 复评 2611.41846　代码仅覆盖一个环境，不能替代机械臂技能交接实验。
 
 ## 候选判断
 
@@ -374,6 +483,26 @@ Agent 从起点和目标两端试写程序，依据失败记录决定哪里值�
 - **证据位置** §§2.1–3.4, 4.2, 5.1 · zipper and tissue replay records · four learning conditions
 - **下一步** 新旧程序在相同留出初态上分别跑仿真和真机，分别统计修复和退步。
 
+### [Demo-SCORE](https://arxiv.org/html/2503.03707v2#S5.T3) · A · L2
+
+从初始策略的实际成败中学习哪些专家成功示范更适合这个学生。
+
+- **原文证据** ALOHA 仿真插销的脚本示范全部成功，部分抓姿遮挡相机。用 ACT 四个检查点各试 100 次训练分类器，重新筛选训练后，跨混合比例平均从 58.9% 到 90.8%。各试 10 次为 87.7%。
+- **对照** FOCUS (2612.29411)
+- **边界** 每次仿真评测 256 回合，报告多次评测的最佳值。全败时二元监督缺正例。
+- **证据位置** §§IV, V-A–D, Tables I and III, Apps. A-A, A-F
+- **下一步** 固定评测检查点和试跑预算，比较完整成败与子任务进度。
+
+### [CUPID](https://arxiv.org/html/2506.19121v2#S6.SS2) · A · L2
+
+试跑可以找出哪些动作虽然更难预测，却能应对部署时看不见的物理变化。
+
+- **原文证据** Franka TuckBox 的 120 条示范中，80 条直接推，40 条先抓放再推。测试换重心分布，基础策略成功率 0%，两种筛选或增选设置达到 84%–88%。真机估值和最终评测各 25 次。
+- **对照** DemInf (2502.08623)
+- **边界** 筛除和增选的起始子集大小不同。已测偏移决定哪些轨迹受益，未建模样本之间的互补。
+- **证据位置** §5, §§6.1–6.3, Fig. 4b, §§7.2 and 9, App. B.3
+- **下一步** 换另一种未见重心，在相同数据量下检验选出的抓放策略。
+
 ### [HARBOR](https://arxiv.org/html/2606.08610v1#S4.T3.6.1.8) · A · L2
 
 从仿真代码库和任务规格出发自动设计奖励、调算法，便于核算完整 RL 研发成本。
@@ -383,6 +512,16 @@ Agent 从起点和目标两端试写程序，依据失败记录决定哪里值�
 - **边界** 分母是阶段测试，去掉验收时 RL 集成自报 10/10 仍含渲染缺陷，不能据此推断完整训练作业成功率。
 - **证据位置** §§3, 4.3, 5, Table 3
 - **下一步** 将最终策略独立重跑，计入集成失败和重试成本。
+
+### [STAIR](https://arxiv.org/html/2606.15587v3#A1.T7) · A · L2
+
+把关键阶段的减速和刻意制造可恢复偏差分开，检验两种采集决策。
+
+- **原文证据** 独立的 π₀.₅ 数据实验用双臂 PiperX，六项任务每种条件各 100 条示范、15 次测试。流畅示范 52.2%，只减速 58.9%，只加入纠偏 64.4%，两者并用 67.8%。
+- **对照** LATCH (2612.38887)
+- **边界** 示范条数和训练预算相同，帧数不同。这组结果来自数据消融，不能归给 STAIR 架构。
+- **证据位置** §§4.1–4.2, 6 and App. A.3, Table 7
+- **下一步** 同时匹配关键阶段帧数，检查新偏差能否恢复。
 
 ### [Zetta ζ](https://arxiv.org/html/2608.16590v1#S4.SS6.SSS0.Px2.p1.1) · A · L2
 
@@ -443,6 +582,16 @@ Agent 从起点和目标两端试写程序，依据失败记录决定哪里值�
 - **边界** 统计采集干预时恢复通过即结束当前回合，恢复后重做另算，且人工弃用回合不在分母。
 - **证据位置** §§3.1–3.4, 4.2, Table 3, Fig. 4
 - **下一步** 按连续整任务复测，纳入丢弃和重开的回合。
+
+### [NEEDLEWORK](https://arxiv.org/html/2610.02339v2#S4.F12) · A · L2
+
+用逆动力学生成短动作连接，再验证局部可达性，可以保留绕路或失败轨迹中的有用片段。
+
+- **原文证据** 按阶段固定合成连接数，Transport 中经过核验的训练集成功率为 53.2%，不过滤为 20.4%。另在真机叠衣和放餐具中各测 50 次，整套方法比最强基线高 24 和 18 个百分点。
+- **对照** Demonstration repair (2612.36489)
+- **边界** 仿真从固定起点多次选最佳检查点。真机比较未隔离验证器，持续接触仍难处理。
+- **证据位置** §§3.2–3.4, 4.1–4.6, Figs. 4, 7, 12, App. A.2
+- **下一步** 留出新起点，分开测试抓取错误和位姿偏差。
 
 ### [OpenRUA](https://arxiv.org/html/2610.02459v1#S4.SS2.p2.1) · A · L2
 
@@ -584,6 +733,26 @@ HARBOR 自动开发强化学习策略。WAMJET 让编程智能体优化已训练
 - **证据位置** §§3, 4.2, 5, Fig. 4, App. A
 - **下一步** 同起点回放引擎的真实耗时分布，按队列长度分别记录断供、观测年龄与完成率。
 
+### [CTR](https://arxiv.org/html/2610.26507v3#S5.T1) · A · L2
+
+让独立的双臂动作错开执行，同时保留必要的先后关系，学生才有机会学到动作何时可以开始。
+
+- **原文证据** π₀.₅ 在六种任务进度起点上，仿真入柜成功率从 42.1% 升至 74.7%，真机分信从 77.8% 升至 92.3%。另做消融，去掉时序约束后 50 条中 41 条过早伸入柜门。
+- **对照** CodeMotion (2612.32134)
+- **边界** 主流程由人定义约束并复核智能体程序。363 条真机原始记录中另有 4 条人工修正。
+- **证据位置** §§4.1–4.3, 5.2–5.5, Tables 1–5, Apps. F–G, Tables 13–14
+- **下一步** 在新任务上单独测量自动分段、人工约束和主视图合成的影响。
+
+### [DiscoDemo](https://arxiv.org/html/2610.32093v1#A6.T7) · A · L2
+
+在训练仿真教师时就鼓励不同的成功路径，检验固定条数下多样性是否有用。
+
+- **原文证据** 同一 π₀.₅-DROID 学生每任务 3,000 条成功示范。关闭多样性目标的 P-RFCL 和完整方案在四项 FR3 任务各测 20 次，合计分别成功 31/80 和 62/80。
+- **对照** ORCAs (2612.00846)
+- **边界** 真机只用预选的第一个训练种子，依赖特权状态、重置和明确的成功条件。
+- **证据位置** §§3.2–3.4, 4.1–4.5, App. F.1 Tables 7–8
+- **下一步** 固定同样的成功轨迹数和生成时长，增加训练种子和接触任务。
+
 ### [RobotAgentBench](https://arxiv.org/html/2610.34649v1#S3.T3.7.1.3) · A · L2
 
 将完整 Agent 与策略放到配对真机和仿真任务里，提供系统级迁移判断的初步依据。
@@ -634,6 +803,16 @@ HARBOR 自动开发强化学习策略。WAMJET 让编程智能体优化已训练
 - **证据位置** §§4.3–4.6, 5, 6.1–6.2, Fig. 4, Table 4
 - **下一步** 按相同学生模型和真机验收门槛比较单位有效数据成本。
 
+### [GUILD](https://arxiv.org/html/2611.05368v1#S5.F3) · A · L2
+
+先用目标示范估计补采哪些任务最有用，再分配有限的采集预算。
+
+- **原文证据** 开放真机组用人工遥操采集，目标和补采数据等比混合训练 Octo 两万五千步。四任务各 20 个固定起点，图 3 对应 GUILD 56/80，均匀分配的 VLM 组 37/80。
+- **对照** Agentic Data Curation (2612.06252)
+- **边界** 每任务仍需 15–50 条目标示范，估值和采集各有成本。真机采集依赖人。
+- **证据位置** §§4.1–4.2, 5.1, Fig. 3, Apps. B.2 and E
+- **下一步** 把估值时间计入预算，对比自动仿真生成和人工补采。
+
 ### [Code-as-Policy retry study](https://arxiv.org/html/2611.06863v1#S4.T2) · A · L2
 
 固定重试次数，分开检验失败反馈和通用任务提示的价值。
@@ -673,6 +852,16 @@ HARBOR 自动开发强化学习策略。WAMJET 让编程智能体优化已训练
 - **边界** 作者汇总了前人结果，说明接口偏好随模型变，不能当作统一重跑的榜单。
 - **证据位置** §2 Fig. 5, §§3.3, 4.3
 - **下一步** 选择同一批任务，分别替换模型与执行框架验证排序。
+
+### [Hidden Variables in Robot Data](https://arxiv.org/html/2611.22388v1#S4.T6) · A · L2
+
+示范者即便看着同一台相机，也可能提前知道目标在哪。先搜索再选臂可以让学生看到决策依据。
+
+- **原文证据** 视野外取物，三种 π₀.₅ 协议各 30 次真机测试。直接看实物、看相机但预知位置、先搜索再选臂，选对臂为 50%、53%、100%，完整取放为 33%、40%、60%。
+- **对照** FOCUS (2612.29411)
+- **边界** 这组对照共 90 次测试，选对机械臂之后仍可能失败。
+- **证据位置** §4.1, Fig. 12, Table 6
+- **下一步** 盲化操作者的目标先验，同时计量搜索时间与完整任务成功。
 
 ### [Tripwire](https://arxiv.org/html/2611.27182v4#S4.SS4.SSS0.Px1.p1.1) · A · L2
 
@@ -874,6 +1063,16 @@ Agent 自己写中断程序，仿真能在同一干扰下比较继续执行与�
 - **证据位置** §§2.2, 3.1, 3.3, 5.2, Table 3, §6
 - **下一步** 给静态修复器同样检查次数，再做物理回归。
 
+### [Replay Consistency](https://arxiv.org/html/2612.08489v1#S5.F3) · A · L2
+
+把生成视频推断出的动作分段送入正向动力学模型，检查能否还原画面中的机器人状态。
+
+- **原文证据** RoboCasa365 三项任务各 20 条原示范，扩散策略五种子各测 50 次。仅原示范 51%，追加全部 50 条合成数据 41%，选 25 条做状态核验 67%，同量像素核验 41%。
+- **对照** Demonstration repair (2612.36489)
+- **边界** 合成时已使用测试物体位置。动作与本体状态一致仍可能违反物体物理或指令。
+- **证据位置** §§4.1–4.2, 5.1–5.4, 6, Figs. 3 and 6
+- **下一步** 分别审查动作、接触和任务约束，在新物体位置测试。
+
 ### [RoboShadow](https://arxiv.org/html/2612.09980v1#S5.SS4.SSS0.Px2.p1.1) · A · L2
 
 在有真机对应的仿真工作台里显式模拟推理延迟，检验时钟设置是否改变评测结论。
@@ -903,6 +1102,16 @@ Agent 自己写中断程序，仿真能在同一干扰下比较继续执行与�
 - **边界** 三组用到的规则来自工程师手改的 19 版。Agent 自改验收规则只在离线回放中修正 2 个漏检并保留 6 个正确判定，经人工批准。另报的 920.9 毫秒来自不同实验。
 - **证据位置** §§1, 3.2–3.4, 4.1–4.4, Fig. 3, Table 5, App. B
 - **下一步** 冻结验收标准，在相同开发预算下比较新旧规则对未见模型的提速与机器人闭环回归。
+
+### [The Illusion of Success](https://arxiv.org/html/2612.10781v1#S4.T1) · A · L2
+
+同样长的成功示范，连续停顿会让学生反复输出静止动作。
+
+- **原文证据** LIBERO-Goal 的 π₀.₅ 在 Std500 下，时长同为两倍，平滑减速成功率 46.2%，插入停顿 4.4%，同步裁短停顿后 57.8%。另用 FR3 和 GR00T N1.7，裁剪前后两项合计 7/40 和 16/40。
+- **对照** CodeMotion (2612.32134)
+- **边界** 真机仅验证裁停顿，没有验证全部相机干预。等待有时是任务要求。
+- **证据位置** §§IV-A, V-A, V-D, Tables I–III
+- **下一步** 固定动作执行窗口，区分有外部触发条件的等待和无意停顿。
 
 ### [PreFlight](https://arxiv.org/html/2612.12919v1#S4.SS4.SSS0.Px1.p1.1) · A · L2
 
@@ -1024,6 +1233,16 @@ Agent 自己写中断程序，仿真能在同一干扰下比较继续执行与�
 - **证据位置** §§2–3, Figs. 2–3, §7
 - **下一步** 改变动作菜单和延迟，再验证可恢复性边界。
 
+### [POGD](https://arxiv.org/html/2612.19612v1#S4.T3) · A · L2
+
+除了筛掉看不清的示范，还可以用特权教师教学生先移动腕部相机。
+
+- **原文证据** RoboTwin 四场景共 1,400 条脚本和智能体示范。π₀.₅ 成功率 24.5%，无特权教师 33%，完整 POGD 为 42.25%。真机深容器取物和视野外抓取各测 40 次，成功率从 25/27.5% 升至 55/50%。
+- **对照** FOCUS (2612.29411)
+- **边界** 真机训练依赖人工标注观察就绪时刻和额外视角，部署用腕部相机。
+- **证据位置** §§3–4, Tables 1, 3–4, §7.5
+- **下一步** 比较主动找视角与删除遮挡示范，匹配部署时长。
+
 ### [OPAL for VLA](https://arxiv.org/pdf/2612.22083v1#page=9) · A · L2
 
 让 Agent 在线修改优化器需要和认真调参的固定方案比较。相同更新步数下，公开反例显示单次离线搜索仍可能占优。
@@ -1103,6 +1322,16 @@ Agent 自己写中断程序，仿真能在同一干扰下比较继续执行与�
 - **边界** 这是失分占比，物体覆盖不足会与接触物理失败混入同一总分，需分开诊断。
 - **证据位置** §§3.3, 4.3, 5.2, Fig. 5
 - **下一步** 在一次提交上增加隐藏交互并和实测接触比对。
+
+### [FourSight](https://arxiv.org/html/2612.25992v1#S4.T3) · A · L2
+
+从学生实际遇到的状态分支试跑，比较换策略种子、换采样噪声和请专家接管的价值。
+
+- **原文证据** ManiSkill3 侧向插销 1,000 个留出起点，1,130 次专家调用下完整方法 84.4%，随机选状态 72.6%。只补共同失败的偏差项用 1,120 次达到 88.9%。
+- **对照** CoEvoDAgger (2612.13474)
+- **边界** 14 项 LIBERO 同预算的增益为 1.5 个百分点，区间跨零。调用次数未计所有分支计算。
+- **证据位置** §§2–4.4, Tables 1–3, App. D Table 5
+- **下一步** 按总试跑成本比较完整方案和只修共同失败。
 
 ### [Narcissus](https://arxiv.org/html/2612.26114v1#S4.T4.2.3) · A · L2
 
@@ -1354,6 +1583,16 @@ Agent 可以编写生成训练起点的程序。接触和受力状态会改变�
 - **证据位置** §§IV–VII, Tables VI, VIII, XI and §V replay audit
 - **下一步** 分支前核对仿真器、控制器、待执行队列和策略状态，再计时比较。
 
+### [Hidden force regimes](https://arxiv.org/html/2612.32913v1#S5.F5) · A · L2
+
+外观看起来相同的接触任务，示范的负载覆盖可能决定能否迁移。
+
+- **原文证据** 真机拔塞的 20 条 ACT 示范中，把两条 6 N 示范换成 18 N。三次训练、每档各测 30 次，在 12 N 下从 11.1% 到 82.2%，在 18 N 下从 0 到 46.7%。
+- **对照** LATCH (2612.38887)
+- **边界** 力值是电机端参考阻力。拉动时长未匹配，单独的延时对照只有一个种子。
+- **证据位置** §§IV, V-B–C, VI, Fig. 5 and Table III
+- **下一步** 匹配受力时长后留出新阻力，记录过载和成功率。
+
 ### [CHEF](https://arxiv.org/html/2612.33472v1#S6.T2) · A · L2
 
 智能体按任务提议微调配置，用旧示范的损失变化筛选。省去的是筛选时的旧任务复测，新任务仍需仿真。
@@ -1604,6 +1843,16 @@ Agent 可以编写生成训练起点的程序。接触和受力状态会改变�
 - **证据位置** Table 1, §7, Fig. 5, prior Zenodo 25306657 Fig. 8
 - **下一步** 固定消息内容，分别改变下发时刻与接触几何，加入实测执行延迟再验证。
 
+### [MMPF](https://arxiv.org/html/2608.07895v1#S4.T7) · A · L3
+
+指令错配时，改标签能留下删除整条轨迹会损失的有效动作。
+
+- **原文证据** Table 数据集 1,260 条中人工注入 30% 均匀错标，按多模态邻居和类别原型查错。四个真机原语各测 20 次，原样、过滤、纠正分别成功 59、63、72 次。放置一项分别为 10、8、13 次。
+- **对照** Planner context (2612.23105)
+- **边界** 按表 VII 复算原语合计，未测整条任务。规范类别和注入噪声限制外推。
+- **证据位置** §§III, IV-A–B, D–G, Tables III–IV and VII, §V
+- **下一步** 在自然错标和未见措辞下比较删除与修正。
+
 ### [SmolVLA deployment](https://arxiv.org/html/2609.14146v2#S3.T5) · A · L3
 
 推理引擎的固定输入宽度可能截断任务指令。单测尾延迟和平均动作相似度会漏掉特定任务集的退化。
@@ -1614,6 +1863,26 @@ Agent 可以编写生成训练起点的程序。接触和受力状态会改变�
 - **证据位置** §§II–IV, Tables II–VI
 - **下一步** 逐任务核对分词、掩码和截断，复用同一初态与噪声对照闭环结果。
 
+### [Smoothness audit](https://arxiv.org/html/2610.17427v1#S5.T3) · A · L3
+
+评价操作熟练度和检测任务成功是两种不同的筛选目标。
+
+- **原文证据** Can/mg 的 3,900 条等长轨迹中仅 716 条成功。留 1,950 条，GMM-BC 十个种子各取八次评测的最佳值。公开数据复算，TED 24%，SAL 33.2%，两组随机 36% 和 38%。
+- **对照** RINSE (2604.23000)
+- **边界** 此处含失败轨迹，TED 按论文重写。RINSE 针对已成功示范。公开表的 nocuration 也是半量。
+- **证据位置** §§4–5, Tables 3–5, train_results_all.csv
+- **下一步** 在同一轨迹池上切换是否先过滤失败，再固定检查点比较。
+
+### [CuraEval](https://arxiv.org/html/2610.38221v1#S4.SS5) · A · L3
+
+同一批学生训练结果，改动选检查点和评测规则会改变筛选是否值得的判断。
+
+- **原文证据** Square 低维状态扩散策略保留最短的 75%。三组相同训练种子，原评测全量 76.7%、筛选 86.7%；改评末次检查点、200 回合和共同评测种子后为 80.5%、79.5%。
+- **对照** CUPID (2506.19121)
+- **边界** 三个条件一起改变。代码可核对统计流程，没有原始逐种子结果。多重校正后未显著胜全量不意味着等效。
+- **证据位置** §§3.2, 4.1–4.5, Table 1, §5, re-evaluation and comparison scripts
+- **下一步** 逐一改变检查点规则、测试次数和起点，另保留同量随机对照。
+
 ### [VLALagBench](https://arxiv.org/html/2611.03103v2#S4.SS3.p4.1) · A · L3
 
 在 RUABench 的实时对照基础上，分开测量机器人等指令的时间和执行时观测已经过了多久。
@@ -1623,6 +1892,16 @@ Agent 可以编写生成训练起点的程序。接触和受力状态会改变�
 - **边界** 更新频率也变了，不能说延迟有益。成功率来自 openpi JAX 的延迟注入实验。表 6 的 FlashRT 硬件计时没有直接测出这些成功率。
 - **证据位置** §§3.5–3.6, 4.1–4.4, Fig. 8b, App. D Table 6
 - **下一步** 固定策略、轨迹和起点，分别改变停等时间与观测年龄，按任务阶段报告失败。
+
+### [RAIL](https://arxiv.org/html/2611.12251v1#S5.T2) · A · L3
+
+先把教师和学生能共享的状态表示对齐，训练策略时阻断奖励梯度重新引入学生看不到的线索。
+
+- **原文证据** CollectHealth 五次训练、各 100 个环境种子。教师 99%，学生 98%，端到端更新编码器时学生仅 71%，DAgger 为 84%。公开代码能核对分离梯度和对齐更新。
+- **对照** Harness² (2611.41846)
+- **边界** 四个仿真环境。L3 只核到 QuarterCheetah 的实现，未复现 CollectHealth 或真机操作。
+- **证据位置** §§3.4, 5.1–5.3, 6, App. D.3, Table 2 and released QuarterCheetah code
+- **下一步** 固定同一批初态，在机械臂遮挡任务上一起报告教师和学生表现。
 
 ### [Genie Sim Benchmark](https://arxiv.org/html/2611.15020v1#A2.p2.1) · A · L3
 
@@ -1653,6 +1932,16 @@ Agent 可以编写生成训练起点的程序。接触和受力状态会改变�
 - **边界** 代码组多了深度、标定和绝对位姿控制。论文版没有后来的版本验收。两库缺少从修改到独立留出收益的完整关联，尚无法验证持续自我改进。
 - **证据位置** §6 p.34, Fig.13 p.35, App. B.1–B.3 pp.76–77 · 908d969e8 vs 04b86412e · HF 4583ac36 / 878e701a · roboagentlab-zh.md
 - **下一步** 冻结候选版本和判据，在未参与开发的初态上逐例比较新获、丢失和完整任务结果。
+
+### [CAST](https://arxiv.org/html/2612.01738v1#S5.T4) · A · L3
+
+仿真成功轨迹转到目标域后，既要看能否重放，也要保留多种完成方式。
+
+- **原文证据** 四项 MuJoCo 任务保留一半示范，等预算训练扩散策略。FR3 每项 30 次，表 IV 反推全量 33/120，随机一半 38，只按有效性 46，只保覆盖 52，联合筛选 74。
+- **对照** CUPID (2506.19121)
+- **边界** 源池各半为常规和人为加压示范。十条适配仅用于判别实验，下游使用四项各 64、51、27、23 条目标回放标签。L3 核表。
+- **证据位置** §§IV–V, §V-A5, Tables II–IV
+- **下一步** 固定目标域回放成本，在自然失败分布下比较覆盖与有效性。
 
 ### [LAGEN](https://arxiv.org/html/2612.08038v1#S3.F4) · A · L3
 
@@ -1733,6 +2022,16 @@ Agent 可以编写生成训练起点的程序。接触和受力状态会改变�
 - **边界** 一个模型、两个仿真任务。换另一种求解器的缩放方式时交互效应不显著。没有等条件手写程序对照，无法归因于 Agent 作者身份。
 - **证据位置** §§III–V, Tables II–III, Fig. 4
 - **下一步** 交叉固定开发后端和验收后端，回放首次不同的求解器回复并观察下游影响。
+
+### [Targeted Trajectory Repair](https://arxiv.org/html/2612.32777v1#Sx4.T3) · A · L3
+
+从学生失败前仍可挽回的仿真状态重新规划，只让学生模仿成功后缀。
+
+- **原文证据** FR3 六项真机任务各 9 个位置、每位置 3 次。每项最终 310 条训练轨迹，按表 3 反推，TTR、DemoGen、MimicGen 分别成功 139、101、69 次，共各 162 次。
+- **对照** Code as DAgger (2612.10332)
+- **边界** 每项最多 100 个修复后缀。保留失败前缀的消融在仿真做，真机未控制总生成成本。
+- **证据位置** §§3–4, Tables 2–3 and App. A
+- **下一步** 按相同仿真时长比较定向修复、随机扰动和原样增加示范。
 
 ### [Anatomy of Embodied Agent Harnesses](https://arxiv.org/pdf/2612.33998v1#page=42) · A · L3
 
@@ -1898,10 +2197,57 @@ Agent 从视频构造任务，用世界模型试跑筛选。逐题真机结果�
 
 新增和修订按节点计数。资料关联到主工作后只占一个阅读名额。
 
-### 论文 · 1
+### 论文 · 43
 
 - 新增 · A · L3 · [FOCUS](https://arxiv.org/abs/2612.29411v2)
+- 新增 · B · L2 · [Human2Sim · Persim Labs](https://persimlabs.ai/blog/announcement/)
+- 新增 · B · L2 · [AgenticTask](https://arxiv.org/abs/2611.26046v3)
+- 新增 · B · L2 · [AutoRSR](https://arxiv.org/abs/2610.20336v1)
+- 新增 · B · L2 · [WorldContact](https://arxiv.org/abs/2609.19600v1)
+- 新增 · A · L3 · [MMPF](https://arxiv.org/abs/2608.07895v1)
+- 新增 · A · L2 · [NEEDLEWORK](https://arxiv.org/abs/2610.02339v2)
+- 新增 · A · L2 · [CTR](https://arxiv.org/abs/2610.26507v3)
+- 新增 · B · L2 · [Robot epiplexity](https://arxiv.org/abs/2612.31631v1)
+- 新增 · A · L3 · [Targeted Trajectory Repair](https://arxiv.org/abs/2612.32777v1)
+- 新增 · A · L2 · [STAIR](https://arxiv.org/abs/2606.15587v3)
+- 新增 · B · L2 · [PVD](https://arxiv.org/abs/2612.27871v1)
+- 新增 · B · L2 · [Phase-Frame-Object](https://arxiv.org/abs/2612.29549v1)
+- 新增 · B · L2 · [DemoShift-Bench](https://arxiv.org/abs/2612.08887v1)
+- 新增 · B · L2 · [ReCycle](https://arxiv.org/abs/2612.38769v1)
+- 新增 · A · L2 · [The Illusion of Success](https://arxiv.org/abs/2612.10781v1)
+- 新增 · A · L2 · [Hidden Variables in Robot Data](https://arxiv.org/abs/2611.22388v1)
+- 新增 · A · L3 · [RAIL](https://arxiv.org/abs/2611.12251v1)
+- 新增 · A · L2 · [POGD](https://arxiv.org/abs/2612.19612v1)
+- 新增 · A · L3 · [CAST](https://arxiv.org/abs/2612.01738v1)
+- 新增 · A · L2 · [Replay Consistency](https://arxiv.org/abs/2612.08489v1)
+- 新增 · A · L2 · [DiscoDemo](https://arxiv.org/abs/2610.32093v1)
+- 新增 · B · L2 · [CFNBC](https://arxiv.org/abs/2607.27261v1)
+- 新增 · A · L2 · [Hidden force regimes](https://arxiv.org/abs/2612.32913v1)
+- 新增 · A · L2 · [GUILD](https://arxiv.org/abs/2611.05368v1)
+- 新增 · A · L2 · [FourSight](https://arxiv.org/abs/2612.25992v1)
+- 新增 · B · L2 · [ADAPT](https://arxiv.org/abs/2612.13296v1)
+- 新增 · B · L2 · [DemInf](https://arxiv.org/abs/2502.08623v3)
+- 新增 · A · L2 · [Demo-SCORE](https://arxiv.org/abs/2503.03707v2)
+- 新增 · A · L2 · [CUPID](https://arxiv.org/abs/2506.19121v2)
+- 新增 · B · L3 · [DataMIL](https://arxiv.org/abs/2505.09603v2)
+- 新增 · B · L2 · [PICKER](https://arxiv.org/abs/2611.30099v2)
+- 新增 · B · L2 · [Quality over Quantity](https://arxiv.org/abs/2603.09056v1)
+- 新增 · A · L3 · [CuraEval](https://arxiv.org/abs/2610.38221v1)
+- 新增 · B · L2 · [Structural defect audit](https://arxiv.org/abs/2606.05588v1)
+- 新增 · B · L3 · [Curation metric audit](https://arxiv.org/abs/2606.10229v1)
+- 新增 · B · L2 · [RINSE](https://arxiv.org/abs/2604.23000v1)
+- 新增 · A · L3 · [Smoothness audit](https://arxiv.org/abs/2610.17427v1)
+- 新增 · B · L3 · [Push2D quality study](https://github.com/imjbassi/demo-quality-robustness/blob/56b60669833433a036cc016f2e2515777878fcb4/paper.pdf)
+- 新增 · B · L2 · [Beyond Success](https://arxiv.org/abs/2611.35578v1)
+- 新增 · B · L2 · [SIEVE](https://arxiv.org/abs/2607.06442v1)
+- 新增 · C · L2 · [Offline observability diagnostics](https://arxiv.org/abs/2612.19325v1)
+- 新增 · B · L2 · [FAKTUAL](https://arxiv.org/abs/2603.11634v2)
 
-### 其他资料 · 1
+### 其他资料 · 6
 
 - 新增 · 关联至 FOCUS · [FOCUS · per-task success rates](https://github.com/focus-observability/focus-observability.github.io/blob/0e5d44389553a4fc2d29359bbcfea8f543b0f467/index.html#L1009-L1059)
+- 新增 · 关联至 Curation metric audit · [LIBERO · filter and seed results](https://github.com/aaravbedi/structural-defect-curation/blob/388279b61db923301f2e19c1c8a4141e45cc3744/results/libero_curation_results.json)
+- 新增 · 关联至 Smoothness audit · [Smoothness audit · seed scores](https://github.com/imjbassi/smoothness-metric-audit/blob/8216e00b463df2eeec703545d9e308c1f69b3184/results/train_results_all.csv)
+- 新增 · 关联至 Push2D quality study · [Push2D · controlled corruptions](https://github.com/imjbassi/demo-quality-robustness/blob/56b60669833433a036cc016f2e2515777878fcb4/results/results.csv)
+- 新增 · 关联至 CuraEval · [CuraEval · comparison script](https://github.com/jiuyixu25/CuraEval/blob/bd94bbbd435c1ef55edfe244894e5468f3a5df2b/scripts/compare.py#L55-L93)
+- 新增 · 关联至 RAIL · [RAIL · encoder gradient control](https://github.com/meraccos/RAIL/blob/d157cbaa5c8172d56082edab6014d8ea7b228ce4/rail/models.py#L151-L175)
