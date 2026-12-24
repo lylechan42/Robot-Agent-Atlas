@@ -1,5 +1,53 @@
 [
   {
+    "path": "2026-12-25/focus",
+    "node": "2612.29411",
+    "section": "FOCUS · SDG",
+    "en": [
+      "Can the student see why the robot moved?",
+      "Six tasks show when filtering successful demonstrations helps, and when it discards useful examples."
+    ],
+    "zh": [
+      "学生能看出机器人为什么这样动吗？",
+      "六项任务中，按可观测性筛选成功示范的效果差异很大。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        44.83,
+        36.33,
+        43.33,
+        62,
+        68.67
+      ],
+      "en": {
+        "title": "Mean success across six tasks",
+        "caption": "All data versus four ways to retain 60% of demonstrations",
+        "lead": "FOCUS tests whether another view or an earlier frame changes the predicted action. Both are used only to rank demonstrations. The deployed policy keeps its original inputs.",
+        "labels": [
+          "All data",
+          "Random",
+          "DemInf",
+          "Extra view",
+          "Earlier frame"
+        ]
+      },
+      "zh": {
+        "title": "六项任务的平均成功率",
+        "caption": "全量训练与四种保留 60% 示范的筛选方式",
+        "lead": "FOCUS 检查多看一个视角或一帧历史画面，会在多大程度上改变动作预测。额外画面只用于筛选示范，部署时学生的输入保持不变。",
+        "labels": [
+          "全量训练",
+          "随机筛选",
+          "DemInf",
+          "额外视角",
+          "历史帧"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-24/rehearsal",
     "node": "2612.38163",
     "section": "WorldRUA · Leap OS · Litchi",

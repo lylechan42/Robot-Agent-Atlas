@@ -31,3 +31,4 @@ snapshot	node_id	significance	significance_en
 2026-12-24	2612.01893	第二版直接比较保留原始练习笔记与复核后冻结技能。	Version two tests whether a robot should carry raw practice notes or a reviewed skill into a new layout.
 2026-12-24	2612.34071	固定同一智能体，更换仿真练习来源，比较真机上接下来怎样做。	Tests how rehearsing in different worlds changes the subsequent behavior of the same frozen agent.
 2026-12-24	2612.33998	把验证器是否判对和机器人能否据此完成任务分开检验。	Separates the accuracy of a verifier’s judgments from the effect of those judgments on task completion.
+2026-12-25	2612.29411	把示范质量和学生能看到的线索联系起来。相同的成功轨迹对不同观测条件的学生可能有不同价值。	Relates demonstration quality to the cues available to the student. The same successful trajectory can be easier to imitate with a different observation history.

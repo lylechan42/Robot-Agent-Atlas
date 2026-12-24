@@ -1,0 +1,17 @@
+Closed-loop success (%) at 60% retention
+Gain (pp) = mean of FOCUS-extra and FOCUS-history minus full-data success.
+Each task has equal weight. All calculations precede rounding.
+
+Task                          Full  Random  DemInf   Extra  History    Gain
+Place Pen in Cup                35      20      35      85       80   +47.5
+Insert Tool into Holder         60      50      65      90       80   +25.0
+Plug in Ethernet Cable          15       5      10      15       55   +20.0
+Hang Cup                        60      55      60      65       65    +5.0
+Insert Fork (sim)               49      62      60      82       78   +31.0
+Thread Needle (sim)             50      26      30      35       54    -5.5
+
+Six-task means (%) and gains over full data (pp)
+Retained    Full  Random  DemInf   Extra  History   FOCUS    Gain
+     40%   44.83   35.50   48.67   64.00    55.33   59.67   +14.8
+     60%   44.83   36.33   43.33   62.00    68.67   65.33   +20.5
+     80%   44.83   35.83   49.50   48.33    56.00   52.17    +7.3
