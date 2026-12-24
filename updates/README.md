@@ -6,6 +6,7 @@ These notes follow the questions that changed during each review. Each English e
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 24 Dec 2026 | [Which parts of a robot task are worth simulating?](2026-12-24/rehearsal.md) | [机器人做任务，哪些环节值得先仿真？](2026-12-24/rehearsal-zh.md) |
 | 23 Dec 2026 | [Can an agent debug robot code in a learned world?](2026-12-23/orbit.md) | [智能体能在世界模型里调好机器人程序吗？](2026-12-23/orbit-zh.md) |
 | 23 Dec 2026 | [Which revisions should a robot keep?](2026-12-23/iteration.md) | [智能体改了四轮，哪一版值得保留？](2026-12-23/iteration-zh.md) |
 | 23 Dec 2026 | [When does a faster agent complete more tasks?](2026-12-23/runtime.md) | [智能体反应更快，什么时候能多完成任务？](2026-12-23/runtime-zh.md) |

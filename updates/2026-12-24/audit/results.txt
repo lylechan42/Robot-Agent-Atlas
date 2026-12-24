@@ -1,0 +1,20 @@
+No context 4 runs, 4 completed, 121 segments, 1029.2 reported seconds
+GigaWorld 4 runs, 4 completed, 198 segments, 1512.2 reported seconds
+Ctrl-World 4 runs, 4 completed, 262 segments, 1743.2 reported seconds
+Physics engine 4 runs, 3 completed, 585 segments, 1735.8 reported seconds
+CoSiT 4 runs, 4 completed, 46 segments, 621.1 reported seconds
+Real-robot experience 4 runs, 4 completed, 32 segments, 202.9 reported seconds
+No context comparable timers 856.1 100 segments
+CoSiT comparable timers 531.0 31 segments
+Reduction (%) 38.0
+hang_mugs 64 / 75
+hang_mugs_random 50 / 75
+Layouts {'standard': 758, 'random': 684}
+All tasks {'all': 5388}
+Hang Mugs standard seed 0 19 / 25 mean points 84.6
+HexaShell 48 of 50 configurations, 130 / 296 successes, score 53.5
+RUA-Arena paths 100 / 100 {'simready': 48, 'allsides': 13, 'artvip': 30, 'robowild': 7, 'robodojo': 2}
+DexGauge dex-manifest.json 7 tasks, 350 episodes
+DexGauge o6.json 7 tasks, 350 episodes
+DexGauge o30.json 7 tasks, 350 episodes
+DexGauge listed episodes 1050

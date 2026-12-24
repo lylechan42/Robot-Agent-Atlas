@@ -1,5 +1,47 @@
 [
   {
+    "path": "2026-12-24/rehearsal",
+    "node": "2612.38163",
+    "section": "WorldRUA · Leap OS · Litchi",
+    "en": [
+      "Which parts of a robot task are worth simulating?",
+      "Decide how far to rehearse, what to keep after a reset and when the physics needs work."
+    ],
+    "zh": [
+      "机器人做任务，哪些环节值得先仿真？",
+      "现场预演到哪一步，重置后保留什么经验，什么时候该修改物理模型？"
+    ],
+    "comparison": {
+      "unit": "count",
+      "scale": 25,
+      "values": [
+        17,
+        8,
+        6
+      ],
+      "en": {
+        "title": "Tasks needing a new solver",
+        "caption": "Litchi · successive groups of 25 tasks",
+        "lead": "A coding agent can extend the solver library. Later tasks reused more of it. In a separate seven-task comparison, library access saved 5.2% of development time.",
+        "labels": [
+          "First 25",
+          "Middle 25",
+          "Last 25"
+        ]
+      },
+      "zh": {
+        "title": "需要新增求解器的任务数",
+        "caption": "Litchi · 按开发顺序每 25 项一组",
+        "lead": "开发智能体能扩充求解器库，后续任务复用了更多已有模块。另取七个相关任务比较，能访问已有库时开发快了 5.2%。",
+        "labels": [
+          "前 25 项",
+          "中间 25 项",
+          "最后 25 项"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-23/orbit",
     "node": "tensororbit",
     "section": "TensorOrbit · TensorAxiom",

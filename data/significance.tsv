@@ -23,3 +23,10 @@ snapshot	node_id	significance	significance_en
 2026-12-23	2611.06863	固定重试次数，分开检验失败反馈和通用任务提示的价值。	A matched retry experiment separates the value of failure feedback from extra attempts and useful task hints.
 2026-12-23	2612.26425	即使平均策略排名一致，仿真也可能判错开发者想修复的那一次试验。	Matching average policy ranks can hide wrong decisions on the exact trial a developer wants to repair.
 2026-12-23	2612.34257	固定策略更新算法后，预测更准的模型可能训练出更差的控制器。	Holding the policy update fixed reveals that the more accurate predictor can produce the weaker controller.
+2026-12-24	2612.38163	开发智能体可以给模拟器补写求解器，后续任务还能复用。	Tests whether a coding agent can extend a simulator and reuse the new physics on later tasks.
+2026-12-24	2612.38306	运行中先预演程序，遇到无法判断的动作就停下补看。	Moves rehearsal into live execution. The robot can stop at a gap in its knowledge and request another view.
+2026-12-24	leap-os	从已抓起杯子的状态重试，单独检验绕行决策，再看完整任务能否成功。	Replaying one saved lift isolates a routing decision. Whole trials then test everything needed to reach and use that state.
+2026-12-24	2612.38929	检查被保留的改动在新初态上是否真的执行。	Checks whether a retained change actually runs on new starts.
+2026-12-24	2609.35575	从真机失败中选出下一轮仿真应随机化的参数。	Uses a physical failure to select which parameters to vary in subsequent simulation.
+2026-12-24	2612.01893	第二版直接比较保留原始练习笔记与复核后冻结技能。	Version two tests whether a robot should carry raw practice notes or a reviewed skill into a new layout.
+2026-12-24	2612.34071	固定同一智能体，更换仿真练习来源，比较真机上接下来怎样做。	Tests how rehearsing in different worlds changes the subsequent behavior of the same frozen agent.

@@ -1,0 +1,705 @@
+﻿arxiv_id	feeds	status	note
+2306.10782	ro	screen only	
+2307.11962	ro	screen only	
+2412.14015	sim	screen only	
+2501.04268	directory	covered	
+2502.05485	directory	screen only	
+2504.16464	ro,sim	screen only	
+2507.01961	ro,sim	screen only	
+2508.10872	ro	screen only	
+2508.20072	ro	screen only	
+2509.18609	ro	screen only	
+2509.24733	ro	screen only	
+2509.25681	ro,sim	screen only	
+2510.03827	directory	screen only	
+2510.03896	ro,sim	screen only	
+2510.09497	sim	screen only	
+2510.09667	ro,sim	screen only	
+2510.19289	ro	screen only	
+2510.20685	ro	screen only	
+2510.20774	ro,sim	screen only	
+2510.21272	sim	screen only	
+2511.17401	ro	screen only	
+2512.03510	ro	screen only	
+2512.08188	ro,sim	screen only	
+2601.14492	ro,sim	screen only	
+2602.01041	ro,sim	screen only	
+2602.07363	ro,sim	screen only	
+2602.10098	ro,sim	screen only	
+2602.11337	directory	screen only	
+2602.11758	ro,sim	screen only	
+2602.12508	ro	screen only	
+2602.13267	ro	screen only	
+2602.17259	ro,sim	screen only	
+2603.00732	ro	screen only	
+2603.04356	directory	screen only	
+2603.07904	ro	screen only	
+2603.12436	sim	screen only	
+2603.12480	ro,sim	screen only	
+2603.17850	ro	screen only	
+2603.22435	directory	covered	
+2603.24941	sim	screen only	
+2603.28730	sim	screen only	
+2604.09860	directory	screen only	
+2604.26626	ro,sim	screen only	
+2605.00623	ro	screen only	
+2606.00110	ro	screen only	
+2606.01734	ro	screen only	
+2606.11129	sim	screen only	
+2606.12200	ag	screen only	
+2606.15587	ro	screen only	
+2606.18363	directory	covered	
+2606.19419	directory	covered	
+2606.19980	directory	covered	
+2606.26094	ag	screen only	
+2606.31037	sim	screen only	
+2607.00272	directory	covered	
+2607.04409	sim	screen only	
+2607.04434	directory	screen only	
+2607.05180	ro	screen only	
+2607.05482	sim	screen only	
+2607.11031	ro,sim	screen only	
+2607.18580	ag,ro,sim	screen only	
+2607.20662	ro	screen only	
+2607.21582	ag	screen only	
+2607.28045	ro	screen only	
+2608.01221	ro,sim	screen only	
+2608.01603	ro	screen only	
+2608.03753	ro,sim	screen only	
+2608.10872	ro,sim	screen only	
+2608.30880	ro,sim	screen only	
+2609.03199	ro	screen only	
+2609.10522	directory	covered	
+2609.12541	directory	covered	
+2609.23841	ag,directory	covered	
+2609.24170	ag,directory	covered	
+2609.25021	sim	screen only	
+2609.29389	directory	covered	
+2609.31760	directory	covered	
+2609.32453	ro	screen only	
+2609.32634	ro	screen only	
+2609.33807	directory	covered	
+2609.34782	ro,sim	screen only	
+2609.35575	ro,sim	added	
+2609.38537	directory	covered	
+2610.00613	ro	screen only	
+2610.00904	ro	screen only	
+2610.02204	ro,sim	covered	
+2610.02459	directory	covered	
+2610.02765	ro	screen only	
+2610.04616	ro	screen only	
+2610.08350	ro	screen only	
+2610.08970	ro,sim	screen only	
+2610.10855	sim	screen only	
+2610.13376	ro	added	
+2610.14018	directory	covered	
+2610.18792	ag	covered	
+2610.18822	ro,sim	screen only	
+2610.18867	directory	covered	
+2610.20442	directory	covered	
+2610.22057	ro	screen only	
+2610.22342	ro,sim	screen only	
+2610.23293	ro	screen only	
+2610.23334	ro,sim	screen only	
+2610.23479	ag,directory	covered	
+2610.24738	sim	screen only	
+2610.24747	ro	screen only	
+2610.27946	sim	screen only	
+2610.28259	directory	covered	
+2610.32381	sim	screen only	
+2610.32961	ro	screen only	
+2610.35165	ro	screen only	
+2610.39287	ro,sim	screen only	
+2610.40799	ag,directory	covered	
+2610.42141	directory	covered	
+2611.01560	directory	covered	
+2611.02474	ag	screen only	
+2611.03520	ro	screen only	
+2611.04226	ag	covered	
+2611.09892	directory	covered	
+2611.14115	directory	covered	
+2611.16009	directory	covered	
+2611.16188	ro,sim	screen only	
+2611.16246	ro,sim	covered	
+2611.16872	directory	covered	
+2611.18359	ag	covered	
+2611.18562	directory	covered	
+2611.19537	ag	screen only	
+2611.20481	ro,sim	screen only	
+2611.22174	sim	screen only	
+2611.26196	directory	covered	
+2611.26341	ag	covered	
+2611.26855	ro,sim	screen only	
+2611.26889	sim	screen only	
+2611.27182	ag,directory	covered	
+2611.29377	directory	covered	
+2611.30997	ag	covered	
+2611.31201	directory	covered	
+2611.31240	ro	screen only	
+2611.32185	ro	added	
+2611.33915	ag	covered	
+2611.34778	ag,directory	covered	
+2611.35684	ro	screen only	
+2611.35981	directory	covered	
+2611.36564	directory	covered	
+2611.36808	directory	covered	
+2611.37041	directory	covered	
+2611.38632	directory	covered	
+2611.39251	ag	covered	
+2611.39572	ag	covered	
+2611.40563	directory	covered	
+2611.40769	ag,directory	covered	
+2611.40914	ag	screen only	
+2611.41846	directory	covered	
+2612.01109	directory	covered	
+2612.01678	ro,sim	screen only	
+2612.01893	ag,ro	revision	
+2612.02012	directory	covered	
+2612.02385	ag,ro	screen only	
+2612.02557	directory	covered	
+2612.02930	directory	covered	
+2612.02981	directory	covered	
+2612.03077	directory	covered	
+2612.04330	directory	covered	
+2612.04415	directory	covered	
+2612.04581	directory	covered	
+2612.04911	ag	covered	
+2612.05002	directory	covered	
+2612.05381	ro	screen only	
+2612.05631	ro,sim	screen only	
+2612.06021	ag,directory	covered	
+2612.06199	ro,sim	screen only	
+2612.06252	ag,directory	covered	
+2612.06301	directory	covered	
+2612.06597	directory	covered	
+2612.06775	directory	covered	
+2612.06860	directory	covered	
+2612.06920	directory	covered	
+2612.06958	directory	covered	
+2612.07080	ag,ro,sim	revision	
+2612.07435	directory	covered	
+2612.08046	ro	screen only	
+2612.08560	directory	covered	
+2612.08766	ag,directory	covered	
+2612.08887	directory	screen only	
+2612.08956	directory	covered	
+2612.09151	ag	screen only	
+2612.09158	directory	covered	
+2612.09399	directory	screen only	
+2612.09653	ag	screen only	
+2612.10228	ag	screen only	
+2612.10332	ag,directory	covered	
+2612.10357	directory	covered	
+2612.10501	ag,directory	covered	
+2612.10533	ag,directory	covered	
+2612.10561	directory	covered	
+2612.10606	directory	covered	
+2612.11024	ag,directory	revision	
+2612.11103	ag,directory	covered	
+2612.11226	directory	covered	
+2612.11964	ag	screen only	
+2612.12095	directory	covered	
+2612.12106	ag	screen only	
+2612.12448	ag,directory	covered	
+2612.12528	ag	screen only	
+2612.12633	directory	covered	
+2612.12919	ag,directory	covered	
+2612.13192	directory	screen only	
+2612.13193	ag,directory	covered	
+2612.13474	directory	covered	
+2612.13580	ag,directory	covered	
+2612.13586	ag	screen only	
+2612.13810	directory	covered	
+2612.13812	ag	screen only	
+2612.13848	directory	covered	
+2612.14322	directory	screen only	
+2612.14348	ag	screen only	
+2612.14377	ag,directory	covered	
+2612.14378	directory	covered	
+2612.14417	directory	covered	
+2612.14496	directory	covered	
+2612.14929	ag,directory	covered	
+2612.15093	ag,directory	covered	
+2612.15228	ag,directory	covered	
+2612.15277	ag,directory	covered	
+2612.15352	ag,directory	covered	
+2612.15470	ag,directory	covered	
+2612.15907	directory	covered	
+2612.16041	directory	covered	
+2612.16165	directory	covered	
+2612.16223	directory	covered	
+2612.16268	directory	screen only	
+2612.16356	ag,directory	covered	
+2612.16436	directory	covered	
+2612.16633	directory	covered	
+2612.16642	ag	covered	
+2612.16866	directory	covered	
+2612.16912	directory	covered	
+2612.17072	directory	covered	
+2612.17172	ag,directory	covered	
+2612.17223	ag,directory	covered	
+2612.17522	ag,directory	covered	
+2612.17670	directory	covered	
+2612.17746	ag	screen only	
+2612.17806	directory	covered	
+2612.17848	ag,directory	covered	
+2612.17877	directory	screen only	
+2612.18043	directory	covered	
+2612.18109	sim	screen only	
+2612.18131	directory	covered	
+2612.18169	directory	screen only	
+2612.18174	directory	screen only	
+2612.18192	directory	covered	
+2612.18237	directory	revision	
+2612.18240	ag,directory	covered	
+2612.18284	directory	covered	
+2612.18627	ag,directory	covered	
+2612.18632	directory	covered	
+2612.18668	ag,directory	covered	
+2612.19032	ag,directory	revision	
+2612.19034	ag,directory	covered	
+2612.19475	directory	covered	
+2612.19531	directory	covered	
+2612.19550	directory	covered	
+2612.19615	directory	covered	
+2612.19868	ag,directory	screen only	
+2612.19947	sim	screen only	
+2612.20074	ag,directory	covered	
+2612.20083	directory	covered	
+2612.20497	ag,directory	covered	
+2612.20788	ag,directory	covered	
+2612.20904	ag,directory	covered	
+2612.20951	directory	covered	
+2612.21312	ag	screen only	
+2612.21440	directory	covered	
+2612.21549	directory	covered	
+2612.21809	directory	covered	
+2612.21816	directory	covered	
+2612.21840	ag,directory	covered	
+2612.22108	ag,directory	covered	
+2612.22178	ag,directory	covered	
+2612.22199	ag,directory	covered	
+2612.22279	directory	screen only	
+2612.22294	ro,sim	screen only	
+2612.22483	ag,directory	covered	
+2612.22550	directory	covered	
+2612.22655	directory	covered	
+2612.22771	directory	covered	
+2612.22791	ag,directory	covered	
+2612.22936	ag,directory	covered	
+2612.22941	ag,directory	covered	
+2612.22959	ag,directory,ro	covered	
+2612.23083	directory	covered	
+2612.23105	ag,directory	covered	
+2612.23116	directory	covered	
+2612.23203	directory	covered	
+2612.23433	directory	screen only	
+2612.23627	directory	screen only	
+2612.23648	ag,directory	covered	
+2612.23704	directory	covered	
+2612.23741	directory	screen only	
+2612.23990	directory	covered	
+2612.24106	directory	screen only	
+2612.24235	ag,directory	covered	
+2612.24470	directory	covered	
+2612.24607	ag,directory	covered	
+2612.24612	directory	covered	
+2612.24688	directory	covered	
+2612.24820	ag,directory,ro,sim	covered	
+2612.24836	directory	covered	
+2612.24939	directory	covered	
+2612.25045	directory	revision	
+2612.25122	directory	covered	
+2612.25287	ag,directory	covered	
+2612.25417	directory	covered	
+2612.25689	ro	screen only	
+2612.25705	ag	screen only	
+2612.25707	ro	screen only	
+2612.25717	directory	covered	
+2612.25782	directory	covered	
+2612.25795	directory	covered	
+2612.26114	directory	covered	
+2612.26141	ag	screen only	
+2612.26157	directory	covered	
+2612.26246	ro,sim	screen only	
+2612.26252	directory	revision	
+2612.26338	ag,directory	covered	
+2612.26417	ag,directory	covered	
+2612.26544	directory	screen only	
+2612.26639	ag,directory	covered	
+2612.26742	directory	covered	
+2612.26796	directory	covered	
+2612.26840	ag	screen only	
+2612.26856	directory	covered	
+2612.26902	ag,directory,sim	covered	
+2612.26920	ag	screen only	
+2612.27056	directory	screen only	
+2612.27082	directory	covered	
+2612.27226	directory	screen only	
+2612.27404	directory	covered	
+2612.27440	directory	screen only	
+2612.27445	ro,sim	screen only	
+2612.27471	ag,directory	covered	
+2612.27774	directory	screen only	
+2612.27860	ag,directory	covered	
+2612.27944	directory	revision	
+2612.27959	directory	screen only	
+2612.27969	ag	screen only	
+2612.28101	ro	screen only	
+2612.28129	directory	covered	
+2612.28160	ag	screen only	
+2612.28265	directory	covered	
+2612.28310	ro	screen only	
+2612.28344	ag,directory	covered	
+2612.28708	ag	screen only	
+2612.28726	directory	covered	
+2612.28817	directory	covered	
+2612.28879	ag,directory	covered	
+2612.28983	ro,sim	screen only	
+2612.29072	ag,directory	covered	
+2612.29099	ag,directory	covered	
+2612.29172	directory	covered	
+2612.29333	directory	covered	
+2612.29342	ag	screen only	
+2612.29375	ag	screen only	
+2612.29393	directory	screen only	
+2612.29411	ro,sim	screen only	
+2612.29497	directory	covered	
+2612.29589	ro	screen only	
+2612.29864	ro	screen only	
+2612.29877	directory	screen only	
+2612.29910	ag	screen only	
+2612.29914	sim	screen only	
+2612.29957	directory	screen only	
+2612.29980	directory	covered	
+2612.30001	ro	screen only	
+2612.30051	directory	screen only	
+2612.30082	directory	screen only	
+2612.30130	directory	covered	
+2612.30140	directory	covered	
+2612.30173	ag,directory	covered	
+2612.30179	ag	covered	
+2612.30215	directory	covered	
+2612.30218	directory,ro,sim	covered	
+2612.30258	ag,directory,ro,sim	covered	
+2612.30279	directory	covered	
+2612.30328	ag,directory	covered	
+2612.30436	directory	screen only	
+2612.30655	ag,directory	covered	
+2612.31059	directory	covered	
+2612.31068	ag,directory	covered	
+2612.31180	ag	screen only	
+2612.31228	directory	covered	
+2612.31345	ag,directory	covered	
+2612.31359	directory	covered	
+2612.31513	ro,sim	screen only	
+2612.31692	directory	screen only	
+2612.31800	ag	screen only	
+2612.31854	ag,directory	covered	
+2612.32134	directory	covered	
+2612.32182	directory	covered	
+2612.32395	directory	covered	
+2612.32570	ro	screen only	
+2612.32655	directory	screen only	
+2612.32725	directory	covered	
+2612.32773	directory	covered	
+2612.32891	ag,directory	covered	
+2612.32909	directory,ro,sim	covered	
+2612.32974	ag,directory	covered	
+2612.33028	ag,ro,sim	screen only	
+2612.33169	ag	screen only	
+2612.33360	ro,sim	screen only	
+2612.33436	ag	covered	
+2612.33569	ag,directory	covered	
+2612.33665	directory	screen only	
+2612.33800	directory	covered	
+2612.33875	directory	covered	
+2612.33998	directory	covered	
+2612.34004	directory	covered	
+2612.34071	directory	covered	
+2612.34176	ag	covered	
+2612.34237	directory	covered	
+2612.34244	directory	covered	
+2612.34336	ag,ro,sim	screen only	
+2612.34417	directory,ro,sim	revision	
+2612.34555	sim	screen only	
+2612.34570	sim	screen only	
+2612.34591	sim	screen only	
+2612.34622	sim	screen only	
+2612.34636	sim	screen only	
+2612.34728	sim	screen only	
+2612.34746	sim	screen only	
+2612.34800	directory	screen only	
+2612.34802	sim	screen only	
+2612.34811	ag,directory,sim	covered	
+2612.34830	directory,sim	covered	
+2612.34831	sim	covered	
+2612.34840	ro	screen only	
+2612.34851	sim	screen only	
+2612.34891	ag,directory	covered	
+2612.34892	sim	screen only	
+2612.34900	sim	screen only	
+2612.34907	sim	screen only	
+2612.35018	sim	screen only	
+2612.35027	sim	screen only	
+2612.35034	sim	screen only	
+2612.35038	directory,sim	covered	
+2612.35054	sim	screen only	
+2612.35085	sim	screen only	
+2612.35138	directory,sim	covered	
+2612.35146	ag,directory,sim	covered	
+2612.35153	sim	screen only	
+2612.35168	sim	screen only	
+2612.35193	sim	screen only	
+2612.35204	ag,directory,sim	covered	
+2612.35217	directory	covered	
+2612.35226	directory,sim	screen only	
+2612.35234	ag,directory	covered	
+2612.35238	sim	screen only	
+2612.35259	ag,directory,sim	covered	
+2612.35284	directory,sim	covered	
+2612.35292	sim	screen only	
+2612.35350	directory,ro,sim	covered	
+2612.35352	directory,ro,sim	covered	
+2612.35354	ro	screen only	
+2612.35364	ro,sim	screen only	
+2612.35371	ro	screen only	
+2612.35391	ro	screen only	
+2612.35444	sim	screen only	
+2612.35449	ag,directory,ro,sim	covered	
+2612.35473	sim	screen only	
+2612.35510	ro,sim	screen only	
+2612.35513	ro	screen only	
+2612.35514	directory,ro,sim	covered	
+2612.35592	ro,sim	revision	
+2612.35640	directory,ro	screen only	
+2612.35689	ro,sim	screen only	
+2612.35704	sim	screen only	
+2612.35707	ro	screen only	
+2612.35732	ro	screen only	
+2612.35759	ro	screen only	
+2612.35807	sim	screen only	
+2612.35837	ro	screen only	
+2612.35856	sim	screen only	
+2612.35866	ro	screen only	
+2612.35882	ro	screen only	
+2612.35884	ro,sim	screen only	
+2612.35890	ro	screen only	
+2612.35894	directory,ro	screen only	
+2612.35901	directory	screen only	
+2612.35942	ro,sim	screen only	
+2612.35944	ro,sim	screen only	
+2612.35951	ro	screen only	
+2612.35960	ro	screen only	
+2612.35965	ag,directory,ro	covered	
+2612.35966	ro	screen only	
+2612.35975	ro,sim	screen only	
+2612.35981	ro	screen only	
+2612.36025	ro	screen only	
+2612.36088	ro	screen only	
+2612.36126	ro	screen only	
+2612.36140	ag,ro,sim	screen only	
+2612.36147	ro	screen only	
+2612.36153	ro	screen only	
+2612.36156	ro	screen only	
+2612.36158	ag,directory,ro	covered	
+2612.36161	ro	screen only	
+2612.36163	directory,ro	covered	
+2612.36166	ro	screen only	
+2612.36192	ro,sim	screen only	
+2612.36200	ro	screen only	
+2612.36206	ro	screen only	
+2612.36216	ro	screen only	
+2612.36254	sim	screen only	
+2612.36281	ag,ro,sim	screen only	
+2612.36295	ro	screen only	
+2612.36339	ro,sim	screen only	
+2612.36341	ro	screen only	
+2612.36350	ro,sim	covered	
+2612.36361	ro,sim	covered	
+2612.36388	ro	screen only	
+2612.36391	ag,directory,ro,sim	covered	
+2612.36404	sim	screen only	
+2612.36406	directory,ro	screen only	
+2612.36421	ro,sim	screen only	
+2612.36440	ro	screen only	
+2612.36454	ro	screen only	
+2612.36461	ag,directory,ro,sim	covered	
+2612.36469	ro	screen only	
+2612.36489	ag,ro	covered	
+2612.36513	directory,ro,sim	covered	
+2612.36514	ro,sim	screen only	
+2612.36521	sim	screen only	
+2612.36538	ro	screen only	
+2612.36544	ro	screen only	
+2612.36576	ro,sim	covered	
+2612.36600	directory	screen only	
+2612.36604	sim	screen only	
+2612.36621	ro,sim	screen only	
+2612.36624	ro	screen only	
+2612.36646	ro	screen only	
+2612.36707	sim	screen only	
+2612.36710	ro	screen only	
+2612.36731	sim	screen only	
+2612.36753	ro	screen only	
+2612.36765	ro,sim	screen only	
+2612.36775	ro	screen only	
+2612.36778	ro	screen only	
+2612.36781	ro,sim	screen only	
+2612.36783	ro,sim	screen only	
+2612.36837	ro	screen only	
+2612.36877	ro,sim	screen only	
+2612.36878	ro,sim	screen only	
+2612.36946	ag,directory,ro	covered	
+2612.36972	ro,sim	screen only	
+2612.36973	sim	screen only	
+2612.37020	directory,ro	screen only	
+2612.37032	ro	screen only	
+2612.37035	ag,directory,ro	covered	
+2612.37079	ro	screen only	
+2612.37085	ro	screen only	
+2612.37123	ro	screen only	
+2612.37151	ro,sim	screen only	
+2612.37182	sim	screen only	
+2612.37187	ro	covered	
+2612.37198	sim	screen only	
+2612.37206	ro	screen only	
+2612.37224	sim	screen only	
+2612.37225	ag,directory,ro	covered	
+2612.37227	ro,sim	screen only	
+2612.37229	ro	screen only	
+2612.37232	ag,directory,ro,sim	covered	
+2612.37237	ro,sim	screen only	
+2612.37273	ro,sim	screen only	
+2612.37306	ro	screen only	
+2612.37314	ro	screen only	
+2612.37328	directory,ro,sim	revision	
+2612.37408	sim	screen only	
+2612.37427	ro,sim	screen only	
+2612.37438	ro,sim	screen only	
+2612.37446	ro	screen only	
+2612.37516	ag,directory,ro,sim	revision	
+2612.37522	ag,ro,sim	screen only	
+2612.37531	ro,sim	screen only	
+2612.37544	ro,sim	screen only	
+2612.37560	ro	screen only	
+2612.37569	ro	screen only	
+2612.37604	directory,ro,sim	covered	
+2612.37610	directory,ro,sim	revision	
+2612.37619	ro,sim	screen only	
+2612.37628	ro	screen only	
+2612.37634	sim	screen only	
+2612.37652	sim	screen only	
+2612.37657	ro	covered	
+2612.37663	sim	screen only	
+2612.37685	ro	screen only	
+2612.37691	ro,sim	screen only	
+2612.37699	ro	screen only	
+2612.37721	ro	screen only	
+2612.37736	ro	screen only	
+2612.37738	ro	screen only	
+2612.37756	ro	screen only	
+2612.37768	sim	screen only	
+2612.37792	directory,ro	screen only	Sequential navigation training. No separate developer test selected.
+2612.37891	ro	screen only	
+2612.37900	ro,sim	screen only	
+2612.37926	ro	screen only	
+2612.37938	ro,sim	screen only	
+2612.37969	ro	screen only	
+2612.37979	ro,sim	screen only	
+2612.37986	sim	screen only	
+2612.38032	ro,sim	screen only	
+2612.38039	ro	screen only	
+2612.38041	directory,ro,sim	screen only	Navigation grounding. Retained matched observation timing control from OpenXNav.
+2612.38043	sim	screen only	
+2612.38055	ro	screen only	
+2612.38064	ro,sim	screen only	
+2612.38068	ro	added	
+2612.38079	ro	screen only	
+2612.38122	ro	screen only	
+2612.38127	directory,ro	screen only	Navigation executor. Validation panel also used for selection.
+2612.38133	ro	screen only	
+2612.38163	ro,sim	added	
+2612.38184	ro	screen only	
+2612.38187	ro	screen only	
+2612.38246	ro	screen only	
+2612.38264	ro	screen only	
+2612.38303	ro,sim	added	
+2612.38306	ag,directory,ro,sim	added	
+2612.38316	ro	screen only	
+2612.38342	ag,directory,ro	added	
+2612.38358	ro	screen only	
+2612.38369	ro	screen only	
+2612.38386	ro,sim	screen only	
+2612.38404	ro	screen only	
+2612.38419	ro	screen only	
+2612.38437	ro,sim	screen only	
+2612.38439	ro	screen only	
+2612.38446	ag,directory,ro,sim	added	
+2612.38470	ro	screen only	
+2612.38555	ro	screen only	
+2612.38586	ro	screen only	
+2612.38632	ro,sim	screen only	
+2612.38641	directory,ro,sim	added	
+2612.38645	ro,sim	screen only	
+2612.38661	ag,directory,ro	added	
+2612.38679	directory,ro	added	
+2612.38685	ro	screen only	
+2612.38688	ro,sim	added	
+2612.38689	ro	screen only	Aerial navigation planning. Lower priority for the present rehearsal question.
+2612.38709	ro	screen only	
+2612.38728	ro,sim	screen only	
+2612.38731	ro	screen only	
+2612.38747	sim	screen only	
+2612.38754	ro,sim	screen only	
+2612.38757	ro	screen only	
+2612.38769	ro,sim	screen only	
+2612.38771	directory,ro,sim	added	
+2612.38773	ro	screen only	
+2612.38776	ro,sim	added	
+2612.38778	ro	screen only	
+2612.38805	ro	screen only	
+2612.38806	ro	screen only	
+2612.38818	ro	screen only	
+2612.38820	ro,sim	screen only	Force-aware world prediction outside the selected developer controls.
+2612.38854	ro	screen only	
+2612.38887	ro,sim	added	
+2612.38897	sim	screen only	
+2612.38929	directory,ro	added	
+2612.38998	ro,sim	screen only	
+2612.39037	directory,ro,sim	added	
+2612.39048	ro,sim	screen only	
+2612.39072	ro	screen only	
+2612.39146	ro,sim	screen only	
+2612.39150	sim	screen only	
+2612.39153	ro,sim	screen only	
+2612.39159	ro,sim	screen only	
+2612.39169	ro	added	
+2612.39173	ro,sim	added	
+2612.39182	ro	screen only	
+2612.39195	directory,ro	added	
+2612.39231	ro	screen only	
+2612.39232	ro,sim	screen only	
+2612.39240	ro,sim	screen only	
+2612.39249	ro,sim	screen only	
+2612.39250	ro	screen only	
+2612.39252	ro,sim	screen only	
+2612.39254	ro	screen only	
+2612.39328	ro	screen only	
+2612.39353	sim	added	
+2612.39384	ro	screen only	
+2612.39390	directory,ro	added	
+2612.39476	ro	screen only	
+2612.39492	ro,sim	screen only	
+2612.39537	sim	screen only	
+2612.39551	ro,sim	screen only	
+2612.39576	ro,sim	screen only	
+2612.39577	ro,sim	screen only	
+2612.39590	ro	screen only	
+2612.39633	ro	screen only	
+2612.39639	ro	screen only	
+2612.39707	ro	screen only	
+2612.39717	ro,sim	screen only	
+2612.39739	ag,directory,sim	added	
+2612.39744	ro,sim	screen only	
+2612.39768	ro,sim	screen only	

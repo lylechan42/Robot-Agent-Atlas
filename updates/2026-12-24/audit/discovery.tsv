@@ -1,0 +1,30 @@
+﻿channel	examined	query
+ro	320	https://export.arxiv.org/api/query?search_query=cat%3Acs.RO&sortBy=lastUpdatedDate&sortOrder=descending&max_results=320
+ag	150	https://export.arxiv.org/api/query?search_query=%28all%3A%22robot-use%22+OR+all%3A%22robot+use+agent%22+OR+all%3A%22robot-dev%22+OR+all%3A%22robot+harness%22+OR+all%3A%22agentic+robotics%22+OR+all%3A%22robodojo%22+OR+all%3A%22robotic+agent%22+OR+all%3A%22code+as+policies%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=150
+sim	220	https://export.arxiv.org/api/query?search_query=%28all%3A%22simulation%22+OR+all%3A%22world+model%22+OR+all%3A%22real-to-sim%22+OR+all%3A%22benchmark%22%29+AND+%28all%3A%22robot%22+OR+all%3A%22manipulation%22%29&sortBy=lastUpdatedDate&sortOrder=descending&max_results=220
+gh0	40	"""robot-use"" pushed:>=2026-12-23"
+gh1	40	"""RoboDojo"" in:readme pushed:>=2026-12-23"
+gh2	40	"""robot agent"" ""simulation"" in:readme pushed:>=2026-12-23"
+gh3	29	"""robot-dev"" in:readme pushed:>=2026-12-23"
+gh4	40	"""robotics"" ""recursive self-improvement"" in:readme pushed:>=2026-12-23"
+hf-datasets0	1	https://huggingface.co/api/datasets?search=RUA-Arena&limit=24
+hf-datasets1	13	https://huggingface.co/api/datasets?search=robot-use&limit=24
+hf-datasets2	2	https://huggingface.co/api/datasets?search=RoboAgentLab&limit=24
+hf-datasets3	0	https://huggingface.co/api/datasets?search=WorldRUA&limit=24
+hf-datasets4	4	https://huggingface.co/api/datasets?search=CoSiT&limit=24
+hf-datasets5	0	https://huggingface.co/api/datasets?search=RoboWeave&limit=24
+hf-datasets6	4	https://huggingface.co/api/datasets?search=Litchi&limit=24
+hf-models0	0	https://huggingface.co/api/models?search=RUA-Arena&limit=24
+hf-models1	2	https://huggingface.co/api/models?search=robot-use&limit=24
+hf-models2	0	https://huggingface.co/api/models?search=RoboAgentLab&limit=24
+hf-models3	1	https://huggingface.co/api/models?search=WorldRUA&limit=24
+hf-models4	1	https://huggingface.co/api/models?search=CoSiT&limit=24
+hf-models5	0	https://huggingface.co/api/models?search=RoboWeave&limit=24
+hf-models6	2	https://huggingface.co/api/models?search=Litchi&limit=24
+hf-spaces0	0	https://huggingface.co/api/spaces?search=RUA-Arena&limit=24
+hf-spaces1	1	https://huggingface.co/api/spaces?search=robot-use&limit=24
+hf-spaces2	0	https://huggingface.co/api/spaces?search=RoboAgentLab&limit=24
+hf-spaces3	0	https://huggingface.co/api/spaces?search=WorldRUA&limit=24
+hf-spaces4	0	https://huggingface.co/api/spaces?search=CoSiT&limit=24
+hf-spaces5	0	https://huggingface.co/api/spaces?search=RoboWeave&limit=24
+hf-spaces6	5	https://huggingface.co/api/spaces?search=Litchi&limit=24
