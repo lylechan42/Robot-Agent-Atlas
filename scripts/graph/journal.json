@@ -1,5 +1,89 @@
 [
   {
+    "path": "2026-12-25/verification",
+    "node": "2610.41857",
+    "section": "Nanolize · RoboCodeVerse · SimuGuard",
+    "en": [
+      "How do we know a simulation test works?",
+      "Probe the verifier with known faults and check what changes after the repair."
+    ],
+    "zh": [
+      "怎么知道仿真验收本身靠不靠谱？",
+      "故意制造错误检验验收器，再比较修复前后的真实行为。"
+    ],
+    "comparison": {
+      "unit": "trials",
+      "scale": 100,
+      "values": [
+        89,
+        95,
+        98
+      ],
+      "en": {
+        "title": "SimuGuard · LingBot-VA",
+        "caption": "Five RoboTwin tasks, 20 fresh episodes per task under each engine setting.",
+        "lead": "A new closed-loop test lets the policy react to repaired contacts.",
+        "labels": [
+          "Released",
+          "1 mm offset",
+          "Repaired"
+        ]
+      },
+      "zh": {
+        "title": "SimuGuard · LingBot-VA",
+        "caption": "五项 RoboTwin 任务，每种引擎设置下每项重新执行 20 局。",
+        "lead": "修正接触后重新跑闭环，策略才能对新的观测作出反应。",
+        "labels": [
+          "原引擎",
+          "偏移 1 毫米",
+          "修复后"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-25/cardea",
+    "node": "2612.27229",
+    "section": "Cardea · Fast-WAM · RoboTwin",
+    "en": [
+      "Which starting states teach a robot when to trust its predictions?",
+      "Keep the starting state and model noise fixed while varying the gate."
+    ],
+    "zh": [
+      "什么样的起点，能教机器人判断该多相信预测？",
+      "固定起点和采样噪声，改变策略对预测视频的依赖。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        59.7,
+        61.3,
+        63.8
+      ],
+      "en": {
+        "title": "Cardea · Seven hard tasks",
+        "caption": "Mean success on 100 held-out scenes per task. The fixed reference selects the best of three settings per task on the test scenes.",
+        "lead": "The adaptive gate beats both references. The effect of selecting training scenes remains open.",
+        "labels": [
+          "Fully open",
+          "Best fixed",
+          "Adaptive"
+        ]
+      },
+      "zh": {
+        "title": "Cardea · 七项困难任务",
+        "caption": "各任务在 100 个留出场景上测试。固定值参考组在测试场景上逐任务从三档中择优。",
+        "lead": "动态门控高于两组参考值。训练场景筛选的独立贡献仍然未知。",
+        "labels": [
+          "全开",
+          "固定值择优",
+          "动态门控"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-25/expansion",
     "node": "2612.40243",
     "section": "OCE · PyRUA-Dex · RoboRSI",

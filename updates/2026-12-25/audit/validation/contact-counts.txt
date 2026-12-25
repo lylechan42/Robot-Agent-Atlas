@@ -1,0 +1,8 @@
+body@1.0 flagged 59 Counter({('F', 'S'): 21, ('F', 'F'): 19, ('S', 'F'): 10, ('S', 'S'): 9})
+scored 216 -> 227 / 260
+body@1.0 control 97 Counter({('S', 'S'): 93, ('F', 'F'): 4})
+broad@1.0 flagged 59 Counter({('F', 'S'): 32, ('S', 'S'): 10, ('S', 'F'): 9, ('F', 'F'): 8})
+scored 216 -> 239 / 260
+broad@1.0 control 0 Counter()
+robotwin_success 0.4
+repaired_success 0.9746794344808964

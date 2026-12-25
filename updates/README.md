@@ -8,6 +8,8 @@ The [24 December evaluation audit](2026-12-24/audit/harness/README.md) explains 
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 25 Dec 2026 | [How do we know a simulation test works?](2026-12-25/verification.md) | [怎么知道仿真验收本身靠不靠谱？](2026-12-25/verification-zh.md) |
+| 25 Dec 2026 | [Which starting states teach a robot when to trust its predictions?](2026-12-25/cardea.md) | [什么样的起点，能教机器人判断该多相信预测？](2026-12-25/cardea-zh.md) |
 | 25 Dec 2026 | [What does a saved robot program buy you?](2026-12-25/expansion.md) · [Search and checks](2026-12-25/audit/fresh/README.md) | [留下机器人程序，下次能省什么？](2026-12-25/expansion-zh.md) · [逐项复评](2026-12-25/audit/fresh/peers.tsv) |
 | 25 Dec 2026 | [What should a robotics sandbox measure?](2026-12-25/independent.md) · [44 decisions](2026-12-25/audit/independent/README.md) | [机器人研发沙箱该测什么？](2026-12-25/independent-zh.md) · [逐项复核](2026-12-25/audit/independent/review.tsv) |
 | 25 Dec 2026 | [When does sharing a robot skill help?](2026-12-25/opensauce.md) · [Full collection review](2026-12-25/audit/scope/README.md) | [什么时候值得复用机器人技能？](2026-12-25/opensauce-zh.md) · [调级清单](2026-12-25/audit/scope/changes.tsv) |

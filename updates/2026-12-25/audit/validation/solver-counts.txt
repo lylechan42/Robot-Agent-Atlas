@@ -1,0 +1,3 @@
+PhysCodeGym counterfactual rubrics 43/156
+GPUPhysBench public, hidden and evaluation files 50/50
+PhysCodeBench SMRF Table 10 unweighted mean 81.4%

@@ -119,3 +119,24 @@ RoboRSI · Admission checks	roborsi-episode-gates	RoboRSI · Admission checks	ad
 InteractionGym · LIBERO timeline	interactiongym-arm	InteractionGym · LIBERO timeline	added	code	https://raw.githubusercontent.com/williamLyh/InteractionGym/cc872dbeede00dc71fb06e33fb85adaa37300463/examples/demos/arm.yml
 PyRUA-Coder · LIBERO outcomes	pyrua-coder-libero-rows	PyRUA-Coder · LIBERO outcomes	added	data	https://huggingface.co/datasets/DAGroup-PKU/PyRUA-Coder-1.0-libero/resolve/94a15fb14333ebaf5497ef31be40bbf5c6561dff/results.jsonl
 PEAR-Go · LIBERO rollouts	pear-go-libero-rollouts	PEAR-Go · LIBERO rollouts	added	data	https://huggingface.co/datasets/Zigeng/PEAR-Go-27B-LIBERO-rollouts/resolve/d221ba8c9782090fc7e30861f909e5a24b6ac41b/results.jsonl
+Cardea	2612.27229	Cardea	added	paper	https://arxiv.org/abs/2612.27229v1
+Cardea · Scene selection	cardea-grpo-scenes	Cardea · Scene selection	added	code	https://github.com/UMass-Embodied-AGI/Cardea/blob/48bff21721da5d689b55fe00f82d9881135ca4cc/cardea/pipeline/wan_adaptive_gate_grpo_pipeline.py#L524-L586
+Nanolize	2612.10354	Nanolize	added	paper	https://arxiv.org/abs/2612.10354v1
+RoboCodeVerse	2612.10470	RoboCodeVerse	added	paper	https://arxiv.org/abs/2612.10470v3
+CAESR-Bench	2612.19738	CAESR-Bench	added	paper	https://arxiv.org/abs/2612.19738v1
+WorldSolver	2610.08720	WorldSolver	added	paper	https://arxiv.org/abs/2610.08720v1
+PhysVideo	2612.03471	PhysVideo	added	paper	https://arxiv.org/abs/2612.03471v1
+Real2SimLab	2611.34849	Real2SimLab	added	paper	https://arxiv.org/abs/2611.34849v1
+ChronoAgentic	2605.14398	ChronoAgentic	added	paper	https://arxiv.org/abs/2605.14398v3
+Text2Sim	2609.36593	Text2Sim	added	paper	https://arxiv.org/abs/2609.36593v2
+SimReadyBench	simreadybench-n100	SimReadyBench	added	paper	https://github.com/hcltech-robotics/simreadybench/blob/fae1b13d1b8bd5d3eafea76bee899fea478c9d8d/site/assets/leaderboard.json
+GPUPhysBench	2609.35639	GPUPhysBench	added	paper	https://arxiv.org/abs/2609.35639v2
+PhysCodeGym	2610.17288	PhysCodeGym	added	paper	https://arxiv.org/abs/2610.17288v1
+PhysCodeBench	2604.23580	PhysCodeBench	added	paper	https://arxiv.org/abs/2604.23580v2
+ArtiLogic	2612.20635	ArtiLogic	added	paper	https://arxiv.org/abs/2612.20635v1
+Artisan	2610.13947	Artisan	added	paper	https://arxiv.org/abs/2610.13947v3
+DiagGen	2609.23103	DiagGen	added	paper	https://arxiv.org/abs/2609.23103v1
+SimAudit	2611.25179	SimAudit	added	paper	https://arxiv.org/abs/2611.25179v1
+Faster and Better?	2609.37771	Faster and Better?	added	paper	https://arxiv.org/abs/2609.37771v1
+SimuGuard	2610.41857	SimuGuard	added	paper	https://arxiv.org/abs/2610.41857v2
+Nano Code2Video	nano-code2video	Nano Code2Video	added	code	https://github.com/NVlabs/nanolize/blob/6ad505e9a29b263ad7f3f7c7a5762dcbfc845e0d/nano-code2video/harness/kit/proofs.py#L567-L776

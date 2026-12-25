@@ -1,0 +1,15 @@
+Table 2, row 8 seven printed means [61.0, 44.0, 47.0, 76.0, 48.0, 80.0, 73.0] recalculated 61.286 published hard/all [61.3, 80.1]
+Table 2, row 9 seven printed means [24.0, 41.0, 35.0, 76.0, 44.0, 60.0, 61.0] recalculated 48.714 published hard/all [48.7, 77.6]
+Table 2, row 10 seven printed means [61.0, 44.0, 47.0, 74.0, 48.0, 71.0, 73.0] recalculated 59.714 published hard/all [59.7, 78.3]
+Table 2, row 11 seven printed means [67.3, 49.3, 52.7, 84.7, 47.7, 85.3, 76.3] recalculated 66.186 published hard/all [66.2, 82.5]
+Table 2, row 12 seven printed means [64.6, 47.0, 51.2, 81.4, 46.2, 81.6, 74.8] recalculated 63.829 published hard/all [63.8, 81.5]
+Table 6, row 3 mean from rounded cells 61.129
+Table 6, row 4 mean from rounded cells 64.5
+Table 8, row 2 ['41/100', '40/100', '45/100', '52/100']
+Table 8, row 3 ['5/20', '5/20', '6/20', '9/20']
+Nanolize mean token change -45.33 passed / total [715, 715]
+Goal mean token change -38.49 passed / total [703, 722]
+Selected features only 7 of 14
+SimReadyBench formal 100.0 300 measured of 300
+SimReadyBench visual 56.86 282 measured of 300
+SimReadyBench kinematic 3.68 300 measured of 300
