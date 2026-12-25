@@ -1,5 +1,47 @@
 [
   {
+    "path": "2026-12-25/expansion",
+    "node": "2612.40243",
+    "section": "OCE · PyRUA-Dex · RoboRSI",
+    "en": [
+      "What does a saved robot program buy you?",
+      "Measure effort saved, then look for the cases a revised skill can no longer solve."
+    ],
+    "zh": [
+      "留下机器人程序，下次能省什么？",
+      "先算节约了多少练习，再看新版本在哪些旧起点上退步。"
+    ],
+    "comparison": {
+      "unit": "trials",
+      "scale": 96,
+      "values": [
+        24,
+        96,
+        95
+      ],
+      "en": {
+        "title": "Go2 inspection orders",
+        "caption": "Two changes, three programs per approach per change, 16 tests per program.",
+        "lead": "Revising a program saved 19 practice runs. Final results differed by one success.",
+        "labels": [
+          "Unchanged",
+          "Revised",
+          "Fresh build"
+        ]
+      },
+      "zh": {
+        "title": "Go2 巡检工单",
+        "caption": "两次需求变更，每次每组各三份程序，每份程序测试 16 次。",
+        "lead": "修改旧程序省了 19 次练习。与从头开发相比，最终只差一次成功。",
+        "labels": [
+          "直接运行",
+          "修改旧程序",
+          "从头开发"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-25/independent",
     "node": "2610.07594",
     "section": "BiGym 2.0 · AirDive · DexTutor",

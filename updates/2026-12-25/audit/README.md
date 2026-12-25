@@ -8,6 +8,8 @@ The [full collection review](scope/README.md) then revisited all 705 priorities 
 
 The [independent study review](independent/README.md) followed the full collection review and added 34 studies. The initial evidence and priorities below refer to the FOCUS intake.
 
+The [25 December search](fresh/README.md) adds 20 independent studies and four supporting records. It updates two paper versions and rechecks 37 earlier studies.
+
 ## What changed
 
 The Atlas adds one A/L3 paper and its ungraded table of task scores. [Five prior ratings](https://github.com/lylechan42/Robot-Agent-Atlas/blob/a029ca615976f263c064a923d869576ae1f4f82b/updates/2026-12-25/reassessments.tsv) were unchanged at intake. The 34 S, 152 A and 249 B entries exceed the suggested reading budgets. FOCUS merits a separate A because it measures the effect of selecting demonstrations for a particular student's inputs with an equal-size random control and downstream policy tests. There is no test of autonomous edits to a demonstration generator.

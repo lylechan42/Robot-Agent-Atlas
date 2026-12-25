@@ -119,11 +119,11 @@ def decisions(history, day):
         reviewed = date.fromisoformat(r["date"])
         require(batch <= reviewed, "A decision cannot predate its snapshot")
         require(key and work and r["delta"] and r["source"], "Include both IDs, a rationale and a source")
-        require(action in {"adopt", "proposal", "attach", "exclude", "regrade"}, "Unknown decision")
+        require(action in {"adopt", "proposal", "attach", "exclude", "regrade", "refresh"}, "Unknown decision")
         require((key != work) == (action == "attach"), "Only attached resources use a distinct work ID")
         require(r["depth"] in {"L0", "L1", "L2", "L3", "L4"}, "Invalid verification depth")
         require(r["depth"] == "L0" or r["locator"], "Missing evidence locator")
-        if action in {"adopt", "proposal", "regrade"}:
+        if action in {"adopt", "proposal", "regrade", "refresh"}:
             require(r["axis"] in {"Agent", "Simulation", "Enabler"}, "Specify Agent, Simulation or Enabler")
             require(r["priority"] in PRIORITIES, "Invalid grade")
             if r["priority"] in {"S", "A"}:
@@ -139,6 +139,17 @@ def decisions(history, day):
         if previous:
             require(batch >= date.fromisoformat(previous["snapshot"]) and
                     reviewed >= date.fromisoformat(previous["date"]), "Snapshots and decision dates must be chronological for each node")
+        if action == "refresh":
+            # A revised source can arrive after this day's grade was recorded.
+            prior = official.get(key, {})
+            require(prior.get("snapshot") == r["snapshot"] and prior["decision"] == "adopt"
+                    and prior["priority"] == r["priority"],
+                    "A refresh requires the same adopted grade in this batch")
+            require(prior["source"].split("#")[0] != r["source"].split("#")[0],
+                    "A refresh requires a different source document")
+            r = dict(r, decision="adopt")
+            if "initial_priority" in prior:
+                r["initial_priority"] = prior["initial_priority"]
         if action == "regrade":
             # Preserve the initial adoption when a later review falls on its intake date.
             first = official.get(key, {})

@@ -1,0 +1,9 @@
+naive async | 53.3% | implied 8/15
+inference-time RTC | 13.3% | implied 2/15
+SwiftRTC | 86.7% | implied 13/15
+Montezuma | ReelCache | final LPIPS relative to a different action 0.865
+Montezuma | re-encode | final LPIPS relative to a different action 1.077
+AST | ReelCache | final LPIPS relative to a different action 0.862
+AST | re-encode | final LPIPS relative to a different action 1.171
+Jacta | ReelCache | final LPIPS relative to a different action 1.078
+Jacta | re-encode | final LPIPS relative to a different action 1.639

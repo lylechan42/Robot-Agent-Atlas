@@ -1,0 +1,32 @@
+channel	query_or_source	results	scope_or_limit
+web-0	after:2026-12-23 before:2026-12-26 "robot use agent" OR "agentic robotics" benchmark skill | "RUA" "robot" "December 24, 2026" robotics simulation manipulation agents benchmark | after:2026-12-23 before:2026-12-26 "robot" "coding agents" manipulation benchmark simulation | after:2026-12-23 before:2026-12-26 机器人 具身智能 智能体 仿真 技能 RUA 发布	8	Search results are leads. Returned publication dates vary despite date filters.
+web-1	"RoboColiseum" robot "RUA" season II results	12	Search results are leads. Returned publication dates vary despite date filters.
+web-2	"RoboDojo" benchmark project site blog "agent"	17	Search results are leads. Returned publication dates vary despite date filters.
+web-3	"robot use agent" site:github.io OR site:ai "Dec" 2026	10	Search results are leads. Returned publication dates vary despite date filters.
+web-4	"robotics" "coding agent" simulation robot skill site:github.io OR site:ai December 2026	8	Search results are leads. Returned publication dates vary despite date filters.
+web-5	"RoboDojo Verified" "December" 24 2026 scoring bugs	8	Search results are leads. Returned publication dates vary despite date filters.
+web-6	"December 24, 2026" "robotics" "agent" manipulation real experiment Robotics Lab -news	5	Search results are leads. Returned publication dates vary despite date filters.
+web-7	"December 24" 2026 "Skydive" robot manipulation demo evaluation	10	Search results are leads. Returned publication dates vary despite date filters.
+web-8	"RUA" "2026-12-24" embodied agent robot-use agent skill Benchmark	6	Search results are leads. Returned publication dates vary despite date filters.
+web-9	"Epoch AI" "RoboDojo-Sim" date flawed December benchmarking site:epoch.ai OR site:x.com OR site:linkedin.com	3	Search results are leads. Returned publication dates vary despite date filters.
+web-10	"Epoch AI" "RoboDojo" review issue date December 22	8	Search results are leads. Returned publication dates vary despite date filters.
+web-11	"RoboDojo" robot 2026 website results site:github.io after:2026-12-23	11	Search results are leads. Returned publication dates vary despite date filters.
+web-12	"RUA" 机器人 机器人使用智能体 12月24日 2026 新发布 机器人 Agent 开源 评测 技能库	14	Search results are leads. Returned publication dates vary despite date filters.
+web-13	"self-improving" "robot" simulation "Dec 24" 2026 benchmark skill learning agents robot use self improvement	4	Search results are leads. Returned publication dates vary despite date filters.
+web-14	robotics "simulator" "agent" physical sandbox simulation manipulation "Dec 24" 2026 real2sim generation data	3	Search results are leads. Returned publication dates vary despite date filters.
+web-15	site:github.io "RUA" robot "2026.12.24" OR "2026-12-24" OR "Dec 24"	10	Search results are leads. Returned publication dates vary despite date filters.
+web-16	site:zenodo.org/records "robot-use agents" OR "robot-use agent" OR "RoboDojo" OR "robot development agent"	0	Search results are leads. Returned publication dates vary despite date filters.
+web-17	"robotics" "real2sim" "agentic" benchmark 2026 site:ai/blog OR site:ai/research OR site:edu after:2026-12-22	9	Search results are leads. Returned publication dates vary despite date filters.
+web-18	"embodied" "robot" "self-evolution" OR "self-improvement" simulation manipulation robotics skill blog after:2026-12-22 -site:arxiv.org -site:huggingface.co	10	Search results are leads. Returned publication dates vary despite date filters.
+web-19	"agent" robot "simulator" "manipulation" simulation skill development release after:2026-12-23 -site:arxiv.org -site:huggingface.co site:ai/blog OR site:edu	6	Search results are leads. Returned publication dates vary despite date filters.
+web-20	"12月24日" "具身" "仿真" 机器人 智能体 机器人自进化 技能 开源 2026年12月	12	Search results are leads. Returned publication dates vary despite date filters.
+web-21	"LightManip-0" LightSim Light Robotics research blog pdf real to sim recovery	8	Search results are leads. Returned publication dates vary despite date filters.
+web-22	"LightManip-0" 亮源智能 官网 12月24 技术报告	8	Search results are leads. Returned publication dates vary despite date filters.
+scope	2026-12-24 through 2026-12-25 10:45 UTC+8		Cutoff for public releases. Search engine recency set to three days except the first combined search. Earlier work separately labeled.
+directory	https://hushuguo.github.io/Awesome-RUA/	325	Newest entries shown were dated 23 December. Directory size is not a full-text review count.
+directory	https://mit-cdfg.github.io/Survey-AI-for-3D-modeling-Robotics/post-index.html	10	Ten rows dated 24 December, covering creative projects rather than evaluated robotic systems.
+project	https://littleor.github.io/RUA-Leaderboards/news/	5	Five new submissions. Checked sample flags in 13 CSV files and compared 10,000 new entries against original submission records.
+review	https://epoch.ai/benchmarks/robodojo-sim/review	12	Backfill. Official review dated 2 December and response dated 17 December. Public release day not established. Recounted examples and read a separate two-task re-evaluation.
+report	https://www.lightorigins.com/en/blog/lightmanip-0	7	24 December. Read published chart data for seven RoboTwin tasks and separate Open-8 comparison. No raw trials.
+lead	https://artificialanalysis.ai/articles/aa-robotics-sim	1	Earlier source updated 1 December. Revisit independent development runs versus copying files after practice.
+lead	https://collinear.ai/blog/agentdexbench	1	Earlier source dated 3 December. Revisit disturbance checks across simulated kitchen tasks.

@@ -1,0 +1,58 @@
+RUA Leaderboard · LIBERO
+captain-4b 1472 / 2000
+neso-4b 480 / 2000
+fast-rua-4b-sft 1382 / 2000
+Paper only pear-27b
+turborua-4b-rl 1493 / 2000
+turborua-4b-sft 1445 / 2000
+guava-4b 396 / 2000
+tinyastral-4b 1485 / 2000
+pyrua-lean-coder-4b 1262 / 2000
+spar-9b-rl-libero-fast 1978 / 2000
+pyrua-coder-1-0 1796 / 2000
+smolrua-omni-2b-sft 1695 / 2000
+smolrua-vl-2b-sft 1791 / 2000
+pear-go-27b 1530 / 2000
+Submission matches SmolRUA-VL-2B-SFT [(('parse_or_non_action', False), 3), (('step_limit', False), 13), (('success', True), 1791), (('turn_limit', False), 193)]
+Submission matches PyRUA-Coder-1.0 [(('finish', False), 67), (('finish', True), 1773), (('step_limit', False), 137), (('step_limit', True), 23)]
+Submission matches PEAR-Go-27B [(('step_limit', False), 470), (('success', True), 1530)]
+Submission matches SPAR-9B-RL-LIBERO-Fast [(('budget', False), 17), (('error:JSONDecodeError', False), 1), (('reached', False), 3), (('stopped', False), 1), (('success', True), 1978)]
+Submission matches SmolRUA-Omni-2B-SFT [(('inference_error', False), 3), (('parse_or_non_action', False), 200), (('step_limit', False), 102), (('success', True), 1695)]
+Suite, both pass, left only, right only, neither
+PyRUA-Coder-1.0 SmolRUA-VL-2B-SFT
+all 1617 179 174 30
+spatial 436 9 52 3
+object 496 3 1 0
+goal 404 10 85 1
+long 281 157 36 26
+TurboRUA-RL TurboRUA-SFT
+all 1317 176 128 379
+spatial 410 20 28 42
+object 455 22 21 2
+goal 296 34 20 150
+long 156 100 59 185
+PyRUA 40–49 361 / 400
+Epoch AI · RoboDojo-Sim
+Scoring examples 12 unique tasks 11 [('false-negative', 1), ('false-positive', 11)]
+Original sorting 50 give up 50 budget phrases 47
+press first mean points 2.0 successes 1
+press rerun mean points 70.0 successes 35
+Common layouts 50 points 2.0 70.0
+Layout 0 original calls 90 with limit 100 rerun calls 40 with limit 100 first model observation at step 0
+sorting first mean points 0.0 successes 0
+sorting rerun mean points 58.9 successes 18
+Common layouts 44 points 0.0 56.023
+Layout 0 original calls 23 with limit 100 rerun calls 117 with limit 170 first model observation at step 600
+Five-category score using the reported rounded mean 28.97 with original tasks 24.74
+Five-category success (%) 22.48 with original tasks 19.02
+LightManip-0 · Figures 11 and 12
+RoboDojo Open-8 28.5 non-pickup 22 zero tasks 3
+short 402 / 700
+dense 526 / 700
+Stapler 92 99 change 7
+Empty cup 82 98 change 16
+Stamp seal 68 100 change 32
+Object scale 55 78 change 23
+Bread basket 51 79 change 28
+Microwave 53 45 change -8
+Stack 3 blocks 1 27 change 26

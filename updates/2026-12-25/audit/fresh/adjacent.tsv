@@ -1,0 +1,9 @@
+﻿id	source	sha256	scope_note
+2612.40286	https://arxiv.org/html/2612.40286v1	1e3e95721ee3710c07c1936015e7cd3a5fc8fe9103bd943697d43a112b5c6057	54 conventional and 54 imitation reconfigurations. Table 1 separates operator minutes from total changeover. No agent development intervention.
+2612.40075	https://arxiv.org/html/2612.40075v1	c1070a43569625b785701e9e6b37f64e68aedf53da8359961b0350a241377c0d	20 real-time browser games. Useful timing comparison. No physical actuation or simulated robot trial in the benchmark.
+2611.18723	https://arxiv.org/html/2611.18723v3	45cd6b51144a6380a580f0f97cbfa2b012b862f44d08bc5bf1d29b4cdebdff65	34 browser games with five episodes each. The pause and live comparison concerns a game controller. No embodied interaction tested.
+2612.39975	https://arxiv.org/html/2612.39975v1	309470214652b18de160564be76042c8f469e008667746600ca55ccb00473f60	Animal motion reconstruction for character animation. No downstream robotic task for a developer agent.
+2612.40245	https://arxiv.org/html/2612.40245v1	665b0cfada41a1e2e2f3649a592a11110b71777cd201e96aa8a6f306c89508ff	Forward dynamics for articulated systems. A solver speed comparison does not isolate an agent workload.
+2612.40194	https://arxiv.org/html/2612.40194v1	3aa110ef69ed0a7aa29c40cffd25f1d9ba867cb939ba25c2d2a081d2703ca7e1	Multi-view predictions for action selection. No controlled change to developer access, replay or acceptance.
+2612.39984	https://arxiv.org/html/2612.39984v1	d8e529207b1cddf7d5ac96e85630f898aa528d6df9256d26091270c50e1ed2a5	One-shot imitation from human video. Revisit for a direct comparison of demonstration selection or simulation repair.
+2609.13679	https://arxiv.org/html/2609.13679v2	30b33579bb8b1fccb62aef7c4796f5e7c71c1564a301850c62879b8718c4fb34	LoopRUA reference 47 concerns VLA training in a challenge. No direct test of the full-task program acceptance question.

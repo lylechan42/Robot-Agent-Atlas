@@ -93,3 +93,29 @@ AgentDexter	agentdexter	AgentDexter	revised	blog	https://github.com/AgentDexter-
 Embodied Bench · Reset	embodied-bench-calibration	Embodied Bench · Reset	revised	code	https://github.com/SII-ZhangYiFei/embodied-bench-mujoco/blob/41966b6c623aa53077974a3365ea6abdc2757f97/docs/physics/scale/all.md
 Robota-SD · Earlier name	robota-sd	Robota-SD · Earlier name	revised	data	https://robota-ai.github.io/robota-pd/
 Physical AI Safety · AEGIS	physical-ai-safety	Physical AI Safety · AEGIS	revised	benchmark	https://github.com/Shaswat2001/safety-leaderboard/blob/a17e1d60cf74f31df124bdcd6e0eac4e5a7d1429/leaderboard/safelibero_long.json
+OCE	2612.40243	OCE	added	paper	https://arxiv.org/abs/2612.40243v1
+Spatial Coding First Exam	2612.39846	Spatial Coding First Exam	added	paper	https://arxiv.org/abs/2612.39846v1
+BudgetMix	2612.39999	BudgetMix	added	paper	https://arxiv.org/abs/2612.39999v1
+SwiftRTC	2612.39884	SwiftRTC	added	paper	https://arxiv.org/abs/2612.39884v1
+Everett	2612.40198	Everett	added	paper	https://arxiv.org/abs/2612.40198v1
+Virtual Hand	2612.40013	Virtual Hand	added	paper	https://arxiv.org/abs/2612.40013v1
+From Parts to Sim	2612.39800	From Parts to Sim	added	paper	https://arxiv.org/abs/2612.39800v1
+InteractionGym	2612.40251	InteractionGym	added	paper	https://arxiv.org/abs/2612.40251v1
+Agentic-Teacher	2611.17394	Agentic-Teacher	revised	paper	https://arxiv.org/abs/2611.17394v3
+DreamTamer	2612.39173	DreamTamer	revised	paper	https://arxiv.org/abs/2612.39173v2
+PyRUA-Dex	2611.33144	PyRUA-Dex	added	paper	https://arxiv.org/abs/2611.33144v2
+RoboRSI	2610.12424	RoboRSI	added	paper	https://arxiv.org/abs/2610.12424v1
+SketchMate	2610.41844	SketchMate	added	paper	https://arxiv.org/abs/2610.41844v1
+LoopRUA · PhyRC	looprua-phyrc	LoopRUA · PhyRC	added	paper	https://github.com/jiaming-ai/looprua/blob/964e871d029ac140871039bace796bcd5accc9e7/looprua.pdf#page=6
+RoboDive v3	robodive-v3-motion-gaps	RoboDive v3	added	paper	https://github.com/VisionChengzhuo/robodive-v3/blob/043d01eb7c87c9f5cfd99825c258cb2e3b5c6592/README.md#L127-L151
+RUA Harness · Layouts	rua-harness-layouts	RUA Harness · Layouts	added	paper	https://github.com/Aditya100907/rua-harness/blob/c81d8527dd6ddbe5c0ff8745158e49001a68b19c/policy/libero/eval.py#L67-L101
+LIBERO 40 · Reconstruction	libero40-reconstruction-replay	LIBERO 40 · Reconstruction	added	paper	https://huggingface.co/datasets/Wang-Pengyu/LIBERO40-Real2Sim/resolve/944d15fa408e2258ee82122a73ce84239914c53d/comparison/tasks.csv
+SPAR · LIBERO recheck	spar-libero-independent	SPAR · LIBERO recheck	added	paper	https://huggingface.co/datasets/JuntaoTang/spar-9b-rl-libero-fast-libero/resolve/7a40af44892921bf8734ce9fb114075951c489e0/results.jsonl
+Qwen · Robot history	qwen-robot-history-sweep	Qwen · Robot history	added	paper	https://huggingface.co/datasets/LehongWu/qwen4-35b-qwen35-4b-robot-eval-1223/resolve/7530fbfb78940295133c275558f3be9461e42e72/robot_five_settings.csv
+RUA Leaderboard · LIBERO	rua-leaderboard-libero	RUA Leaderboard · LIBERO	added	paper	https://github.com/Littleor/RUA-Leaderboards/blob/57242689c4e368fc5459e94ab8702502eec6e06a/README.md#L40-L77
+Epoch AI · RoboDojo audit	epoch-robodojo-audit	Epoch AI · RoboDojo audit	added	paper	https://epoch.ai/benchmarks/robodojo-sim/review#scoring-errors
+LightManip-0	lightmanip-0	LightManip-0	added	paper	https://www.lightorigins.com/en/blog/lightmanip-0#eval-robotwin
+RoboRSI · Admission checks	roborsi-episode-gates	RoboRSI · Admission checks	added	code	https://github.com/nssmd/RoboRSI/blob/90c8569705bf4004a4f79e34e650c87ab7f075d4/roborsi/agents/evolution/episode_gate.py#L116-L181
+InteractionGym · LIBERO timeline	interactiongym-arm	InteractionGym · LIBERO timeline	added	code	https://raw.githubusercontent.com/williamLyh/InteractionGym/cc872dbeede00dc71fb06e33fb85adaa37300463/examples/demos/arm.yml
+PyRUA-Coder · LIBERO outcomes	pyrua-coder-libero-rows	PyRUA-Coder · LIBERO outcomes	added	data	https://huggingface.co/datasets/DAGroup-PKU/PyRUA-Coder-1.0-libero/resolve/94a15fb14333ebaf5497ef31be40bbf5c6561dff/results.jsonl
+PEAR-Go · LIBERO rollouts	pear-go-libero-rollouts	PEAR-Go · LIBERO rollouts	added	data	https://huggingface.co/datasets/Zigeng/PEAR-Go-27B-LIBERO-rollouts/resolve/d221ba8c9782090fc7e30861f909e5a24b6ac41b/results.jsonl

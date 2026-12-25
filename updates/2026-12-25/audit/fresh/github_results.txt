@@ -1,0 +1,49 @@
+680 CSVs, 16840 trials, 8 runs of 2105 cases
+200 rows at evaluator revision 99695fd3
+16640 rows at evaluator revision bf2ab2fa
+base | 1500 cases | 30 tasks
+  p3d_s0 | 1129 wins | 30 tasks with a win
+  p3d_s1 | 1180 wins | 30 tasks with a win
+  p3d_s2 | 1436 wins | 30 tasks with a win
+  r1_k50_s0 | 1466 wins | 30 tasks with a win
+  sent_r1_k50_s0 | 1402 wins | 30 tasks with a win
+  sent_s0 | 1350 wins | 30 tasks with a win
+  sent_s1 | 1369 wins | 30 tasks with a win
+  sent_s2 | 1321 wins | 30 tasks with a win
+  p3d_s0 vs r1_k50_s0 | only left 22 | only right 359 | both 1107
+  sent_s0 vs sent_r1_k50_s0 | only left 74 | only right 126 | both 1276
+  r1_k50_s0 vs sent_r1_k50_s0 | only left 92 | only right 28 | both 1374
+swap | 319 cases | 29 tasks
+  p3d_s0 | 0 wins | 0 tasks with a win
+  p3d_s1 | 0 wins | 0 tasks with a win
+  p3d_s2 | 4 wins | 2 tasks with a win
+  r1_k50_s0 | 68 wins | 14 tasks with a win
+  sent_r1_k50_s0 | 66 wins | 7 tasks with a win
+  sent_s0 | 0 wins | 0 tasks with a win
+  sent_s1 | 0 wins | 0 tasks with a win
+  sent_s2 | 2 wins | 1 tasks with a win
+  p3d_s0 vs r1_k50_s0 | only left 0 | only right 68 | both 0
+  sent_s0 vs sent_r1_k50_s0 | only left 0 | only right 66 | both 0
+  r1_k50_s0 vs sent_r1_k50_s0 | only left 29 | only right 27 | both 39
+task | 286 cases | 26 tasks
+  p3d_s0 | 14 wins | 2 tasks with a win
+  p3d_s1 | 20 wins | 3 tasks with a win
+  p3d_s2 | 33 wins | 5 tasks with a win
+  r1_k50_s0 | 51 wins | 9 tasks with a win
+  sent_r1_k50_s0 | 32 wins | 4 tasks with a win
+  sent_s0 | 14 wins | 4 tasks with a win
+  sent_s1 | 12 wins | 2 tasks with a win
+  sent_s2 | 21 wins | 4 tasks with a win
+  p3d_s0 vs r1_k50_s0 | only left 4 | only right 41 | both 10
+  sent_s0 vs sent_r1_k50_s0 | only left 5 | only right 23 | both 9
+  r1_k50_s0 vs sent_r1_k50_s0 | only left 24 | only right 5 | both 27
+r1_k50_s0 | libero_spatial_swap | 49/110
+r1_k50_s0 | libero_object_swap | 15/110
+r1_k50_s0 | libero_goal_swap | 4/99
+sent_r1_k50_s0 | libero_spatial_swap | 66/110
+sent_r1_k50_s0 | libero_object_swap | 0/110
+sent_r1_k50_s0 | libero_goal_swap | 0/99
+imitate_sorting_sequence_win turn 23 | selection wait 0.0 ms | motion gap 307.1 ms
+imitate_sorting_sequence_win turn 38 | selection wait 27.66 ms | motion gap 70.0 ms
+imitate_sorting_sequence_win turn 56 | selection wait 0.0 ms | motion gap 80.9 ms
+swap_blocks_win turn 18 | selection wait 0.0 ms | motion gap 265.4 ms

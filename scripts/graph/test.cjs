@@ -196,6 +196,14 @@ for(const fileName of ['research-graph.html','research-graph-zh.html']){
  await loc('query').fill('phail-ops');assert.equal(await count(),0);
  await loc('broaden').click();assert.equal(await count(),1);
  await set('all');
+ const expansion=inScope('expansion');
+ if(expansion.length){
+  await loc('scope').selectOption('expansion');await ready();
+  assert.equal(await count(),expansion.length);
+  assert.ok(expansion.some(item=>item.type==='paper'&&reviews[item.id]));
+  assert.ok(expansion.some(item=>item.type!=='paper'));
+  await loc('scope').selectOption('all');await ready();
+ }
  const independent=inScope('independent');
  if(independent.length){
   await loc('scope').selectOption('independent');await ready();

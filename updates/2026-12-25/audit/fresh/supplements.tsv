@@ -1,0 +1,8 @@
+﻿id	sha256	url	evidence
+2611.17394	c8d659112221c705d877fff8fce7df018aec9ada4e0878cad9fdf1764fea7707	https://arxiv.org/html/2611.17394v2	Previous version
+2612.39173	5cd50b814e46d64e5c412f102c80dbfbcc29ae0c20b2851e6db8b1dadf57b5a9	https://arxiv.org/html/2612.39173v1	Previous version
+2610.12424	192b615c91aae474cd0ca0d383ad43aae6f5339a42d226eb24b1e20a45015734	https://raw.githubusercontent.com/nssmd/RoboRSI/90c8569705bf4004a4f79e34e650c87ab7f075d4/roborsi/agents/evolution/episode_gate.py	Source and shared-skill gates and tests
+2610.12424	dc205c9697f1cfc87b4ead56d428f016120daa8383c962c37a40c963db157f50	https://raw.githubusercontent.com/nssmd/RoboRSI/90c8569705bf4004a4f79e34e650c87ab7f075d4/roborsi/agents/evolution/harness_gate.py	Source and shared-skill gates and tests
+2610.12424	ce49883a205b39d3ac631e7d39812ce414a508f4aecb8b853954712f8673e277	https://raw.githubusercontent.com/nssmd/RoboRSI/90c8569705bf4004a4f79e34e650c87ab7f075d4/tests/test_release_hardening.py	Source and shared-skill gates and tests
+2611.33144	64ba73e9781958e304b9af55362a7813d4f816fb488716462dca1dedfa70db1c	https://raw.githubusercontent.com/DAGroup-PKU/PyRUA-Lean/43990102844d5f009daa7c934b8666398daf50f3/README.md	Code availability only
+2612.39846	f0fe9f495ca07fee9edfccbb35b20048532173f85dd1daa46e422a1e245ea14b	https://raw.githubusercontent.com/ganwanshui/ganwanshui.github.io/38a802e2ea4775701b88ba9a7ac018ac546e9e31/Spatial-Coding-First-Exam/data/inputs.js	Project chart data

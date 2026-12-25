@@ -273,7 +273,7 @@ const batches=[...new Set(papers.flatMap(p=>p.sets))]
  .sort((a,b)=>batchDate(b).localeCompare(batchDate(a)));
 const currentBatch=batches[0];
 const runtimePicks=['flashcua','2612.08593','2612.08038','asyncrobosim'];
-const updateGroups={all:groups.all,independent:tr('资料复核 · 独立研究','Studies from the resource review'),realtime:tr('实时运行与评测','Real-time Agent Runtime & Evaluation')};
+const updateGroups={all:groups.all,expansion:tr('12 月 25 日 · 检索与复核','25 Dec · Search and source checks'),independent:tr('资料复核 · 独立研究','Studies from the resource review'),realtime:tr('实时运行与评测','Real-time Agent Runtime & Evaluation')};
 for(const key of batches){
  const legacy=key.startsWith('dec'),day=key.slice(-2);
  const suffix=legacy?day:'-'+key;

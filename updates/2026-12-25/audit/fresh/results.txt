@@ -1,0 +1,24 @@
+Resets 2000
+ever Counter({(True, True): 21, (True, False): 10, (False, False): 7, (False, True): 2})
+terminal Counter({(True, True): 20, (True, False): 11, (False, False): 7, (False, True): 2})
+Lost by last action [('libero_goal_04', 'reconstructed', 90, 91)]
+Stopped Counter({'needs_attention': 40})
+Requests [104, 97, 96]
+Repeated frames 346 of 572
+View keywords 91 of 96 across 40 tasks
+SPAR Counter({'success': 1978, 'budget': 17, 'reached': 3, 'error:JSONDecodeError': 1, 'stopped': 1})
+Past turn 60 11 [('long-01-44', 79)]
+Recorded successes through turn 60 1977
+Qwen outcomes Counter({'time_limit': 239, 'ran out of context': 1})
+Qwen3.5-4B finetuned 1. Short reasoning, chat template success, repeats, failed turns 0 952 0
+Qwen3.5-4B finetuned 2. Short reasoning, plain template (as trained) success, repeats, failed turns 0 228 0
+Qwen3.5-4B finetuned 3. Thinking, full history success, repeats, failed turns 0 548 0
+Qwen3.5-4B finetuned 4. Thinking, image history only success, repeats, failed turns 0 0 2
+Qwen3.5-4B finetuned 5. Thinking, image + thinking history success, repeats, failed turns 0 18 562
+Qwen4-35B-A3B finetuned 1. Short reasoning, chat template success, repeats, failed turns 0 820 0
+Qwen4-35B-A3B finetuned 2. Short reasoning, plain template (as trained) success, repeats, failed turns 0 291 0
+Qwen4-35B-A3B finetuned 3. Thinking, full history success, repeats, failed turns 0 339 33
+Qwen4-35B-A3B finetuned 4. Thinking, image history only success, repeats, failed turns 0 0 1
+Qwen4-35B-A3B finetuned 5. Thinking, image + thinking history success, repeats, failed turns 0 7 808
+Author aggregate grasp counts [1, 2, 0, 11, 2, 1, 4, 0, 8, 2]
+Separate 118 second runs Counter({'Qwen3.5-4B, 4 epochs, chat template': 18, 'Qwen4-35B-A3B, 1 epoch, plain template': 3, 'Qwen3.5-4B, 1 epoch, plain template': 2})

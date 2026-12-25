@@ -1,0 +1,14 @@
+Equal count mean peg demonstrations at 25% and 50% [327, 957]
+BudgetMix mean peg demonstrations at 25% and 50% [399, 699]
+BudgetMix G1 successes at 50 demonstrations 5 of 6 and 6 of 9 worst gap in percentage points 23.3
+Equal count G1 successes at 50 demonstrations 2 of 6 and 6 of 9 worst gap in percentage points 56.7
+Nominal FR3 handoff camera [0, 7] 7 of 40
+Nominal FR3 handoff nominal [12, 7] 19 of 40
+Nominal FR3 handoff estimated [8, 14] 22 of 40
+Nominal FR3 handoff virtual [20, 18] 38 of 40
+Perturbed FR3 handoff virtual [36, 35] 71 of 80
+Simulation 5 to 20 degrees nominal part [0, 0, 0, 0] 0 of 400
+Simulation 5 to 20 degrees true part [0, 0, 0, 0] 0 of 400
+Simulation 5 to 20 degrees redrawn arm [100, 100, 99, 100] 399 of 400
+Held-out simulated assets [20, 17, 13] 50 of 60
+Physical objects [12, 8, 7] 27 of 60

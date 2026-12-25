@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from catalog import COLUMNS, TRACK_FROM, get_json, read_table
+from catalog import COLUMNS, TRACK_FROM, decisions, get_json, read_table
 from reassessment import REVIEW, SCOPE, audit_updates, by_key, write_rows
 from render_graph import build
 from review import generate
@@ -35,10 +35,10 @@ class ReassessmentTest(unittest.TestCase):
                                 evidence_file='https://example.org/'+k, topic='skill'))
         write_rows(self.root / 'edition.tsv', list(edition[0]), edition)
 
-    def decide(self, day, key, grade, action='adopt'):
+    def decide(self, day, key, grade, action='adopt', source=None):
         row = dict(date=day, snapshot=day, node_id=key, work_id=key, decision=action,
                    axis='Simulation', priority=grade, depth='L2', compare=self.peers[key],
-                   delta='判断', limit='限制', source='https://example.org/'+key, locator='Table 1', next='复现')
+                   delta='判断', limit='限制', source=source or 'https://example.org/'+key, locator='Table 1', next='复现')
         write_rows(self.history, COLUMNS, [row], append=True)
 
     def snapshot(self, day, changes, links=None, extra=()):
@@ -259,6 +259,34 @@ class ReassessmentTest(unittest.TestCase):
         write_rows(new/'reassessments.tsv', REVIEW, rows.values())
         with self.assertRaisesRegex(ValueError, 'published reassessments'):
             audit_updates(later, self.history).check()
+
+    def test_refresh_preserves_grade_and_original_reassessment(self):
+        self.decide(self.day, 'b', 'B')
+        self.decide(self.day, 'b', 'A', 'regrade')
+        source = 'https://example.org/b-v2#results'
+        self.decide(self.day, 'b', 'A', 'refresh', source)
+        active, _ = decisions(self.history, TRACK_FROM.replace(day=21))
+        self.assertEqual((active['b']['priority'], active['b']['initial_priority'],
+                          active['b']['source']), ('A', 'B', source))
+        original, _ = decisions(self.history, TRACK_FROM)
+        self.assertEqual(original['b']['source'], 'https://example.org/b')
+
+    def test_refresh_needs_current_adoption_and_new_document(self):
+        self.decide(self.day, 'b', 'B', 'refresh', 'https://example.org/v2')
+        with self.assertRaisesRegex(ValueError, 'same adopted grade'):
+            decisions(self.history, TRACK_FROM.replace(day=21))
+
+    def test_refresh_rejects_change_of_locator_only(self):
+        self.decide(self.day, 'b', 'B')
+        self.decide(self.day, 'b', 'B', 'refresh', 'https://example.org/b#table')
+        with self.assertRaisesRegex(ValueError, 'different source document'):
+            decisions(self.history, TRACK_FROM.replace(day=21))
+
+    def test_refresh_cannot_change_grade(self):
+        self.decide(self.day, 'b', 'B')
+        self.decide(self.day, 'b', 'A', 'refresh', 'https://example.org/v2')
+        with self.assertRaisesRegex(ValueError, 'same adopted grade'):
+            decisions(self.history, TRACK_FROM.replace(day=21))
 
     def test_multiple_final_grades_in_one_batch(self):
         new = self.snapshot(self.day, {'a': 'revised'})
