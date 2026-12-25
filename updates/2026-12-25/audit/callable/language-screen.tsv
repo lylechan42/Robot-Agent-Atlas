@@ -1,0 +1,26 @@
+﻿channel	query_or_study	disposition	source	reason
+Scope	2025-01-01 through 2026-12-25 15:10 UTC+8	targeted screen	https://github.com/lylechan42/Robot-Agent-Atlas/tree/cec3a8f	Search by stable ID and title in 778 reviewed studies and archived audit files. Ten versioned original papers retrieved for screening, six recommended. Search rankings and repository coverage limit recall.
+Web and arXiv	VLA same scene different instructions, language grounding, counterfactual, minimal pairs, steerability, instruction following manipulation	query	https://arxiv.org/	Seek action changes at a matched start and separate approach from the intended physical result.
+Web and arXiv	VLA negative constraints, prohibitions, do not, trajectory constraints, execution technique, instruction compliance, NegaAlign, HazardArena	query	https://arxiv.org/	Seek valid alternatives, conflicting descriptions, absence of actionable intent and full trajectory checks.
+GitHub, project pages and Hugging Face	LIBERO-CF, VLA-CF, InstructMove PiperX, FineVLA, VLA start suppression, BypassBench	query	https://github.com/	Check public evaluation code, individual simulator outcomes and the dataset card. No third-party code or robot trials run.
+arXiv	2608.22990 InstructMove	review	https://arxiv.org/html/2608.22990v1#S4.T4	Same simulated scenes with a different visible target, an empty string, generic reference or absent target. Real training transfer is a separate comparison.
+arXiv	2612.01192 BypassBench	review	https://arxiv.org/html/2612.01192v1#S3.T2	Neutral naming, direct prohibitions and conflicting attributes. Table L uses an assigned contact measure distinct from the early approach metric.
+arXiv	2605.27284 FineVLA	review	https://arxiv.org/html/2605.27284v3#S4.T5	Physical approach and rotation pairs with manual subgoal points. Section 3.2 and Appendix A.4.4 describe different sampling procedures.
+arXiv	2602.17659 LIBERO-CF	review	https://arxiv.org/html/2602.17659v3#S5.T3	Tracks the familiar and requested outcomes in the same rollout and tests a guidance intervention.
+arXiv	2610.41609 Start suppression	review	https://arxiv.org/html/2610.41609v1#S5.T3	Evaluates every available goal and non-starts. Recounted two public CSVs by shared initial state.
+arXiv	2610.11952 NegaAlign	review	https://arxiv.org/html/2610.11952v1#S4.T3	Explicit exclusions with a positive goal. Hardware tests and a later separate implementation in BypassBench require different claims.
+Hugging Face	2608.22990	companion	https://huggingface.co/datasets/HorizonRobotics/InstructMove-Dataset/blob/4174feb8c8acaf0c717dcf5a7a0501f0e9f897ee/README.md	Training dataset card lists five archives with 100 demonstrations each. No rollout-level evaluation inferred.
+Project page	2602.17659	companion	https://vla-cf.github.io/	Links to the authors' code and study.
+GitHub	2602.17659	companion	https://github.com/yuffish/VLA-CF/blob/8280a500a01f7f7d45efe202cb416ca362aa8c1a/eval/main_cf.py#L257-L332	Contact flags and terminal predicates are separate per condition.
+GitHub	2610.41609	companion	https://github.com/zebehn/vla-start-suppression/tree/a3d6591ae26eb9e952ea601ba63bafec4913a845/data/libero_goal	pi05.csv and gr00t_n17_official.csv cover 800 and 1200 rows. Only corresponding Table III and IV conditions used.
+arXiv	2610.06235 Encoded but Not in Control	pending	https://arxiv.org/html/2610.06235v1#S3.T1	Extends LIBERO-CF's object substitution to world-action models and hardware. The six-by-six real scene grid is for representation analysis. The hardware rollout denominator for Table 1 was unclear.
+arXiv	2611.39515 Sight	pending	https://arxiv.org/html/2611.39515v1#S4.T4	Joint arm and target assignment holds placements fixed. The number of real trials behind Table 4 was unclear. The 100 test entries per task in Table 1 concern simulation.
+arXiv	2609.25636 RoboFollow	pending	https://arxiv.org/html/2609.25636v1#A3.T10	The physical 20/40 versus 6/40 comparison changes both command set and pick or stack composition. Lower priority for paired physical requests.
+arXiv	2606.12299 Language feedback policies	pending	https://arxiv.org/html/2606.12299v2#S4	Searches prompts to improve a fixed task, a different intervention from changing the intended outcome in matched states.
+arXiv	2612.38776 IFRoboEval	existing	https://arxiv.org/abs/2612.38776	Already covers matched branch reversals, task success and full instruction compliance.
+arXiv	2612.15277 Steer-S1	existing	https://arxiv.org/abs/2612.15277	Already covers varying language and spatial guidance to the same executor.
+arXiv	2612.32650 Counterfactual recoverability	existing	https://arxiv.org/abs/2612.32650	Known reveal time differs from an explicit empty policy input with no future task promised.
+arXiv	2603.17300 ReSteer	separate screen	https://arxiv.org/abs/2603.17300	Assigned to the intervention comparison.
+arXiv	2611.28803 DeRail	separate screen	https://arxiv.org/abs/2611.28803	Mid-execution switches covered separately.
+arXiv	2604.23121 Breaking Lock-In	lead	https://arxiv.org/abs/2604.23121	Post-training effects surfaced in a steerability search. No primary evaluation audit here.
+arXiv	2611.08895 Goal representation	lead	https://arxiv.org/abs/2611.08895	Internal intervention on representations addresses a different control channel. Abstract screened only.

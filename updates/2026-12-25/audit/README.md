@@ -12,6 +12,8 @@ The [25 December search](fresh/README.md) adds 20 independent studies and four s
 
 The subsequent targeted reviews cover [Cardea](cardea/README.md) and [automated simulation checks](validation/README.md), including Nanolize and the separate Nano Code2Video implementation.
 
+The [policy evaluation audit](callable/README.md) covers Versal, VersalScope, 24 related studies and the tests for instruction changes, handoffs and interruptions.
+
 ## What changed
 
 The Atlas adds one A/L3 paper and its ungraded table of task scores. [Five prior ratings](https://github.com/lylechan42/Robot-Agent-Atlas/blob/a029ca615976f263c064a923d869576ae1f4f82b/updates/2026-12-25/reassessments.tsv) were unchanged at intake. The 34 S, 152 A and 249 B entries exceed the suggested reading budgets. FOCUS merits a separate A because it measures the effect of selecting demonstrations for a particular student's inputs with an equal-size random control and downstream policy tests. There is no test of autonomous edits to a demonstration generator.

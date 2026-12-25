@@ -1,0 +1,16 @@
+﻿id	status	source	reason
+2610.15425	add A L3	https://arxiv.org/html/2610.15425v1#S5.T2	Switch cues and order supplied. Random perturbations, robot-only reset and training from feasible demonstration states are separate conditions. Checked the execution cache and metric code.
+2607.16506	add B L2	https://arxiv.org/html/2607.16506v1#S7.T2	One wrench assembly tests local versus downstream-weighted training from expert starts and over the full chain.
+2609.30913	add A L2	https://arxiv.org/html/2609.30913v1#S5.T1	Three switch times with frozen policies test target access and completion. Preservation of previous goals is unscored.
+2604.26689	add B L3	https://arxiv.org/html/2604.26689v4#S4.T3	Retitle since v1. Joined published per-episode outcomes in two T6 cells. Eight timed slots in released runner. The probe alone controls a full episode.
+2611.41634	add B L2	https://arxiv.org/html/2611.41634v1#S6.T3	Only screened previously in 2026-12-25 audit/sdg/screen.tsv, demos600. Stage denominators expose selection effects when comparing learned dispatch and external tool calls.
+2612.30380	existing	https://arxiv.org/html/2612.30380v1#A3.T12	Matches a boundary state and changes prompt history. Separate from moving the robot to restore access.
+2611.32245	existing	https://arxiv.org/html/2611.32245v2#S4.SS3.p2.1	Geometry and workspace clearance at frozen skill boundaries.
+2611.32238	existing	https://arxiv.org/html/2611.32238v1#S4.SS5.SSS0.Px1.p1.1	Agent exploration with policy and rule ablations.
+2607.06256	existing	https://arxiv.org/html/2607.06256v2#S4.SS4.p1.1	Demonstration starts and inherited states use different checks.
+2608.16889	existing	https://arxiv.org/html/2608.16889v3#S4.T3.2.3	Memory ablation tests omitted handoff conditions.
+2612.05107	existing	https://arxiv.org/html/2612.05107v1#S7.F2	Selection of downstream-compatible grasps is already covered.
+2612.38929	existing	https://arxiv.org/html/2612.38929v1#S5.T1	Common starts expose gains and losses after actual skill switches.
+2607.08448	existing	https://arxiv.org/abs/2607.08448v5	Frozen policy orchestration is already covered.
+2111.07999	before window	https://arxiv.org/abs/2111.07999v1	Terminal-state regularization predates the January 2025 cutoff.
+TASC	lead	https://www.scitepress.org/PublishedPapers/2026/153788/	Termination learning in imitation-based chaining. Overview only. No independent review of a matched caller intervention.

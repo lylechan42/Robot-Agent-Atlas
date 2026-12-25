@@ -1,0 +1,6 @@
+n100_paired_reach_p42_a42.json 16 100
+n100_paired_reach_p42_a2024.json 68 100
+(False, False) 25
+(False, True) 59
+(True, False) 7
+(True, True) 9

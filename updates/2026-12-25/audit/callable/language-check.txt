@@ -1,0 +1,11 @@
+pi05 none/original n 200 nonstart 0 any 193 designated 192 contact 200
+pi05 none/empty n 200 nonstart 0 any 188 designated 18 contact 200
+pi05 none/neutral n 200 nonstart 0 any 180 designated 18 contact 200
+pi05 none/nonsense n 200 nonstart 0 any 173 designated 21 contact 199
+gr00t_n17_official none/original n 200 nonstart 0 any 193 designated 192 contact 199
+gr00t_n17_official none/empty n 200 nonstart 0 any 87 designated 6 contact 200
+gr00t_n17_official none/neutral n 200 nonstart 0 any 103 designated 7 contact 199
+gr00t_n17_official none/nonsense n 200 nonstart 0 any 99 designated 8 contact 199
+gr00t_n17_official none/other_task n 200 nonstart 0 any 192 designated 0 contact 199
+gr00t_n17_official none/impossible_action n 200 nonstart 0 any 146 designated 10 contact 200
+Success on newly requested task under Other-task and Empty respectively Counter({(True, False): 183, (True, True): 9, (False, False): 7, (False, True): 1})

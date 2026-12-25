@@ -1,0 +1,10 @@
+DeRail Table 3 paired cells [[7, 7], [13, 15], [2, 6], [10, 14]]
+Base vs steering successes out of 80 each 22 52
+DeRail SHA-256 fe050892852de623a0d078a8bb375500a734aba4f7218e76da66af7ec33ed225
+HARP-Bench task variants, starts 37 3403
+HARP-Bench by category {'contribution': 899, 'cueing': 662, 'interruption': 974, 'copresence': 868}
+HARP-Bench dump_bin_interruption 89
+HARP-Bench manifest SHA-256 753539cd0ab4c9443b6b1aed8ffca9d6d08f3ee675cd5366016552b05fd3c26f
+ReSteer protocol counts only. Same task, different task at 0, switches after prefix 2000 900 17100
+ReSteer published step 0 and step 25 π0.5 0.97 0.34
+ReSteer published step 0 and step 25 + SteerGen + SRBC 0.92 0.88

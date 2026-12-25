@@ -6,16 +6,16 @@
 
 Follow a robot learning result from a point on the map to its experimental setup, its closest comparisons and the evidence that might change its rating. Each paper has a short review in English and Chinese.
 
-**25 December 2026** · 778 papers and research reports · 272 related resources · 2,273 citations within the collection · 1,080 reassessments
+**25 December 2026** · 804 papers and research reports · 276 related resources · 2,322 citations within the collection · 1,080 reassessments
 
 ## Explore the Atlas
 
-Explore [automated simulation checks](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=verification&rn-priority=all), [Cardea](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-25%2Fcardea) or the earlier [25 December search results](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=expansion&rn-priority=all). Try [Litchi in the reader](https://lylechan42.github.io/Robot-Agent-Atlas/?section=library&paper=2612.38163) or [the field note on what to simulate](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-24%2Frehearsal). Explore the [Real-time Agent Runtime & Evaluation collection](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=realtime) across grades. The [desktop map](docs/atlas.png) groups papers into eight research communities. The [reading list](data/reading.md) is also available as plain Markdown.
+Browse [Evaluation for Agent-callable Policies](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=callable&rn-priority=all) or read [the Versal and VersalScope comparison](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-25%2Fcallable). Explore [automated simulation checks](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=verification&rn-priority=all), [Cardea](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-25%2Fcardea) or the earlier [25 December search results](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=expansion&rn-priority=all). Try [Litchi in the reader](https://lylechan42.github.io/Robot-Agent-Atlas/?section=library&paper=2612.38163) or [the field note on what to simulate](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-24%2Frehearsal). Explore the [Real-time Agent Runtime & Evaluation collection](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=realtime) across grades. The [desktop map](docs/atlas.png) groups papers into eight research communities. The [reading list](data/reading.md) is also available as plain Markdown.
 
-For offline use, extract the ZIP and open `research-graph.html` in a browser. Each page contains the map, the paper library and twenty-two [field notes](updates/README.md). Keep `research-graph-zh.html` beside it to switch languages without losing the current selection or filters. Keep the repository folders to open local audit files. External sources need an internet connection.
+For offline use, extract the ZIP and open `research-graph.html` in a browser. Each page contains the map, the paper library and twenty-three [field notes](updates/README.md). Keep `research-graph-zh.html` beside it to switch languages without losing the current selection or filters. Keep the repository folders to open local audit files. External sources need an internet connection.
 
-- **Map** opens with 195 studies in the **S + A** view. Choose **Full library** for all 1,050 entries, including code and datasets. Rings mark S papers. Select a node to explore its references or open the paper in **Library**. **Original layout** restores the saved graph coordinates.
-- **Library** lists 778 papers and reports. Switch between **Overview**, **Evidence** and **Related** to compare results, inspect limitations and follow changes in priority. On a phone, use **All papers** to open the list.
+- **Map** opens with 210 studies in the **S + A** view. Choose **Full library** for all 1,080 entries, including code and datasets. Rings mark S papers. Select a node to explore its references or open the paper in **Library**. **Original layout** restores the saved graph coordinates.
+- **Library** lists 804 papers and reports. Switch between **Overview**, **Evidence** and **Related** to compare results, inspect limitations and follow changes in priority. On a phone, use **All papers** to open the list.
 - **Journal** connects each field note to its sources and its place on the map. Select a title in the date index or search for a project.
 
 Press `/` to search the current view. When the map has keyboard focus, use the arrow keys to move between nodes and Enter to open one. The browser address records your selection. Existing links such as `?node=2612.12589` still open the named node.
@@ -24,6 +24,7 @@ Press `/` to search the current view. When the map has keyboard focus, use the a
 
 | If you want to know… | Start here | What to compare |
 | --- | --- | --- |
+| Can an agent redirect a policy mid-task? | [Versal, VersalScope and ReSteer](updates/2026-12-25/callable.md) | Compare changed goals, corrections, cancellation and handoffs from the same state. |
 | Which simulation checks catch real failures? | [Nanolize, RoboCodeVerse and SimuGuard](updates/2026-12-25/verification.md) | Test intact and broken assets, change the judge on a recorded rollout and rerun the policy after a physics repair. |
 | What does a saved robot program buy you? | [OCE, PyRUA-Dex and RoboRSI](updates/2026-12-25/expansion.md) | Measure practice saved, retries from checkpoints and regressions on individual starts. |
 | How reproducible is agent development? | [BiGym 2.0 and the resource review](updates/2026-12-25/independent.md) | Vary development sessions, then test each frozen program on the same unseen starts. |

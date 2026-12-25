@@ -1,0 +1,17 @@
+﻿channel	key	query	sha256
+web	1	"""VersalScope"" robotics benchmark VersalScope LatentVerseTech release date December 2026 github"	n/a
+web	1	"""Generalizable, Language-Steerable Control Across Every Robot"" Versal arXiv"	n/a
+web	1	site:github.com/LatentVerseTech/VersalScope scorer metrics IF 100	n/a
+web	2	site:arxiv.org robot benchmark 'cross-embodiment' VLA 2026 'same' layout manipulation evaluate transfer robustness embodiment finetuning simulator alignment	n/a
+web	2	site:arxiv.org cross embodiment benchmark VLA multi robots testing same tasks manipulation cross-robot evaluation language matched 2026 robot transfer unseen arms	n/a
+web	3	site:arxiv.org 2026 VLA action policy atomic instruction following language controllability benchmark counterfactual contrast task manipulation trajectory judge	n/a
+web	3	"site:arxiv.org ""language steerability"" robot manipulation policy benchmark same scene counterfactual embodied policy evaluation 2026"	n/a
+web	3	"site:arxiv.org 2026 robot agents ""skill"" API tool skill selection benchmark policies compositional agentic dual system S1 S2"	n/a
+web	4	site:github.com benchmark robot manipulation evaluation cross-embodiment tasks 2026 VLA Bench benchmark robots language robustness release	n/a
+web	4	"""RoboDojo"" 2026 benchmark subtask atomic dual system policy VLA generalization instruction ablation distinct benchmark 2026"	n/a
+web	5	site:arxiv.org real robots benchmark action chunk mid execution interrupt command override adaptive replanning asynchronous coupling low level policy embodied VLA control VLM as controller takeover	n/a
+web	5	site:arxiv.org hierarchy policy autonomous intervention VLA rollout evaluation manipulation from failures 2026 'intervention' VLM takeover learned policy scheduling	n/a
+arXiv feed	q0	https://export.arxiv.org/api/query?search_query=%28all%3A%22cross-embodiment%22+OR+all%3A%22cross-robot%22+OR+all%3A%22multi-embodiment%22%29+AND+%28all%3Abenchmark+OR+all%3Aevaluation%29+AND+%28all%3Amanipulation+OR+all%3AVLA%29&max_results=160&sortBy=submittedDate&sortOrder=descending	f6263a7cb40b35f71c408229baa437b4676efae2f2329e94bfe77f292ef6ee06
+arXiv feed	q1	https://export.arxiv.org/api/query?search_query=%28all%3A%22instruction+following%22+OR+all%3A%22steerability%22+OR+all%3A%22corrective+language%22+OR+all%3A%22language+correction%22%29+AND+%28all%3Arobot+OR+all%3Amanipulation%29+AND+cat%3Acs.RO&max_results=160&sortBy=submittedDate&sortOrder=descending	da49a27fd612d564f9db7973d7b72628b7a16eea93581d3ab995a348ec09afe2
+arXiv feed	q2	https://export.arxiv.org/api/query?search_query=%28all%3A%22policy+switching%22+OR+all%3A%22agentic%22+OR+all%3A%22orchestration%22+OR+all%3A%22skill+chaining%22%29+AND+%28all%3AVLA+OR+all%3A%22robot+manipulation%22%29&max_results=160&sortBy=submittedDate&sortOrder=descending	eb5e6507f9e368c4ab0d52ba16962becf48e8e8d8dd9ef8820c9a509926c7091
+arXiv feed	q3	https://export.arxiv.org/api/query?search_query=%28all%3A%22VersalScope%22+OR+all%3A%22Versal%22%29+AND+cat%3Acs.RO&max_results=160&sortBy=submittedDate&sortOrder=descending	2d1ae8ce8ce510360a63b722d8c8a432b44588e1767e8c124461f40400aa3f39

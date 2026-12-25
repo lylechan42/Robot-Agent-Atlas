@@ -140,3 +140,33 @@ SimAudit	2611.25179	SimAudit	added	paper	https://arxiv.org/abs/2611.25179v1
 Faster and Better?	2609.37771	Faster and Better?	added	paper	https://arxiv.org/abs/2609.37771v1
 SimuGuard	2610.41857	SimuGuard	added	paper	https://arxiv.org/abs/2610.41857v2
 Nano Code2Video	nano-code2video	Nano Code2Video	added	code	https://github.com/NVlabs/nanolize/blob/6ad505e9a29b263ad7f3f7c7a5762dcbfc845e0d/nano-code2video/harness/kit/proofs.py#L567-L776
+Versal	versal	Versal	added	paper	https://latentversetech.com/assets/docs/versal_technical_report.pdf#page=13
+VersalScope	versalscope	VersalScope	added	paper	https://github.com/LatentVerseTech/VersalScope/blob/f2fa3c882910900fd9763fee6685ed770fddd55a/README.md#L15-L25
+How-level instructions	2610.21251	How-level instructions	added	paper	https://arxiv.org/abs/2610.21251v2
+ECT	2609.39971	ECT	added	paper	https://arxiv.org/abs/2609.39971v1
+Same Goal, Different Words	2610.16242	Same Goal, Different Words	added	paper	https://arxiv.org/abs/2610.16242v3
+ZETA	2609.02546	ZETA	added	paper	https://arxiv.org/abs/2609.02546v3
+RoboDojo	2607.04434	RoboDojo	added	paper	https://arxiv.org/abs/2607.04434v3
+ETA0	2612.40976	ETA0	added	paper	https://arxiv.org/abs/2612.40976v1
+MOSAIC	2612.27226	MOSAIC	added	paper	https://arxiv.org/abs/2612.27226v1
+Kairos 3.2	2612.00978	Kairos 3.2	added	paper	https://arxiv.org/abs/2612.00978v1
+InstructMove	2608.22990	InstructMove	added	paper	https://arxiv.org/abs/2608.22990v1
+BypassBench	2612.01192	BypassBench	added	paper	https://arxiv.org/abs/2612.01192v1
+FineVLA	2605.27284	FineVLA	added	paper	https://arxiv.org/abs/2605.27284v3
+LIBERO-CF	2602.17659	LIBERO-CF	added	paper	https://arxiv.org/abs/2602.17659v3
+Start suppression	2610.41609	Start suppression	added	paper	https://arxiv.org/abs/2610.41609v1
+NegaAlign	2610.11952	NegaAlign	added	paper	https://arxiv.org/abs/2610.11952v1
+RoboCombine	2610.15425	RoboCombine	added	paper	https://arxiv.org/abs/2610.15425v1
+Foresight Residual RL	2607.16506	Foresight Residual RL	added	paper	https://arxiv.org/abs/2607.16506v1
+Causeway	2609.30913	Causeway	added	paper	https://arxiv.org/abs/2609.30913v1
+Atomic-quality probes	2604.26689	Atomic-quality probes	added	paper	https://arxiv.org/abs/2604.26689v4
+SkilledVLA	2611.41634	SkilledVLA	added	paper	https://arxiv.org/abs/2611.41634v1
+ReSteer	2603.17300	ReSteer	added	paper	https://arxiv.org/abs/2603.17300v1
+DeRail	2611.28803	DeRail	added	paper	https://arxiv.org/abs/2611.28803v1
+HARP-Bench	2611.11123	HARP-Bench	added	paper	https://arxiv.org/abs/2611.11123v1
+SwitchVLA	2506.03574	SwitchVLA	added	paper	https://arxiv.org/abs/2506.03574v1
+InSight	2606.24884	InSight	added	paper	https://arxiv.org/abs/2606.24884v2
+Versal-9B · Policy interface	versal-9b-interface	Versal-9B · Policy interface	added	code	https://github.com/LatentVerseTech/Versal/blob/44f5aa877339f0c2ee2d52819af3cdaae50f8e04/docs/model_cards/versal9b.md#L84-L136
+VersalScope · Scoring	versalscope-scoring	VersalScope · Scoring	added	code	https://github.com/LatentVerseTech/VersalScope/blob/f2fa3c882910900fd9763fee6685ed770fddd55a/versalscope/metrics.py#L156-L185
+How-level VLA · Retry seeds	how-level-reruns	How-level VLA · Retry seeds	added	code	https://github.com/sangwu99/how-level-vla-Arxiv/blob/478fad54689126e4303bdc6bcb3c8e064e5934ab/diagnosis/offline_correction/run_stage_rollout.sh#L16-L22
+Empty instructions · Goal checks	start-suppression-goals	Empty instructions · Goal checks	added	data	https://github.com/zebehn/vla-start-suppression/blob/a3d6591ae26eb9e952ea601ba63bafec4913a845/data/libero_goal/pi05.csv

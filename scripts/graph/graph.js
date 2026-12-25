@@ -272,8 +272,11 @@ const batches=[...new Set(papers.flatMap(p=>p.sets))]
  .filter(key=>/^(?:dec\d\d|\d{4}-\d\d-\d\d)$/.test(key))
  .sort((a,b)=>batchDate(b).localeCompare(batchDate(a)));
 const currentBatch=batches[0];
-const runtimePicks=['flashcua','2612.08593','2612.08038','asyncrobosim'];
-const updateGroups={all:groups.all,verification:tr('仿真自动验收','Automated simulation checks'),expansion:tr('12 月 25 日 · 检索与复核','25 Dec · Search and source checks'),independent:tr('资料复核 · 独立研究','Studies from the resource review'),realtime:tr('实时运行与评测','Real-time Agent Runtime & Evaluation')};
+const scopePicks={
+ realtime:['flashcua','2612.08593','2612.08038','asyncrobosim'],
+ callable:['versal','versalscope','2610.15425','2603.17300']
+};
+const updateGroups={all:groups.all,callable:tr('智能体调用策略评测','Agent-callable policies'),verification:tr('仿真自动验收','Automated simulation checks'),expansion:tr('12 月 25 日 · 检索与复核','25 Dec · Search and source checks'),independent:tr('资料复核 · 独立研究','Studies from the resource review'),realtime:tr('实时运行与评测','Real-time Agent Runtime & Evaluation')};
 for(const key of batches){
  const legacy=key.startsWith('dec'),day=key.slice(-2);
  const suffix=legacy?day:'-'+key;
@@ -379,7 +382,7 @@ function updateMenu(){
    b.replaceChildren(caption,icon(recent?'back':'arrow'));
    $('update').append(b);
   }
-  const favorites=[...(scope.value==='realtime'?runtimePicks:[]),...(scope.value===currentBatch||grade.value!=='all'?['rua-rsi','2612.36361','zenodo-25306657','2612.36946']:[]),...(grade.value==='all'?[]:['2612.29497','2612.30130','rua-arena','2612.29980','2612.17172','2611.41846','2612.13193','2612.25287','2611.08318']),"supersonic-2026","robodojo-22x50","dextutor","real2prim2real","2612.28589","robolumine","2612.16207","simple-rua-onetn","repo-airdive","oar-efe","2610.22496","2612.13193","2612.28817","repo-roboparty-skydive","2611.41846","2612.07934","2612.25287","2612.00957","2612.26114"].map(id=>ids.get(id));
+  const favorites=[...(scopePicks[scope.value]??[]),...(scope.value===currentBatch||grade.value!=='all'?['rua-rsi','2612.36361','zenodo-25306657','2612.36946']:[]),...(grade.value==='all'?[]:['2612.29497','2612.30130','rua-arena','2612.29980','2612.17172','2611.41846','2612.13193','2612.25287','2611.08318']),"supersonic-2026","robodojo-22x50","dextutor","real2prim2real","2612.28589","robolumine","2612.16207","simple-rua-onetn","repo-airdive","oar-efe","2610.22496","2612.13193","2612.28817","repo-roboparty-skydive","2611.41846","2612.07934","2612.25287","2612.00957","2612.26114"].map(id=>ids.get(id));
   const options=query?lookup:Array.from(new Set([...favorites,...lookup])).filter(i=>lookup.includes(i));
   if(options.length){
    picks.append(create('span','',query?tr('匹配','Matches'):tr('快速查看','Explore')));
@@ -682,7 +685,7 @@ function overviewMap(svg,w,h){
  }
  const choices=active.filter(i=>{const a=points.get(i);return spotMatch(i)&&a.x>0&&a.x<w&&a.y>0&&a.y<h}),first=new Set();
  for(const i of choices)if(!first.has(groupOf(i)))first.add(groupOf(i));
- const pinned=(scope.value==='realtime'?runtimePicks:filtered?['rua-rsi','2612.36361','rua-arena','2612.12589','2612.29497','2611.39431','2612.25287','2612.33800','2612.13193','2612.33436']:['dextutor','real2prim2real']).map(id=>ids.get(id)).filter(i=>choices.includes(i));
+ const pinned=(scopePicks[scope.value]??(filtered?['rua-rsi','2612.36361','rua-arena','2612.12589','2612.29497','2611.39431','2612.25287','2612.33800','2612.13193','2612.33436']:['dextutor','real2prim2real'])).map(id=>ids.get(id)).filter(i=>choices.includes(i));
  const leaders=[...pinned,...[...first].map(g=>choices.find(i=>groupOf(i)===g))];
  const budget=small?8:choices.length<34?34:filtered?15:14;
  const list=[...new Set([...leaders,...choices])].slice(0,spaced?budget*4:budget);

@@ -1,0 +1,8 @@
+Conditions by split {'iid': 180, 'instruction_ood': 180}
+Random and recovery conditions 83 47
+Shared conditions {'instruction_ood': 60, 'iid': 60}
+pd-gravity 1080 control_steps / native_control_steps {1.0: 1080} recovery jobs {'native_prefix': 129, 'native_reset': 12}
+franka-2f85 360 control_steps / native_control_steps {2.0: 360} recovery jobs {'synthesized': 21, 'native_reset': 9}
+tianji-marvin 360 control_steps / native_control_steps {2.0: 360} recovery jobs {'synthesized': 21, 'native_reset': 9}
+Synthetic scores 0 and 100, expected IF mean 50 {'total': 2, 'completed': 2, 'errors': 0, 'success': 1, 'sr_pct': 50.0, 'if_score': 5000.0, 'if_count': 2}
+Add one unscored completion and one pending job {'total': 4, 'completed': 3, 'errors': 0, 'success': 1, 'sr_pct': 33.333333333333336, 'if_score': 5000.0, 'if_count': 2}

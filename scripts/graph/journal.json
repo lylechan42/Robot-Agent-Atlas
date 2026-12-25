@@ -1,5 +1,44 @@
 [
   {
+    "path": "2026-12-25/callable",
+    "node": "versal",
+    "section": "Versal · VersalScope · ReSteer",
+    "en": [
+      "Can a policy follow an agent’s next instruction?",
+      "Test what happens when the agent changes a goal, hands over control or cancels a command."
+    ],
+    "zh": [
+      "Agent 说下一步怎么做，策略会听吗？",
+      "策略接手、改目标或中途喊停，哪些指令真正管用？"
+    ],
+    "comparison": {
+      "unit": "trials",
+      "scale": 126,
+      "values": [
+        45,
+        51
+      ],
+      "en": {
+        "title": "Versal · Full RoboDojo episodes",
+        "caption": "42 tasks and three layouts per task. Each bar counts completed episodes.",
+        "lead": "Delegation and direct intervention changed together. Six extra completions are the net difference.",
+        "labels": [
+          "Astra alone",
+          "Astra with Versal"
+        ]
+      },
+      "zh": {
+        "title": "Versal · RoboDojo 完整任务",
+        "caption": "42 个任务，每个任务 3 种布局。图中统计整局完成次数。",
+        "lead": "委派和直接接管同时改变，合计多完成 6 局。",
+        "labels": [
+          "Astra 单独执行",
+          "Astra 调用 Versal"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-25/verification",
     "node": "2610.41857",
     "section": "Nanolize · RoboCodeVerse · SimuGuard",
