@@ -1,0 +1,3 @@
+Candidate directories 87
+Registry exclusions found ['industrial/wrap_and_solder_wire_leads', 'special/ego_workbench']
+Distinct registry names 85

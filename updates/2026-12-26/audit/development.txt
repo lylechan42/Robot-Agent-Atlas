@@ -1,0 +1,13 @@
+STARS* Board E approaches Direct 6 79
+STARS* Board E approaches Harness 3 80
+STARS* Board E approaches Online 42 80
+STARS* Board E approaches STARS* 53 80
+STARS* Board E approaches Offline+ 60 80
+Obs2Act Table 1 task 1 change in successes 2
+Obs2Act Table 1 task 2 change in successes 2
+Obs2Act Table 1 task 3 change in successes 1
+Obs2Act Table 1 task 4 change in successes -1
+Obs2Act Table 1 task 5 change in successes -1
+Obs2Act RoboDojo out of 15 5 8
+SCTC Table 2 family means (%) frozen, encoder, unrestricted 11.21 99.88 99.92
+SCTC Table 10 family means (%) frozen, encoder, unrestricted 52.51 99.87 99.84

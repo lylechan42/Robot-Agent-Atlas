@@ -8,6 +8,7 @@ The [24 December evaluation audit](2026-12-24/audit/harness/README.md) explains 
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 26 Dec 2026 | [Which simulations actually trained the agent?](2026-12-26/mixture.md) | [哪些仿真任务真正参与了训练？](2026-12-26/mixture-zh.md) |
 | 25 Dec 2026 | [Can a policy follow an agent’s next instruction?](2026-12-25/callable.md) | [Agent 说下一步怎么做，策略会听吗？](2026-12-25/callable-zh.md) |
 | 25 Dec 2026 | [How do we know a simulation test works?](2026-12-25/verification.md) | [怎么知道仿真验收本身靠不靠谱？](2026-12-25/verification-zh.md) |
 | 25 Dec 2026 | [Which starting states teach a robot when to trust its predictions?](2026-12-25/cardea.md) | [什么样的起点，能教机器人判断该多相信预测？](2026-12-25/cardea-zh.md) |

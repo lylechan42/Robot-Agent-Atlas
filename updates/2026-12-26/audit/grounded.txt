@@ -1,0 +1,6 @@
+SHA-256 be15d820d88ea74ffc48a9855680f2d06c2b8abd56168c07d93ef934c564733d
+301 72/100 mean progress 0.809252
+306 69/100 mean progress 0.814047
+308 71/100 mean progress 0.803116
+Overall 212/300 mean progress 0.808805
+Number of successes per task across three instances [(0, 14), (1, 15), (2, 16), (3, 55)]

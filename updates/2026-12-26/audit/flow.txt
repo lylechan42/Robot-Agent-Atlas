@@ -1,0 +1,28 @@
+Matched interruptions 45
+onset total 45
+  contact_at_answer 45
+  release_started 0
+  accepted 45
+  physical_success 45
+  to_asr_ms min / median / max 3140.0 4440.0 4780.0
+  to_answer_ms min / median / max 3800.0 5060.0 5400.0
+  path_mm min / median / max 0.338 9.332 37.333
+  net_mm min / median / max 0.332 7.015 25.438
+transcript total 45
+  contact_at_answer 27
+  release_started 22
+  accepted 0
+  physical_success 0
+  to_asr_ms min / median / max 3140.0 4440.0 4780.0
+  to_answer_ms min / median / max 3800.0 5060.0 5400.0
+  path_mm min / median / max 125.539 358.454 479.5
+  net_mm min / median / max 107.394 208.917 259.315
+answer total 45
+  contact_at_answer 18
+  release_started 35
+  accepted 0
+  physical_success 0
+  to_asr_ms min / median / max 3140.0 4440.0 4780.0
+  to_answer_ms min / median / max 3800.0 5060.0 5400.0
+  path_mm min / median / max 125.539 366.804 486.415
+  net_mm min / median / max 107.394 208.917 259.224

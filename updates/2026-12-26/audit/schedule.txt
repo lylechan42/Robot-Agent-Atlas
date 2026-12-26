@@ -1,0 +1,19 @@
+libero 200 scheduled 200 accepted by manifest
+Standard LIBERO initial state IDs [40, 41, 42, 43, 44]
+Test keys in numerical range 0 through 39 0
+Test keys in numerical range 0 through 49 200
+liberopro 780 scheduled 780 accepted by manifest
+robolab 240 scheduled 240 accepted by manifest
+robodojo 270 scheduled 270 accepted by manifest
+robouniverse 200 scheduled 200 accepted by manifest
+robotwin 250 scheduled 249 accepted by manifest
+metaworld 275 scheduled 275 accepted by manifest
+maniskill 220 scheduled 220 accepted by manifest
+robopaint 30 scheduled 30 accepted by manifest
+RPent totals 2465 2464
+fullbench438 438 variants 2190 calls 2190 distinct pairs
+Distinct seeds per variant [(5, 438)]
+Assigned variants by harness [('codex', 88), ('deepseek_harness', 87), ('kimi_code', 88), ('opencode', 87), ('pi', 88)]
+ood72 72 variants 576 calls 72 distinct pairs
+Distinct seeds per variant [(1, 72)]
+Assigned variants by harness [('codex', 14), ('deepseek_harness', 15), ('kimi_code', 14), ('opencode', 14), ('pi', 15)]

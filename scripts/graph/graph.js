@@ -273,6 +273,7 @@ const batches=[...new Set(papers.flatMap(p=>p.sets))]
  .sort((a,b)=>batchDate(b).localeCompare(batchDate(a)));
 const currentBatch=batches[0];
 const scopePicks={
+ '2026-12-26':['2612.41437','2612.41181','2612.41331','2612.40608'],
  realtime:['flashcua','2612.08593','2612.08038','asyncrobosim'],
  callable:['versal','versalscope','2610.15425','2603.17300']
 };

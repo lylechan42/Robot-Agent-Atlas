@@ -1,0 +1,32 @@
+﻿intake	id	node	action	type	source
+MoRA-World	2612.40964	MoRA-World	added	paper	https://arxiv.org/abs/2612.40964v1
+COLD	2612.41132	COLD	added	paper	https://arxiv.org/abs/2612.41132v1
+WSP4VLA	2612.41035	WSP4VLA	added	paper	https://arxiv.org/abs/2612.41035v1
+WEDex	2612.40532	WEDex	added	paper	https://arxiv.org/abs/2612.40532v1
+Auriga-Atom	2612.40608	Auriga-Atom	added	paper	https://arxiv.org/abs/2612.40608v1
+SplatWorlds	2612.40948	SplatWorlds	added	paper	https://arxiv.org/abs/2612.40948v1
+QuickGameBench	2612.40075	QuickGameBench	added	paper	https://arxiv.org/abs/2612.40075v1
+WAM vs VLA	2612.41454	WAM vs VLA	added	paper	https://arxiv.org/abs/2612.41454v1
+RUA-R1	2612.41437	RUA-R1	added	paper	https://arxiv.org/abs/2612.41437v1
+RUA-Forget	2612.41181	RUA-Forget	added	paper	https://arxiv.org/abs/2612.41181v1
+GroundedRUA	2612.41331	GroundedRUA	added	paper	https://arxiv.org/abs/2612.41331v1
+ProDigi	2612.41434	ProDigi	added	paper	https://arxiv.org/abs/2612.41434v1
+FlowRUA	flowrua	FlowRUA	added	paper	https://github.com/ZihengXu-Xukespear/FlowRUA/blob/e86d6774b166065e93fde8f5a7570d67bf7e4c21/README.md#L137-L152
+OmniRUA	omnirua	OmniRUA	added	paper	https://github.com/boss-server-ops/OmniRUA/blob/25c651fdf9cfa62f52ddca1debe6fc76c2b4c82b/README.md#L119-L154
+LitchiCore	2612.40699	LitchiCore	added	paper	https://arxiv.org/abs/2612.40699v1
+AWKN-Mark	2612.41209	AWKN-Mark	added	paper	https://arxiv.org/abs/2612.41209v1
+Manicraft	2612.41040	Manicraft	added	paper	https://arxiv.org/abs/2612.41040v1
+SimSure	2612.04156	SimSure	added	paper	https://arxiv.org/abs/2612.04156v1
+STARS*	2612.40330	STARS*	added	paper	https://arxiv.org/abs/2612.40330v1
+SCTC	2612.40577	SCTC	added	paper	https://arxiv.org/abs/2612.40577v1
+Obs2Act	2612.40783	Obs2Act	added	paper	https://arxiv.org/abs/2612.40783v1
+TestDrive	2612.41273	TestDrive	added	paper	https://arxiv.org/abs/2612.41273v1
+TrustIntervene	2612.26920	TrustIntervene	added	paper	https://arxiv.org/abs/2612.26920v1
+Fast-RUA memory	fast-rua-memory	Fast-RUA memory	added	paper	https://github.com/naivezip/fast-rua-memory/blob/f3a56a2c0cea4f393141cc37468bb47311910b2a/experiments/memory/supplement/REPORT.md#L50-L69
+AllenAI · RoboDojo adapter	allenai-robodojo-adapter	AllenAI · RoboDojo adapter	added	paper	https://github.com/allenai/vla-evaluation-harness/blob/2a309983a49fb6f601172fbee524d9574d9d6532/docs/reproductions/robodojo.md#L8-L46
+OpenETA-RL	openeta-rl	OpenETA-RL	added	paper	https://github.com/OpenMOSS/OpenETA-RL/blob/647b6a352e55d4738d49c648504e3c6b23d4b5e5/README.md#L67-L94
+RoboRAS	2612.12589	RoboRAS	revised	paper	https://arxiv.org/abs/2612.12589v3
+LoopRUA · PhyRC	looprua-phyrc	LoopRUA · PhyRC	revised	paper	https://arxiv.org/abs/2612.40549v1
+SkydivetoLab · Paired trials	skydivetolab-report	SkydivetoLab · Paired trials	revised	paper	https://arxiv.org/abs/2612.40507v1
+RUA-R1 · RLinf buffer	rua-r1-buffer	RUA-R1 · RLinf buffer	added	code	https://github.com/RLinf/RLinf/blob/d45c347e64c23febb91e6d3eb2de691830ae704f/rlinf/workers/rollout_buffer/rollout_buffer_worker.py#L979-L1049
+RUA-R1 · RPent evaluation	rua-r1-roster	RUA-R1 · RPent evaluation	added	data	https://github.com/RLinf/RPent/blob/d24dc9436b0fabf9da43eaa8e64d0a40086e55f8/robots/rl/eval/benchmarks/tier1/manifest.json#L1-L35

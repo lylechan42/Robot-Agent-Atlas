@@ -1,0 +1,16 @@
+bge B1 successes 6 mean steps 146.33 episodes with hits [5, 6]
+bge B4 successes 6 mean steps 146.33 episodes with hits [5, 6]
+gemma B1 successes 6 mean steps 148.33 episodes with hits [5, 6]
+gemma B4 successes 6 mean steps 146 episodes with hits [5, 6]
+wemm B1 successes 6 mean steps 147.83 episodes with hits [5, 6]
+wemm B4 successes 6 mean steps 147.67 episodes with hits [5, 6]
+Historical B0 C 6 mean steps 148.33
+Total steps 5295
+Absolute yaw offset above 30 degrees 22
+Full images 36
+learned 14
+hits 12
+auto 0
+reads 0
+AllenAI scored episode counts by dimension 600 400 343 297 400 total 2040
+Reproduction score, SR, paper score, SR from rounded dimension means 10.79 6.79 11.41 6.91

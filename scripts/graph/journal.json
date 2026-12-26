@@ -1,5 +1,44 @@
 [
   {
+    "path": "2026-12-26/mixture",
+    "node": "2612.41437",
+    "section": "RUA-R1 · OpenETA-RL · Auriga-Atom",
+    "en": [
+      "Which simulations actually trained the agent?",
+      "Follow each simulator’s contribution from initial requests to accepted training groups."
+    ],
+    "zh": [
+      "哪些仿真任务真正参与了训练？",
+      "从任务派发到训练更新，逐个环境追踪样本最终去了哪里。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        79.0,
+        83.1
+      ],
+      "en": {
+        "title": "RUA-R1 · Full LIBERO-PRO",
+        "caption": "65 updates in both runs. The second adds 318 scenes from two RoboDojo tasks.",
+        "lead": "The share of LIBERO groups falls to 63.8% while success on its perturbations rises.",
+        "labels": [
+          "LIBERO",
+          "With RoboDojo"
+        ]
+      },
+      "zh": {
+        "title": "RUA-R1 · 完整 LIBERO-PRO",
+        "caption": "两组各训练 65 步。第二组加入两个 RoboDojo 任务的 318 个场景。",
+        "lead": "LIBERO 样本实际占比降至 63.8%，扰动条件下的成功率反而提高。",
+        "labels": [
+          "仅 LIBERO",
+          "加入 RoboDojo"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-25/callable",
     "node": "versal",
     "section": "Versal · VersalScope · ReSteer",
