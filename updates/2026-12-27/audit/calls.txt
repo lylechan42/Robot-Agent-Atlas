@@ -1,0 +1,23 @@
+six-003 1 of 6. Median time including failures 34.38
+memory-001 1 of 6. Median time including failures 79.112
+  gains 1 losses 1
+lift-six-001 3 of 6. Median time including failures 78.275
+  gains 3 losses 1
+grasp-six-001 5 of 6. Median time including failures 12.58
+  gains 3 losses 1
+Direct to full
+  gains 4 losses 0
+Commands on successful full trials [2, 2, 2, 2, 2]
+Full failure, grasps requested, started, observation timeouts [('conch shell', '6', '0', '6')]
+pi05 exp11_r2chunk loss 0.00097 total 14 of 200, tasks with any success 3 top two [('swap_blocks', 9), ('put_bottles_into_dustbin', 4)]
+pi05 exp12_r2subtask loss 0.00121 total 36 of 200, tasks with any success 3 top two [('put_bottles_into_dustbin', 19), ('swap_blocks', 14)]
+pi05 exp13_r2dual loss 0.00095 total 18 of 200, tasks with any success 3 top two [('swap_blocks', 12), ('put_bottles_into_dustbin', 5)]
+pi05 exp14_r2final loss 0.00133 total 29 of 200, tasks with any success 6 top two [('put_bottles_into_dustbin', 18), ('fill_egg_holder', 4)]
+Final to subtask on matched task and layout IDs
+  gains 19 losses 12
+openwam exp11_r2chunk loss 0.000556 total 18 of 200, tasks with any success 1 top two [('swap_blocks', 18)]
+openwam exp12_r2subtask loss 0.000789 total 37 of 200, tasks with any success 4 top two [('swap_blocks', 19), ('put_bottles_into_dustbin', 16)]
+openwam exp13_r2dual loss 0.000539 total 16 of 200, tasks with any success 1 top two [('swap_blocks', 16)]
+openwam exp14_r2final loss 0.000927 total 31 of 200, tasks with any success 5 top two [('put_bottles_into_dustbin', 18), ('play_tic_tac_toe', 6)]
+Final to subtask on matched task and layout IDs
+  gains 23 losses 17

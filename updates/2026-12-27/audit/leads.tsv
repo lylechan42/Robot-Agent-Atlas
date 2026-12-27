@@ -1,0 +1,24 @@
+﻿channel	query_or_name	source	outcome
+GitHub	Awesome-RUA	https://github.com/hushuguo/Awesome-RUA/blob/6afc4d91388a40616973ec8f1c7373470c8b5e04/README.md	Directory unchanged since the 25 December snapshot. Followed primary records separately.
+GitHub	OpenETA-RL	https://github.com/OpenMOSS/OpenETA-RL/blob/96ad9b246e42fb65bfbb562cc25b2cae7cac3a6b/README.md	Packaging, loss checks and mock tests changed without changing the two evaluation rosters. No new scores located for the reviewed comparison.
+GitHub	OpenETA	https://github.com/OpenMOSS/OpenETA/blob/d26462229278d0291f1f462dde427a4c2cb03431/README.md	Same published main revision as in the previous review.
+GitHub	Versal	https://github.com/LatentVerseTech/Versal/blob/acecddb7908832e9e7cc2b11bbaf84aa0b64e5f4/README.md	Model repository revision predates this window. The revised table belongs to VersalScope.
+GitHub	rua	https://github.com/Hebbian-Robotics/rua/blob/080dceee8ce33243e01d1cb18cb5389ecf993d30/README.md	SO-101 support bundled into Hebbian. No new matched outcome comparison verified.
+GitHub	TVWLA-Harness	https://github.com/Haojae/TVWLA-Harness/blob/9d3fa8ccf920e06d56331e1bc0dce9bf9daf0e1c/README.md	Release describes an EmbodiGrade interface. No verifiable paired trial series located in the checked README.
+GitHub	LEAP-RUA	https://github.com/Huashuijingying/LEAP-RUA/blob/df7e02ea692c0ed898222c39f9984e2f9028eb58/README.md	Documentation of an implementation. Independent benchmark evidence remains to be checked.
+GitHub	robotwin-studio	https://github.com/Kinin-Code-Offical/robotwin-studio/blob/a7a92716880921c0cd6eac0456c602173c44af17/README.md	Release and tooling announcement. Did not establish a comparable manipulation evaluation in this pass.
+GitHub	PyRUA-Lean	https://github.com/DAGroup-PKU/PyRUA-Lean/blob/924b4157f7e78f4c54ef61d6fa8e018e58d0052d/README.md	Main branch is unchanged. RoboLab and RoboDojo releases are reviewed separately.
+GitHub	Zoetic-Robotic-Harness	https://github.com/OctantLab/Zoetic-Robotic-Harness/blob/66e6bfd082f3dd9e4dd549a83caa5626e0e21384/README.md	No new matched experiment confirmed for the command and gripper status interface.
+Web	after:2026-12-25 before:2026-12-28 robot use agents robot manipulation deployment simulation robotics RUA RL benchmark RoboDojo December 26 2026	search	Discovery only. Date filters also return prior material.
+Web	after:2026-12-25 agentic robotics real to sim robot sandbox Skydive autonomous skill learning coding agent sim benchmark	search	Discovery only. Date filters also return prior material.
+Web	site:github.com robot agents robot use agent RoboDojo RUA RL December 26 2026 release	search	Discovery only. Date filters also return prior material.
+Web	after:2026-12-25 机器人 智能体 RUA 仿真 具身机器人 技能 发布 12月27日	search	Discovery only. Date filters also return prior material.
+Web	DexRUA 灵心巧手 机器人 linker's hand Github 项目 DexRUA agent benchmark	search	Discovery only. Date filters also return prior material.
+Web	"site:huggingface.co/datasets ""Robot-Use"" RoboDojo RUA RL embodied agents Dec 26 2026"	search	Discovery only. Date filters also return prior material.
+Web	"site:github.com robot agents benchmark simulation ""2026-12-27"" RUA agents manipulation"	search	Discovery only. Date filters also return prior material.
+Web	"""December 26, 2026"" robotic agent use benchmark new release inference robot learning evaluation real-to-sim"	search	Discovery only. Date filters also return prior material.
+Web	"site:github.com ""VersalScope"" IF cuRobo 2026 Versal LatentVerseTech"	search	Discovery only. Date filters also return prior material.
+Web	"site:github.com/LatentVerseTech/VersalScope ""19.0"" ARX ""38.6"""	search	Discovery only. Date filters also return prior material.
+Web	"site:github.com ""PyRUA-Coder-1.0"" RoboLab-120 1,200 RUA-Leaderboards December 27 2026"	search	Discovery only. Date filters also return prior material.
+Web	"site:huggingface.co ""pyrua"" robolab-120 robot replay"	search	Discovery only. Date filters also return prior material.
+X	"""RUA-R1"" OR ""robot-use agents"" OR ""RoboDojo"" OR ""robot dev agent"" -is:retweet"	xurl	HTTP 402, no post data used.

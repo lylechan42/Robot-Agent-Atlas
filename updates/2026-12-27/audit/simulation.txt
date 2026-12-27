@@ -1,0 +1,10 @@
+YUBI reliability NVS Test 30/45
+YUBI reliability NVS OBS 29/45
+YUBI reliability PSNR Test 31/45
+YUBI reliability SSIM Test 32/45
+YUBI reliability LPIPS Test 28/45
+Lab2Sim scene 1 action points without and with feedback 31.1 37.8
+Lab2Sim scene 2 action points without and with feedback 42.9 50.0
+PokeBot measurements {'sliding': 282, 'drawer': 72, 'hinge': 33, 'slide and rotation': 17} 404
+xembench transfer trials bc 600
+xembench transfer trials bc_ppo 150

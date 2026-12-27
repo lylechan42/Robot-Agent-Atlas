@@ -1,0 +1,25 @@
+﻿intake	id	node	action	type	source
+PyRUA-Coder · RoboLab-120	pyrua-robolab-audit	PyRUA-Coder · RoboLab-120	added	paper	https://huggingface.co/datasets/DAGroup-PKU/PyRUA-Coder-1.0-robolab-eval-results/blob/0e54af6c012e5d2db3cb5ae47030576b659269c4/results.jsonl
+RUA Leaderboard · RoboDojo	rua-leaderboard-robodojo	RUA Leaderboard · RoboDojo	added	paper	https://github.com/Littleor/RUA-Leaderboards/blob/5a4718d24ec1c6316778b06f1eb6d239507bfd55/data/robodojo/agents.json
+Rehearse-4B	rehearse-4b	Rehearse-4B	added	paper	https://huggingface.co/datasets/zcheng256/Rehearse-4B-Data/blob/487dafd74032baa849eced35c4a51f57eb723c2d/README.md#L232-L248
+Ymir · Stop on success	ymir-termination	Ymir · Stop on success	added	paper	https://github.com/NatureWill/Ymir/blob/f7dde4ff8871ffef7e9ea3a496f6f8d5ada05260/src/sim/episode.ts#L195-L228
+OraSim	orasim	OraSim	added	paper	https://github.com/yunbeiz/OraSim/blob/59603e15c09bd1cb36eb68173c415d3735638a9a/README.md#L20-L67
+RUA-Sim · Runtime profile	pm-rua-sim	RUA-Sim · Runtime profile	added	paper	https://github.com/pm1255/rua-sim/blob/2da2f4d3b1926803dc5596a6cf99cc4dd831e411/results/fast-rua-agent-profile-4090.json
+RoboLiveMem	2611.30047	RoboLiveMem	added	paper	https://arxiv.org/abs/2611.30047v1
+EmbodiedPerf	2612.40954	EmbodiedPerf	added	paper	https://arxiv.org/abs/2612.40954v1
+Seasoned Place	2612.41439	Seasoned Place	added	paper	https://arxiv.org/abs/2612.41439v1
+Duplex robot harness	duplex-robot-harness	Duplex robot harness	added	paper	https://github.com/whyismynamerudy/duplex-robot-harness/blob/2d75905908a33f05156cc124d47644ea3b40e919/README.md#L9-L22
+Goal4Manip	goal4manip-r2	Goal4Manip	added	paper	https://github.com/yaoxinglin6/Goal4Manip/blob/e2438c1f121ccac4de1d6a6b842dd13ebe766321/results/r2_5ep/README.md#L3-L22
+NetScribe	2612.40615	NetScribe	added	paper	https://arxiv.org/abs/2612.40615v1
+EvoMisty	2611.31341	EvoMisty	added	paper	https://arxiv.org/abs/2611.31341v2
+Uzumaki	uzumaki	Uzumaki	added	paper	https://github.com/alokdidde/uzumaki/blob/a72f32dea2e000287a5110effb909e5ab3d2e1e5/docs/features/end-to-end-demo.md#L64-L72
+itwalks	itwalks	itwalks	added	paper	https://github.com/abdumutalipabay0/itwalks/blob/a2d8a46c05fe554199a716155fd8fef86c097ec2/validation/README.md#L139-L183
+YUBI-Real2Sim	2610.17521	YUBI-Real2Sim	added	paper	https://arxiv.org/abs/2610.17521v2
+Lab2Sim	2611.33705	Lab2Sim	added	paper	https://arxiv.org/abs/2611.33705v1
+PokeBot	2612.25144	PokeBot	added	paper	https://arxiv.org/abs/2612.25144v1
+xembench	xembench	xembench	added	paper	https://github.com/Janga786/xembench/blob/915a50bdd16b519bb3abe76448e90e27c3fe92d7/README.md#L114-L136
+VersalScope	versalscope	VersalScope	revised	paper	https://github.com/LatentVerseTech/VersalScope/blob/3e8ffcc278303b252aceadc5029bf10d943aca79/README.md#L30-L54
+RUA-RSI	rua-rsi	RUA-RSI	revised	paper	https://raw.githubusercontent.com/RUA-RSI/RUA-RSI.github.io/5db2c9110bfa2d45ad565d6824f2f15307d2d221/assets/RUA-RSI.pdf#page=5
+VersalScope · Scoring	versalscope-scoring	VersalScope · Scoring	revised	code	https://github.com/LatentVerseTech/VersalScope/blob/3e8ffcc278303b252aceadc5029bf10d943aca79/versalscope/metrics.py#L167-L185
+RoboLab · Drill checks	robolab-drill-verdict	RoboLab · Drill checks	added	code	https://github.com/NVlabs/RoboLab/blob/dc3383888b7279b4256312268a35a5f9046c44d3/robolab/tasks/benchmark/pick_drill.py#L17-L40
+Rehearse-4B · Paired starts	rehearse-libero-pairs	Rehearse-4B · Paired starts	added	data	https://huggingface.co/datasets/zcheng256/Rehearse-4B-Data/blob/487dafd74032baa849eced35c4a51f57eb723c2d/outcomes/rehearse-2000.csv

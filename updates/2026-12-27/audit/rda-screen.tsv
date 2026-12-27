@@ -1,0 +1,12 @@
+channel	candidate_or_query	status	source	reason
+Web and GitHub	after 24 December 2026, robot skills coding agent simulator, autonomous robot development, self-improving robot-use agent	search	https://github.com/	Cutoff 27 December 2026 14:35 UTC+8. Checked official reports, pinned commits, the recent public repository search and archived arXiv leads. Several web hits predate the filter.
+arXiv	NetScribe 2612.40615	A/L2 backfill	https://arxiv.org/html/2612.40615v1#S4.SS6.p1.1	Previously in leads. Fixed-goal repair uses a different denominator from seen and unseen task results.
+arXiv	EvoMisty 2611.31341	B/L2 backfill	https://arxiv.org/html/2611.31341v2#S4.T3	Fresh containers and an empty library control isolate access to reusable functions on three dialogue tasks.
+GitHub	Uzumaki	B/L3 backfill	https://github.com/alokdidde/uzumaki/blob/a72f32dea2e000287a5110effb909e5ab3d2e1e5/docs/features/end-to-end-demo.md#L64-L72	December planning update. The live model demonstration is from October. Confirmed unchanged case manifest.
+GitHub	itwalks	B/L3	https://github.com/abdumutalipabay0/itwalks/blob/a2d8a46c05fe554199a716155fd8fef86c097ec2/validation/README.md#L139-L183	One request drove the entire difference across 48 designs. Separate December 26 experiments compare steering and design revisions.
+arXiv	AutoRSI 2612.34776	screen only	https://arxiv.org/html/2612.34776v1#S4.T2	Driving logs. Four recursive updates also change the corrector ensemble and sample count. No incremental robotics comparison at a fixed development budget.
+arXiv	NeuroCRISPR 2612.29914	screen only	https://arxiv.org/html/2612.29914v2#S4.T10	Simulated walking and gesture editing with perturbed trials. No automated agent choice of edits established.
+GitHub	LEAP-RUA	screen only	https://github.com/Huashuijingying/LEAP-RUA/tree/df7e02ea692c0ed898222c39f9984e2f9028eb58	README includes tests. No measured improvement of a reusable skill verified.
+Web	ReSkill	existing	https://arxiv.org/abs/2611.10510	Prior independent B.
+Web	RAX	existing	https://arxiv.org/abs/2610.22496	Scaling Online Exploration for Robot Agents is already indexed.
+Web	ASPIRE	existing	https://arxiv.org/html/2607.00272v2#A3.T8	Retained as a control for library size. Rechecked original source.

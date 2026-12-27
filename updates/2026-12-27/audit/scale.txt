@@ -1,0 +1,5 @@
+Synthetic rows 2 before {'total': 2, 'completed': 2, 'errors': 0, 'success': 1, 'sr_pct': 50.0, 'if_score': 5000.0, 'if_count': 2} after {'total': 2, 'completed': 2, 'errors': 0, 'success': 1, 'sr_pct': 50.0, 'if_score': 50.0, 'if_count': 2}
+Synthetic rows 4 before {'total': 4, 'completed': 3, 'errors': 0, 'success': 1, 'sr_pct': 33.333333333333336, 'if_score': 5000.0, 'if_count': 2} after {'total': 4, 'completed': 3, 'errors': 0, 'success': 1, 'sr_pct': 33.333333333333336, 'if_score': 50.0, 'if_count': 2}
+selection.json unchanged 47630909134116428d17387ff7f5d1994b6319f030444a1ab64f5c1798fc8ec6
+runner.py unchanged e0ba88007eee87d3041821ddbe669c4129685b9de7cb5c76ccbd8398cf770581
+instruction_components.py unchanged c0ef6a641480e4584c2ef7dd0cd343f264e299cb65a43ce5f6efbc49e38bb6e4

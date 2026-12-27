@@ -1,0 +1,6 @@
+Uzumaki expected outcomes development {'completed': 12, 'unreachable_target': 1, 'budget_exhausted': 1, 'cancelled': 1, 'evaluation_failure': 1}
+Uzumaki expected outcomes confirmation {'completed': 12}
+itwalks requests 8 designs per condition 24
+Pass totals without and with skill 21 23
+Requests with different totals ['desk walker, 60 dollars']
+Requests where both conditions pass all designs 6

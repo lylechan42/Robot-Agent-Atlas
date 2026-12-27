@@ -1,0 +1,32 @@
+robolab 771 1200 mean score 0.769796
+Full score but failed 57 [('call_budget', 18), ('finish', 19), ('time_limit', 20)]
+complex 100 170
+moderate 214 390
+simple 457 640
+Successes per task [(0, 16), (1, 6), (2, 6), (3, 5), (4, 5), (5, 6), (6, 5), (7, 7), (8, 9), (9, 13), (10, 42)]
+PickDrillTask-00 steps 600 first full score at sample 162 time_limit
+PickDrillTask-01 steps 600 first full score at sample 51 time_limit
+PickDrillTask-02 steps 303 first full score at sample 49 finish
+PickDrillTask-03 steps 600 first full score at sample 50 time_limit
+PickDrillTask-04 steps 558 first full score at sample 301 finish
+PickDrillTask-05 steps 582 first full score at sample 31 finish
+PickDrillTask-06 steps 600 first full score at sample 54 time_limit
+PickDrillTask-07 steps 452 first full score at sample 50 call_budget
+PickDrillTask-08 steps 600 first full score at sample 60 time_limit
+PickDrillTask-09 steps 600 first full score at sample 37 time_limit
+robodojo 700 2100 mean score 0.386095
+Full score but failed 0 []
+SPAR total 288 2100
+SPAR outside common support 27 0 successes
+PyRUA outside common support 27 18 successes
+RoboDojo common IDs, SPAR to PyRUA 2073 before 288 after 682 gains 467 losses 73 both 215 neither 1318
+generalization 598 before 62 after 161 gains 107 losses 8 both 54 neither 429
+long-horizon 383 before 66 after 102 gains 55 losses 19 both 47 neither 262
+memory 294 before 52 after 189 gains 170 losses 33 both 19 neither 72
+open 398 before 103 after 199 gains 104 losses 8 both 95 neither 191
+precision 400 before 5 after 31 gains 31 losses 5 both 0 neither 364
+LIBERO 2000 before 1708 after 1743 gains 164 losses 129 both 1579 neither 128
+spatial 500 before 439 after 444 gains 32 losses 27 both 412 neither 29
+object 500 before 489 after 494 gains 11 losses 6 both 483 neither 0
+goal 500 before 431 after 434 gains 42 losses 39 both 392 neither 27
+long 500 before 349 after 371 gains 79 losses 57 both 292 neither 72

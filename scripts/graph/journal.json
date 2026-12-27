@@ -1,5 +1,44 @@
 [
   {
+    "path": "2026-12-27/verdict",
+    "node": "pyrua-robolab-audit",
+    "section": "RoboLab · VersalScope · Rehearse-4B",
+    "en": [
+      "When does a perfect score mean success?",
+      "Separate progress, task completion and changes in the scoring code."
+    ],
+    "zh": [
+      "拿了满分，机器人就完成任务了吗？",
+      "从逐局记录区分子任务进度、整局成功和评分代码的变化。"
+    ],
+    "comparison": {
+      "unit": "trials",
+      "scale": 1200,
+      "values": [
+        828,
+        771
+      ],
+      "en": {
+        "title": "PyRUA-Coder · RoboLab-120",
+        "caption": "120 tasks with ten sampling seeds each. Success always earns full credit. Failed trials can also reach full progress.",
+        "lead": "57 trials ended at full progress without satisfying the task.",
+        "labels": [
+          "Full progress",
+          "Task completed"
+        ]
+      },
+      "zh": {
+        "title": "PyRUA-Coder · RoboLab-120",
+        "caption": "120 个任务各换十个采样种子。成功必得满分，失败也可能拿到全部子任务分数。",
+        "lead": "57 局进度达到满分，整局仍未成功。",
+        "labels": [
+          "进度满分",
+          "整局成功"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-26/mixture",
     "node": "2612.41437",
     "section": "RUA-R1 · OpenETA-RL · Auriga-Atom",
