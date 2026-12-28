@@ -59,7 +59,7 @@ def check_history(folder, prev, curation, day, papers):
         history[key].append(r)
     for key, records in history.items():
         require(records[-1]['after'] == papers[key]['grade'], f'Stale final grade for {key}')
-    return history, significance
+    return history, significance, audit.comparisons
 
 
 def check_paper(key, paper, node, decision, edition, significance):
@@ -123,7 +123,7 @@ def check(folder, prev, curation):
     require({k for k, r in official.items() if r['decision'] == 'adopt'} == set(papers),
             f'Paper IDs disagree with adopted decisions as of {day}')
     edition = by_key(prev / 'edition.tsv', ['node_id', 'peer_id'])
-    history, significance = check_history(folder, prev, curation, day, papers)
+    history, significance, comparisons = check_history(folder, prev, curation, day, papers)
     for k, paper in papers.items():
         require(k in edition and edition[k]['peer_id'] in papers, f'Missing evidence or peer for {k}')
         check_paper(k, paper, nodes[k], official[k], edition[k], significance.get(k, {}))
@@ -160,6 +160,10 @@ def check(folder, prev, curation):
                 require(x.get(key) == y.get(key), f'{context} modified {key}')
             match(x, dict(priority=row['priority'], depth=row['depth'],
                           name=edition[k]['display_name'] or y['name'], t=edition[k]['title'] or y['t']), context)
+            row = comparisons.get(k)
+            expected = (dict(peer=row['peer_id'], date=row['snapshot'], question=row['question' + suffix],
+                             reason=row['reason' + suffix]) if row else None)
+            require(notes[k].get('competition') == expected, f'{context} incorrect shortlist comparison')
             check_note(notes[k], papers[k], edition[k], history.get(k, []), nodes, suffix, context)
     count = sum(map(len, history.values()))
     print(f'Verified both pages for {day}, {len(papers)} papers, {len(nodes)-len(papers)} resources, '

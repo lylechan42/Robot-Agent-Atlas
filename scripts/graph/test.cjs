@@ -39,7 +39,7 @@ const loc=id=>p.locator('#rn-'+id);
 const tab=mode=>p.locator('#rn-tabs button[data-view="'+mode+'"]');
 const readData=id=>loc(id).evaluate(el=>JSON.parse(el.textContent));
 async function checkHistoryFilters(reviews,data){
- for(const [key,include] of [['reassessed',()=>true],['rerated',e=>e.before!==e.after]]){
+ for(const [key,include] of [['reassessed',()=>true],['rerated',e=>e.before!==e.after],['shortlist-review',e=>e.triggers.some(t=>t.id==='@shortlist')]]){
   const expected=data.flatMap((item,i)=>reviews[item.id]?.history?.some(include)?[i]:[]);
   const option=loc('scope').locator('option[value="'+key+'"]');
   assert.equal(await option.count(),Number(expected.length>0),key);
@@ -233,6 +233,13 @@ for(const fileName of ['research-graph.html','research-graph-zh.html']){
     const r=reviews[item.id];
     if(!card||!card.innerText.includes(r.priority)||!card.textContent.includes(r.finding)||!card.textContent.includes(r.limit)||!card.textContent.includes(r.delta)||card.querySelector('a').getAttribute('href')!==r.source)throw Error(item.name+' grade card');
     if(!card.querySelector(':scope > .rn-card-links button')||!reviews[r.peer])throw Error('comparison missing '+idx);
+    const comparison=card.querySelector('.rn-competition');
+    if(r.competition){
+     const {peer,reason,question}=r.competition;
+     if(!comparison||comparison.querySelector('strong').textContent!==question||
+        comparison.querySelector('p').textContent!==reason||
+        !comparison.querySelector('button').textContent.includes(data[ids.get(peer)].name))throw Error('shortlist comparison '+item.id);
+    }else if(comparison)throw Error('unexpected shortlist comparison '+item.id);
     const history=r.history||[],rows=card.querySelectorAll('.rn-reassessment');
     if(rows.length!==history.length)throw Error('history mismatch '+idx);
     if(history.length&&history.at(-1).after!==r.priority)throw Error('stale grade '+item.id);

@@ -4,7 +4,7 @@ from collections import Counter
 from datetime import date
 
 from catalog import DATA, UPDATES, snapshots, BUDGET, PRIORITIES, TRACK_FROM, decisions, get_snapshot, read_table
-from reassessment import PORTFOLIO, audit_updates, trigger_name
+from reassessment import PORTFOLIO, SHORTLIST, audit_updates, trigger_name
 
 
 def latest_changes(folder, day, nodes, changes):
@@ -45,7 +45,7 @@ def review_summary(folder, day, audit, nodes, zh):
     for trigger, scope in audit.scope.items():
         name = trigger_name(trigger, nodes, 'zh' if zh else 'en')
         ids = ', '.join(scope['reviewed']) or ('无' if zh else 'none')
-        if trigger == PORTFOLIO:
+        if trigger in (PORTFOLIO, SHORTLIST):
             ids = str(len(scope['reviewed'])) + (' 项研究' if zh else ' studies')
         line = f"- **{name}** ({trigger}) · " + ('复评 ' if zh else 'Reviewed ') + ids
         if zh:
@@ -140,6 +140,9 @@ def generate(folder, history, *, audit=None, lang='en'):
             excess = grades[g] - cap
             lines.append(tr(f"- {g} exceeds the suggested reading budget by {excess}. Check for overlapping work.",
                             f"- {g} 超出建议预算 {excess} 项。复查同题工作是否仍值得独立阅读。"))
+    if audit.comparisons:
+        lines += [tr('The shortlist compares studies addressing the same question. B and C remain searchable in the full library.',
+                     '精选按研究问题比较。B、C 级仍可在全库搜索。'), '']
     lines.extend(review_summary(folder, day, audit, nodes, zh))
     shortlist = {k: r for k, r in kept.items() if r["priority"] in {"S", "A"}}
     for title, records in [(tr("Proposals", "候选判断"), pending),
@@ -164,6 +167,11 @@ def generate(folder, history, *, audit=None, lang='en'):
                 for field in ('delta', 'limit', 'next'):
                     text[field] = edition_row[field + '_en']
             lines += [heading, "", text["delta"], ""]
+            choice = audit.comparisons.get(k)
+            if choice and records is shortlist:
+                suffix = '' if zh else '_en'
+                lines.append(f"- **{choice['question' + suffix]}** {choice['reason' + suffix]} "
+                             f"({tr('Compare', '对照')} · {label(choice['peer_id'])})")
             if matched:
                 finding = edition_row['finding' if zh else 'finding_en']
                 lines.append(f"- **{tr('Evidence', '原文证据')}** {finding}")

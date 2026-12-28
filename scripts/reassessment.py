@@ -1,20 +1,25 @@
 """Evidence-triggered reviews. Build a work list, never infer a reading priority."""
 import csv
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import date
 from urllib.parse import urlsplit
 
-from catalog import TRACK_FROM, decisions, load_network, get_snapshot, read_table
+from catalog import (BUDGET, SHORTLIST_LIMIT, SHORTLIST_START, TRACK_FROM, decisions,
+                     load_network, get_snapshot, read_table)
 
 SCOPE = 'trigger_id related_ids rationale'.split()
 REVIEW = 'node_id triggers before after date reason reason_en source locator'.split()
 EXPORT = ['snapshot', 'name', *REVIEW]
 MONTHLY = '@monthly'
 PORTFOLIO = '@scope'
+SHORTLIST = '@shortlist'
+COMPETITION = 'node_id before after peer_id question question_en reason reason_en'.split()
 
 
 def trigger_name(key, nodes, lang):
+    if key == SHORTLIST:
+        return '优先阅读复评' if lang == 'zh' else 'Shortlist review'
     if key == MONTHLY:
         return '月度校准' if lang == 'zh' else 'Monthly calibration'
     if key == PORTFOLIO:
@@ -54,6 +59,7 @@ class Audit:
     covered: dict = field(default_factory=dict)
     current: dict = field(default_factory=dict)
     significance: dict = field(default_factory=dict)
+    comparisons: dict = field(default_factory=dict)
 
     def check(self):
         if self.issues:
@@ -61,6 +67,10 @@ class Audit:
 
     def localized(self, lang, nodes):
         result = defaultdict(dict)
+        for key, row in self.comparisons.items():
+            suffix = '' if lang == 'zh' else '_en'
+            result[key]['competition'] = dict(peer=row['peer_id'], date=row['snapshot'],
+                                               question=row['question' + suffix], reason=row['reason' + suffix])
         for key, note in self.significance.items():
             result[key]['significance'] = note['significance' if lang == 'zh' else 'significance_en']
         for r in self.events:
@@ -125,6 +135,69 @@ def relations(graph, previous, nodes, changes, notes, official, old_graph=(), ap
     return hard, hints
 
 
+def shortlist_reviews(folder, old, current, active, changes, audit, prepare):
+    """Check editorial choices against the slate in force before this review."""
+    if folder.name < str(SHORTLIST_START):
+        return set()
+    high = {'S', 'A'}
+    counts = Counter(current.values())
+    counts['S + A'] = counts['S'] + counts['A']
+    for name, limit in {**BUDGET, 'S + A': SHORTLIST_LIMIT}.items():
+        if counts[name] > limit:
+            audit.issues.append(f'{folder.name} {name} has {counts[name]} entries, limit {limit}. '
+                                'Compare substitutes and record any displaced entries.')
+
+    # An earlier release on this date already admitted some of today's papers.
+    before = dict(old)
+    for k in current:
+        row = active[k]
+        if row['snapshot'] == folder.name and 'initial_priority' in row:
+            before[k] = row['initial_priority']
+    reset = folder.name == str(SHORTLIST_START)
+    if reset:
+        before.update({k: g for k, g in current.items() if k not in before and g in high})
+    needed = {k for k, g in current.items() if (g in high or before.get(k) in high)
+              and (reset or before.get(k) != g or k in changes)}
+    path = folder / 'competition.tsv'
+    rows = by_key(path, COMPETITION)
+    missing = needed - rows.keys()
+    if prepare and missing:
+        write_rows(path, COMPETITION, [dict(node_id=k, before=before.get(k, 'new'), after=current[k])
+                                      for k in sorted(missing)], append=True)
+        rows = by_key(path, COMPETITION)
+
+    affected = set()
+    for k in sorted(needed | rows.keys()):
+        prefix = f'{folder.name}/competition.tsv {k} '
+        row = rows.get(k, {})
+        if k not in current or not ({before.get(k), current[k]} & high):
+            audit.issues.append(prefix + 'expected a current or former S/A study')
+            continue
+        if k in before:
+            affected.add(k)
+        if not all(row.get(col) for col in COMPETITION):
+            audit.issues.append(prefix + 'supply a competitor, question and comparative reason in both languages')
+            continue
+        if (row['before'], row['after']) != (before.get(k, 'new'), current[k]):
+            audit.issues.append(prefix + 'grades disagree with the decision ledger')
+        peer = row['peer_id']
+        # During the reset and on exit, direct the reader to a retained alternative.
+        # Later entrants can challenge an incumbent that they displace in this batch.
+        if not reset and current[k] == 'S' and before.get(k) != 'S':
+            valid = before.get(peer) == 'S'
+        elif not reset and current[k] == 'A' and before.get(k) not in high:
+            valid = before.get(peer) in high
+        else:
+            valid = current.get(peer) in high
+        if peer == k or not valid or peer not in current:
+            audit.issues.append(prefix + 'choose another eligible priority study as peer')
+            continue
+        if peer in before:
+            affected.add(peer)
+        audit.comparisons[k] = dict(row, snapshot=folder.name)
+    return affected
+
+
 def scope_for_batch(folder, hard, hints, old, nodes, audit, prepare, latest, *, originals):
     path = folder / 'impact.tsv'
     rows = by_key(path, SCOPE)
@@ -149,7 +222,7 @@ def scope_for_batch(folder, hard, hints, old, nodes, audit, prepare, latest, *, 
             issues.append('Explain the selected comparisons or why none apply')
         if direct - selected:
             issues.append('Missing direct links to ' + ' '.join(sorted(direct - selected)))
-        eligible = old.keys() | originals.keys() if t == PORTFOLIO else old.keys()
+        eligible = old.keys() | originals.keys() if t in (PORTFOLIO, SHORTLIST) else old.keys()
         if selected - eligible:
             issues.append('Expected previously graded papers ' + ' '.join(sorted(selected - eligible)))
         for k in (selected | direct) & eligible:
@@ -286,10 +359,12 @@ def audit_updates(folder, history, *, prepare=False):
             hard[MONTHLY] = {k for k, grade in old.items() if grade == 'S'}
             hints[MONTHLY] = {k for k, grade in old.items() if grade == 'A'}
         start = len(audit.issues)
-        # A paper first published in this batch can already have a recorded
-        # priority when a full review takes place later that day.
+        # Both kinds of portfolio review can revisit an admission made earlier today.
+        selected = shortlist_reviews(batch, old, current, active, changes, audit, prepare and latest)
+        if selected:
+            hard[SHORTLIST] = selected
         portfolio = by_key(batch / 'impact.tsv', SCOPE).get(PORTFOLIO, {})
-        included = set(portfolio.get('related_ids', '').split())
+        included = set(portfolio.get('related_ids', '').split()) | selected
         originals = {}
         for k in current:
             r = active[k]
@@ -298,7 +373,7 @@ def audit_updates(folder, history, *, prepare=False):
             if k in included and changes.get(k) == 'added':
                 originals[k] = r.get('initial_priority', current[k])
             elif 'initial_priority' in r:
-                audit.issues.append(f'{stamp} same-day regrade for {k} requires intake in {PORTFOLIO}')
+                audit.issues.append(f'{stamp} same-day regrade for {k} requires intake in {PORTFOLIO} or {SHORTLIST}')
         required = scope_for_batch(batch, hard, hints, old, nodes, audit, prepare and latest, latest,
                                    originals=originals)
         scoped = len(audit.issues) == start

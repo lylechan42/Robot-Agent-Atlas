@@ -147,8 +147,8 @@ const reviews=JSON.parse($('reviews').textContent);
 const entry=i=>reviews[papers[i].id];
 const tag=i=>entry(i)?.priority||'';
 const rated=range.filter(i=>entry(i));
-const gradeNames=tr({S:'改变研究路线',A:'关键方法或反例',B:'专项参考',C:'归档'},
- {S:'Research direction',A:'Key method or counterexample',B:'Reference',C:'Archive'});
+const gradeNames=tr({S:'改变研究路线',A:'同题代表作',B:'专项参考',C:'归档'},
+ {S:'Research direction',A:'Representative study',B:'Reference',C:'Archive'});
 const depths=tr({L0:'仅检索',L1:'摘要或项目说明',L2:'原文与实验条件',L3:'实现或数据核查',L4:'独立验证'},
  {L0:'Discovered',L1:'Abstract or overview',L2:'Paper and protocol',L3:'Code or data checked',L4:'Independently tested'});
 const seriesLabel=i=>entry(i)?.kind==='Project report'?tr('作者技术长文','Author project report'):types[papers[i].type];
@@ -184,15 +184,15 @@ root.querySelector('.rn-controls').append(depth);
 const guide=create('details','rn-review-guide');
 guide.append(create('summary','',tr('分级依据','How grading works')));
 for(const t of tr([
- 'S 可能改变研究路线。A 提供关键方法、独立验证或反例。B 是解决具体问题的参考，C 留作背景或同类对照。全库共 '+rated.length+' 篇研究条目，另有 '+(range.length-rated.length)+' 项未评级资料。PhysicalRSI 1.0 是作者技术长文。',
+ 'S 可能改变研究路线。A 是同一问题上最值得先读的方法、独立验证或反例。B 是解决具体问题的参考，C 留作背景或同类对照。全库共 '+rated.length+' 篇研究条目，另有 '+(range.length-rated.length)+' 项未评级资料。PhysicalRSI 1.0 是作者技术长文。',
  '阅读优先级随证据变化。每次更新都复评相关工作，详情页保留调级和维持的理由。历史贡献单独记录。',
- '评级依据同题工作之间的差异、证据、泛化和复用价值。S/A 表示阅读优先级。外圈标记 S 级，颜色沿用所选视角。',
+ 'S 和 A 合计最多 80 项。新增时对照已入选工作，复核哪篇优先读。降至 B 的工作仍保留原有证据和历史贡献。外圈标记 S 级，颜色沿用所选视角。',
  'L0 仅检索，L1 核对摘要或项目说明，L2 核对原文的相关方法和实验条件，L3 核查相关实现或数据，L4 独立验证。只针对列出的证据，不代表复现整篇论文。',
  '聚类在全库论文上计算。选中节点时可浏览全库关联，阅读对照不计入引用。切换阅读范围会重置其他筛选。选择资料集或当前范围没有的核验深度时，会转到全库。'
 ],[
- 'S can change the direction of research. A provides a key method, independent test or counterexample. B offers a useful reference. C preserves related background. The '+rated.length+' research entries include the PhysicalRSI 1.0 author report. The full library includes '+(range.length-rated.length)+' additional ungraded resources.',
+ 'S can change the direction of research. A is a first read on a specific question, including independent tests and counterexamples. B offers a useful reference. C preserves related background. The '+rated.length+' research entries include the PhysicalRSI 1.0 author report. The full library includes '+(range.length-rated.length)+' additional ungraded resources.',
  'Each update prompts a review of related work. Paper details record why a grade changed or stayed the same. Historical contributions are recorded separately.',
- 'Priority reflects novelty relative to a specific peer, evidence, transfer and reuse. Grades indicate reading priorities. A ring marks S papers. Colors follow the selected view.',
+ 'S and A share 80 places. New candidates compete with existing selections. A move to B preserves evidence and historical contributions. A ring marks S papers. Colors follow the selected view.',
  'L0 records discovery, L1 an abstract or project overview, L2 a check of relevant paper sections and conditions, L3 a code or data check and L4 an independent test. Each label applies only to the cited evidence.',
  'Communities use the full paper set. Selecting a node opens its wider neighborhood. Editorial comparisons do not add citations. Choosing a reading scope clears other filters. Collections and otherwise unavailable review levels open in the full library.'
 ]))guide.append(create('p','',t));
@@ -211,6 +211,16 @@ function listReviews(){
  }
 }
 shortlist.ontoggle=listReviews;
+function priorityComparison(x,onSelect){
+ const {peer,question,reason,date}=x.competition;
+ const j=ids.get(peer),box=create('section','rn-competition');
+ const name=tag(j)+' · '+papers[j].name;
+ const jump=onSelect?button(name,()=>onSelect(j)):itemButton(j,name);
+ const label=create('div','rn-card-links',tr('对照阅读','Compare')+' · '+date+'　');
+ label.append(jump);
+ box.append(create('strong','',question),create('p','',reason),label);
+ return box;
+}
 function reviewHistory(history,i,onSelect){
  const panel=create('details','rn-history');
  const change=({before,after})=>before===after?tr('维持 ','Kept at ')+after:before+' → '+after;
@@ -259,11 +269,12 @@ function reviewNote(info,i){
  footer.append(itemButton(peer,tag(peer)+' · '+papers[peer].name),'　',ext(x.source,tr('原文 · ','Source · ')+x.locator+' ↗'));
  if(x.codeUrl)footer.append('　',ext(x.codeUrl,tr('相关实现 ↗','Implementation ↗')));
  card.append(footer);
+ if(x.competition)card.append(priorityComparison(x));
  if(x.history?.length)card.append(reviewHistory(x.history,i));
  info.append(card);
 }
 
-const corpus=papers.map((p,i)=>normalize([p.name,p.t,p.id,p.k,p.area,...p.alias,...p.urls,N[i].source,...N[i].roles,...N[i].sim,...(names[N[i].group]||[])].join(' ')));
+const corpus=papers.map((p,i)=>normalize([p.name,p.t,p.id,p.k,p.area,...p.alias,...p.urls,entry(i)?.competition?.question,N[i].source,...N[i].roles,...N[i].sim,...(names[N[i].group]||[])].join(' ')));
 const scopes={};
 let lastFullView='';
 // Keep existing decDD / newDD links. Later batches use YYYY-MM-DD / new-YYYY-MM-DD.
@@ -294,6 +305,7 @@ for(const [key,title] of Object.entries({...updateGroups,...groups})){
  if(!subset.length)continue;scopes[key]=subset;scope.add(new Option(title+' · '+subset.length,key));
 }
 for(const [key,title,include] of [
+ ['shortlist-review',tr('优先阅读复评','Shortlist review'),r=>r.triggers.some(t=>t.id==='@shortlist')],
  ['rerated',tr('评级有变化','Grade changed'),r=>r.before!==r.after],
  ['reassessed',tr('已复评','Reassessed'),()=>true]
 ]){
@@ -997,7 +1009,7 @@ function readMap(params){
  draw();
 }
 app=startAtlas({root,$,papers,ids,entry,groupOf,groupNames,shortNames,rated,types,gradeNames,depths,byTitle,date,
- normalize,corpus,connections,reviewHistory,inBand,tr,zh,create,ext,paint,readMap,mapState,filters,
+ normalize,corpus,connections,reviewHistory,priorityComparison,inBand,tr,zh,create,ext,paint,readMap,mapState,filters,
  current:()=>cur,choose});
 const obs=new ResizeObserver(([record])=>{
  const svg=holder.querySelector('svg');

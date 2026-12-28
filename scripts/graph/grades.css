@@ -26,6 +26,10 @@
 .rn-reassessment{max-width:93ch;padding:9px 0 5px;border-top:1px solid var(--rn-line);overflow-wrap:anywhere}
 .rn-review-date{display:flex;gap:3px 12px;align-items:baseline;flex-wrap:wrap;color:var(--ink);font-variant-numeric:tabular-nums}
 
+.rn-competition{margin-top:14px;padding:10px 0 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.rn-competition p{margin-top:5px}
+.rn-competition .rn-card-links{margin-top:6px;color:var(--sub);font-size:14px}
+.rn-competition button{display:inline;padding:0;color:var(--ac);font:inherit;text-decoration:underline;text-underline-offset:3px;text-align:left}
 .rn-report button{margin-left:14px}
 .rn-reassessment button,.rn-history summary{color:var(--ac);font-weight:560}
 .rn-history button{display:inline;padding:0}

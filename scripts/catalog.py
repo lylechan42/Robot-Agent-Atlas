@@ -11,8 +11,10 @@ UPDATES = ROOT / 'updates'
 DATA = ROOT / 'data'
 
 COLUMNS = "date snapshot node_id work_id decision axis priority depth compare delta limit source locator next".split()
-BUDGET = {"S": 20, "A": 60, "B": 150}
-PRIORITIES = (*BUDGET, "C")
+PRIORITIES = ("S", "A", "B", "C")
+SHORTLIST_START = date(2026, 12, 28)
+SHORTLIST_LIMIT = 80
+BUDGET = {"S": 20, "A": 70}
 TRACK_FROM = date(2026, 12, 20)
 
 

@@ -5,7 +5,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from catalog import COLUMNS, TRACK_FROM, decisions, get_json, read_table
-from reassessment import REVIEW, SCOPE, audit_updates, by_key, write_rows
+from reassessment import (COMPETITION, REVIEW, SCOPE, Audit, audit_updates, by_key,
+                          shortlist_reviews, write_rows)
 from render_graph import build
 from review import generate
 
@@ -294,3 +295,100 @@ class ReassessmentTest(unittest.TestCase):
         self.decide(self.day, 'a', 'A')
         with self.assertRaisesRegex(ValueError, 'one adopted grade'):
             audit_updates(new, self.history)
+
+    def test_priority_reset_covers_existing_and_same_day_picks(self):
+        day = '2026-12-28'
+        self.peers['d'] = 'a'
+        self.edition()
+        new = self.snapshot(day, {'d': 'added'})
+        self.decide(day, 'd', 'A')
+        self.decide(day, 'd', 'B', 'regrade')
+        self.decide(day, 'c', 'B')
+        self.decide(day, 'b', 'A')
+        audit_updates(new, self.history, prepare=True)
+        rows = by_key(new/'competition.tsv', COMPETITION)
+        self.assertEqual({k: r['before'] for k, r in rows.items()},
+                         {'a': 'S', 'b': 'B', 'c': 'A', 'd': 'A'})
+        for k, row in rows.items():
+            row.update(peer_id='b' if k == 'a' else 'a', question='该读哪项？',
+                       question_en='Which evidence?', reason='独立验收', reason_en='Independent test')
+        write_rows(new/'competition.tsv', COMPETITION, rows.values())
+        self.complete(new, self.prepare(new), {'b': 'A', 'c': 'B', 'd': 'B'})
+        audit = audit_updates(new, self.history)
+        audit.check()
+        self.assertEqual(audit.current['d']['before'], 'A')
+        self.assertEqual(audit.current['d']['triggers'], '@shortlist')
+        self.assertEqual(audit.localized('en', {})['d']['competition']['peer'], 'a')
+        self.assertEqual(audit.localized('zh', {})['d']['competition']['question'], '该读哪项？')
+        rows['b']['peer_id'] = 'c'
+        write_rows(new/'competition.tsv', COMPETITION, rows.values())
+        with self.assertRaisesRegex(ValueError, 'eligible priority'):
+            audit_updates(new, self.history).check()
+
+    def test_challenger_needs_an_incumbent_and_a_review_of_the_latter(self):
+        day = '2026-12-29'
+        self.peers['d'] = 'a'
+        self.edition()
+        new = self.snapshot(day, {'d': 'added'})
+        self.decide(day, 'd', 'A')
+        self.decide(day, 'c', 'B')
+        audit_updates(new, self.history, prepare=True)
+        table = new/'competition.tsv'
+        choices = by_key(table, COMPETITION)
+        self.assertEqual(choices['d']['before'], 'new')
+        self.assertEqual(set(choices), {'c', 'd'})
+        for k, row in choices.items():
+            row.update(peer_id='c' if k == 'd' else 'd', question='留出集？',
+                       question_en='Which holdouts?', reason='同起点', reason_en='Matched starts')
+        write_rows(table, COMPETITION, choices.values())
+        self.complete(new, self.prepare(new), {'c': 'B'})
+        audit = audit_updates(new, self.history)
+        audit.check()
+        self.assertIn('@shortlist', audit.current['c']['triggers'])
+        self.assertEqual(audit.comparisons['d']['peer_id'], 'c')
+        later = self.snapshot('2026-12-30', {})
+        replay = audit_updates(later, self.history)
+        replay.check()
+        self.assertEqual(replay.comparisons, audit.comparisons)
+        for column, wrong, error in [('peer_id', 'd', 'eligible priority'), ('peer_id', 'b', 'eligible priority'),
+                                     ('reason_en', '', 'both languages'), ('after', 'B', 'disagree')]:
+            with self.subTest(column=column, wrong=wrong):
+                write_rows(table, COMPETITION, [choices['c'], choices['d'] | {column: wrong}])
+                with self.assertRaisesRegex(ValueError, error):
+                    audit_updates(later, self.history).check()
+
+    def test_candidate_cannot_bypass_review_by_naming_a_peer(self):
+        day = '2026-12-29'
+        self.peers['d'] = 'a'
+        self.edition()
+        new = self.snapshot(day, {'d': 'added'})
+        self.decide(day, 'd', 'A')
+        write_rows(new/'competition.tsv', COMPETITION, [
+            dict(node_id='d', before='new', after='A', peer_id='c', question='起点？',
+                 question_en='Starts?', reason='配对', reason_en='Pairs')])
+        self.prepare(new, {'@shortlist': 'a'})
+        with self.assertRaisesRegex(ValueError, 'Missing direct links to c'):
+            audit_updates(new, self.history).check()
+
+    def test_promotion_to_s_competes_with_s(self):
+        day = '2026-12-29'
+        new = self.snapshot(day, {})
+        self.decide(day, 'b', 'S')
+        write_rows(new/'competition.tsv', COMPETITION, [
+            dict(node_id='b', before='B', after='S', peer_id='c', question='迁移？',
+                 question_en='Transfer?', reason='真机', reason_en='Hardware')])
+        with self.assertRaisesRegex(ValueError, 'eligible priority'):
+            audit_updates(new, self.history).check()
+
+    def test_reading_budget_is_joint_and_does_not_limit_specialists(self):
+        for n_s, n_a, error in [(19, 61, None), (20, 61, 'S \\+ A'), (21, 59, 'S has'), (9, 71, 'A has')]:
+            with self.subTest(s=n_s, a=n_a):
+                grades = {str(i): g for i, g in enumerate('S'*n_s + 'A'*n_a + 'B'*600)}
+                active = {k: dict(snapshot=self.base) for k in grades}
+                audit = Audit()
+                shortlist_reviews(self.root/'2026-12-30', grades, grades, active, {}, audit, False)
+                if error:
+                    with self.assertRaisesRegex(ValueError, error):
+                        audit.check()
+                else:
+                    audit.check()

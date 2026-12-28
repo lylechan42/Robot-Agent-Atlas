@@ -6,9 +6,11 @@
 
 Follow a robot learning result from a point on the map to its experimental setup, its closest comparisons and the evidence that might change its rating. Each paper has a short review in English and Chinese.
 
-**28 December 2026** · 866 papers and research reports · 281 related resources · 2,459 citations within the collection · 1,199 reassessments
+**28 December 2026** · 866 papers and research reports · 281 related resources · 2,459 citations within the collection · 1,424 reassessments
 
 ## Explore the Atlas
+
+[Read the 80 selections by question](updates/2026-12-28/shortlist.md) · [按问题看精选与逐项理由](updates/2026-12-28/shortlist-zh.md) · [Explore all 245 comparisons](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=shortlist-review&rn-priority=all)
 
 Explore the [28 December update](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=2026-12-28&rn-priority=all) and [which starts were still unseen](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-28%2Fholdouts).
 
@@ -20,7 +22,7 @@ Browse [Evaluation for Agent-callable Policies](https://lylechan42.github.io/Rob
 
 For offline use, extract the ZIP and open `research-graph.html` in a browser. Each page contains the map, the paper library and twenty-six [field notes](updates/README.md). Keep `research-graph-zh.html` beside it to switch languages without losing the current selection or filters. Keep the repository folders to open local audit files. External sources need an internet connection.
 
-- **Map** opens with 245 studies in the **S + A** view. Choose **Full library** for all 1,147 entries, including code and datasets. Rings mark S papers. Select a node to explore its references or open the paper in **Library**. **Original layout** restores the saved graph coordinates.
+- **Map** opens with 80 studies in the **S + A** view. Choose **Full library** for all 1,147 entries, including code and datasets. Rings mark S papers. Select a node to explore its references or open the paper in **Library**. **Original layout** restores the saved graph coordinates.
 - **Library** lists 866 papers and reports. Switch between **Overview**, **Evidence** and **Related** to compare results, inspect limitations and follow changes in priority. On a phone, use **All papers** to open the list.
 - **Journal** connects each field note to its sources and its place on the map. Select a title in the date index or search for a project.
 
@@ -57,14 +59,14 @@ Search for any of these projects by name. Switch from **Clusters** to **Agent ro
 
 The [review of 44 resources](updates/2026-12-25/audit/independent/README.md) adds [34 independently rated studies](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=independent&rn-priority=all) and links the supporting releases. The [full collection review](updates/2026-12-25/audit/scope/README.md) records 121 promotions, 96 demotions and 488 unchanged priorities. See the [217 changes](updates/2026-12-25/audit/scope/changes.tsv) or the [individual decisions](updates/2026-12-25/reassessments.tsv).
 
-Reading priority reflects how much a paper changes the evidence for a research question. Review depth records what a reviewer actually checked. The two measures are independent.
+S and A share a budget of 80 studies. A challenger is compared with an existing selection. At capacity, admitting a new work requires an explicit reassessment of what leaves. Each comparison links to the other study in the map and the library. Open **Full library** to find specialist references and earlier contributions. Review depth records what a reviewer actually checked. The two measures are independent.
 
 | Priority | When to read it | Papers |
 | --- | --- | ---: |
-| S | The result could change a research direction. | 28 |
-| A | The work offers a key method, independent check or counterexample. | 155 |
-| B | The work answers a narrower technical question. | 395 |
-| C | The work provides background or a related example. | 161 |
+| S | The result could change a research direction. | 19 |
+| A | Read this first for a specific question or a decisive counterexample. | 61 |
+| B | The work answers a narrower technical question. | 624 |
+| C | The work provides background or a related example. | 162 |
 
 Depth ranges from **L0** (discovered) and **L1** (abstract or project overview) through **L2** (paper and experimental conditions), **L3** (implementation or data checked) and **L4** (independent verification of a specific claim).
 

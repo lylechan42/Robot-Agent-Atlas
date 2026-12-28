@@ -4,6 +4,8 @@
 
 These notes follow the questions that changed during each review. Each English entry links to the evidence and to a longer Chinese account. Counts and grades describe what was known on the listed date. The [current reviews](../data/paper-reviews.tsv) incorporate later reassessments.
 
+The 28 December shortlist review compares 245 studies on 29 questions. Browse the decisions in [English](2026-12-28/shortlist.md) or [Chinese](2026-12-28/shortlist-zh.md). The [comparison table](2026-12-28/competition.tsv) records both retained and changed priorities.
+
 The [24 December evaluation audit](2026-12-24/audit/harness/README.md) explains why the embodied harness survey moved to A and checks the authors’ 26 entries.
 
 | Date | Research question | Chinese edition |

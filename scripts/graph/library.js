@@ -1,6 +1,6 @@
 function makeLibrary(api) {
   const {root, $, tr, zh, create, ext, rated, entry, papers, ids, groupOf, shortNames,
-    byTitle, date, normalize, corpus, connections, reviewHistory, open, sync, notes} = api;
+    byTitle, date, normalize, corpus, connections, reviewHistory, priorityComparison, open, sync, notes} = api;
   const panel = $('library'), pageSize = 8;
   const query = $('lib-query'), content = $('paper');
   const lead = ['2612.12589','deploybench','rua-arena','2611.39431','2612.29497','2612.35259',
@@ -185,6 +185,7 @@ function makeLibrary(api) {
       if(data)body.append(chart(data));
       else fact(tr('主要结果','Key finding'),x.finding);
       if(note)body.append(button(tr('阅读专题','Read the field note'),()=>open('journal',note.key),'text-link','arrow'));
+      if(x.competition)body.append(priorityComparison(x,selectPaper));
       if(x.history?.length) body.append(reviewHistory(x.history,i,selectPaper));
     }else if(tab==='evidence'){
       fact(tr('阅读理由','Why read'),x.delta);
