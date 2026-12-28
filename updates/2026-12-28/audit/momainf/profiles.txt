@@ -1,0 +1,16 @@
+Tasks per dimension [4, 5, 6, 6, 5] assignments 26
+Active perception only relative to whole-body coordination [7]
+Whole-body only relative to active perception []
+SageVLA-A2 strict changes of lowest dimension when omitting one task []
+OpenWAM strict changes of lowest dimension when omitting one task []
+LingBot-VLA2 strict changes of lowest dimension when omitting one task [4]
+GR00T N1.7 strict changes of lowest dimension when omitting one task [6]
+π0.5 delta strict changes of lowest dimension when omitting one task [1]
+X-VLA strict changes of lowest dimension when omitting one task [8]
+Xiaomi-R1 strict changes of lowest dimension when omitting one task [4]
+FastWAM strict changes of lowest dimension when omitting one task [6]
+InternW0-Delta strict changes of lowest dimension when omitting one task []
+Spirit-1.8 strict changes of lowest dimension when omitting one task [5, 6, 7, 9, 10]
+Dexmal-DM05 strict changes of lowest dimension when omitting one task []
+Aggregate checks within 0.05 percentage points 66
+Policies with at least one strict switch 7 of 11

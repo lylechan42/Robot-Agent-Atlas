@@ -1,5 +1,47 @@
 [
   {
+    "path": "2026-12-28/momainf",
+    "node": "2612.35350",
+    "section": "MoMaInf · Kitchen10",
+    "en": [
+      "Can a low score tell a robot what to practise?",
+      "Removing one task changed the weakest dimension for seven of eleven policies in a sensitivity test."
+    ],
+    "zh": [
+      "能力得分低，就知道该练什么了吗？",
+      "逐个去掉任务重算，11 个策略里有 7 个至少一次换了最低分维度。"
+    ],
+    "comparison": {
+      "unit": "trials",
+      "scale": 16,
+      "values": [
+        4,
+        3,
+        4
+      ],
+      "en": {
+        "title": "Bowl to rack · Successful trials out of 16",
+        "caption": "The same 16 validation starts with greedy decoding at each checkpoint. Mean stage completion rose from 27.1% to 35.4%.",
+        "lead": "MoMaInf recorded more stage progress after 20 GRPO updates. The policy still finished four of the 16 validation trials.",
+        "labels": [
+          "Before training updates",
+          "After 10 updates",
+          "After 20 updates"
+        ]
+      },
+      "zh": {
+        "title": "放碗上架 · 16 个验证起点的成功次数",
+        "caption": "每个检查点都在相同起点用贪心解码。平均阶段达成率从 27.1% 升至 35.4%。",
+        "lead": "20 次 GRPO 更新后，机器人完成的阶段更多，16 个验证起点仍只成功 4 次。",
+        "labels": [
+          "更新前",
+          "更新 10 次",
+          "更新 20 次"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-28/holdouts",
     "node": "mini-rua",
     "section": "mini-RUA · DRUA · SolveSim2Real",

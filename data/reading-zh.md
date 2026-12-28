@@ -2,18 +2,18 @@
 
 [研究简报](../updates/README.md) · [判断记录](decisions.tsv) · [阅读规则](../AGENTS.md)
 
-共 866 篇论文及报告，281 项关联资料，0 篇论文尚无分级记录。
+共 866 篇论文及报告，282 项关联资料，0 篇论文尚无分级记录。
 
 S 19 · A 61 · B 624 · C 162
 
-本轮 21 条增量中，0 条待判断或复核，其中论文 0 篇。
+本轮 22 条增量中，0 条待判断或复核，其中论文 0 篇。
 
 精选按研究问题比较。B、C 级仍可在全库搜索。
 
 
 ## 关联复评
 
-评级变化 178 篇，复评维持 76 篇，待处理 0 项。
+评级变化 178 篇，复评维持 79 篇，待处理 0 项。
 
 - **Demo-SCORE** · A → B · 阅读优先级 · FOCUS — 插入任务用学生成败识别遮挡，但报告的是多次评测中的最佳值。优先看六项任务中固定保留比例、比较两种补充视觉线索方式的研究。 (2026-12-28 · 触发项 @shortlist · [§§IV, V-A–D, Tables I and III, Apps. A-A, A-F](https://arxiv.org/html/2503.03707v2#S5.T3))
 - **Soft-body Real2Sim-Eval** · A → B · 阅读优先级 · YUBI-Real2Sim — 拟合物理参数改善了软体任务的策略相关性，但表中 300 次回放有 62 次判定不一致。附录另报 320 次，差额未解释，适合作为策略选型试验的补充警示。 (2026-12-28 · 触发项 @shortlist · [§§III–IV, Tables I and VIII, Appendix B.2](https://arxiv.org/html/2511.04665v2#S4.T1))
@@ -23,7 +23,7 @@ S 19 · A 61 · B 624 · C 162
 - **HARBOR** · A → B · 阅读优先级 · Harness² — 复用经验后阶段测试通过 48/50，仍有渲染缺陷漏过自报。Harness² 进一步定位阶段失效怎样影响整程完成。 (2026-12-28 · 触发项 @shortlist · [§§3, 4.3, 5, Table 3](https://arxiv.org/html/2606.08610v1#S4.T3.6.1.8))
 - **STAIR** · A → B · 阅读优先级 · DiscoDemo — 六项真机任务分别试验减速与刻意纠偏，帧数仍有差别。适合在已经决定增加动作多样性后，查阅如何记录恢复过程。 (2026-12-28 · 触发项 @shortlist · [§§4.1–4.2, 6 and App. A.3, Table 7](https://arxiv.org/html/2606.15587v3#A1.T7))
 - **Guava** · A → B · 阅读优先级 · PARIS — 仿真故障恢复蒸馏改善未见任务，却损害熟悉的推篮任务。PARIS 进一步在撤掉教师后独立测试真机完成情况。 (2026-12-28 · 触发项 @shortlist · [§§2.2–2.3, 3.2, 3.4, Table 2](https://arxiv.org/html/2606.18363v3#S3.SS2.p4.1))
-- **RATs** · A → B · 阅读优先级 · ASPIRE — 主动练习在 LIBERO-PRO 胜过随机练习，RoboSuite 双臂交接却退化。ASPIRE 禁止测试时改程序，覆盖更完整的扩库对照。 (2026-12-28 · 触发项 @shortlist · [§§3.2–3.4, 4.3–4.4, Tables 3–4](https://arxiv.org/html/2606.19419v1#S4.SS4.p1.1))
+- **RATs** · A → B · 阅读优先级 · ASPIRE — 主动练习在 LIBERO-PRO 胜过随机练习，RoboSuite 双臂交接却退化。ASPIRE 禁止测试时改程序，覆盖更完整的扩库对照。RATs 维持 B，固定执行器对照主动练习、随机练习和不练习。它提供了可用基线，尚不能由选题变化推出规则本身在进步。 (2026-12-28 · 触发项 @shortlist momainf-preview · [§§3.2–3.4, 4.3–4.4, Tables 3–4](https://arxiv.org/html/2606.19419v1#S4.SS4.p1.1))
 - **ENPIRE** · A → B · 阅读优先级 · SimEX — 八组真机更快达到 Push-T 目标，也消耗更多词元。排程可查本篇，SimEX 更直接检验限次真机条件下仿真补充了什么。 (2026-12-28 · 触发项 @shortlist · [§§2.1–2.2, 3.1–3.3, 4, Fig. 7](https://arxiv.org/html/2606.19980v2#S3.SS1.SSS0.Px1.p1.1))
 - **BATON** · A → B · 阅读优先级 · RoboCombine — 每个任务只用一个探索种子，去掉交接条件后整程成功率从 63.5% 降至 30.4%。这有助于设计记忆，交接状态训练对照则更直接地回答该采哪些数据。 (2026-12-28 · 触发项 @shortlist · [§§3.3, 4.1, 4.3, Table 3](https://arxiv.org/html/2608.16889v3#S4.T3.2.3))
 - **InstructMove** · A → B · 阅读优先级 · Start suppression — 目标缺失时仍有 66% 的场景出现举物。两侧停止窗口不同且只报各自比例，配对审查能在相同起点同时检查预期和非预期完成情况。 (2026-12-28 · 触发项 @shortlist · [§§3.3–3.4, 4.1–4.4, Tables 3–5, §5](https://arxiv.org/html/2608.22990v1#S4.T4))
@@ -69,7 +69,7 @@ S 19 · A 61 · B 624 · C 162
 - **Lab2Sim** · A → B · 此前证据复核 · Lab2Sim 保留 A，移除仿真适配后能从操作测试看到漏液。LabReplica 提供资产清单与检查记录，尚缺同类下游验证。 阅读优先级 · SimuGuard — 去掉仿真适配后视觉评分不变，一个工作区的漏斗却从侧面漏液。这能诊断导入问题。配合无异常对照的接触回放更能说明物理变化怎样影响策略成败。 (2026-12-28 · 触发项 @shortlist labreplica · [§§3.2, 4.1–4.2, Tables 1–5 and Appendix C](https://arxiv.org/html/2611.33705v1#S4.T4))
 - **RoboEvo²** · A → B · 阅读优先级 · PARIS — 独立策略经八轮训练明显改善，数据和框架也同时变化。PARIS 在真机上直接对照人工纠正和无纠正两组。 (2026-12-28 · 触发项 @shortlist · [§§3.3, 4.1](https://arxiv.org/html/2611.34675v1#S4.SS1.p2.1))
 - **STRING** · A → B · 阅读优先级 · mini-RUA — 两台 YAM 机械臂上，完整框架成功 100/200，撤去后仅 5/200。事件提取和在线纠错同时变化，跨模型配对更适合检验框架优势能否迁移。 (2026-12-28 · 触发项 @shortlist · [§§3.3–3.7, 4.2–4.3, Tables 3–4 and 8–13](https://arxiv.org/html/2611.39251v2#S4.T3))
-- **RoboAgentLab** · A → B · 阅读优先级 · RoboRSI — RoboAgentLab 串起试演和候选版本，但两种接口都是 9/9，后续验收缺独立迁移标签。RoboRSI 给出实际技能变化后的配对回退。 (2026-12-28 · 触发项 @shortlist · [§6 p.34, Fig.13 p.35, App. B.1–B.3 pp.76–77 · 908d969e8 vs 04b86412e · HF 4583ac36 / 878e701a · roboagentlab-zh.md](https://arxiv.org/pdf/2611.39431v1#page=77))
+- **RoboAgentLab** · A → B · 阅读优先级 · RoboRSI — RoboAgentLab 串起试演和候选版本，但两种接口都是 9/9，后续验收缺独立迁移标签。RoboRSI 给出实际技能变化后的配对回退。RoboAgentLab 保持 B，适合查阅候选版本追踪。两套平台记录的练习方案都需要在新任务上验收。 (2026-12-28 · 触发项 @shortlist momainf-preview · [§6 p.34, Fig.13 p.35, App. B.1–B.3 pp.76–77 · 908d969e8 vs 04b86412e · HF 4583ac36 / 878e701a · roboagentlab-zh.md](https://arxiv.org/pdf/2611.39431v1#page=77))
 - **Harness²** · S → A · 阅读优先级 · EdgeRunner — 全教师 28/28，最后两段换成早期学生策略后 0/28。它补足选段之后的交接诊断，证据限于 14 种布局。 (2026-12-28 · 触发项 @shortlist · [§§3.3–3.4, p.9 Table 4](https://arxiv.org/pdf/2611.41846v2#page=9))
 - **ORCAs** · A → B · 阅读优先级 · Agentic Data Curation — 两项堆叠任务把编写专家的耗时计入每项采集 1,000 条示范的成本。适合估算冻结生成器的开销，学生错误如何推动改写则优先看覆盖更多任务的研究。 (2026-12-28 · 触发项 @shortlist · [§§III-B–E, IV-D, V, Table III](https://arxiv.org/html/2612.00846v1#S4.SS4.p2.1))
 - **Kairos 3.2** · A → B · 阅读优先级 · Judgment-in-the-Loop — 固定执行器，加监督提升 7.8 个百分点，再用预测筛选只多 0.7 点。后者缺少配对不确定性估计，也没有验证下次部署能保留什么。 (2026-12-28 · 触发项 @shortlist · [§5.2 and §5.3, Tables 6 and 8](https://arxiv.org/html/2612.00978v1#S5.T8))
@@ -77,7 +77,7 @@ S 19 · A 61 · B 624 · C 162
 - **CAST** · A → B · 阅读优先级 · DiscoDemo — 同时筛查回放有效性与行为覆盖，按表反推真机通过 74/120。样本池有一半刻意加入压力条件，适合研究目标域回放，多样性主线优先看生成端的对照。 (2026-12-28 · 触发项 @shortlist · [§§IV–V, §V-A5, Tables II–IV](https://arxiv.org/html/2612.01738v1#S5.T4))
 - **GigaEvo** · A → B · 阅读优先级 · SCALPEL — 熟悉厨房仅换初态就从 86/90 降至 51/90，八批新厨房又参与了选版。SCALPEL 直接将局部验收与完整运行核对。 (2026-12-28 · 触发项 @shortlist · [§§3.3–3.4, 4.2, Table 2](https://arxiv.org/html/2612.02290v2#S4.SS2.SSS0.Px2.p1.1))
 - **Policy audit** · A → B · 阅读优先级 · Embodied First Exam — 特权感知与重试在分歧场景上胜负为 443 比 135，按配置合并后缩至 23 比 16。这提醒人们同一程序的多次测试并不独立。更广的配对任务更适合判断权限的作用。 (2026-12-28 · 触发项 @shortlist · [§§3, 6, Fig. 5, §9](https://arxiv.org/html/2612.02930v1#S6.SS0.SSS0.Px4.p1.1))
-- **USDCraft v2** · S → A · 阅读优先级 · Litchi — 用同一最终验收器重测两版编译器，部分分离了资产改进与判据变化。求解器研究之外，这项直接检验了智能体也能修改验收器时的归因问题。 (2026-12-28 · 触发项 @shortlist · [§§3.2, 4.1–4.7, Tables 3, 5 and 18–19, App. D](https://arxiv.org/html/2612.03411v1#S4.T5.fig1))
+- **USDCraft v2** · S → A · 阅读优先级 · Litchi — 用同一最终验收器重测两版编译器，部分分离了资产改进与判据变化。求解器研究之外，这项直接检验了智能体也能修改验收器时的归因问题。USDCraft v2 保留 A，关键是用同一最终检查器重测两版编译器。选题规则的设计尚不能代替这个对照。 (2026-12-28 · 触发项 @shortlist momainf-preview · [§§3.2, 4.1–4.7, Tables 3, 5 and 18–19, App. D](https://arxiv.org/html/2612.03411v1#S4.T5.fig1))
 - **ActiveMoMa** · A → B · 阅读优先级 · PCW — 增加经过验证的恢复标签能改善三项难题的成绩。每个快照只试有限种方案，中位数为十种，搜索失败仍难证明任务无法恢复。 (2026-12-28 · 触发项 @shortlist · [§3, Table 1, §5](https://arxiv.org/html/2612.03729v1#S4.SS4.p2.1))
 - **SimSure** · A → B · 阅读优先级 · RoboCodeVerse — 按夹爪能力挑选资产让抓放成功率从 23% 升至 45%。两组示范产量不同，开合判据仅需 15% 行程，更适合在资产验收之后查本体适配筛选。 (2026-12-28 · 触发项 @shortlist · [§§3–4.3, Tables 1, 3, Supplement S8](https://arxiv.org/html/2612.04156v1#S4.T3))
 - **DexScale** · A → B · 阅读优先级 · RUA-R1 — 常驻仿真让首次更新从 423 秒缩至 28 秒，缓冲区仍有旧奖励。RUA-R1 把调度的影响追到最终训练分布。 (2026-12-28 · 触发项 @shortlist · [§§III-D, V-A, Fig. 2](https://arxiv.org/html/2612.04162v2#S5.SS1.p2.1))
@@ -140,10 +140,10 @@ S 19 · A 61 · B 624 · C 162
 - **VLM reward judges** · A → B · 阅读优先级 · RSIJudge — 54 种训练配置中有 51 种检出率下降，但误报也减少了。随机评判器有助于分析漂移。要确认表面提升是否误导，独立重判相同轨迹的证据更直接。 (2026-12-28 · 触发项 @shortlist · [§§3, 5–7, Figs. 4, 24](https://arxiv.org/html/2612.33811v1#S6.SS2.p2.1))
 - **Rehearsal · Saros** · A → B · 阅读优先级 · Visual reward audit — 四项预测指标更好的模型训练出的策略反而较弱，成功率 50.72% 对 54.08%。反转来自仿真对照。保持排序不变只变换同一奖励，更能隔离评分与学习效果的关系。 (2026-12-28 · 触发项 @shortlist · [§§4.1, 5, 6.2.4, 6.4–5, Tables 1, 3, 5](https://arxiv.org/html/2612.34257v1#S6.T3))
 - **TreeHarness** · A → B · 阅读优先级 · RUA-Forget — 在新厨房禁用状态恢复后，匹配记录把成功率从 47% 提至 65%，随机记录却降到 23%。大规模测试的增益还混有状态恢复和特权判定。 (2026-12-28 · 触发项 @shortlist · [§§3–4, Tables 1–3, App. A](https://arxiv.org/html/2612.34417v2#S4.T1))
-- **FoCo-WAM** · A → B · 阅读优先级 · VerifLM — 预演改善了 40 个接触起点的表现，却损害了 20 个自由空间起点的表现。真机对照更换了整套系统，难以单独确认接触预演的收益。 (2026-12-28 · 触发项 @shortlist · [§§3–5, Tables 1–3, App. B](https://arxiv.org/html/2612.34891v1#S4.T3))
+- **FoCo-WAM** · A → B · 阅读优先级 · VerifLM — 预演改善了 40 个接触起点的表现，却损害了 20 个自由空间起点的表现。真机对照更换了整套系统，难以单独确认接触预演的收益。FoCo-WAM 维持 B，接触预测的开关实验适合检验某一项低分背后的具体原因。 (2026-12-28 · 触发项 @shortlist momainf-preview · [§§3–5, Tables 1–3, App. B](https://arxiv.org/html/2612.34891v1#S4.T3))
 - **Datum** · A → B · 阅读优先级 · PEAR — 删去全部旋钮示范后，开炉灶在强化学习后仍为 0/20。这是单技能边界，PEAR 用更广的任务切换检验对指令的依赖。 (2026-12-28 · 触发项 @shortlist · [§§3, 4.2–4.4, 6, Fig. 7, App. F Table 13](https://arxiv.org/html/2612.35146v1#S4.SS4.p6.1))
 - **AsyncRUA** · A → B · 阅读优先级 · OmniDive · Streaming — 异步下发平均节省 3.55 秒，但未计通信和渲染。新增成功 9 局、损失 12 局，对意外扰动后的恢复作用仍难判断。 (2026-12-28 · 触发项 @shortlist · [§§3–5, Tables 1–4, App. D Tables 6–7](https://arxiv.org/html/2612.35234v1#A4.T6))
-- **RoboNemesis** · S → A · 此前证据复核 · RoboNemesis 保留 S。它主动搜索并检查题目是否可解，在 490 个满分程序里找出 366 个有失败案例。robocoder 是少量固定留出测试，开发反馈条件也不同。 阅读优先级 · RLE-Bench — 490 个满分程序中，独立测试者为 366 个找到了有效反例。逐个确认反例可解，补足固定留出集的盲区。相对等成本随机搜索的优势仍未验证。 (2026-12-28 · 触发项 @shortlist robocoder · [§§III–VI, Table I, Figs. 3–4](https://arxiv.org/html/2612.35259v1#S5.T1))
+- **RoboNemesis** · S → A · 此前证据复核 · RoboNemesis 保留 S。它主动搜索并检查题目是否可解，在 490 个满分程序里找出 366 个有失败案例。robocoder 是少量固定留出测试，开发反馈条件也不同。 阅读优先级 · RLE-Bench — 490 个满分程序中，独立测试者为 366 个找到了有效反例。逐个确认反例可解，补足固定留出集的盲区。相对等成本随机搜索的优势仍未验证。RoboNemesis 保留 A，主动搜索成功程序的可解反例。MoMaInf 还未证明针对诊断出的弱项练习会让最终策略更好。 (2026-12-28 · 触发项 @shortlist momainf-preview robocoder · [§§III–VI, Table I, Figs. 3–4](https://arxiv.org/html/2612.35259v1#S5.T1))
 - **Raiden** · A → B · 阅读优先级 · PyRUA-DataFarm — 加入智能体在仿真中的成功数据后，真机分拣从 5/40 升至 12/40，仅测一项任务。PyRUA-DataFarm 固定动作，在五项任务上隔离观测的贡献。 (2026-12-28 · 触发项 @shortlist · [§§4–8, Figs. 3–4, raiden_sim/policy/episode.py](https://arxiv.org/html/2612.36361v1#S7.SS2.p3.1))
 - **ForceDuplex** · A → B · 阅读优先级 · LiveRUA — 仿真中卡滞的 48 局全部恢复。报告的 4 毫秒只计算到发出零指令，仍需测量真机停稳时间和自主完成情况。 (2026-12-28 · 触发项 @shortlist · [Table I, §§VII–IX](https://arxiv.org/html/2612.36391v1#S8.SS1.p2.1))
 - **Demonstration repair** · A → B · 阅读优先级 · Targeted Trajectory Repair — 同为 531 条示范，修复和筛选分别达到 67.6% 和 58.0%。这是修复与丢弃之间的仿真对照，实际迁移优先看六项真机试验。 (2026-12-28 · 触发项 @shortlist · [§§5.4–5.6, Tables 3–4, Figs. 5–6](https://arxiv.org/html/2612.36489v1#S5.SS6.SSS0.Px1.p2.1))
@@ -197,7 +197,7 @@ S 19 · A 61 · B 624 · C 162
 - **InSight** · A → A · 阅读优先级 · ReSteer — 分段训练把真机在预定边界的正确停止从 0/16 提至 16/16。另测 14 步串联，补上了技能组合的实机证据，尚未覆盖任意时刻取消。 (2026-12-28 · 触发项 @shortlist · [§§III-B–C, IV-B–D and V, Table I, Figs. 5–9, Appendix A, pp. 4–8 and 10. sim/libero_flywheel/vlm_flywheel/flywheel_execution.py L717, L801–808, real/xarm_flywheel/runner.py L593–640](https://arxiv.org/pdf/2606.24884v2#page=6))
 - **ASPIRE** · S → S · ASPIRE 保留 S。它把来源任务从 0 增至 90，测 20 项操作的零样本迁移。Telos 在导航训练预算里扣除技能搜索成本，学习器也不同，负结果不能推翻前者的迁移证据。 阅读优先级 · OpenSauce — 冻结模型，测试时禁止调试，扩充技能库后成功率从 4.7% 升至 30.5%。这让跨任务积累本身成为可检验的研究目标，OpenSauce 则检验单项技能的迁移边界。 (2026-12-28 · 触发项 @shortlist telos-skill-budget · [§§2.2–2.4, 3.5, 5, Tables 8–9](https://arxiv.org/html/2607.00272v2#A3.T8))
 - **GaP** · B → B · GaP 保留 B，以杂货订单测试成功率约束下的仿真吞吐。RoboSimStudio 引用 GaP 优化策略，另测改动场景约束后能否复现真机故障。 (2026-12-28 · 触发项 2610.18835 · [§§4.2, 5.6, Fig. 3, Table 3](https://arxiv.org/html/2607.05369v3#S5.T3.4.1.3))
-- **Zetta ζ** · A → A · 阅读优先级 · OmniDive · Streaming — 固定模型后，并发从 32 翻倍到 64，吞吐只增约 7%，延迟却从 57 秒升到 95 秒。它分开衡量了训练容量与单局响应速度。 (2026-12-28 · 触发项 @shortlist · [§3.3, §4.6, Figs. 14–15](https://arxiv.org/html/2608.16590v1#S4.SS6.SSS0.Px2.p1.1))
+- **Zetta ζ** · A → A · 阅读优先级 · OmniDive · Streaming — 固定模型后，并发从 32 翻倍到 64，吞吐只增约 7%，延迟却从 57 秒升到 95 秒。它分开衡量了训练容量与单局响应速度。Zetta 保留 A，模型负载下测吞吐和延迟的取舍。MoMaInf 使用固定响应的扩容实验测的是平台开销。 (2026-12-28 · 触发项 @shortlist momainf-preview · [§3.3, §4.6, Figs. 14–15](https://arxiv.org/html/2608.16590v1#S4.SS6.SSS0.Px2.p1.1))
 - **RLE-Bench** · S → S · 阅读优先级 · RoboNemesis — 开发限时四小时，两套基准的隐藏鲁棒性得分分别落后开发分 19 和 41 个百分点。评测对象应扩展到完整开发过程，并在提交后独立盲测。 (2026-12-28 · 触发项 @shortlist · [§§3.3, 4.3, 5, Fig. 5](https://arxiv.org/html/2609.34210v2#S4.SS3.p2.1))
 - **PyRUA-Lean** · B → B · PyRUA-Lean 的配对反馈实验有完整分母。新发布的成功样本子集无法重估该增益。 (2026-12-28 · 触发项 rua-scope-eval · [§§3.4–3.5, Table 2, §6](https://arxiv.org/html/2610.01939v2#S3.SS5.p1.1))
 - **Video2World** · A → A · 阅读优先级 · RoboSimReady — 63 组自行配对成功的场景和程序中，只有 12 组通过两种互换测试。即使机器人已能操作自己重建的物体，交换场景和行为仍能揭露互相抵消的错误。 (2026-12-28 · 触发项 @shortlist · [§§3.3, 10.1, Tables A13, A15, §13](https://arxiv.org/html/2610.04432v3#S10.T15.4.3))
@@ -224,7 +224,7 @@ S 19 · A 61 · B 624 · C 162
 - **RoboSimReady** · S → S · 阅读优先级 · RoboCodeVerse — 先用正常和受损资产校验判据，再在两个引擎中驱动机器人。目标可达率有 67%–71%，3,213 次尝试却只打开 89 次。完整场景需要独立的交互验收，不能停在资产交付。 (2026-12-28 · 触发项 @shortlist · [§§3.1–3.3, 4.2–4.3, 6.1, 7, Fig. 5 · b435282 / workcell.py](https://arxiv.org/html/2612.00957v1#S6.SS1.p3.1))
 - **Hill climbing** · A → A · 阅读优先级 · Judgment-in-the-Loop — 只改一个动作块，用约五分之一的时间取得接近全程接管的效果。另一次等量替换示范却未改善学习，直接区分了救回任务和训练学生的价值。 (2026-12-28 · 触发项 @shortlist · [§§3–4, 5.2, Fig. 2, Tables 2–3](https://arxiv.org/html/2612.05579v1#S4.T3.6.4))
 - **Fast-RUA** · B → B · Fast-RUA 保留 B。新增的 531 个 CLI v2.4 成功回合来自 Astra，Fast-RUA 训练资料另列为索引。这批记录未测试 Fast-RUA 策略，也未排除本体重叠。 (2026-12-28 · 触发项 rua-scope-eval · [§§3.1, 4.4, 5, Fig. 6](https://arxiv.org/html/2612.06021v3#S4.SS4.p1.1))
-- **Agentic Data Curation** · S → S · 阅读优先级 · StED — 在 11 项任务上，智能体把学生失败追溯到教师代码，反过来修改数据生成过程。与分支采样相比，它让学生的学习效果直接决定如何改生成器。训练也同步修改，无法单独归因。 (2026-12-28 · 触发项 @shortlist · [§§3.2–3.4, 4.2, Tables 2–4, Fig. 4](https://arxiv.org/html/2612.06252v2#S4.SS2.SSS0.Px1.p1.1))
+- **Agentic Data Curation** · S → S · 阅读优先级 · StED — 在 11 项任务上，智能体把学生失败追溯到教师代码，反过来修改数据生成过程。与分支采样相比，它让学生的学习效果直接决定如何改生成器。训练也同步修改，无法单独归因。Agentic Data Curation 保留 S。它在 11 项任务中把学生失误追溯到教师程序并重新训练，各项改动贡献仍未完全分开。 (2026-12-28 · 触发项 @shortlist momainf-preview · [§§3.2–3.4, 4.2, Tables 2–4, Fig. 4](https://arxiv.org/html/2612.06252v2#S4.SS2.SSS0.Px1.p1.1))
 - **RoboCodeVerse** · A → A · 阅读优先级 · RoboSimReady — 验收器拒绝了 11.7% 的原样副本。相同的 200 条厨房需求在两种条件下生成资产并用于策略训练，进一步检验整套验收流程能否产出更有用的资产。 (2026-12-28 · 触发项 @shortlist · [§§3.4 and 4.2, Table 1, Appendices B.4–5 and F.13–14](https://arxiv.org/html/2612.10470v3#S4.T1))
 - **RoboRAS** · A → A · 阅读优先级 · Narcissus — 从标定推导可实现的扰动分布，Piper 每种方案各测 100 次，成功率达 88%，手调为 59%。它在拟合单个副本之外，检验了实测变化范围的训练价值。 (2026-12-28 · 触发项 @shortlist · [v3 §§3.1–3.2, Eqs. 3–8, Tables 2–3, prior SAEP implementation check at af4e386d1](https://arxiv.org/html/2612.12589v3#S3.SS2))
 - **StED** · S → S · 阅读优先级 · Agentic Data Curation — 交互次数相同，独立采样得 63.33%，仅用成功分支得 71.82%，再加价值监督得 74.14%。保存仿真状态改变了同一交互预算下可以获得的训练信号。 (2026-12-28 · 触发项 @shortlist · [§§4.2–4.4, 5.1, 5.3, 5.5, Tables 3–4, §6](https://arxiv.org/html/2612.12927v1#S5.SS3.p2.1))
@@ -245,12 +245,14 @@ S 19 · A 61 · B 624 · C 162
 - **EdgeRunner** · S → S · 阅读优先级 · Harness² — 同样限定 48 小时，三个种子下先探索再选择哪些阶段需要强化学习，改变了未见配置上的成绩。Harness² 进一步诊断训练后的交接。 (2026-12-28 · 触发项 @shortlist · [§§IV-B–D, V-A–C, VI, Tables I–IV](https://arxiv.org/html/2612.29497v1#S4.T2))
 - **LOGIC** · A → A · 阅读优先级 · SCTC — 搜索预算相同，比较不同几何假设得 82%，重复采样得 46%。明确可修改的模块之后，这项研究进一步检验程序内部应探索哪些替代假设。 (2026-12-28 · 触发项 @shortlist · [§§4–5, Tables 1, 3, 9–10, 12–13, Apps. D.3, F.1–F.6](https://arxiv.org/html/2612.30258v2#S5.T3))
 - **Hidden Solver Dependencies** · A → A · 阅读优先级 · RLE-Bench — 改变逆运动学求解器目标，失去 126 次成功，新增 13 次。仅替换首次不同的返回值就救回 55 次。即使接口不变，更换后端也能暴露程序的隐性依赖。 (2026-12-28 · 触发项 @shortlist · [§§III–V, Tables II–III, Fig. 4](https://arxiv.org/html/2612.32182v1#S4.T2))
-- **VibeArena** · A → A · 阅读优先级 · USDCraft v2 — 五次独立运行固定控制器，用它测试持续修改的造景规则。把生成和加载失败都计入后，留出开柜取物从 40% 升到 53%。重复开发补足了单次演化中更换验收器的对照。 (2026-12-28 · 触发项 @shortlist · [§§3.3, 4.2, 4.4–4.5, Tables 5–6, Apps. A.5, D.5](https://arxiv.org/html/2612.32424v1#S4.F7.fig1))
+- **VibeArena** · A → A · 阅读优先级 · USDCraft v2 — 五次独立运行固定控制器，用它测试持续修改的造景规则。把生成和加载失败都计入后，留出开柜取物从 40% 升到 53%。重复开发补足了单次演化中更换验收器的对照。VibeArena 保留 A。五次独立运行后用固定控制器在留出请求上测试，隔离造景改变。MoMaInf 提出的下游迁移对照仍待实测。 (2026-12-28 · 触发项 @shortlist momainf-preview · [§§3.3, 4.2, 4.4–4.5, Tables 5–6, Apps. A.5, D.5](https://arxiv.org/html/2612.32424v1#S4.F7.fig1))
 - **Targeted Trajectory Repair** · A → A · 阅读优先级 · StED — 六项 FR3 任务各固定 310 条最终轨迹。用重新规划的后缀训练，按表反推真机成功 139/162。它进一步检验从失败状态分叉后，哪一段才值得模仿。 (2026-12-28 · 触发项 @shortlist · [§§3–4, Tables 2–3 and App. A](https://arxiv.org/html/2612.32777v1#Sx4.T3))
-- **PRIME** · S → S · 阅读优先级 · RUA-R1 — 固定更新轮数和每轮轨迹数，把程序环境从 32 种增到 512 种，两个基准的迁移都改善。环境设计由此成为训练决策。RUA-R1 解释了为何实际试错成本仍会不同。 (2026-12-28 · 触发项 @shortlist · [§§3.2–3.3, 4.1–4.4, 4.7, Fig. 3, Tables 2–3, 7](https://arxiv.org/html/2612.33800v1#S4.SS3.p2.1))
+- **Embodied Studio** · B → B · Embodied Studio 维持 B，价值在同一任务内调整要求。这些变体没有检验课程规则修改后的迁移。 (2026-12-28 · 触发项 momainf-preview · [§§3.1–3.3, 4.1, 4.5, 6.2, 8.1, Table 4](https://arxiv.org/html/2612.33569v1#S4.T4))
+- **PRIME** · S → S · 阅读优先级 · RUA-R1 — 固定更新轮数和每轮轨迹数，把程序环境从 32 种增到 512 种，两个基准的迁移都改善。环境设计由此成为训练决策。RUA-R1 解释了为何实际试错成本仍会不同。PRIME 保留 S，在固定更新次数下实测环境多样性与迁移的关系。MoMaInf 暂未在迁移实验中比较不同选题规则。 (2026-12-28 · 触发项 @shortlist momainf-preview · [§§3.2–3.3, 4.1–4.4, 4.7, Fig. 3, Tables 2–3, 7](https://arxiv.org/html/2612.33800v1#S4.SS3.p2.1))
 - **Anatomy of Embodied Agent Harnesses** · B → B · Anatomy 仍提供跨基准的接口与停止规则分类，本次在同一接口内比较两套框架。 (2026-12-28 · 触发项 mini-rua · [§3, Table 1, §§6.1–6.3, Table 3, §7.2 (pp. 32–39, 42). Companion evaluation.md, lines 78–289](https://arxiv.org/pdf/2612.33998v1#page=42))
 - **LiveRUA** · A → A · LiveRUA 保留 A，直接比较运行中的干预机制。OraSim 新增双臂策略评测，可以核查起点选择，尚未直接比较智能体干预。 阅读优先级 · ReSteer — 语义监控使目标移位成功数从 45/120 升至 65/120，净增全部来自熟悉任务。独立列出真机中断测试，可避免把停下来算作完成新目标。 (2026-12-28 · 触发项 @shortlist orasim · [§§3–5, Tables 3–5, App. A Tables 10–12](https://arxiv.org/html/2612.34811v1#A1.T10))
 - **PARIS** · A → A · 阅读优先级 · Harness² — 移除教师后真机插接完成 197/200，无纠正组为 150/200。在仿真中定位交接问题之外，进一步验收学生独立部署。 (2026-12-28 · 触发项 @shortlist · [§§3.2–3.6, 4.1–4.6, Tables 1–4, App. A.1](https://arxiv.org/html/2612.34830v1#S4.T1))
+- **Project MoMaInf** · B → B · MoMaInf 维持 B。十项任务对应五个维度，标签相互重叠。我们逐项剔除任务，有 7/11 个策略至少一次更换唯一最低分维度。VibeArena 已用留出请求重测修改后的造景规则。MoMaInf 提出了选定规则后验收学生迁移的更强对照，尚未报告这项结果。 (2026-12-28 · 触发项 momainf-preview · [§§3.2–4.3, Fig. D6 (p. 40), Fig. D4, Tables D2–D3 (pp. 39–42)](https://arxiv.org/html/2612.35350v1#A4.F6))
 - **World-model RL** · S → S · 阅读优先级 · PRIME — 学习式世界中训练后，228 项真机任务共 1,140 次尝试从 474 次成功增至 806 次。继续扩量仍有单项退化，为程序环境之外的训练路线提供真机依据。 (2026-12-28 · 触发项 @shortlist · [§§6–7, Fig. 10, Table 5, Appendix C.2–3, Table 6 pp. 30–36 and Fig. 6b](https://arxiv.org/pdf/2612.35592v2#page=30))
 - **Visual reward audit** · A → A · 阅读优先级 · RSIJudge — 把奖励势函数取四次方，示范排序不变，30 万步内的归一化学习曲线面积却提高 12.93 个百分点。选择奖励时还应按实际预算检验训练收益。 (2026-12-28 · 触发项 @shortlist · [§§3–4, Fig. 2, Apps. B–D](https://arxiv.org/html/2612.36350v1#S4.SS2.p3.1))
 - **Talk2Switch** · A → A · 阅读优先级 · Start suppression — 1,540 次改令中，81.43% 达到新目标，只有 73.57% 满足全部约束。检查哪些结果要保留、哪些要撤销，能把验收从识别新目标扩展到完整指令。 (2026-12-28 · 触发项 @shortlist · [§§3–4, Tables 1–5 and published Goal-Switch rows](https://arxiv.org/html/2612.37610v2#S3.T1))
@@ -269,6 +271,7 @@ S 19 · A 61 · B 624 · C 162
 - **RUA Leaderboard · LIBERO** · B → B · 此前五份提交的对照仍能说明不同套件的胜负反转，新提交补充了两个模型间的留出交集检查。 (2026-12-28 · 触发项 native-rua-libero-splits · [README lines 27–77, data/libero/agents.json lines 136–202, LIBERO results by sample, submission.json and results.jsonl](https://github.com/Littleor/RUA-Leaderboards/blob/57242689c4e368fc5459e94ab8702502eec6e06a/README.md#L40-L77))
 - **RUA-RSI** · S → S · RUA-RSI 控制预演和在线执行的时间开销。DRUA 另测多轮修改后对新任务的迁移。 阅读优先级 · ASPIRE — 同一批 540 个起点对比冻结经验与逐题传递经验。在技能库规模之外，还能区分跨题学习和当题多花时间预演的收益。 (2026-12-28 · 触发项 @shortlist drua · [27 December PDF pp. 5–7, Tables 1, 4, 6 and A1–A4, A6. Updated related work pp. 1 and 10. Prior continual.py 120–139.](https://raw.githubusercontent.com/RUA-RSI/RUA-RSI.github.io/5db2c9110bfa2d45ad565d6824f2f15307d2d221/assets/RUA-RSI.pdf#page=5))
 - **S²Ctrl** · A → A · 阅读优先级 · Smoke Before Fire — 在 2,000 个配对起点上，门控让救回数从 111 降到 75，损失数却从 197 降到 19。只看救回数会选错控制器。日志把等待写死为零，实际耗时待验。 (2026-12-28 · 触发项 @shortlist · [Paired results and ablation lines 32–61. Live option lines 135–147. Controller lines 158–173, 231–234, 352–411 and 524–545. Paired counting lines 30–55.](https://github.com/Chujie-Wang/S2Ctrl/blob/6b6dfd3dffac3b6e9b29c07a3b64283a6149d94c/README.md#L32-L61))
+- **SkyGen latency sweep** · B → B · SkyGen 延迟扫描维持 B，单独检验固定负载下的时序敏感性。它与选择下一轮练习解决的问题不同。 (2026-12-28 · 触发项 momainf-preview · [README lines 77–89 and 100–105, bench_multilayout_v08.py lines 150–207, 308–324 and 467–486](https://github.com/lllllllama/SkyGen/blob/ca17838c1ad0d1625f6918654a3026a3c9868e90/README.md#L77-L89))
 
 ### 本轮关联范围
 
@@ -311,6 +314,7 @@ S 19 · A 61 · B 624 · C 162
 - **Native-RUA · LIBERO rollouts** (native-rua-libero-rollouts) · 复评 2612.28879　2,000 局逐一对上榜单。未见起点成功 376/400，训练起点 1,369/1,440，验证起点 150/160。105 次失败均触及步数上限。 Native-RUA 新增可核查的 LIBERO 划分，但无法单独估计跨轮几何记忆的贡献。
 - **PRIORA · RoboColiseum II** (priora-coliseum) · 复评 2612.22936　GPT-6.3 Astra 直接控制机器人，未用 WALL。500 个起点各取最后一次已评分尝试，230 个成功。270 个失败中有 238 个拿到阶段分，4 个阶段满分。预算加权得分按回合平均为 55.89/100，按四类任务等权为 57.12。 PRIORA 保留 C。500 条 RoboColiseum II 记录由 GPT 直接控制，未用 WALL。新证据涉及判分和重试，未复测 RoboDojo 中学习到的动作先验。
 - **RUA-Scope · RoboDojo** (rua-scope-eval) · 复评 2610.01939, 2612.06021　五个评测子集区分了 711 个成功回合与 159 段失败回合中的局部动作修正。新增 CLI v2.4 选取双倍动作预算内成功的 531 局，其中 251 局也满足标准预算。该子集同时保留 17,347 个标记决策和 2,023 个未标记决策。 Fast-RUA 保留 B。新增的 531 个 CLI v2.4 成功回合来自 Astra，Fast-RUA 训练资料另列为索引。这批记录未测试 Fast-RUA 策略，也未排除本体重叠。 PyRUA-Lean 的配对反馈实验有完整分母。新发布的成功样本子集无法重估该增益。
+- **MoMaInf · Preview** (momainf-preview) · 复评 2606.19419, 2608.16590, 2611.39431, 2612.03411, 2612.06252, 2612.32424, 2612.33569, 2612.33800, 2612.34891, 2612.35259, 2612.35350, skygen-latency-sweep　重新审查配套报告与论文。将跨任务能力画像、单项策略训练和改造景规则分别对照。覆盖原先相连的工作、实际改变生成器的 S/A、固定规则选题及吞吐对照。
 - **优先阅读复评** (@shortlist) · 复评 245 项研究　覆盖本轮开始时全部 245 项 S/A。按研究问题逐项对照可替代性、留出验证、负例和迁移。保留实验核查深度及历史贡献。
 
 ## 候选判断
@@ -1224,8 +1228,9 @@ Agent 构建任务、取示范、训练策略，部署后可退出控制回路�
 - 新增 · B · L3 · [RoboSimStudio](https://arxiv.org/abs/2610.18835v2)
 - 修订 · B · L3 · [OraSim](https://github.com/yunbeiz/OraSim/blob/025add4400ecd62e43cdffa57d729c11cbff2846/benchmarks/robotwin/README.md#L7-L61)
 
-### 其他资料 · 3
+### 其他资料 · 4
 
 - 新增 · 关联至 Native-RUA · [Native-RUA · LIBERO rollouts](https://huggingface.co/datasets/Good-Fellow/nativerua-9b-libero-eval-results/blob/4ed5001bbb59404ec51ec8ff6cdd121a32b9437e/results.jsonl)
 - 修订 · 关联至 PRIORA · [PRIORA · RoboColiseum II](https://github.com/EchO-NN/PRIORA/blob/cdb7b16cfbfa9fdfb2e6ed2418e9eff828197569/README.md#L26-L45)
 - 修订 · 关联至 Fast-RUA · [RUA-Scope · RoboDojo](https://huggingface.co/datasets/EricsXt/RUA-Scope-RoboDojo/blob/3efd0b38f94981c2741a9b19d2c35bc7a7204788/README.md#cli-v24-evaluation)
+- 新增 · 关联至 Project MoMaInf · [MoMaInf · Preview](https://acondaway.github.io/momainf-homepage/)

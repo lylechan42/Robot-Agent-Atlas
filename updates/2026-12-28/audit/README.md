@@ -4,6 +4,8 @@ The [field note](../holdouts.md) asks whether a gain survives when the starts us
 
 The decisions here describe the [original evidence update](https://github.com/lylechan42/Robot-Agent-Atlas/tree/26ca8cdaf54d017276ab89baca9b4e2549603c46/updates/2026-12-28). The subsequent [shortlist review](../shortlist.md) compared all 245 S and A entries on the same day. The [combined history](../reassessments.tsv) records the final priority once for each affected study. Twenty entries were in both reviews.
 
+A separate [MoMaInf review](momainf/README.md) at 21:51 UTC+8 adds the project website as supporting material and reassesses 12 studies, nine already covered on this date. The following search counts and initial decisions refer to the earlier window.
+
 ## Reading order
 
 1. **[mini-RUA](https://github.com/yunbeiz/mini-RUA/blob/4308d38eeaecfcf7f3bbceb7f07eb0f704936ca2/docs/release-results.md#L8-L76)** separates 400 development starts from 1,600 other starts per model. We found 287 gains and 147 losses for GPT-6 Astra on the latter. A single total makes the change look much smaller than the number of affected starts.
