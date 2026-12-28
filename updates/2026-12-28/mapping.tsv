@@ -1,0 +1,22 @@
+﻿intake	id	node	action	type	source
+mini-RUA	mini-rua	mini-RUA	added	paper	https://github.com/yunbeiz/mini-RUA/blob/4308d38eeaecfcf7f3bbceb7f07eb0f704936ca2/docs/release-results.md#L8-L76
+Native-RUA · LIBERO splits	native-rua-libero-splits	Native-RUA · LIBERO splits	added	paper	https://github.com/Littleor/RUA-Leaderboards/blob/5cce9f3166d46007e86b2b380c34ada27a8a3d51/data/libero/agents.json#L160-L272
+RUA-FactoryBench	rua-factorybench	RUA-FactoryBench	added	paper	https://github.com/terrense/aubo-rua-mujoco-bench/blob/fb62884ec3b365946e3bff3488eea254a16d69b0/docs/recovery.md#L9-L38
+S²Ctrl	s2ctrl	S²Ctrl	added	paper	https://github.com/Chujie-Wang/S2Ctrl/blob/6b6dfd3dffac3b6e9b29c07a3b64283a6149d94c/README.md#L32-L61
+SGR-WAM	sgr-wam	SGR-WAM	added	paper	https://github.com/AlanLiangC/SGR-WAM/blob/33152c58ebe381a123873f190c5ab420802d0e2e/docs/results.md#L69-L88
+DRUA	drua	DRUA	added	paper	https://github.com/SMU-DIGA/drua/blob/ffdc0ee4b172de23328ac4b158a2c097a1f83b56/index.html#L171-L179
+Franka RSI v7.2	franka-rsi-v72	Franka RSI v7.2	added	paper	https://github.com/rocos-sia/code-policy/blob/1f6563d1863fab3ea534a67c1d6a5b4bd5c13d97/docs/RSI_V7_2_REPORT.md#L47-L71
+DM1-Flash	dm1-flash	DM1-Flash	added	paper	https://raw.githubusercontent.com/dexmal/opendm/68804d3efef1b905d115448aad725c11e43d6dd4/docs/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf#page=16
+Telos	telos-skill-budget	Telos	added	paper	https://github.com/RezusDarsus/Telos/blob/edef57c116e12383d95abe20c9a43c17fe8ea75f/results/matched-training/REPORT.md#L3-L19
+robocoder	robocoder	robocoder	added	paper	https://github.com/jdoseph/robocoder/blob/bf34d873710789b7d140b7527abbe60ce3b8538e/README.md#L58-L67
+Chamber	chamber	Chamber	added	paper	https://github.com/tsinghua-fib-lab/chamber/blob/bd09d29ce740fedce018b80076ef706b426e251f/reports/live_model_eval.md#L39-L54
+WorldComposer	2604.15805	WorldComposer	added	paper	https://arxiv.org/abs/2604.15805v2
+LabReplica	labreplica	LabReplica	added	paper	https://github.com/ScienceOL/LabReplica/blob/76139cf976b5bc3108055dab52e70ae3abdc6d3d/README.md#L34-L51
+Real2Sim Benchmark v1	real2sim-benchmark-v1	Real2Sim Benchmark v1	added	paper	https://github.com/WGeorgezzzz/real2sim-benchmark/blob/6f851d78503581745d99e327ef26bde5cdfd6375/results/run_20261228_v1_summary.json#L1-L108
+Chem6 both20	chem6-both20	Chem6 both20	added	paper	https://github.com/LiweiCheng1203/real2sim_eval/blob/63c275d80fd54ad32f7889e8563bfc1a1b42e1ed/ade/README.md#L49-L68
+SolveSim2Real	solvesim2real	SolveSim2Real	added	paper	https://github.com/Ido-Zuk-Git/solvesim2real/blob/7f4e4b279769fe1434a96dd55038cf4131c7bffa/contributions/robocasa/open-drawer/2026-12-26-nevobiton8-r1/cases/open_drawer-R01/ruling.md#L36-L60
+RoboSimStudio	2610.18835	RoboSimStudio	added	paper	https://arxiv.org/abs/2610.18835v2
+OraSim	orasim	OraSim	revised	paper	https://github.com/yunbeiz/OraSim/blob/025add4400ecd62e43cdffa57d729c11cbff2846/benchmarks/robotwin/README.md#L7-L61
+Native-RUA · LIBERO rollouts	native-rua-libero-rollouts	Native-RUA · LIBERO rollouts	added	data	https://huggingface.co/datasets/Good-Fellow/nativerua-9b-libero-eval-results/blob/4ed5001bbb59404ec51ec8ff6cdd121a32b9437e/results.jsonl
+PRIORA · RoboColiseum II	priora-coliseum	PRIORA · RoboColiseum II	revised	data	https://github.com/EchO-NN/PRIORA/blob/cdb7b16cfbfa9fdfb2e6ed2418e9eff828197569/README.md#L26-L45
+RUA-Scope · RoboDojo	rua-scope-eval	RUA-Scope · RoboDojo	revised	data	https://huggingface.co/datasets/EricsXt/RUA-Scope-RoboDojo/blob/3efd0b38f94981c2741a9b19d2c35bc7a7204788/README.md#cli-v24-evaluation

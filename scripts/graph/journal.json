@@ -1,5 +1,44 @@
 [
   {
+    "path": "2026-12-28/holdouts",
+    "node": "mini-rua",
+    "section": "mini-RUA · DRUA · SolveSim2Real",
+    "en": [
+      "Which starts were still unseen?",
+      "Check which starts each team used to train, choose a version and test it."
+    ],
+    "zh": [
+      "哪些起点双方都没见过？",
+      "核对双方各用哪些起点训练、筛选版本和验收。"
+    ],
+    "comparison": {
+      "unit": "trials",
+      "scale": 1600,
+      "values": [
+        287,
+        147
+      ],
+      "en": {
+        "title": "GPT-6 Astra · LIBERO",
+        "caption": "The model and robot adapter were fixed. On 1,600 starts reserved during harness design, mini-RUA gained 287 successes and lost 147.",
+        "lead": "The net gain of 140 hides 434 changed outcomes.",
+        "labels": [
+          "mini-RUA only",
+          "Codex only"
+        ]
+      },
+      "zh": {
+        "title": "GPT-6 Astra · LIBERO",
+        "caption": "固定模型与机器人接口。在设计框架时留出的 1,600 个起点里，换用 mini-RUA 后新增成功 287 局，也损失了 147 局。",
+        "lead": "净增 140 局，实际有 434 局结果不同。",
+        "labels": [
+          "仅 mini-RUA 成功",
+          "仅 Codex 成功"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-27/verdict",
     "node": "pyrua-robolab-audit",
     "section": "RoboLab · VersalScope · Rehearse-4B",

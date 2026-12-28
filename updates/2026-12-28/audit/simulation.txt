@@ -1,0 +1,31 @@
+WorldComposer 50 Real scene/object 0.33 0.27
+WorldComposer 50 Sim Twin (Ours) scene/object 0.33 0.25
+WorldComposer 100 Real scene/object 0.37 0.35
+WorldComposer 50 Real + 50 Twin scene/object 0.33 0.35
+WorldComposer 50 Real + 50 DR (Lighting) scene/object 0.47 0.37
+WorldComposer 50 Real + 50 DR (Texture) scene/object 0.42 0.37
+WorldComposer 50 Real + 50 DR (Lighting + Texture) scene/object 0.48 0.40
+WorldComposer 50 Real + 50 Sim (Image Editing) scene/object 0.42 0.38
+WorldComposer 50 Real + 50 Sim (GSWorld[11]) scene/object 0.38 0.33
+WorldComposer 50 Real + 50 Sim (DISCOVERSE[16]) scene/object 0.40 0.35
+WorldComposer 50 Real + 50 Sim Cousin (Scene) scene/object 0.53 0.38
+WorldComposer 50 Real + 50 Sim Cousin (Object) scene/object 0.40 0.45
+WorldComposer 50 Real + 50 Sim Cousin (Ours) scene/object 0.55 0.48
+LabReplica asset_type {'object': 485, 'workcell': 14, 'scene': 2}
+LabReplica source_type {'online_video': 279, 'real_capture': 126, 'engineering_standard': 82, 'concept_design': 14}
+LabReplica articulated {True: 435, False: 66}
+LabReplica isaacsim_verified {True: 501}
+LabReplica DoF 3113
+Articulated real captures 90
+Real2Sim Benchmark pro2004_iris_full_1280x720_gold_v1 photo/geometry/replay/policy FAIL FAIL PASS unreported
+Real2Sim Benchmark pro2004_common15_640x360_gold_v1 photo/geometry/replay/policy FAIL FAIL PASS unreported
+Real2Sim Benchmark any2sim_baseline_a_common15_640x360_gold_v1 photo/geometry/replay/policy FAIL FAIL PARTIAL unreported
+Real2Sim Benchmark any2sim_fixed_b_common15_640x360_gold_v1 photo/geometry/replay/policy FAIL PARTIAL PARTIAL unreported
+SolveSim2Real solver_flips_middle.md 24 pairs. Changes for correction and two controls [2, 0, 0]
+SolveSim2Real solver_flips.md 48 pairs. Changes for correction and two controls [11, 0, 0]
+SolveSim2Real paired command replays 10 successes [10, 7]
+Failed seeds with opening in mm [('4', 0.0), ('5', 0.0), ('9', 313.2)]
+Seed 14 forces_as_is.json maximum opening (mm) 364.0 mean pull (N) 0.51
+Seed 14 forces_corrected.json maximum opening (mm) 0.2 mean pull (N) None
+Seed 14 forces_hand.json maximum opening (mm) 358.6 mean pull (N) 0.54
+Seed 14 forces_hand_and_demo.json maximum opening (mm) 357.8 mean pull (N) 15.14

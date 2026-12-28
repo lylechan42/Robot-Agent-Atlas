@@ -1,0 +1,18 @@
+Telos. Training pairs 46
+lifelong 99 of 460
+masked 89 of 460
+primitive 173 of 460
+discovery vs primitive pp -16.1 pairs ahead/tied/behind 11 7 28
+discovery vs masked pp 2.2 pairs ahead/tied/behind 10 29 7
+learners calling options 25
+lifelong mean updates 1415.9
+primitive mean updates 2133
+robocoder. Public development archive 10 rows across 10 agent/task pairs
+Current index entries 0
+Verification flag False
+Chamber. Blender builds
+blender-bracket-build deepseek-v4.1-flash checks 7 below threshold []
+blender-bracket-build gpt-6-astra checks 7 below threshold []
+blender-scene-stack deepseek-v4.1-flash checks 9 below threshold ['dims_score']
+blender-scene-stack gpt-6-astra checks 9 below threshold []
+Same concurrency. Harness wall seconds 463.36 31.036 ratio 14.93

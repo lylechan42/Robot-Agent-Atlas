@@ -8,6 +8,7 @@ The [24 December evaluation audit](2026-12-24/audit/harness/README.md) explains 
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 28 Dec 2026 | [Which starts were still unseen?](2026-12-28/holdouts.md) | [哪些起点双方都没见过？](2026-12-28/holdouts-zh.md) |
 | 27 Dec 2026 | [When does a perfect score mean success?](2026-12-27/verdict.md) | [拿了满分，机器人就完成任务了吗？](2026-12-27/verdict-zh.md) |
 | 26 Dec 2026 | [Which simulations actually trained the agent?](2026-12-26/mixture.md) | [哪些仿真任务真正参与了训练？](2026-12-26/mixture-zh.md) |
 | 25 Dec 2026 | [Can a policy follow an agent’s next instruction?](2026-12-25/callable.md) | [Agent 说下一步怎么做，策略会听吗？](2026-12-25/callable-zh.md) |

@@ -1,0 +1,23 @@
+model, block, mini wins, default wins, mini only, default only
+GPT-6 Astra 400 277 259 60 42
+GPT-6 Astra 1600 1153 1013 287 147
+GPT-6.2 Astra 400 305 311 40 46
+GPT-6.2 Astra 1600 1279 1250 186 157
+Opus 5.5 400 207 175 77 45
+Opus 5.5 1600 772 674 310 212
+Opus 5.6 400 376 377 13 14
+Opus 5.6 1600 1495 1487 60 52
+Native-RUA ends [('step_limit', 105), ('success', 1895)]
+native, pyrua, native only, pyrua only 1895 1796 183 84
+0 9 400 376 359 35 18
+10 45 1440 1369 1292 135 58
+46 49 160 150 145 13 8
+40 49 400 384 361 36 13
+Retrospective wall limit. Counts are completed runs and tasks ahead, out of 2000 and 40.
+60 Astra 1138 35 Opus 522 0
+90 Astra 1350 28 Opus 1077 9
+120 Astra 1441 19 Opus 1349 16
+inf Astra 1584 3 Opus 1871 27
+PRIORA successes, failures with credit, failures at full credit 230 238 4
+Episodes vs dimensions 55.89 57.12
+Repeated starts, prior failure, now successful 22 5 1

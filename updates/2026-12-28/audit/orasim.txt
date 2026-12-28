@@ -1,0 +1,8 @@
+demo_clean 100 distinct seeds per task, matching 20-entry prefixes 50 of 50
+Mean of rounded task rates (%) 54.432
+demo_randomized 100 distinct seeds per task, matching 20-entry prefixes 50 of 50
+Mean of rounded task rates (%) 54.306
+Rounded-task grand mean (%) 54.369
+Randomized higher/equal/lower task counts 23 2 25
+1034 possible pooled success count range 565 567 compatible with printed headline if pooled [567]
+2256 possible pooled success count range 1218 1233 compatible with printed headline if pooled [1227, 1228]

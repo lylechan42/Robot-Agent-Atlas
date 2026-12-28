@@ -18,7 +18,7 @@ python3 scripts/clustering/recompute.py --out candidate.json
 
 Only papers enter Leiden clustering. Text neighbors contribute 55% of the weight, direct citations 25% and shared references 20%. Bibliographic coupling requires at least two common references within the collection. The layout uses weighted links. Additional sources are positioned afterward. Ratings, tags and community names play no part in clustering.
 
-The 27 December 2026 snapshot has 849 studies, 280 resources and 3,060 display edges. At resolution 1, 29 of 32 runs produced eight groups and three produced nine. Seed 17 yielded the highest modularity (0.39760449) and eight groups. The demonstration community now contains 42 studies. Its composition is sensitive to the choice of papers. Stability measures how often a paper joins the group with the greatest overlap with its reference community across those runs.
+The 28 December 2026 snapshot has 866 studies, 281 resources and 3,121 display edges. At resolution 1, 26 of 32 runs produced eight groups and six produced nine. Seed 4 yielded the highest modularity (0.39904701) and eight groups. The demonstration community now contains 43 studies. Its composition is sensitive to the choice of papers. Stability measures how often a paper joins the group with the greatest overlap with its reference community across those runs.
 
 ## Encode changed text
 

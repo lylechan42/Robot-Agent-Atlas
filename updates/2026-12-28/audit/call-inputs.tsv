@@ -1,0 +1,7 @@
+script	input_name	sha256	url
+calls.py	S2Ctrl-README.md	9968d50a4861feb3f075b2dce34af205ae568df6794c6dd1c0c445ecbb3aaac7	https://raw.githubusercontent.com/Chujie-Wang/S2Ctrl/6b6dfd3dffac3b6e9b29c07a3b64283a6149d94c/README.md
+calls.py	aubo-rua-mujoco-bench-docs_paired-results_recovery-cells.csv	a5230a029416bf0777a88d3ec3324a9dc0290e6dd0b7f030c6a52d9db9267360	https://raw.githubusercontent.com/terrense/aubo-rua-mujoco-bench/fb62884ec3b365946e3bff3488eea254a16d69b0/docs/paired-results/recovery-cells.csv
+calls.py	aubo-rua-mujoco-bench-benchmark_release_stage3_cases.csv	52de15b3de9ba3f04d76a573ef93a84c8769f2a0fa4b2ec7c65a946840ead206	https://raw.githubusercontent.com/terrense/aubo-rua-mujoco-bench/fb62884ec3b365946e3bff3488eea254a16d69b0/benchmark_release/stage3/cases.csv
+calls.py	SGR-WAM-results_guarded.json	f08ab96e9a03693d163c004d13d6081263bb40f9811ac40b0d8734fd4939aa02	https://raw.githubusercontent.com/AlanLiangC/SGR-WAM/33152c58ebe381a123873f190c5ab420802d0e2e/results/guarded.json
+calls.py	aubo-rua-mujoco-bench-docs_paired-results_recovery.json	aaa04548864a573abaa37473db98cb5b33d1dbc65982afe5fd9cffa5dc76079c	https://raw.githubusercontent.com/terrense/aubo-rua-mujoco-bench/fb62884ec3b365946e3bff3488eea254a16d69b0/docs/paired-results/recovery.json
+calls.py	drua-data.json	f62ecb246e9e5b9addf49a8081130144820b857b42242bf041e1369ee262ebf0	https://raw.githubusercontent.com/SMU-DIGA/drua/ffdc0ee4b172de23328ac4b158a2c097a1f83b56/data.json

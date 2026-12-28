@@ -1,0 +1,33 @@
+RUA-FactoryBench scripted unique starts, passes 2400 2400
+Distinct conditions 36
+Paired baseline and new Counter({('False', 'False'): 20, ('True', 'True'): 13, ('True', 'False'): 2, ('False', 'True'): 1})
+Changed cells Counter({'jam': 3})
+Credited jam stop Counter({'default': 4, 'agent': 1})
+Restart proposed, beneficial, selected action Counter({(True, True, 'wait'): 8, (False, False, 'wait'): 4})
+One-step starts by input Counter({'both': 2})
+S²Ctrl table only, groups, direct, steered, intervened gains and losses, other net 5 6771 7031 330 85 15
+SGR-WAM probe groups, paired 36 24
+full ever and final 9 8
+ungated ever and final 9 9
+chunk ever and final 0 0
+Held out False success count and trials 0 15
+Held out True success count and trials 0 3
+DRUA RoboCasa, generation and acceptance 0 True
+atomic_unseen 20 nonzero 8 mean 14.0
+composite_unseen 16 nonzero 0 mean 0.0
+DRUA RoboCasa, generation and acceptance 1 True
+atomic_unseen 20 nonzero 9 mean 18.0
+composite_unseen 16 nonzero 0 mean 0.0
+DRUA RoboCasa, generation and acceptance 2 True
+atomic_unseen 20 nonzero 9 mean 19.0
+composite_unseen 16 nonzero 0 mean 0.0
+DRUA RoboCasa, generation and acceptance 3 True
+atomic_unseen 20 nonzero 7 mean 16.0
+composite_unseen 16 nonzero 1 mean 1.25
+DRUA RoboCasa, generation and acceptance 4 True
+atomic_unseen 20 nonzero 10 mean 19.0
+composite_unseen 16 nonzero 2 mean 2.5
+DRUA RoboCasa, generation and acceptance 5 True
+atomic_unseen 20 nonzero 11 mean 24.0
+composite_unseen 16 nonzero 3 mean 5.0
+Retest aggregate only {'episodes': 20, 'sets': {'atomic_unseen': {'first': 12.0, 'last': 26.3, 'gain': 14.3, 'ci': [5.3, 25.2]}, 'composite_unseen': {'first': 0.6, 'last': 3.1, 'gain': 2.5, 'ci': [0.3, 5.0]}}}

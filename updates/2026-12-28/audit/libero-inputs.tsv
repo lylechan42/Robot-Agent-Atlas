@@ -1,0 +1,6 @@
+﻿source	file	url	sha256
+mini	mini-RUA_results_release_setting_episodes.csv	https://github.com/yunbeiz/mini-RUA/blob/4308d38eeaecfcf7f3bbceb7f07eb0f704936ca2/results/release_setting_episodes.csv	2971d1b9dec3a6064a74ddb7979b080a65c7705387bbecf61a488948c0d7a7e5
+rollouts	nativerua-9b-libero-eval-results_results.jsonl	https://huggingface.co/datasets/Good-Fellow/nativerua-9b-libero-eval-results/blob/4ed5001bbb59404ec51ec8ff6cdd121a32b9437e/results.jsonl	9ee283b55046d1294941ef7a9d4bdb10e9e03d82c13b20daba46206d0cf1b539
+native	RUA-Leaderboards_data_libero_results_nativerua-9b.csv	https://github.com/Littleor/RUA-Leaderboards/blob/5cce9f3166d46007e86b2b380c34ada27a8a3d51/data/libero/results/nativerua-9b.csv	5594d46e01a654b0ce13538e0140de834942f1358abe67cf71eabcb7cda6dc7a
+pyrua	RUA-Leaderboards_data_libero_results_pyrua-coder-1-0.csv	https://github.com/Littleor/RUA-Leaderboards/blob/5cce9f3166d46007e86b2b380c34ada27a8a3d51/data/libero/results/pyrua-coder-1-0.csv	67be975883277f5e11d975c05a6164dfe553abd6f1e2848a3402e606602cbd45
+priora	PRIORA_website_robocoliseum_results.csv	https://github.com/EchO-NN/PRIORA/blob/cdb7b16cfbfa9fdfb2e6ed2418e9eff828197569/website/robocoliseum/results.csv	3518e000f8cad3bafabb5e13704eef8f63a88a3107f347a6f42184e45eccfdba

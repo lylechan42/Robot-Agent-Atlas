@@ -1,0 +1,646 @@
+﻿repo	scope	status	atlas
+https://github.com/0xNyk/awesome-hermes-agent	q12	discovery only	-
+https://github.com/0xtigerclaw/skydive-alternatives	q18	discovery only	-
+https://github.com/ACosmicCake/ai-news	q3	discovery only	-
+https://github.com/AI-in-Transportation-Lab/awesome-mechanistic-interpretability	q21	discovery only	-
+https://github.com/AI-in-Transportation-Lab/awesome-pinns	q6	discovery only	-
+https://github.com/AI-in-Transportation-Lab/awesome-sdg-rad	q16	discovery only	-
+https://github.com/AIGeeksGroup/JevBot	q0 q1	discovery only	-
+https://github.com/AMwhisper/cerebel	q19	discovery only	-
+https://github.com/Aceop-001/lilis-kitchen	q3 q6	discovery only	-
+https://github.com/Aditharavind/ai-intel-hub	q0 q1 q10 q16 q18	discovery only	-
+https://github.com/AlDracuX/awesome-stars	q19	discovery only	-
+https://github.com/AlanLiangC/SGR-WAM	q2	linked with intake	sgr-wam
+https://github.com/Amaldeep98/Terminus	q8	discovery only	-
+https://github.com/Amrithasuresh/awesome-index	q0 q1 q18	discovery only	-
+https://github.com/AnEntrypoint/awesome-github	q12 q19 q3	discovery only	-
+https://github.com/AppitStudio/awesome-jev	q3	discovery only	-
+https://github.com/Ashwin312007/Essential_Skill	q12	discovery only	-
+https://github.com/AsterdockSpace/AsterLab	q19	discovery only	-
+https://github.com/Atreidex/synthetic-creative-ai	q6	discovery only	-
+https://github.com/AzureRossi/Awesome-Code-World-Model	q6	discovery only	-
+https://github.com/BaiShuanghao/my_arXiv_daily	q0 q1 q12 q18 q2 q21 q6 q7	discovery only	-
+https://github.com/Bala-la-la/autonomous-driving-robotics-daily	q0 q1 q10 q16 q18	discovery only	-
+https://github.com/Blake-Jiang/ad-arxiv-daily	q21 q6 q7	discovery only	-
+https://github.com/Bob-Jiao/Awesome-RUA	q0 q1 q10 q14 q2 q5	discovery only	-
+https://github.com/BrenchCC/Awesome-LLM-Research-Collections	q19 q21	discovery only	-
+https://github.com/CIAM-Group/awesome-llm4aad	q12	discovery only	-
+https://github.com/CSI-PHY/csi-rob.github.io	q2	discovery only	-
+https://github.com/ChrisJR035/Talos-O-Architecture	q15	discovery only	-
+https://github.com/ChrisVip001/Jeeves	q11	discovery only	-
+https://github.com/ChrisWiegman/kana-hugo-theme	q12	discovery only	-
+https://github.com/Claire1217/benchmark-radar	q7	discovery only	-
+https://github.com/CoderLuii/HolyClaude	q12	discovery only	-
+https://github.com/Correia-jpv/fucking-awesome-mac	q3	discovery only	-
+https://github.com/Correia-jpv/fucking-awesome-machine-learning	q9	discovery only	-
+https://github.com/Correia-jpv/fucking-open-source-ios-apps	q3	discovery only	-
+https://github.com/CrepuscularIRIS/Embodied-Harness-Daily	q15 q19	discovery only	-
+https://github.com/CrepuscularIRIS/HarnessRSI-Daily	q16 q19 q2	discovery only	-
+https://github.com/DAGroup-PKU/ResearchBoost-Agent	q16	discovery only	-
+https://github.com/DIPTE/awesome-stars	q19 q21	discovery only	-
+https://github.com/DSXiangLi/DecryptPrompt	q7	discovery only	-
+https://github.com/DamianAcri/housekeeping-sim	q11 q13	discovery only	-
+https://github.com/DereC4/internships-and-newgrad	q8	discovery only	-
+https://github.com/Dicklesworthstone/agentic_coding_flywheel_setup	q8	discovery only	-
+https://github.com/Dicklesworthstone/beads_viewer	q8	discovery only	-
+https://github.com/Dmmm1997/awesome-multimodal-perception	q3	discovery only	-
+https://github.com/DoHeyYeah/arXiV-favor	q0 q1 q12 q16 q18 q2 q21 q6 q7	discovery only	-
+https://github.com/DoraemonXia/ai-research-papers	q12 q21	discovery only	-
+https://github.com/Dowon-Study/recovering-latent-capability-in-frozen-vision-language-action-policies-via-test-time-verification	q17	discovery only	-
+https://github.com/E5prit/e5prit.github.io	q0 q1	discovery only	-
+https://github.com/EasonAI-5589/paper-reading	q0 q1 q16 q18 q2	discovery only	-
+https://github.com/EchO-NN/PRIORA	q2	linked with intake	priora-coliseum
+https://github.com/Ed1sonChen/DailyArxiv	q0 q1 q10 q12 q16 q18 q19 q2 q20 q21 q6	discovery only	-
+https://github.com/Embodied-First-Exam/embodied-agent-olympics-web	q15	discovery only	-
+https://github.com/Emeraldstarr/Stars	q3	discovery only	-
+https://github.com/Emjumaev/FAANG-2027-Internships-Tracker	q7	discovery only	-
+https://github.com/EverMind-AI/EverOS	q8	discovery only	-
+https://github.com/EvoMap/awesome-agent-evolution	q7	discovery only	-
+https://github.com/ExcitedButter/String	q11 q13	discovery only	-
+https://github.com/FOUNDUPS/Foundups-Agent	q7	discovery only	-
+https://github.com/FarjadAkbar/seo-agent	q12	discovery only	-
+https://github.com/FrontierMiningAI/ai-benchmarks	q16 q2 q6	discovery only	-
+https://github.com/Fucheng1245/RSI-Observatory	q0 q1	discovery only	-
+https://github.com/FunnymeowwooV0/star-observatory	q8	discovery only	-
+https://github.com/GHLists/new-huggingface-models	q16	discovery only	-
+https://github.com/GONGSHUKAI/Vis4Und	q0 q1 q20	discovery only	-
+https://github.com/GoEnhanceAI/awesome-gpt-6.3-astra-videos	q18	discovery only	-
+https://github.com/Gracker/awesome-ai-field-notes	q0 q1 q10 q18	discovery only	-
+https://github.com/GuYu-001/ccg-ros2-workflow	q12	discovery only	-
+https://github.com/H190K/agent-skills-hub	q8	discovery only	-
+https://github.com/HA2345567/awesome-autonomus-ai-agents	q0 q1 q16 q18 q19 q21	discovery only	-
+https://github.com/Haizhilingyu/awesome-ai-games	q8	discovery only	-
+https://github.com/HamedMP/awesome-skydive	q3	discovery only	-
+https://github.com/Haonan-Ge/Haonan-Ge	q0 q1	discovery only	-
+https://github.com/Harch1022/VLM-Augmented-Pedestrian-Aware-Navigation-for-Embodied-Agents	q15	discovery only	-
+https://github.com/Harvester-dev38/ai-subscription-prices-and-elo	q3	discovery only	-
+https://github.com/HaveFun83/awesome-stars	q3 q8	discovery only	-
+https://github.com/Hebbian-Robotics/rua	q0 q1 q12 q5	URL in prior graph	-
+https://github.com/Hhankyangg/roboflow-icl-eval	q16 q2	discovery only	-
+https://github.com/Holosemantix/wmLLM	q16	discovery only	-
+https://github.com/HyperbolicCurve/Awesome-World-Action-Model	q6	discovery only	-
+https://github.com/IEEEAtCornell/2026-ECE-Internships	q9	discovery only	-
+https://github.com/IHUI-INF-AI/IHUI-AI	q3	discovery only	-
+https://github.com/IndieMinimalist/awesome-stars	q8	discovery only	-
+https://github.com/JCHENG-Robotics/jcheng-research	q18 q2	discovery only	-
+https://github.com/JatinyKatyal/aaron-marketing-skills	q18	discovery only	-
+https://github.com/JerryPlain/RecoveryLadder	q0 q1	discovery only	-
+https://github.com/Jianqiuer/Awesome6DPoseEstimation	q21 q6	discovery only	-
+https://github.com/Johnx69/PaperFlow	q0 q1 q10 q18 q6	discovery only	-
+https://github.com/KABBOUCHI/starred	q8	discovery only	-
+https://github.com/KaiCobra/AI_Daily	q16	discovery only	-
+https://github.com/KaiWU5/Awesome-AI4AI	q7	discovery only	-
+https://github.com/Kinin-Code-Offical/robotwin-studio	q16	discovery only	-
+https://github.com/Kismeu/EmbodiQ	q17	discovery only	-
+https://github.com/LambdaHumanoid/Awesome-RUA	q0 q1 q12 q18 q19 q2 q4 q5 q7	discovery only	-
+https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics	q0 q1 q16 q18 q2 q3	discovery only	-
+https://github.com/LambdaTest/embody	q15	discovery only	-
+https://github.com/Lee7417/intact-zero-technical-comment	q21	discovery only	-
+https://github.com/LeowayZC/RUA	q13 q14 q18 q5	discovery only	-
+https://github.com/Logos-Robotics/OpenR2S	q6	discovery only	-
+https://github.com/LovaHuguel/Khala-Orchestrator-Core	q7	discovery only	-
+https://github.com/LvanWissen/starred	q9	discovery only	-
+https://github.com/MINT-SJTU/RoboScope-Kit	q16 q18 q2	URL in prior graph	-
+https://github.com/MXITeam/awesome-embodied-benchmarks	q16 q2 q6	discovery only	-
+https://github.com/ManUtopiK/awesome-stars	q3	discovery only	-
+https://github.com/Manda-Robotics/rung	q2	discovery only	-
+https://github.com/ManifoldTechLtd/MT-Real2Sim-Tutorial	q18	discovery only	-
+https://github.com/Manina-AI/manina	q3	discovery only	-
+https://github.com/MassLab-SII/WorldAAKit	q16 q2	discovery only	-
+https://github.com/Mirage415/COM	q17	discovery only	-
+https://github.com/Morrison-Lab/ai-config	q8	discovery only	-
+https://github.com/MrJev/awesome-jev	q12	discovery only	-
+https://github.com/Mrkkew/Awesome-Loop-Transformers	q16 q7	discovery only	-
+https://github.com/MuGuang-L/DualMode-SPF	q0 q1 q18	discovery only	-
+https://github.com/NY1024/AgentSafety-Papers	q0 q1 q10 q18 q19 q21 q7	discovery only	-
+https://github.com/Nbg-Austin/ai-tools-zh	q16	discovery only	-
+https://github.com/Neetx/ai-research-radar	q7	discovery only	-
+https://github.com/Nommie00/Awesome-Safe-Embodied-AI	q16 q2	discovery only	-
+https://github.com/NutCodeLaw/cyber-paparazzi	q3	discovery only	-
+https://github.com/OWD-AI/awesome-open-world-discovery	q0 q1 q18 q19 q21 q6	discovery only	-
+https://github.com/OceanGPT/OceanGym	q15 q21	discovery only	-
+https://github.com/Omrigotlieb/awesome-jev	q0 q1 q19	discovery only	-
+https://github.com/Open-WP-Club/agentready-wp	q12	discovery only	-
+https://github.com/Open-X-Humanoid/pelican-unify-2.0-policy	q2	discovery only	-
+https://github.com/OpenIPC/rda-wlan	q9	discovery only	-
+https://github.com/OpenMOSS/OpenETA	q16 q2 q20 q8	URL in prior graph	-
+https://github.com/OpenMOSS/OpenETA-RL	q0 q1 q14 q15 q16 q18 q2 q20	URL in prior graph	-
+https://github.com/OpenRSI-Foundation/OpenRSI-Robotics-Dashboard	q18	discovery only	-
+https://github.com/OpenWAM-Official/OpenWAM	q16 q2	discovery only	-
+https://github.com/Outofearth/my-stared-list	q19 q3	discovery only	-
+https://github.com/PKTH-Jx/srdl-sentinel	q15	discovery only	-
+https://github.com/PRIV-Creation/Awesome-Controllable-T2I-Diffusion-Models	q18	discovery only	-
+https://github.com/Papa-Panda/deep-reads	q3	discovery only	-
+https://github.com/PhyAgentOS/PhyAgentOS-core	q16 q2 q7	URL in prior graph	-
+https://github.com/Punyajain-cmd/robodojo-embodied-ipi-bench	q2	discovery only	-
+https://github.com/Punyajain-cmd/robolang-vla-manipulation	q17	discovery only	-
+https://github.com/QLL-CCDD/auto-research	q2	discovery only	-
+https://github.com/QiNematics/so101-agent-harness	q13	discovery only	-
+https://github.com/QianYuan1437/RUA-Atlas	q0 q1 q10 q4 q5	discovery only	-
+https://github.com/Quchaosheng/Quchaosheng	q0 q1	discovery only	-
+https://github.com/Quchaosheng/det-embodied-rt	q0 q1 q18	discovery only	-
+https://github.com/Quchaosheng/embodied-agent-runtime	q15	discovery only	-
+https://github.com/Quchaosheng/workbench-mobile-home-robot	q0 q1	discovery only	-
+https://github.com/Quriosity-agent/articles	q3 q6 q7	discovery only	-
+https://github.com/RJ-14/chute	q3	discovery only	-
+https://github.com/RLCL-EIT/robotics_arxiv_daily	q0 q1 q10 q12 q18 q2 q21 q6 q7 q8	discovery only	-
+https://github.com/RLinf/RLinf-Hub	q16	discovery only	-
+https://github.com/RLinf/RPent	q0 q1 q16 q2	URL in prior graph	-
+https://github.com/RLinf/RUABench	q0 q1 q18 q2	URL in prior graph	-
+https://github.com/RUC-NLPIR/FlashRSI	q7	discovery only	-
+https://github.com/RainbowNebula/robot-paper-daily	q0 q1 q10 q18 q6	discovery only	-
+https://github.com/RealtimeAgents/awesome-skydive-agents	q0 q1 q18 q3	discovery only	-
+https://github.com/RehearseBot/rehearsebot.github.io	q2	discovery only	-
+https://github.com/RezusDarsus/Telos	q12	linked with intake	telos-skill-budget
+https://github.com/RoboAgentLab/awesome-agentic-robotics	q0 q1 q18	URL in prior graph	-
+https://github.com/RoboDojo-Benchmark/RoboDojo	q2	URL in prior graph	-
+https://github.com/RowanSu/MultimodalAIHot-Hub	q3	discovery only	-
+https://github.com/Rtwotwo/Awesome-Autonomous-Driving-Research	q16 q21 q6 q7	discovery only	-
+https://github.com/Rtwotwo/Awesome-Physical-Embodied-Research	q0 q1 q12 q16 q18 q19 q2 q21 q3 q6 q7	discovery only	-
+https://github.com/Rtwotwo/CoAI	q3	discovery only	-
+https://github.com/RueClaw/public-data	q12 q19	discovery only	-
+https://github.com/RwandanMtGorilla/github-trending	q3 q7	discovery only	-
+https://github.com/S1inetzz/RIVE	q2	discovery only	-
+https://github.com/SII-LiuLab/Demo2Eval	q14	URL in prior graph	-
+https://github.com/SMU-DIGA/drua	q0 q1 q2	linked with intake	drua
+https://github.com/Sagargupta16/awesome-mcp-servers	q3	discovery only	-
+https://github.com/Sagargupta16/awesome-skills	q19	discovery only	-
+https://github.com/SagnikMitra023/cnc-agentic-prototype	q11	discovery only	-
+https://github.com/SajjadPSavoji/awesome-system-1-decision-models	q0 q1	discovery only	-
+https://github.com/SajjadPSavoji/awesome-system-one-models	q0 q1	discovery only	-
+https://github.com/SajjadPSavoji/awesome-weight-space-programming	q16 q19	discovery only	-
+https://github.com/SajjadPSavoji/awesome-wsp	q16 q19	discovery only	-
+https://github.com/Samrudh2006/Brahma	q7	discovery only	-
+https://github.com/SanGibb/Reading-List	q18 q6	discovery only	-
+https://github.com/Satyampatil513/jobsearch	q18	discovery only	-
+https://github.com/Shyamnair488/shyamnair488	q3	discovery only	-
+https://github.com/SinuxLee/awesome-stars	q8	discovery only	-
+https://github.com/Soorya2201/longspur-scraper	q6	discovery only	-
+https://github.com/SpikingChen/SNN-Daily-Arxiv	q7	discovery only	-
+https://github.com/StoneStar-Aiknow/IB_Robot	q2	discovery only	-
+https://github.com/StrayDragon/awesome-stars	q19	discovery only	-
+https://github.com/SynCareer/Summer-AI-Internships	q8	discovery only	-
+https://github.com/THEROCKSSS/awesome-jev	q0 q1 q18 q19	discovery only	-
+https://github.com/Tar-ive/ML_Newgrad_2027	q7	discovery only	-
+https://github.com/Tavish9/awesome-daily-AI-arxiv	q2 q21	discovery only	-
+https://github.com/Technetium1/stars	q3	discovery only	-
+https://github.com/TeleAI-UAGI/Awesome-Agent-Memory	q7	discovery only	-
+https://github.com/Teutades/Teutades	q3	discovery only	-
+https://github.com/TheoXiong7/Summer-2027-SWE-Internships	q6	discovery only	-
+https://github.com/Thomashighbaugh/stars	q3 q8	discovery only	-
+https://github.com/Tianjoker/awesome-latent-action-world-models	q0 q1 q18 q6	discovery only	-
+https://github.com/TinishBuilds/instagram-saved-repos	q19	discovery only	-
+https://github.com/Tobi-De/starred-list	q8	discovery only	-
+https://github.com/Tommy-Bie/Awesome-Video-Code-World-Models	q6 q7 q8	discovery only	-
+https://github.com/TrakkerHQ/freshman-cs-jobs	q18	discovery only	-
+https://github.com/TrakkerHQ/sophomore-cs-jobs	q18	discovery only	-
+https://github.com/Vic563/AI-Toolbox	q3	discovery only	-
+https://github.com/VoltAgent/claude-code-skills	q19	discovery only	-
+https://github.com/WRLDInc/DesignSystem	q12	discovery only	-
+https://github.com/WazzimaGiygg/Biblioteca-Cient-fica---WazzimaGiygg-Acad-mico	q9	discovery only	-
+https://github.com/Wellux/awesome-agent-engineering	q19	discovery only	-
+https://github.com/Wellux/awesome-agent-skills	q12	discovery only	-
+https://github.com/Wellux/awesome-ai-at-work	q19	discovery only	-
+https://github.com/Wellux/awesome-ai-models	q19	discovery only	-
+https://github.com/WingEdge777/daily-papers	q0 q1 q18 q21	discovery only	-
+https://github.com/Wutronics/vla-paper-watch	q0 q1 q10 q16 q18 q7	discovery only	-
+https://github.com/XPolicyLab/XPolicyLab	q16 q2	URL in prior graph	-
+https://github.com/Xingkai98/llm-radar	q16 q2	discovery only	-
+https://github.com/XueruiSu/Reproduce-DeepSeek-R1-Survey	q0 q1 q10 q18 q19 q21 q7	discovery only	-
+https://github.com/YanjieZe/awesome-agentic-robotics	q0 q1 q10 q12 q18 q2 q21 q4 q6	discovery only	-
+https://github.com/YichengDraw/RUA	q18	discovery only	-
+https://github.com/YuZhaoshu/Efficient-VLAs-Survey	q16 q6	discovery only	-
+https://github.com/Yug-dev0/Recursive-Self-Improvement-AI4AI	q19	discovery only	-
+https://github.com/Yuxiang-Ma/Awesome-Tactile-Hands	q2	discovery only	-
+https://github.com/ZengXiangHuang/ZengXiangHuang	q21	discovery only	-
+https://github.com/Zhang-Ziyong/paper_update	q0 q1 q10 q16 q18 q2 q6	discovery only	-
+https://github.com/ZhihaoPENG-CityU/Awesome-Self-Evolving-AI-for-Agentic-Healthcare	q12 q19	discovery only	-
+https://github.com/ZhuYingJessica/cv-daily	q21 q6	discovery only	-
+https://github.com/Zijian-Ni/awesome-ai-agents-2026	q16 q19 q7	discovery only	-
+https://github.com/ZitongBo/awesome-agentic-robot-self-improvement	q0 q1 q12 q16 q18 q19 q2 q20 q21 q6	discovery only	-
+https://github.com/abeperl/awesome-stars	q12 q3	discovery only	-
+https://github.com/aelfa/awesome-stars	q8	discovery only	-
+https://github.com/agentdynarq/ai-radar	q0 q1 q10	discovery only	-
+https://github.com/agentskillexchange/skills	q8	discovery only	-
+https://github.com/ahmadvahidi/toolbox	q19	discovery only	-
+https://github.com/ai-boost/awesome-a2a	q12	discovery only	-
+https://github.com/ai-boost/awesome-prompts	q16	discovery only	-
+https://github.com/ai4s-research/awesome-vision-language-action	q0 q1 q16 q2	discovery only	-
+https://github.com/aiknowledgebysk/aiknowledgebysk	q3	discovery only	-
+https://github.com/akadirsanli/ai-trend-radar	q3	discovery only	-
+https://github.com/alaliqing/AlphaAD	q21 q7	discovery only	-
+https://github.com/albertlieyingadrian/steerlab	q8	discovery only	-
+https://github.com/alexzeitgeist/starred	q8	discovery only	-
+https://github.com/alibowbow/ainew	q2	discovery only	-
+https://github.com/altarry-prog/ai-core-tech	q10	discovery only	-
+https://github.com/altryne/wake-dive	q3	discovery only	-
+https://github.com/anaynayak/awesome-stars	q8	discovery only	-
+https://github.com/andrew/ultimate-awesome	q19 q7	discovery only	-
+https://github.com/andrewmcodes/awesome-stars	q12 q19	discovery only	-
+https://github.com/aneasystone/github-trending	q12	discovery only	-
+https://github.com/ang3lo-azevedo/my-awesome-stars	q8	discovery only	-
+https://github.com/angristan/awesome-stars	q8	discovery only	-
+https://github.com/aniketkolse/FreeStack	q12	discovery only	-
+https://github.com/anomixer/openclaw-news	q12 q21 q3 q7	discovery only	-
+https://github.com/apmantza/pi-lens	q8	discovery only	-
+https://github.com/appwiz/starred	q8	discovery only	-
+https://github.com/aprameyak/shabajoba	q9	discovery only	-
+https://github.com/arenagroove/awesome-creative-dev-tools	q12	discovery only	-
+https://github.com/au-han17/RoboSensei	q2	discovery only	-
+https://github.com/awesome-gptX/awesome-gpt	q8	discovery only	-
+https://github.com/awesomeopen/awesome-open	q8	discovery only	-
+https://github.com/az9713/ai-deep-dives	q3	discovery only	-
+https://github.com/aziis98/stellarium	q3 q8	discovery only	-
+https://github.com/azyrmn1-star/ruang-robot-xauusd	q5	discovery only	-
+https://github.com/baiyu858/X-ICLBench	q2	discovery only	-
+https://github.com/bansky-cl/low-resource-generation-arxiv-daily-paper	q6	discovery only	-
+https://github.com/bcTiann/tron2-gui	q2	discovery only	-
+https://github.com/beeb1e/recruiting-tracker	q6	discovery only	-
+https://github.com/berenddeboer/ready-for-agent	q8	discovery only	-
+https://github.com/bhza/bhza	q7	discovery only	-
+https://github.com/biTQ-m/awesome-antigravity-plugins	q19	discovery only	-
+https://github.com/billy-enrizky/openbrowser-ai	q12	discovery only	-
+https://github.com/blkdevcon/awesome-starz	q8	discovery only	-
+https://github.com/boss-server-ops/OmniRUA-Page	q0 q1	discovery only	-
+https://github.com/boyoyon/links2papers	q0 q1	discovery only	-
+https://github.com/brajendrak00068/agentic-ai-video-production	q12	discovery only	-
+https://github.com/breeze028/embodied-ai-and-world-models-news	q10	discovery only	-
+https://github.com/brianonbased-dev/HoloScript	q7	discovery only	-
+https://github.com/brianzhibo-design/RealWorldClaw	q3	URL in prior graph	-
+https://github.com/bulletphysics/metamorphysics	q6	discovery only	-
+https://github.com/buttercannfly/awesome-games	q8	discovery only	-
+https://github.com/byst4nder/starList	q19	discovery only	-
+https://github.com/cabbageland/cabbageclaw_paper_daily	q6	discovery only	-
+https://github.com/cakerdsp/geometry-vision-daily	q16 q21 q6	discovery only	-
+https://github.com/castlewuwu/ai-dailyreport	q3	discovery only	-
+https://github.com/ccamel/awesome-ccamel	q19	discovery only	-
+https://github.com/cddeluca/canada-startup-jobs	q6	discovery only	-
+https://github.com/chang-xinhai/Awesome-Dexterous-Manipulation	q0 q1 q16 q18 q21 q6 q7	discovery only	-
+https://github.com/chang-xinhai/Awesome-Ego-Robotics	q21 q6 q7	discovery only	-
+https://github.com/chang-xinhai/Awesome-Embodied-3DV	q21 q6 q7	discovery only	-
+https://github.com/chang-xinhai/Awesome-RGBDT-Manipulation	q0 q1 q10 q12 q16 q18 q2 q20 q4 q6 q7	discovery only	-
+https://github.com/chang-xinhai/Awesome-Robot-Data-Engine	q0 q1 q12 q16 q18 q19 q2 q21 q6 q7	discovery only	-
+https://github.com/chang-xinhai/Awesome-UMI	q16 q2 q6	discovery only	-
+https://github.com/chengwang96/Awesome-World-Models-for-Healthcare	q21	discovery only	-
+https://github.com/chenyuting3077/robot-perception-survey	q6	discovery only	-
+https://github.com/chloemflowers/awesome-claude-fable-5-2-game	q2	discovery only	-
+https://github.com/chucunhong/nlp-foundation-course-vibe	q7	discovery only	-
+https://github.com/clmoro/awesome-robotics-genai-reinforcement-learning-integration	q9	discovery only	-
+https://github.com/cold-young/robotics_paper_daily	q0 q1 q10 q18 q19 q2 q20 q21 q6 q7	discovery only	-
+https://github.com/colonelpanic8/freefall	q3	discovery only	-
+https://github.com/companionintelligence/open-companion-avatar	q15	discovery only	-
+https://github.com/cookllm/AI-PhD-Internships-2027	q7	discovery only	-
+https://github.com/coolbat/awesome-opus-5.6-usecase	q2	discovery only	-
+https://github.com/cosmosambassador/cosmosambassador	q11	discovery only	-
+https://github.com/crazyuploader/Awesome-Starred	q8	discovery only	-
+https://github.com/creatorrr/awesome-stars	q7 q8	discovery only	-
+https://github.com/crizCraig/trolley-eval	q3	discovery only	-
+https://github.com/cssmagic/Awesome-AI	q3	discovery only	-
+https://github.com/curieuxjy/Awesome_Manipulation	q12 q16 q21 q6 q9	discovery only	-
+https://github.com/daftAI2026/awesome-jev	q16 q19	discovery only	-
+https://github.com/dahai80/fusion-osagent	q3	discovery only	-
+https://github.com/dallasbpeters/photo-portfolio	q8	discovery only	-
+https://github.com/daski-io/daski.io	q12	discovery only	-
+https://github.com/davidosomething/gh-starred	q8	discovery only	-
+https://github.com/dev2703/ai_wiki	q6	discovery only	-
+https://github.com/devlikebear/tars	q7	discovery only	-
+https://github.com/dexmal/opendm	q2	linked with intake	dm1-flash
+https://github.com/dharmeshkakadia/github-bookmarks-stars	q21	discovery only	-
+https://github.com/dick318/awesome-stars	q19	discovery only	-
+https://github.com/dit7ya/starred	q3	discovery only	-
+https://github.com/divaor/globe	q3	discovery only	-
+https://github.com/dkhamsing/open-source-ios-apps	q3 q8	discovery only	-
+https://github.com/docsector/docsector-reader	q12	discovery only	-
+https://github.com/docxology/template_formal	q11	discovery only	-
+https://github.com/dorobot-org/aisle-studio	q19	discovery only	-
+https://github.com/dreamworkhq/Data-Science-Jobs	q18	discovery only	-
+https://github.com/drmysore/frontier-ai-200-radar	q21	discovery only	-
+https://github.com/duozokker/sonde	q8	discovery only	-
+https://github.com/dvlan26/daily-arxiv-ai4sensor	q21 q6	discovery only	-
+https://github.com/earlyaidopters/gumroad-resources	q3	discovery only	-
+https://github.com/easyrev/easyrev	q2	discovery only	-
+https://github.com/eknowles/stars	q8	discovery only	-
+https://github.com/eladb3/awesome-weight-space-programming	q7	discovery only	-
+https://github.com/embed9669-alt/CoSetDiff	q9	discovery only	-
+https://github.com/embodied-agent-interface/embodied-agent-interface	q15	discovery only	-
+https://github.com/embodied-agent-interface/embodied-agent-interface.github.io	q15	discovery only	-
+https://github.com/eugeniughelbur/obsidian-second-brain	q12	discovery only	-
+https://github.com/failurefirst/failure-first	q17	discovery only	-
+https://github.com/farming-labs/docs	q12	discovery only	-
+https://github.com/faysaliteng/swoopdive	q3	discovery only	-
+https://github.com/fboaventura/awesome-starts	q19	discovery only	-
+https://github.com/felixscode/MyAwsomeList	q19 q3	discovery only	-
+https://github.com/financeforumglrc/vani	q3	discovery only	-
+https://github.com/fire17/awesome-stars	q19 q3 q8	discovery only	-
+https://github.com/foresee-kill/Embodied-Agent-as-AI-Teammates	q15	discovery only	-
+https://github.com/forestqqqq/dubline-subs	q0 q1 q7	discovery only	-
+https://github.com/foundation-models-meet-embodied-agents/foundation-models-meet-embodied-agents.github.io	q15	discovery only	-
+https://github.com/frenb/rl-robotlab	q6	discovery only	-
+https://github.com/fun3md/awesome-stars-to-remember	q3	discovery only	-
+https://github.com/gberlian/jsx-ai	q12	discovery only	-
+https://github.com/giorgio44/gateonai-ai-tools-directory	q7	discovery only	-
+https://github.com/gitGurugu/arxiv-daily	q7	discovery only	-
+https://github.com/givemehat/daily-ai-arxiv-papers	q16	discovery only	-
+https://github.com/glls/awesome-stars	q8	discovery only	-
+https://github.com/glorysdj/hangshi	q3	discovery only	-
+https://github.com/goodlifeinc/awesome-stars	q8	discovery only	-
+https://github.com/gotree94/Physical_AI_Lesson	q0 q1	discovery only	-
+https://github.com/gotree94/VLA_RUA_Physical_AI	q0 q1	discovery only	-
+https://github.com/gotree94/cs329a_stanford	q7	discovery only	-
+https://github.com/grafficmedia/vibe-cruiser-picks	q18	discovery only	-
+https://github.com/greasebig/daily-video-papers	q16 q21 q3 q6 q7	discovery only	-
+https://github.com/grind-fyi/Software-Internships-Canada	q7	discovery only	-
+https://github.com/gruckion/awesome-stars	q19 q3	discovery only	-
+https://github.com/gunjanjaswal/Awesome-Public-Free-Apis	q8	discovery only	-
+https://github.com/guoyue0412/DailyArxiv	q0 q1 q16 q19 q2 q20 q21 q6	discovery only	-
+https://github.com/guozhihuan01-hash/embodied-nav-papers	q18 q21	discovery only	-
+https://github.com/guzmonne/starred	q8	discovery only	-
+https://github.com/gyongz/awesome-embodied-research	q0 q1 q10 q16 q18 q2	discovery only	-
+https://github.com/hadikhanian/laravel-rust-seo	q12	discovery only	-
+https://github.com/hanishrao/collective-ai-tools	q8	discovery only	-
+https://github.com/hanjianhua44/Awesome-VLA-Papers	q12 q2 q21 q6 q7	discovery only	-
+https://github.com/harshskapadia/Calories-	q9	discovery only	-
+https://github.com/hashgraph-online/awesome-ai-plugins	q19	discovery only	-
+https://github.com/hdjekuue/awesome-jev	q19	discovery only	-
+https://github.com/hellogumbo/awesome-jev	q18 q7	discovery only	-
+https://github.com/heshuting555/Awesome-Visual-Agent	q12 q21	discovery only	-
+https://github.com/hhhhhhh18/skillswap	q12	discovery only	-
+https://github.com/hhhhhhh18/skillswap-web	q12	discovery only	-
+https://github.com/hhxpoint/embodied-ai-radar	q18	discovery only	-
+https://github.com/hiderrick/Engineering-Internships-Summer-2027	q6	discovery only	-
+https://github.com/hjorslev/awesome-stars	q8	discovery only	-
+https://github.com/htkim27/trend-monitor	q2	discovery only	-
+https://github.com/hu-zlatan/embodied-ai-radar	q0 q1 q10 q16 q18 q20 q6 q7	discovery only	-
+https://github.com/hulkbai-beep/ai-engineer-enhance	q0 q1 q16 q2 q3 q7	discovery only	-
+https://github.com/hyeonseo2/open-model-license-index	q2	discovery only	-
+https://github.com/hyfine/jepa-horizon	q16	discovery only	-
+https://github.com/hyfine/rsi-atlas	q18 q7	discovery only	-
+https://github.com/iPPLab/embodied-ai-daily-papers	q0 q1 q16 q18 q2 q6	discovery only	-
+https://github.com/iamarifalam/iamarifalam	q0 q1 q10	discovery only	-
+https://github.com/ikaijua/Awesome-AITools	q19	discovery only	-
+https://github.com/ikurochkin/awesome-stars	q19	discovery only	-
+https://github.com/invoidstar/VLA-Radar	q16 q2	discovery only	-
+https://github.com/isLinXu/awesome-agent-world-model	q2	discovery only	-
+https://github.com/iszhanjiawei/TTS_arxiv_daily	q21 q7	discovery only	-
+https://github.com/iszhanjiawei/dubbing-dubber-arxiv-daily	q7	discovery only	-
+https://github.com/iszhanjiawei/text-to-audio-papers	q21	discovery only	-
+https://github.com/iszhanjiawei/video-to-audio-arxiv-daily	q3 q7	discovery only	-
+https://github.com/itsbrex/my-awesome-stars	q19	discovery only	-
+https://github.com/jafshare/GithubTrending	q3	discovery only	-
+https://github.com/jaher/ai-papers	q7	discovery only	-
+https://github.com/jason-wjs/s0_playground	q18	discovery only	-
+https://github.com/jasonmorganson/stars	q8	discovery only	-
+https://github.com/jastfan/github-trending	q12	discovery only	-
+https://github.com/jaywcjlove/awesome-mac	q3	discovery only	-
+https://github.com/jaywcjlove/awesome-swift-macos-apps	q3	discovery only	-
+https://github.com/jeonck/skill-hub	q12	discovery only	-
+https://github.com/jerrylin-23/North-America-internships	q21 q7	discovery only	-
+https://github.com/jfdelarosa/awesome-stars	q8	discovery only	-
+https://github.com/jiafei1224/top10robotlearning2026.github.io	q6	discovery only	-
+https://github.com/jiangjin1999/awesome-multimodal-agentic-coding	q0 q1 q12 q16 q18 q2 q21 q4 q6 q7	discovery only	-
+https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics	q0 q1 q12 q16 q18 q2 q21 q4 q6 q7	discovery only	-
+https://github.com/jkim8k/autolab	q2	discovery only	-
+https://github.com/jmxt3/ai-daily-journal	q7	discovery only	-
+https://github.com/jobright-ai/2026-Engineer-Internship	q8	discovery only	-
+https://github.com/joe1chief/awesome-llm-tech-reports	q21	discovery only	-
+https://github.com/johe123qwe/github-trending	q19	discovery only	-
+https://github.com/johnpuri/Open_Source_RepoHub	q19 q3 q7	discovery only	-
+https://github.com/jonam17/the-stat-method	q9	discovery only	-
+https://github.com/josephmisiti/awesome-machine-learning	q9	discovery only	-
+https://github.com/jqueryscript/awesome-jev	q12	discovery only	-
+https://github.com/juliandevv/ctrl	q6	discovery only	-
+https://github.com/juxingyiwan/rebot-b601-rs-stack	q16 q18	discovery only	-
+https://github.com/jxzzlfh/awesome-stars	q19 q3 q8	discovery only	-
+https://github.com/k2-fsa/sherpa-onnx	q3	discovery only	-
+https://github.com/kaikatsumata/awesome-ai-survey-papers	q21	discovery only	-
+https://github.com/kairunwen/Awesome-Robot-Use-Agent	q0 q1 q10 q12 q16 q18 q19 q2 q20 q21 q4 q6 q9	discovery only	-
+https://github.com/kete-org/kete-loom	q19	discovery only	-
+https://github.com/kingy-ai/open-data	q2	discovery only	-
+https://github.com/kissie-77/daily-ai-news	q3	discovery only	-
+https://github.com/knightnemo/Awesome-World-Models	q21	discovery only	-
+https://github.com/korchasa/awesome-ai-agents	q19 q7	discovery only	-
+https://github.com/koriano1980/koriano1980	q3	discovery only	-
+https://github.com/kranthie/marvin-bot-mini	q19	discovery only	-
+https://github.com/krishnakanthb13/krishnakanthb13.github.io	q7	discovery only	-
+https://github.com/kzndotsh/stars	q7	discovery only	-
+https://github.com/l1zp/awesome-ai4s-llm-benchmarks	q7	discovery only	-
+https://github.com/lhy0718/startup-discovery-coach	q12	discovery only	-
+https://github.com/lightpanda-io/browser	q8	discovery only	-
+https://github.com/linkerbot-org/DexGauge	q0 q1 q18	URL in prior graph	-
+https://github.com/linzeliang1222/my-awesome-stars	q8	discovery only	-
+https://github.com/liu-yi-xuan/arxiv-agent-science-of-science	q0 q1 q19 q21	discovery only	-
+https://github.com/liumingdfx/awesome-daily-picks	q3	discovery only	-
+https://github.com/liutaocode/Video-Generation-arxiv-daily	q21 q7	discovery only	-
+https://github.com/liuxjerry/awesome-frontier-models-as-robot-policies	q0 q1 q10 q12 q16 q18 q19 q2 q20 q3 q4 q6 q7	discovery only	-
+https://github.com/liuy2839/crossbench-eval-node	q16 q2	discovery only	-
+https://github.com/llxlr/star	q19	discovery only	-
+https://github.com/logicrw/awesome-jev-projects	q19	discovery only	-
+https://github.com/longkum/trending-agent-skills	q12 q19	discovery only	-
+https://github.com/loulouzy/Embodied-AI-Interview	q4	discovery only	-
+https://github.com/lsasw/my-awesome-stars	q3 q8	discovery only	-
+https://github.com/luca-medeiros/stars	q19	discovery only	-
+https://github.com/luo-jingw/Research	q0 q1	discovery only	-
+https://github.com/luohongk/Embodied-AI-Daily	q0 q1 q16 q2 q20 q21 q6	discovery only	-
+https://github.com/lusky3/awesome-stars	q8	discovery only	-
+https://github.com/lxdasrev/HexaShell	q16 q2	discovery only	-
+https://github.com/lxystar00/awesome-autonomous-driving-radar	q21	discovery only	-
+https://github.com/lylechan42/Robot-Agent-Atlas	q10 q11 q20 q9	URL in prior graph	-
+https://github.com/manurueda/dardo	q3	discovery only	-
+https://github.com/marcelscruz/dev-resources	q8	discovery only	-
+https://github.com/marcelscruz/public-apis	q8	discovery only	-
+https://github.com/markemer/awesome-stars	q8	discovery only	-
+https://github.com/mb-mal/awesome-ai-agents-frameworks	q19	discovery only	-
+https://github.com/mdbabumiamssm/AI-Agentic-Skills-by-Dr.-Mia	q19	discovery only	-
+https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-	q19	discovery only	-
+https://github.com/mdozmorov/scRNA-seq_notes	q9	discovery only	-
+https://github.com/mechatomic1-design/awesome-x402-apis	q19	discovery only	-
+https://github.com/meredithoopis/qap	q16	discovery only	-
+https://github.com/metopq/metopq	q7	discovery only	-
+https://github.com/michaelraspuzzi/memos	q3 q8	discovery only	-
+https://github.com/mlnjsh/ai-research-radar	q0 q1 q10 q18	discovery only	-
+https://github.com/mmaxjr/awesome-machine-vision	q6	discovery only	-
+https://github.com/mohiuddin-khan-shiam/cortex-radar	q10 q18	discovery only	-
+https://github.com/molinx-ai/Neso	q0 q1 q2	URL in prior graph	-
+https://github.com/monikalnbo/awesome-blood	q3	discovery only	-
+https://github.com/motionfield/Awesome-Physical-AI-for-Autonomous-Driving	q21	discovery only	-
+https://github.com/moussaclarke/awesome-stars	q8	discovery only	-
+https://github.com/mpapadopoullos/starred	q8	discovery only	-
+https://github.com/mpsuesser/starred	q19	discovery only	-
+https://github.com/mzb000/daily-tracker	q21	discovery only	-
+https://github.com/negarprh/Canadian-Tech-Internships-2027	q7	discovery only	-
+https://github.com/nesnilnehc/ai-era-software	q12 q19	discovery only	-
+https://github.com/nholuongut/ai-engineering-from-scratch	q7	discovery only	-
+https://github.com/nitish3128/real_project	q19	discovery only	-
+https://github.com/noteflowai/physical-ai-radar	q6	discovery only	-
+https://github.com/nowork-studio/awesome-ai-startups	q3	discovery only	-
+https://github.com/nuuuwan/news_long_lk	q7	discovery only	-
+https://github.com/oceanembodiedai/oceanembodiedai.github.io	q7	discovery only	-
+https://github.com/ohtensorplay/megarl	q18	discovery only	-
+https://github.com/om-ai-lab/VLX-Decide	q7	discovery only	-
+https://github.com/onehumanbeing/esp32-iphone-agent	q3 q8	discovery only	-
+https://github.com/onirik-labs/onirik-robots	q11	discovery only	-
+https://github.com/onjin/stars	q8	discovery only	-
+https://github.com/onvno/wd-daily-news	q2 q3	discovery only	-
+https://github.com/os-till-go/xr-wuji-lab	q10	discovery only	-
+https://github.com/panaversity/learn-physical-ai	q3	discovery only	-
+https://github.com/pandamonki/dailysiege	q8	discovery only	-
+https://github.com/peanut4556/embodied-agent	q15	discovery only	-
+https://github.com/pengyu-jing/Pengyu-Jing	q6	discovery only	-
+https://github.com/philfung/awesome-reliable-robotics	q19 q21 q6	discovery only	-
+https://github.com/phoenix-4u/My-daily-learning	q19	discovery only	-
+https://github.com/phuthiendao/RAG-arxiv-daily	q7	discovery only	-
+https://github.com/placek/trismegistos	q8	discovery only	-
+https://github.com/polyidoit/Arxiv-Quantum	q21	discovery only	-
+https://github.com/porfinogeneta/harness-operated-SO101	q19	discovery only	-
+https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai	q3	discovery only	-
+https://github.com/primorLee/NetScribe	q2	discovery only	-
+https://github.com/promptslab/Awesome-Prompt-Engineering	q12	discovery only	-
+https://github.com/pstanton237/awesome-stars	q8	discovery only	-
+https://github.com/pujiayue/Trustworthy-RSI	q0 q1 q7	discovery only	-
+https://github.com/qiananhuangnus-arch/qiananhuangnus-arch	q11	discovery only	-
+https://github.com/qjoly/stars	q3	discovery only	-
+https://github.com/quantum-nil/tech-pulse	q0 q1 q10	discovery only	-
+https://github.com/quanyushi/DailyArxiv	q0 q1 q16 q18 q19 q2 q21 q6	discovery only	-
+https://github.com/r0xsh/my-awesome-stars	q8	discovery only	-
+https://github.com/rainmana/awesome-rainmana	q19	discovery only	-
+https://github.com/randomrisk/Awesome-DigitalTwin-WorldModels	q0 q1 q10 q16 q18 q21 q7	discovery only	-
+https://github.com/rapidrabbit76/awesome-stars	q8	discovery only	-
+https://github.com/rcyaon/college-semiconductor-jobs	q9	discovery only	-
+https://github.com/remote-controlled-man/roborundiff	q14 q16	discovery only	-
+https://github.com/rhinorescuejason-cpu/ai-video-agent-skills	q3	discovery only	-
+https://github.com/rlawlgh0813/vla-robotics-lab	q17	discovery only	-
+https://github.com/robota-ai/robota-pd	q0 q1	URL in prior graph	-
+https://github.com/robotdeploybench/deploybench	q17	URL in prior graph	-
+https://github.com/roboterax/Fast-RUA	q0 q1 q16 q18 q2 q5	URL in prior graph	-
+https://github.com/rochacbruno/my-awesome-stars	q8	discovery only	-
+https://github.com/rua-index/ShareRUA	q0 q1 q18	discovery only	-
+https://github.com/rua-r1/rua-r1.github.io	q5	discovery only	-
+https://github.com/rvl-lab-utoronto/dual-flexiv-control	q19 q6	discovery only	-
+https://github.com/saforem2/awesome-stars	q19 q3 q8	discovery only	-
+https://github.com/sairam212/aws_prompt_Eengineering	q12	discovery only	-
+https://github.com/saltbo/awesome-stars	q7	discovery only	-
+https://github.com/sanketny8/ai-daily-digest	q10 q12 q18 q21 q6	discovery only	-
+https://github.com/sedatonat/awesome-claude-skills	q19	discovery only	-
+https://github.com/seifreed/CipherRun	q18	discovery only	-
+https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents	q7	discovery only	-
+https://github.com/sepahead/NCP	q15	discovery only	-
+https://github.com/sepahead/crebain	q15	discovery only	-
+https://github.com/seun-ipaye/frogg-canadian-internships	q7	discovery only	-
+https://github.com/sevkiozen-alt/globalfeed-license-watch	q2	discovery only	-
+https://github.com/shaftoe/awesome-pi-coding-agent	q12	discovery only	-
+https://github.com/shawnhvac/agentworld-prior-art	q9	discovery only	-
+https://github.com/shelken/awesome-stars	q8	discovery only	-
+https://github.com/shibing624/ai-paper-analysis	q18	discovery only	-
+https://github.com/shobhitagnihotri69/shobhitagnihotri69	q18	discovery only	-
+https://github.com/skyfe79/Awesome	q19 q3	discovery only	-
+https://github.com/skywinder/skywinder-stargazed-list	q3	discovery only	-
+https://github.com/skywuxuan/ASR-arxiv-daily	q3	discovery only	-
+https://github.com/smiles724/Awesome-LLM-RLVR	q21	discovery only	-
+https://github.com/smtdev/my-awesome-stars	q8	discovery only	-
+https://github.com/sohamb17/internship-watcher	q7	discovery only	-
+https://github.com/sommer-gei/github-stars	q9	discovery only	-
+https://github.com/spatial-agi/awesome-spatial-intelligence	q16 q21 q6	discovery only	-
+https://github.com/stacx-lab/kinex	q16 q2	URL in prior graph	-
+https://github.com/stacx-lab/kinex-sim	q16 q2	discovery only	-
+https://github.com/stefanofa/awesome	q3	discovery only	-
+https://github.com/stiwarilbj/BitLearn	q8	discovery only	-
+https://github.com/studio-glhf/claim-ledger	q2 q6	discovery only	-
+https://github.com/sugarkwork/ai-radar	q8	discovery only	-
+https://github.com/suica/real2game2real	q6	discovery only	-
+https://github.com/sukoji/awesome-self-evolving-agents	q12 q19 q7	discovery only	-
+https://github.com/svg153/awesome-stars	q3	discovery only	-
+https://github.com/svikashk/seo-aeo-toolkit	q8	discovery only	-
+https://github.com/syswonder/robonix	q19	discovery only	-
+https://github.com/taha-mehmood-03/Data_Science_Roles	q9	discovery only	-
+https://github.com/tahir80/Agentic_AI_papers	q19	discovery only	-
+https://github.com/tailed-community/tech-new-grads-2025-2026	q7	discovery only	-
+https://github.com/tamnd/hn-daily-index	q3	discovery only	-
+https://github.com/tanayvasishtha/universal-motion-skill	q8	discovery only	-
+https://github.com/tanimon/awesome-stars	q7	discovery only	-
+https://github.com/tech-andgar/awesome-stars	q8	discovery only	-
+https://github.com/tech-anupam/awesome-agentic-ecosystem	q12 q19 q3	discovery only	-
+https://github.com/terminalworld/OpenRUA	q0 q1 q16 q18 q4 q5	URL in prior graph	-
+https://github.com/terrense/aubo-rua-mujoco-bench	q2	linked with intake	rua-factorybench
+https://github.com/the911fund/skill-of-skills	q12 q19 q7	discovery only	-
+https://github.com/thedotmack/claude-mem	q8	discovery only	-
+https://github.com/theneao/ai-finance-daily	q8	discovery only	-
+https://github.com/theskumar/awesome-stars	q19	discovery only	-
+https://github.com/thomasklemm/awesome-stars	q8	discovery only	-
+https://github.com/tianping/ai-news-kb	q2 q3	discovery only	-
+https://github.com/tigerneil/awesome-deep-rl	q7	discovery only	-
+https://github.com/till/stars	q3	discovery only	-
+https://github.com/tingaicompass/AI-Compass	q3	discovery only	-
+https://github.com/tobias-weiss-ai-xr/eyetracking-research	q21	discovery only	-
+https://github.com/tonyzedginidze/awesome-opensource-ai	q3 q8	discovery only	-
+https://github.com/toolsdk-ai/toolsdk-mcp-registry	q8	discovery only	-
+https://github.com/tradingaihub/awesome-finance-ai-tools	q19	discovery only	-
+https://github.com/tsinghua-fib-lab/chamber	q16 q18 q2	linked with intake	chamber
+https://github.com/tsinghua-fib-lab/chamber-hub	q2	discovery only	-
+https://github.com/ttylerzh/robotics_paper_daily	q0 q1 q10 q16 q18 q2 q20 q21 q3 q6 q7	discovery only	-
+https://github.com/turbolego/uustreak	q12	discovery only	-
+https://github.com/tuyaxiaowan-svg/ai-infra-hiring	q0 q1 q18 q2	discovery only	-
+https://github.com/tzhazuma/agentic-sim2real-repro	q19 q2 q3	URL in prior graph	-
+https://github.com/unrealcv/papers-with-unrealcv	q21	discovery only	-
+https://github.com/utensil/awesome-stars	q8	discovery only	-
+https://github.com/valentynkit/awesome-jev-typesafe	q19	discovery only	-
+https://github.com/vanshb03/Summer2027-Internships	q6	discovery only	-
+https://github.com/varbhat/awesome-stars	q8	discovery only	-
+https://github.com/veilo-dev/awesome-agent-rules	q19	discovery only	-
+https://github.com/venkatsubash2003/Jobs4Me_Live	q7	discovery only	-
+https://github.com/vergilshawn/Awesome-Humanoid-Robot-Learning	q21 q6	discovery only	-
+https://github.com/viktorbezdek/awesome-github-projects	q19	discovery only	-
+https://github.com/vleonbonnet/drover	q8	discovery only	-
+https://github.com/wadeKeith/Awesome-Embodied-AI	q21	discovery only	-
+https://github.com/wadeKeith/vision-intelligence	q20	discovery only	-
+https://github.com/wandeber/machiya	q12	discovery only	-
+https://github.com/wangjiezhe/awesome-stars	q8	discovery only	-
+https://github.com/wangqiannudt/nerf-arxiv-daily	q6	discovery only	-
+https://github.com/wannanfeng/real2sim	q2	discovery only	-
+https://github.com/wdzjl-123/pi05-rua-feeding-robot	q5	discovery only	-
+https://github.com/weizhiyuan62/expo-robodojo	q2	discovery only	-
+https://github.com/wh000wh000/awesome-jev-live	q0 q1 q3 q7	discovery only	-
+https://github.com/whq-pku1/Awesome-Robot-Use-Agent	q0 q1 q12 q16 q18 q19 q2 q4 q6	discovery only	-
+https://github.com/whyihaveyou/dsh-suite	q3	discovery only	-
+https://github.com/will-rice/asr-papers	q3	discovery only	-
+https://github.com/wilsonfreitas/awesome-quant	q19	discovery only	-
+https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents	q12	discovery only	-
+https://github.com/wllzhang/awesome-antigravity-tools	q12	discovery only	-
+https://github.com/wqs111000/3d-robotics-insights	q6	discovery only	-
+https://github.com/wuyoscar/AISafetyHot	q0 q1	discovery only	-
+https://github.com/wzii/Awesome_Embodied_MM	q16 q2	discovery only	-
+https://github.com/x-zheng16/Awesome-Embodied-AI-Safety	q21	discovery only	-
+https://github.com/xiaohu-art/HumanoidHarness	q18	discovery only	-
+https://github.com/xplutoy/yx-awesome-stars	q0 q1 q12 q2 q21 q3 q6 q8	discovery only	-
+https://github.com/xwzhang221/RUA-Arena	q0 q1 q18 q5	URL in prior graph	-
+https://github.com/yachyc/yachyc	q7	discovery only	-
+https://github.com/yanbangqing-beep/astra-lab	q2	discovery only	-
+https://github.com/yenanjing/awesome-harness-engineering	q0 q1 q18	discovery only	-
+https://github.com/yennanliu/til	q8	discovery only	-
+https://github.com/yeshenpy/Awesome-Evolutionary-Reinforcement-Learning	q12	discovery only	-
+https://github.com/yifliu3/awesome-code-world-models	q0 q1 q16 q19 q2 q21 q6 q7	discovery only	-
+https://github.com/yihangtao/Awesome-Spatial-Video-Generation	q7	discovery only	-
+https://github.com/yingjian-peng/bimanual_assembly_RoboTwin	q2	discovery only	-
+https://github.com/yintong-zhou/ark	q12	discovery only	-
+https://github.com/yishangzhang/awesome-stars	q7	discovery only	-
+https://github.com/youur/aaron-marketing-skills	q18	discovery only	-
+https://github.com/yunyiliu/paper-reading	q0 q1 q18 q6	discovery only	-
+https://github.com/yuweiping/my-awesome-stars	q3	discovery only	-
+https://github.com/yxc1234567539/yxc-stars	q18	discovery only	-
+https://github.com/yzfly/awesome-dsh-skills	q12	discovery only	-
+https://github.com/zackchewa/awesome-china-mcp	q12	discovery only	-
+https://github.com/zaidansr/SOMA	q11	discovery only	-
+https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent	q0 q1 q4	discovery only	-
+https://github.com/zchoi/Awesome-Post-Training-for-MLLMs	q10 q16 q18	discovery only	-
+https://github.com/zengxiong111/tron2-mani-sim	q18	discovery only	-
+https://github.com/zengzzzzz/ai-trending-archive	q19 q8	discovery only	-
+https://github.com/zengzzzzz/golang-trending-archive	q12 q19 q21 q3 q8	discovery only	-
+https://github.com/zeshi09/notes	q18 q2	discovery only	-
+https://github.com/zhaolin-Sun-AI/Uni-MapX	q0 q1 q18 q2	URL in prior graph	-
+https://github.com/zhaolin-Sun-AI/Uni-MapX-Arena	q0 q1 q18	discovery only	-
+https://github.com/zhaoolee/garss	q3	discovery only	-
+https://github.com/zhouyang412/llm-rl-papers	q0 q1 q16 q19 q7	discovery only	-
+https://github.com/zhuyansen/awesome-claude-code-skills-collections	q19	discovery only	-
+https://github.com/zihanwang0422/awesome-loco-manipulation	q21 q6	discovery only	-
+https://github.com/zjunlp/LLMAgentPapers	q12 q18 q7	discovery only	-
+https://github.com/zk-yue/DuplexRUA	q0 q1 q5	discovery only	-
+https://github.com/zyforsure/VeriSpec	q0 q1	discovery only	-
