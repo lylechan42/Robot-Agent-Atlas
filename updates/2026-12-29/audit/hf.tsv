@@ -1,0 +1,32 @@
+﻿url	date	revision	revision_source	scope
+https://huggingface.co/DAVIAN-Robotics/PointmapVLA-Longer-RoboCasa	2026-12-29T01:41:48Z	-	unavailable	hfmodels_RoboCasa
+https://huggingface.co/HorizonRobotics/HWM-0-RoboDojo	2026-12-28T13:31:25Z	36edcb296f1a9b721cef1091a9f07b7731de91a2	detail	hfmodels_RoboDojo
+https://huggingface.co/HorizonRobotics/HWM-0-RoboLab	2026-12-28T13:31:27Z	1fe903bf9f899e21fb760ac7730873d9c5de65fd	detail	hfmodels_RoboLab
+https://huggingface.co/HorizonRobotics/HWM-0-RoboTwin	2026-12-28T13:31:22Z	-	unavailable	hfmodels_robotwin
+https://huggingface.co/HorizonRobotics/HWM-0-Robocasa365	2026-12-28T13:31:26Z	-	unavailable	hfmodels_RoboCasa
+https://huggingface.co/InternRobotics/InternW0-RoboTwin-clean	2026-12-28T13:23:31Z	-	unavailable	hfmodels_robotwin
+https://huggingface.co/LucaMacesanu/recall-pi05-robocasa365-40k	2026-12-28T18:28:02Z	-	unavailable	hfmodels_RoboCasa
+https://huggingface.co/Numbnut/robocasa-ckpts-public	2026-12-28T10:57:15Z	-	unavailable	hfmodels_RoboCasa
+https://huggingface.co/RLinf/RUA-R1	2026-12-29T00:57:11Z	8451de50624d8e4dfa6b16a73379be9ee3a25fb3	detail	hfmodels_RUA hfmodels_RUA-R1
+https://huggingface.co/RLinf/RUA-R1-Stage1	2026-12-29T00:57:16Z	fe130f97f2cf9440733e1e42ced89d2be17ec06b	detail	hfmodels_RUA hfmodels_RUA-R1
+https://huggingface.co/Xylolabs/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin-Tenstorrent-Tensix	2026-12-28T14:49:23Z	-	unavailable	hfmodels_robotwin
+https://huggingface.co/datasets/Bmingg/real2sim-100-clips	2026-12-28T10:12:39Z	80c0efcfcce950f5718eea64208dddcd8df0dedc	search	hfdatasets_real2sim
+https://huggingface.co/datasets/DAVIAN-Robotics/robocasa-MG_300	2026-12-28T16:26:15Z	27d88edd946b98682b3a811e895cd461d29409ba	search	hfdatasets_RoboCasa
+https://huggingface.co/datasets/DAVIAN-Robotics/robocasa-MG_300-pointmap	2026-12-28T16:24:43Z	a00dce3ebb407e22a6a82d8773e1cb171c31ecdd	search	hfdatasets_RoboCasa
+https://huggingface.co/datasets/DAVIAN-Robotics/robocasa-MG_300-r6	2026-12-28T16:24:40Z	6cec0dd83b73c2de656d32ccc496d083c6343206	search	hfdatasets_RoboCasa
+https://huggingface.co/datasets/Good-Fellow/nativerua-9b-robodojo-eval-results	2026-12-28T12:32:43Z	816638bb4afd85d5fbbda2127d93aae8a3a9e491	search	hfdatasets_RoboDojo
+https://huggingface.co/datasets/Good-Fellow/nativerua-9b-robodojo-realtime-eval-results	2026-12-29T01:10:03Z	211a45c5b047ca7c77712aa313811125b00aeb26	search	hfdatasets_RoboDojo
+https://huggingface.co/datasets/ethanCSL/robotwin_stack_bowls_two_recorded_1_sfagen_48_3cam_wristrender	2026-12-28T08:48:39Z	eab4907175544c8d672072ac570644f85d886f1d	search	hfdatasets_robotwin
+https://huggingface.co/datasets/infope/robocasa	2026-12-29T02:08:26Z	52e1462d789723bf55bc115a8707776b7789fb4d	search	hfdatasets_RoboCasa
+https://huggingface.co/datasets/nicolesplaining/robocasa-timing-rollouts-20261228	2026-12-28T22:05:56Z	8db0cb141ee0e7d3c598f73b24a9ad81056269d9	search	hfdatasets_RoboCasa
+https://huggingface.co/datasets/trshen925/RoboTwin-ARX-LIBERO-Correction-2K-1	2026-12-28T18:34:10Z	59c8d67b81b126051d070527b2576903782ce0f9	search	hfdatasets_robotwin
+https://huggingface.co/datasets/trshen925/RoboTwin-ARX-LIBERO-Correction-2K-2	2026-12-28T19:40:55Z	87b36a3f281686bc215e614aded3280dbb4b14a4	search	hfdatasets_robotwin
+https://huggingface.co/datasets/trshen925/RoboTwin-ARX-LIBERO-Correction-V2-2K-1	2026-12-28T20:53:44Z	938530808d539c181b4cd85d3c9d6ddede535316	search	hfdatasets_robotwin
+https://huggingface.co/datasets/trshen925/RoboTwin-ARX-LIBERO-Correction-V2-2K-2	2026-12-28T22:32:13Z	9a05f430cd621ba1e7cfcfa467db7126c54b02aa	search	hfdatasets_robotwin
+https://huggingface.co/datasets/trshen925/robotwin-arx-robodojo-v12.1	2026-12-28T15:43:20Z	82f6b0e3d471b806e9eaf6d29e0e5c0d897d49ef	search	hfdatasets_RoboDojo hfdatasets_robotwin
+https://huggingface.co/ethanCSL/robotwin_stack_bowls_two_recorded_1_sfagen_48_3cam_wristrender_smolvla_b32	2026-12-28T18:51:30Z	-	unavailable	hfmodels_robotwin
+https://huggingface.co/ethanCSL/robotwin_stack_bowls_two_recorded_49_3cam_smolvla_b32	2026-12-28T12:38:47Z	-	unavailable	hfmodels_robotwin
+https://huggingface.co/huiwon/vwam_robodojo_c1_hist2_actcon_attn_fm_l11_c3init_fmax04_full_b64_60k	2026-12-28T16:15:17Z	-	unavailable	hfmodels_RoboDojo
+https://huggingface.co/jianghongye/toaster-real2sim	2026-12-28T08:29:23Z	-	unavailable	hfmodels_real2sim
+https://huggingface.co/nicolesplaining/robocasa-pi05-pick-motion-20261228	2026-12-28T17:28:27Z	-	unavailable	hfmodels_RoboCasa
+https://huggingface.co/yrpark/pi05-robocasa365-weigh-ingredients	2026-12-28T11:04:45Z	-	unavailable	hfmodels_RoboCasa

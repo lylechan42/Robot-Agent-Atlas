@@ -1,0 +1,17 @@
+askew_val.csv n and successes (policy, correct, ladder) 1200 650 741 795
+rescues and losses 263 118
+corrections without and with stopping 21432 4074
+swapped_dev.csv n and successes (policy, correct, ladder) 80 20 14 18
+askew policy 2 of 40
+askew restart 28 of 40
+swapped agent 40 of 60
+after release 18 of 40
+wins at seeds 0-9, 10-19 20 20
+swapped policy 0 of 60
+swapped restart 0 of 60
+swapped untrained agent 1 of 60
+scores checked 15 Holm-separated pairs of 105 (fixed vs sampled) 51 0
+estimated interaction share 0.837545
+6 tasks x 20 repeats, projected 1.96 SE (points) 13.78
+6 tasks x 200 repeats, projected 1.96 SE (points) 12.73
+20 tasks x 6 repeats, projected 1.96 SE (points) 8.86

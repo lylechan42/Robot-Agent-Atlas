@@ -1,0 +1,16 @@
+Uni-MemRSI, five matched tasks, before/after [20, 33] net by task [5, 0, 7, 1, 0]
+Uni-MemRSI, capabilities [(535, 600), (376, 400), (363, 400), (296, 300)] pooled success (%) 92.35 equal weights (%) 93.15
+ImiAgent, inferred successes from native rates and 30 trials [30, 30, 30, 14]
+Contract-grounded BTs, hardware Sonnet 4.6 templates True points out of 14 12.5
+Contract-grounded BTs, hardware Gemma templates True points out of 14 13.0
+Contract-grounded BTs, hardware Sonnet 4.6 templates False points out of 14 14.0
+Contract-grounded BTs, hardware Gemma templates False points out of 14 13.5
+URAI initial Opus + Astra /50, online and program [28, 12] four models /100, online and direct [53, 18]
+URAI held out Opus + Astra /50, online and program [22, 18] four models /100, online and direct [41, 17]
+URAI Pour Balls No revision 1/20
+URAI Pour Balls Task notes 10/20
+URAI Pour Balls Execution memory 10/20
+URAI Pour Balls Tool code 10/20
+URAI extension /225, online and direct 74 14
+Franka RSI v9.1, 20/20 parameters match. Chain means (%) overall, T6, T7 [91.75, 90.0, 78.0]
+T7 bypass and guard /100 45 78 gains and losses 44 11

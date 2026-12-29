@@ -1,0 +1,58 @@
+paused successes, total 983 2100
+realtime successes, total 93 250
+Shared IDs, paused, real-time, paused only, real-time only
+All five tasks 250 144 93 53 2
+imitate_sorting_sequence 50 29 11 20 2
+make_kong 50 50 50 0 0
+match_and_pick_from_conveyor 50 25 0 25 0
+pick_from_conveyor_by_image 50 8 0 8 0
+play_tic_tac_toe 50 32 32 0 0
+Timed only IDs ['imitate_sorting_sequence-39', 'imitate_sorting_sequence-40']
+imitate_sorting_sequence-39 first wait seconds and ticks 5.101 128 rigid bodies with x travel >1 m 0 total wait ticks 788
+make_kong-00 first wait seconds and ticks 12.375 310 rigid bodies with x travel >1 m 0 total wait ticks 310
+match_and_pick_from_conveyor-00 x travel range 1.213 1.52
+match_and_pick_from_conveyor-00 first wait seconds and ticks 15.197 380 rigid bodies with x travel >1 m 5 total wait ticks 6890
+pick_from_conveyor_by_image-04 x travel range 1.776 2.576
+basket x -0.203 1.574
+pick_from_conveyor_by_image-04 first wait seconds and ticks 25.723 644 rigid bodies with x travel >1 m 5 total wait ticks 1902
+play_tic_tac_toe-00 first wait seconds and ticks 12.706 318 rigid bodies with x travel >1 m 0 total wait ticks 886
+VegaRUA original text vs image 960 405 415 63 73
+VegaRUA revised text vs image 960 377 499 32 154
+VegaRUA text original vs revised 960 405 377 109 81
+VegaRUA show original vs revised 960 415 499 41 125
+openwam unpaired counts 30 37 shared 199 30 37 17 24
+classify_objects 0 0
+fill_egg_holder 0 0
+fill_pen_holder 3 1
+organize_table 4 1
+pack_objects_into_box 1 0
+play_stacking_toy 0 0
+play_tic_tac_toe 7 0
+put_bottles_into_dustbin 14 16
+sort_nesting_dolls_by_size 1 0
+swap_blocks 0 19
+pi05 unpaired counts 29 36 shared 200 29 36 11 18
+classify_objects 4 0
+fill_egg_holder 0 0
+fill_pen_holder 1 0
+organize_table 2 3
+pack_objects_into_box 3 0
+play_stacking_toy 0 0
+play_tic_tac_toe 0 0
+put_bottles_into_dustbin 19 19
+sort_nesting_dolls_by_size 0 0
+swap_blocks 0 14
+Pilot passes 33
+Jam stop actors [('agent', 6), ('default', 3), ('delegated', 3)]
+Misses delivered and passed [(('True', 'False'), 1), (('True', 'True'), 11)]
+fullbench 438 distinct seeds per entry [(5, 438)]
+ood 72 distinct seeds per entry [(1, 72)]
+DRUA atomic_unseen 8 True 20 37.0
+DRUA atomic_unseen 9 True 20 33.0
+DRUA composite_unseen 8 True 16 3.75
+DRUA composite_unseen 9 True 16 2.5
+ActBridge v1 success, progress 56.27 63.29
+ActBridge v13 success, progress 26.81 40.97
+ActBridge official success, progress 29.21 43.48
+Rehearse training steps [('language', 32), ('visual', 64), ('visual_sft', 2560)]
+Recovery {'closed_full': '71/130', 'closed_suggest': '114/130', 'closed_tuned': '109/130'}

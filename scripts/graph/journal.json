@@ -1,5 +1,44 @@
 [
   {
+    "path": "2026-12-29/clock",
+    "node": "native-rua-robodojo-clock",
+    "section": "Native-RUA · RoboDojo",
+    "en": [
+      "What moved before Native-RUA’s first command?",
+      "Compare the same 250 layouts and follow two moving targets through the first model call."
+    ],
+    "zh": [
+      "Native-RUA 发出第一条指令前，传送带上的物体走了多远？",
+      "配对 250 个起点，看首次推理期间传送带上的物体移动了多远。"
+    ],
+    "comparison": {
+      "unit": "trials",
+      "scale": 250,
+      "values": [
+        144,
+        93
+      ],
+      "en": {
+        "title": "Native-RUA · 250 shared starts",
+        "caption": "Only the paused run succeeded on 53 starts. Only the timed run succeeded on two. The submissions also used different inference settings and time limits.",
+        "lead": "Both conveyor tasks fell to zero successes.",
+        "labels": [
+          "Paused",
+          "Measured waits"
+        ]
+      },
+      "zh": {
+        "title": "Native-RUA · 250 个共同起点",
+        "caption": "仅暂停组成功 53 次，仅计时组成功 2 次。两次提交的推理配置和时间上限也有变化。",
+        "lead": "两项传送带任务的成功次数都降至零。",
+        "labels": [
+          "暂停物理",
+          "按等待时间推进"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-28/momainf",
     "node": "2612.35350",
     "section": "MoMaInf · Kitchen10",

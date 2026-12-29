@@ -1,0 +1,33 @@
+﻿intake	id	node	action	type	source
+Native-RUA · RoboDojo clocks	native-rua-robodojo-clock	Native-RUA · RoboDojo clocks	added	paper	https://huggingface.co/datasets/Good-Fellow/nativerua-9b-robodojo-realtime-eval-results/blob/211a45c5b047ca7c77712aa313811125b00aeb26/results.jsonl
+VegaRUA	vegarua	VegaRUA	added	paper	https://github.com/modaxiansheng/VegaRUA/blob/6ac1bc9b7e1a66933e3af7a180b90b1c3e575fe9/README.md#L7-L23
+ActBridge · code review	actbridge-review	ActBridge · code review	added	paper	https://github.com/yaowu-ai/actbridge-robodojo-submission/blob/9cc47a6394a4fe8d8d32246639494f6d0c6603d5/README.md#L20-L46
+Recovery feedback · 8B	recovery-feedback-rule	Recovery feedback · 8B	added	paper	https://github.com/YanK1n9/robot-agent-runtime/blob/6f233c6d3a09837a2550c9203c7a2eb6eab7e375/README.md#L88-L106
+HWM-0	2612.24933	HWM-0	added	paper	https://arxiv.org/abs/2612.24933v1
+Pi-RUA	pi-rua	Pi-RUA	added	paper	https://github.com/hku-sail/Pi-RUA/blob/3825a2fda5a1926358fad7dcdbb21857f9a01d95/README.md#L64-L75
+Hypa	hy4-hypa	Hypa	added	paper	https://hy.tencent.com/research/hypa?langVersion=zh
+Prefetch-ReGround	2612.41960	Prefetch-ReGround	added	paper	https://arxiv.org/abs/2612.41960v1
+DexWAR	2612.41909	DexWAR	added	paper	https://arxiv.org/abs/2612.41909v1
+TRIAD	2612.41839	TRIAD	added	paper	https://arxiv.org/abs/2612.41839v1
+RecoveryLadder	recovery-ladder	RecoveryLadder	added	paper	https://github.com/JerryPlain/RecoveryLadder/blob/7e0f39d75549b88b8a761b2e4a605c10f73b6e4f/README.md#L99-L165
+Robot leaderboard noise	robot-leaderboard-noise	Robot leaderboard noise	added	paper	https://github.com/nagpalkrishna5/robot-leaderboard-noise/blob/890de9ecca7b900408bdb97716e9ea815e6763e7/README.md
+Uni-MemRSI	2612.41662	Uni-MemRSI	added	paper	https://arxiv.org/abs/2612.41662v1
+ImiAgent	2612.41945	ImiAgent	added	paper	https://arxiv.org/abs/2612.41945v1
+LyapEvolve	2612.41600	LyapEvolve	added	paper	https://arxiv.org/abs/2612.41600v1
+Franka RSI v9.1	franka-rsi-v91	Franka RSI v9.1	added	paper	https://github.com/rocos-sia/code-policy/blob/d70c640b09974dbfbd29a284cfc8d660168b43e6/docs/RSI_V9_1_REPORT.md#L155-L180
+Contract-grounded BTs	2607.12220	Contract-grounded BTs	added	paper	https://arxiv.org/abs/2607.12220v2
+Synthoid · Verifiable Experience	2612.41881	Synthoid · Verifiable Experience	added	paper	https://arxiv.org/abs/2612.41881v1
+WareVerse	2612.41737	WareVerse	added	paper	https://arxiv.org/abs/2612.41737v1
+JoyBench 1.0	2612.41875	JoyBench 1.0	added	paper	https://arxiv.org/abs/2612.41875v1
+3DProgramWorld	2612.41623	3DProgramWorld	added	paper	https://arxiv.org/abs/2612.41623v1
+Goal4Manip	goal4manip-r2	Goal4Manip	revised	paper	https://github.com/yaoxinglin6/Goal4Manip/blob/85a90bd298f50fb0bee66cd4a145e30577b261d1/results/r2_5ep/README.md#L24-L32
+OpenETA-RL	openeta-rl	OpenETA-RL	revised	paper	https://github.com/OpenMOSS/OpenETA-RL/blob/7d96f70e14e59f7b34f420428b0a0ff8d8c0147c/assets/ETA0-RL.pdf#page=7
+DRUA	drua	DRUA	revised	paper	https://github.com/SMU-DIGA/drua/blob/5c19895e9921db994a44846b9105d615a395ee7e/data.json
+Smoothness audit	2610.17427	Smoothness audit	revised	paper	https://arxiv.org/abs/2610.17427v2
+URAI	2609.39018	URAI	revised	paper	https://arxiv.org/abs/2609.39018v2
+HINT	2609.02653	HINT	revised	paper	https://arxiv.org/abs/2609.02653v5
+RUA-FactoryBench	rua-factorybench	RUA-FactoryBench	revised	paper	https://github.com/terrense/aubo-rua-mujoco-bench/blob/bf92ee495e1fc8ef8c648b1c599b1abe1a0e1c67/docs/pilot.md#L7-L40
+Native-RUA · RoboDojo traces	native-rua-dojo-rollouts	Native-RUA · RoboDojo traces	added	data	https://huggingface.co/datasets/Good-Fellow/nativerua-9b-robodojo-realtime-eval-results/blob/211a45c5b047ca7c77712aa313811125b00aeb26/submission.json
+RoboAgentLab · Platform	roboagentlab-platform	RoboAgentLab · Platform	revised	code	https://github.com/RoboAgentLab/RoboAgentLab/blob/4e2a2512bad624a7cec81d8aa80ad648ac7e910c/services/pi_embodied_services/robots/libero/msp_hooks.py#L15-L35
+Rehearse-4B · training records	rehearse-4b-training	Rehearse-4B · training records	added	data	https://github.com/JayCheng113/Rehearse-4B/blob/eff4afd4db99b7f1550f2d7240a4f85505df7d97/dataset/records/training.csv
+Smoothness audit · seed scores	smoothness-seeds	Smoothness audit · seed scores	revised	data	https://github.com/imjbassi/smoothness-metric-audit/blob/db6aee396f5a9900552aef9d3e29485bdb63ed09/results/train_results_all.csv

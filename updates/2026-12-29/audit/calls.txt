@@ -1,0 +1,14 @@
+HINT v4 and v5 equal table-cell sequences 14 tables
+HINT in-distribution peg trials, reached contact, failed there, succeeded 20 3 2 1
+HINT in-distribution peg trials, reached contact, failed there, succeeded 20 15 7 8
+Prefetch-ReGround inferred successes per 350, local and Thinking Reactive 61 10
+Prefetch-ReGround inferred successes per 350, local and Thinking PR-duration 51 41
+Prefetch-ReGround inferred successes per 350, local and Thinking PR-deadline 65 34
+DexSuite inferred successes over 1200 697 [49, 78, 74, 74, 92, 122, 93, 115]
+DexSuite inferred successes over 1200 785 [73, 90, 83, 81, 99, 135, 102, 122]
+DexWAR hardware full assemblies over 200 54 [52, 2]
+DexWAR hardware full assemblies over 200 83 [60, 23]
+TRIAD TRIAD (Full) long-task successes over 56 36 violations per 100 attempts 1.39
+TRIAD w/o GL1 long-task successes over 56 16 violations per 100 attempts 1.33
+TRIAD w/o GL3 long-task successes over 56 38 violations per 100 attempts 7.67
+TRIAD w/o EMU long-task successes over 56 35 violations per 100 attempts 12.56

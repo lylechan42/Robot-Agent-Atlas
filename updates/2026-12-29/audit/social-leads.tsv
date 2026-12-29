@@ -1,0 +1,17 @@
+﻿post	created_at	scope	topic	link_type	reference	context
+https://x.com/i/status/2137456704724074654	2026-12-28T07:52:45Z	social	Long runs	post only	-	Discusses the context cost of visual history. No paper identified from the search snippet.
+https://x.com/i/status/2137456876270887057	2026-12-28T07:53:25Z	social	JevBot	previous review	https://arxiv.org/html/2612.38446v1#S4.F5	Post links to the prior paper and its code.
+https://x.com/i/status/2137487608666021921	2026-12-28T09:55:33Z	social	Robo-Pi	previous review	https://arxiv.org/html/2612.38661v1#S4.T5	Paper title maps to the earlier harness study.
+https://x.com/i/status/2137494292348166295	2026-12-28T10:22:06Z	social	XR-Harness	previous review	https://arxiv.org/html/2612.26417v2#S4.T4	Monitor and planner discussion links to the prior paper.
+https://x.com/i/status/2137499285197398147	2026-12-28T10:41:57Z	social	DM1-Flash	previous review	https://raw.githubusercontent.com/dexmal/opendm/68804d3efef1b905d115448aad725c11e43d6dd4/docs/paper/DM1-Flash-Towards-Dexterous-Intelligence.pdf#page=16	Real-world category comparison refers to an existing model report.
+https://x.com/i/status/2137536440368349339	2026-12-28T13:09:35Z	social	DexWLA	previous review	https://arxiv.org/html/2612.35449v1#S5.F18	Announcement of the previously tracked dexterous policy.
+https://x.com/i/status/2137539261385826754	2026-12-28T13:20:48Z	social	Hypa	project link	https://hy.tencent.com/research/hypa	Publisher links to a project combining coding tools and model post-training. Check the evaluation protocol at source.
+https://x.com/i/status/2137539266481926408	2026-12-28T13:20:49Z	social	Hypa observations	project link	https://hy.tencent.com/research/hypa	Same release. Check which visual and calibration inputs change together.
+https://x.com/i/status/2137539271741554919	2026-12-28T13:20:50Z	social	Hypa training	project link	https://hy.tencent.com/research/hypa	Same release. Separate the training mixture from the tool interface.
+https://x.com/i/status/2137539276317606139	2026-12-28T13:20:51Z	social	Hypa code execution	project link	https://hy.tencent.com/research/hypa	Same release. Check the code ablation under reduced sensing.
+https://x.com/i/status/2137556495978148148	2026-12-28T14:29:17Z	social	Hypa comparability	post only	-	A reply questions RoboDojo settings. No independent test supplied in the text.
+https://x.com/i/status/2137585242445893693	2026-12-28T16:23:30Z	social	LightManip-0	previous review	https://www.lightorigins.com/en/blog/lightmanip-0#eval-robotwin	Links to a report already tracked. The simulator and hardware panels differ.
+https://x.com/i/status/2137614114641822007	2026-12-28T18:18:14Z	social	Skill reuse	project link	https://experience-time-scaling.github.io/	Links to a skill library project. Cross-check practice and evaluation tasks.
+https://x.com/i/status/2137673697519661058	2026-12-28T22:15:00Z	social	RoboDojo timing	post only	-	Commentary on planning and control rates. No matched clock comparison supplied in the post.
+https://x.com/i/status/2137685032827584998	2026-12-28T23:00:02Z	social	Obs2Act	previous review	https://arxiv.org/html/2612.40783v1#S4.T1	Links to the prior study on textual experience and executable tools.
+https://x.com/i/status/2137706916554178736	2026-12-29T00:27:00Z	socialB	OpenRUA	previous review	https://arxiv.org/html/2610.02459v1#S4.SS2.p2.1	Recap of an existing robot interface study.

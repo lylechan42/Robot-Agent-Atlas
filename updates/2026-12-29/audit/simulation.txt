@@ -1,0 +1,28 @@
+Can/mg equal length 3900 successes 716
+ted_rotvec AUROC 0.376 successes in kept half 282
+ted AUROC 0.464 successes in kept half 378
+sal AUROC 0.454 successes in kept half 327
+jerk AUROC 0.706 successes in kept half 571
+TED retained by both formulas 1237
+ted_any AUROC 0.677
+ted_both AUROC 0.812
+ted_pads AUROC 0.828
+Contact fraction alone AUROC 0.882
+Trajectories with two-pad contact 1581 TED AUROC in that subset 0.66
+GMM-BC best of eight ted_rotvec 0.24
+GMM-BC best of eight ted 0.366
+GMM-BC best of eight random 0.36
+GMM-BC best of eight nocuration 0.38
+GMM-BC best of eight sal 0.332
+GMM-BC best of eight oracle 0.892
+TED change vs random halves, pp [0.6, -1.4]
+v2 all runs 10 best, mean of eight [0.406, 0.265]
+v2 sparc runs 10 best, mean of eight [0.48, 0.313]
+v2 random runs 5 best, mean of eight [0.392, 0.221]
+JoyBench group weights 34 29 37
+pi0.5 weighted SR and CR from printed rows [15.1, 32.108] published [15.1, 32.1]
+pi0.5 equal task SR 25.75 fixed base successes out of 200 103 mobile successes out of 200 0 simple mean CR within and across rooms 29.18 6.88
+GR00T-N1.7 weighted SR and CR from printed rows [2.0, 16.931] published [2.0, 16.9]
+GR00T-N1.7 equal task SR 3.25 fixed base successes out of 200 13 mobile successes out of 200 0 simple mean CR within and across rooms 26.1 6.66
+GPT-6-Astra weighted SR and CR from printed rows [7.25, 20.988] published [7.3, 21.0]
+GPT-6-Astra equal task SR 14.75 fixed base successes out of 200 59 mobile successes out of 200 0 simple mean CR within and across rooms 16.76 11.24
