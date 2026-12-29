@@ -346,22 +346,17 @@ function itemButton(i,txt=papers[i].name){
  b.addEventListener('click',()=>{choose(i);F.focus({preventScroll:true});if(root.getBoundingClientRect().top<-130)root.scrollIntoView({block:'start'})});
  return b;
 }
-function updateMenu(){
- const query=normalize(q.value);
+function rebuildOptions(query){
  for(const [key,b]of Object.entries(buttons))b.setAttribute('aria-pressed',String(grade.value===key));
  const pool=scopes[scope.value].filter(i=>inBand(i,grade.value)&&(!depth.value||entry(i)?.depth===depth.value));
  visible=pool.filter(i=>(!kind.value||papers[i].type===kind.value)&&(!query||corpus[i].includes(query)));
  for(const select of [depth,kind,scope])select.title=select.selectedOptions[0]?.textContent||'';
  const frag=document.createDocumentFragment();
- const count=visible.filter(i=>spotMatch(i)).length;
- frag.append(new Option((query?tr('匹配结果','Search results'):tr('选择节点','Choose a node'))+' · '+count,'-1'));
- if(cur>=0&&(!visible.includes(cur)||!spotMatch(cur)))frag.append(new Option(papers[cur].name,String(cur)));
  const rank=i=>normalize(papers[i].name)===query?0:normalize(papers[i].name).startsWith(query)?1:normalize(papers[i].t).startsWith(query)?2:3;
  lookup=visible.filter(i=>spotMatch(i)).sort((a,b)=>(query?rank(a)-rank(b):0)||byTitle(a,b));
+ frag.append(new Option((query?tr('匹配结果','Search results'):tr('选择节点','Choose a node'))+' · '+lookup.length,'-1'));
  const listed=lookup.filter(i=>entry(i)).length;
- shortlist.hidden=cur>=0||!listed;
  summary.textContent=tr('阅读清单与分级理由','Reading list and rationale')+' · '+listed;
- listReviews();
  function option(i){const p=papers[i];return new Option((entry(i)?tag(i)+' · ':'')+p.name+' · '+(arxiv(p)?p.id:types[p.type]),String(i))}
  if(query)lookup.forEach(i=>frag.append(option(i)));
  else [...groupNames,other].forEach((title,g)=>{
@@ -369,7 +364,20 @@ function updateMenu(){
   const group=create('optgroup');group.label=title+' · '+arr.length;
   for(const i of arr)group.append(option(i));frag.append(group);
  });
- F.replaceChildren(frag);F.value=String(cur);
+ F.replaceChildren(frag);
+}
+function updateMenu(){
+ // A comparison link can temporarily select a paper outside the current filters.
+ F.querySelector('[data-outside]')?.remove();
+ if(cur>=0&&!lookup.includes(cur)){
+  const option=new Option(papers[cur].name,String(cur));
+  option.dataset.outside='';
+  F.firstElementChild.after(option);
+ }
+ F.value=String(cur);
+ shortlist.hidden=cur>=0||!lookup.some(i=>entry(i));
+ listReviews();
+ const query=normalize(q.value);
  const picks=$('picks');picks.replaceChildren();picks.hidden=cur>=0;
  $('update').replaceChildren();
  $('update').hidden=cur>=0||!!query;
@@ -411,7 +419,7 @@ function choose(n){
  filters(false);
  if(!Number.isInteger(n)||n< -1||n>=papers.length||n===cur)return;
  if(n===-1)trail=[];else trail=[...trail,cur].slice(-35);
- cur=n;draw();
+ cur=n;drawSelection();
 }
 function filter(){cur=-1;trail=[];spot.value='';resetZoom();draw()}
 function collectionChanged(){
@@ -436,7 +444,7 @@ q.addEventListener('keydown',ev=>{
  }
  if(ev.key==='Escape'&&q.value){ev.preventDefault();q.value='';$('matches').hidden=true;filter()}
 });
-back.addEventListener('click',()=>{cur=trail.pop()??-1;draw()});
+back.addEventListener('click',()=>{cur=trail.pop()??-1;drawSelection()});
 F.addEventListener('change',()=>choose(Number(F.value)));
 function linkLabel(url,p){
  const u=new URL(url),path=decodeURI(u.pathname),host=u.hostname;
@@ -893,8 +901,14 @@ holder.addEventListener('keydown',ev=>{
  }
 });
 function draw(){
+ activeTags=selections();
+ rebuildOptions(normalize(q.value));
+ drawSelection();
+}
+// Following a link or going back keeps the filtered list and its options intact.
+function drawSelection(){
  $('map').classList.toggle('has-node',cur>=0);
- activeTags=selections();updateMenu();updateLegend();
+ updateMenu();updateLegend();
  back.hidden=cur<0;$('size').hidden=cur>=0;
  $('size').textContent=grade.value==='all'?tr('◎ S 级　● 其他论文　■ 资料','◎ S   ● Other papers   ■ Resources'):grade.value==='SA'?tr('◎ S 级　● A 级','◎ S priority   ● A priority'):gradeNames[grade.value];
  paperInfo();paint();app?.sync();

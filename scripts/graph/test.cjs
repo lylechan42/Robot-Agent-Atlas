@@ -225,6 +225,7 @@ for(const fileName of ['research-graph.html','research-graph-zh.html']){
    const data=JSON.parse(elt('dataset').textContent)[0];
    const reviews=JSON.parse(elt('reviews').textContent);
    const menu=elt('origin'),ids=new Map(data.map((item,i)=>[item.id,i]));
+   const originalOptions=[...menu.options];
    let count=0,reassessments=0;
    for(const [idx,item] of data.entries()){
     if(item.type!=='paper'){if(reviews[item.id])throw Error('graded source');continue}
@@ -264,7 +265,10 @@ for(const fileName of ['research-graph.html','research-graph-zh.html']){
     if(card.innerText.includes('undefined'))throw Error('missing value '+idx);
     count++;
    }
-   menu.value='-1';menu.dispatchEvent(new Event('change'));return {count,reassessments};
+   menu.value='-1';menu.dispatchEvent(new Event('change'));
+   if(menu.options.length!==originalOptions.length||originalOptions.some((o,i)=>o!==menu.options[i]))
+    throw Error('Node navigation replaced the filtered options');
+   return {count,reassessments};
  },zh);
  console.log(lang,inspected,'review cards checked');
  assert.equal(inspected.count,total);
@@ -287,9 +291,13 @@ for(const fileName of ['research-graph.html','research-graph-zh.html']){
  await stat(lang+'-card');
  assert.equal(await sel.inputValue(),index(sample.id));
  if(zh)await snap('card');
+ const values=()=>sel.evaluate(el=>[...el.options].map(o=>o.value));
+ const filtered=await values(),peer=index(reviews[sample.id].peer);
  await loc('info').locator('.rn-grade-card > .rn-card-links button').click();
- assert.equal(await sel.inputValue(),index(reviews[sample.id].peer));
+ assert.equal(await sel.inputValue(),peer);
+ assert.deepEqual(await values(),filtered.includes(peer)?filtered:['-1',peer,...filtered.slice(1)]);
  await back.click();assert.equal(await sel.inputValue(),index(sample.id));
+ assert.deepEqual(await values(),filtered);
  await set('SA');
  await p.setViewportSize({width:390,height:844});await ready();await stat(lang+'-phoneSA');
  if(zh)await snap('phoneSA');
