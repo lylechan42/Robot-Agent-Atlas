@@ -1,5 +1,44 @@
 [
   {
+    "path": "2026-12-29/rehearsal",
+    "node": "rua-rsi",
+    "section": "RUA-RSI · ORA",
+    "en": [
+      "How much live time did rehearsal save on RoboDojo?",
+      "Compare paired outcomes under separate limits for planning, robot time and physical steps."
+    ],
+    "zh": [
+      "先在自建场景里预演，能为 RoboDojo 的正式执行省多少时间？",
+      "在同一批起点上，区分预演时间、正式执行时间与物理步数。"
+    ],
+    "comparison": {
+      "unit": "trials",
+      "scale": 420,
+      "values": [
+        111,
+        147
+      ],
+      "en": {
+        "title": "RoboDojo · 420 paired layouts",
+        "caption": "Both methods had 40 live minutes. RUA-RSI could spend up to 60 additional minutes on rehearsal. It gained 63 successes and lost 27.",
+        "lead": "Live execution averaged 8.4 minutes online and 6.3 after rehearsal.",
+        "labels": [
+          "Online",
+          "RUA-RSI"
+        ]
+      },
+      "zh": {
+        "title": "RoboDojo · 420 对布局",
+        "caption": "两组都有 40 分钟正式执行时间。RUA-RSI 另有最多 60 分钟预演，新增 63 次成功，丢失 27 次。",
+        "lead": "正式执行平均耗时从 8.4 分钟降到 6.3 分钟。",
+        "labels": [
+          "直接在线执行",
+          "RUA-RSI"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-29/clock",
     "node": "native-rua-robodojo-clock",
     "section": "Native-RUA · RoboDojo",

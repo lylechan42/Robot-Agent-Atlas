@@ -1,0 +1,15 @@
+E5prit task SR rose, tied, fell 7 10 17
+E5prit four-domain mean from rounded SR rows 94.375
+E5prit four-domain mean from rounded SR rows 92.8365
+DexHarness HandsOn successes per 80 45 54
+Franka v12 strict successes across five chains 223.0 284.0
+Additional solves from first promotions 46.0
+Additional solves from second promotions 15.0
+DRUA RoboCasa atomic_unseen gen 8 vs 9 37.0 33.0
+DRUA RoboCasa composite_unseen gen 8 vs 9 3.75 2.5
+DRUA RoboDojo practice gen 1 tasks 6 zeros 1 mean rounded scores 61.0
+DRUA RoboDojo practice gen 2 tasks 12 zeros 1 mean rounded scores 80.0
+DRUA RoboDojo unseen gen 1 tasks 15 zeros 13 mean rounded scores 1.13
+DRUA RoboDojo unseen gen 2 tasks 15 zeros 13 mean rounded scores 1.2
+RunUp mean and nearest-rank p95 ms 691.897 792.3169
+RunUp differing output tokens in decisions 11

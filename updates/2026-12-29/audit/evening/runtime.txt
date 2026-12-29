@@ -1,0 +1,17 @@
+ActBridge seed 0, v1.0 to v1.3, task means, 50 episodes each
+tasks 34 lost >9 19 gained >9 2 mean delta -21.86
+largest changes [('play_Xylophone', -82.0), ('sweep_blocks', -68.0), ('put_bottles_into_dustbin', -59.4), ('play_stacking_toy', -56.6)]
+Instant-RUA, Fast-RUA star to Instant, seconds
+prepared 368 successes [304, 353] no model calls on 333 Instant successes shared 301 shared mean [55.16, 6.53] speed ratio 8.44 seconds per success [131.58, 21.11] cost ratio 6.23
+online 144 successes [138, 137] no model calls on 112 Instant successes shared 137 shared mean [48.0, 12.96] speed ratio 3.7 seconds per success [53.68, 19.18] cost ratio 2.8
+first 24 successes [23, 23] no model calls on 0 Instant successes shared 23 shared mean [47.45, 47.55] speed ratio 1.0 seconds per success [53.64, 53.63] cost ratio 1.0
+returns 120 successes [115, 114] no model calls on 112 Instant successes shared 114 shared mean [48.1, 5.98] speed ratio 8.04 seconds per success [53.69, 12.23] cost ratio 4.39
+RoboDive v4, matched manifests and reported arm totals
+339 ctrl 339 successes 69 mean wall 60.67 s
+339 phaseA 339 successes 72 mean wall 80.94 s
+common keys 339 union 339
+96 ctrl 96 successes 18 mean wall 65.09 s
+96 guard_only 96 successes 23 mean wall 89.52 s
+96 phaseA 96 successes 24 mean wall 87.29 s
+96 guard_router 95 successes 23 mean wall 94.4 s
+common keys 95 union 96

@@ -1,0 +1,18 @@
+TwinTrial repeated hardware 21 cells 84 trials 90 agreements in 126 within-cell pairs
+TwinTrial human positives, anytime / 30s 278 247
+ctrl-world agree 208/419 (49.6%) false success 39 false failure 172
+ego-100k agree 219/419 (52.3%) false success 25 false failure 175
+ego-20k agree 215/419 (51.3%) false success 16 false failure 188
+wan-init agree 199/419 (47.5%) false success 14 false failure 206
+ego-20k-real-rollouts agree 199/419 (47.5%) false success 17 false failure 203
+Phase 4 mean paired differences in percentage points at 60k, 200k and validation-selected checkpoints
+mlp can ctrl minus human 10 seeds -49.4 -5.8 -4.1
+mlp can noisy minus ctrl 5 seeds +53.1 +15.4 +10.3
+mlp square ctrl minus human 10 seeds -52.4 -2.5 +5.3
+mlp square noisy minus ctrl 5 seeds +24.2 +19.9 +12.8
+rnn can ctrl minus human 5 seeds -87.9 -56.0 -54.2
+rnn square ctrl minus human 5 seeds -65.1 -38.8 -40.4
+LitchiCore 6 tasks, savings from rounded means 23.1%
+LitchiCore 5 tasks, savings from rounded means 14.0%
+ABot-Sim 0 original ordering 4/6, MAE 14.17 points
+ABot-Sim 0 hull ordering 6/6, MAE 5.00 points

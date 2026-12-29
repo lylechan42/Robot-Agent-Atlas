@@ -284,7 +284,7 @@ const batches=[...new Set(papers.flatMap(p=>p.sets))]
  .sort((a,b)=>batchDate(b).localeCompare(batchDate(a)));
 const currentBatch=batches[0];
 const scopePicks={
- '2026-12-29':['native-rua-robodojo-clock','recovery-ladder','2610.17427','hy4-hypa'],
+ '2026-12-29':['rua-rsi','2612.45193','2612.41437','2612.26425','native-rua-robodojo-clock','recovery-ladder','2610.17427','hy4-hypa'],
  '2026-12-28':['mini-rua','drua','solvesim2real','dm1-flash'],
  '2026-12-27':['pyrua-robolab-audit','versalscope','rehearse-4b','2612.40615'],
  '2026-12-26':['2612.41437','2612.41181','2612.41331','2612.40608'],

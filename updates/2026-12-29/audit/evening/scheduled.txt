@@ -1,0 +1,24 @@
+pocketrua-0-8b [('budget', 55), ('step_limit', 487), ('success', 1458)]
+pocketrua-2b [('budget', 40), ('step_limit', 420), ('success', 1540)]
+Count, 0.8B, 2B, 0.8B only, 2B only
+all combined 2000 1458 1540 196 278
+all goal 500 367 409 46 88
+all long 500 225 239 76 90
+all spatial 500 433 452 31 50
+all object 500 433 440 43 50
+RL range combined 1600 1163 1236 152 225
+RL range goal 400 295 327 38 70
+RL range long 400 175 192 59 76
+RL range spatial 400 347 363 25 41
+RL range object 400 346 354 30 38
+outside RL combined 400 295 304 44 53
+outside RL goal 100 72 82 8 18
+outside RL long 100 50 47 17 14
+outside RL spatial 100 86 89 6 9
+outside RL object 100 87 86 13 12
+GoodRUA Tables 2-3, total hours ratio, time to 92% ratio 2.41 4.99
+MidRobo Table 9, implied hits in training range and held-out range
+Aligned Qwen 711 of 1600, 185 of 400
+Aligned MidRobo 1018 of 1600, 196 of 400
+RUA-RSI Table A6, common successes, common misses 84 246
+RoboNCAP Table 6, transient goal hits, final completions with a signal 17 97
