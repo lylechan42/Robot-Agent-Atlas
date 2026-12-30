@@ -1,0 +1,30 @@
+Simify Table I | normalized simulation scores, not hardware success rates
+MeshGen-Rand: 10.3 (reported 10.3)
+Simify-NoVal: 64.0 (reported 64.0)
+Simify (ours): 87.5 (reported 87.5)
+Final noisy validation: mean change +23.5 points
+  Stacking: 62.6 -> 82.2 (+19.6)
+  Cantilever: 45.6 -> 85.9 (+40.3)
+  Dominoes: 83.8 -> 94.3 (+10.5)
+
+SIMPACT Table 3 | hardware counts inferred from percentages
+w/o VLM sampler: 3/70 (4.3%)
+w/o simulation rollout: 10/70 (14.3%)
+w/o VLM optimizer: 32/70 (45.7%)
+Ours: 50/70 (71.4%)
+Full vs w/o simulation rollout: +40 successes. Tied tasks: none
+Full vs w/o VLM optimizer: +18 successes. Tied tasks: Shape dough, Sweeping
+
+SIMPACT Table 4 | 3, 10 and 20 proposals, hardware successes per task
+Non-toppling push: 5/10 -> 8/10 -> 9/10 (10 to 20: +1)
+Bowl stacking: 5/10 -> 6/10 -> 2/10 (10 to 20: -4)
+Shape rope: 4/10 -> 9/10 -> 8/10 (10 to 20: -1)
+Aggregate differences only. No trial pairing inferred.
+
+VPTwin Table 2 | separate hardware study, rejected plans tested for audit
+SIMPACT | Grasp Cup: 2/7 solved, 6 accepted, 1 rejected. TP=2 FP=4 TN=1 FN=0
+SIMPACT | Open and Close Drawer: 2/5 solved, 3 accepted, 2 rejected. TP=2 FP=1 TN=2 FN=0
+SIMPACT false accepts: 5
+VPTwin | Grasp Cup: 3/7 solved, 3 accepted, 4 rejected. TP=3 FP=0 TN=4 FN=0
+VPTwin | Open and Close Drawer: 5/5 solved, 5 accepted, 0 rejected. TP=5 FP=0 TN=0 FN=0
+VPTwin false accepts: 0

@@ -1,5 +1,176 @@
 [
   {
+    "path": "2026-12-30/raiden",
+    "node": "2612.36361",
+    "section": "Raiden 2.0 · Evaluation",
+    "en": [
+      "Can Raiden pick the right policy for a specific job?",
+      "An overall ranking can hide costly mistakes on a single job. Recheck the public trials by task and starting condition."
+    ],
+    "zh": [
+      "仿真总排名一致，具体任务能选对策略吗？",
+      "总排名一致时，单项任务仍可能选错策略。按任务和初态重新核对真机与仿真记录。"
+    ],
+    "comparison": {
+      "unit": "count",
+      "scale": 9,
+      "values": [
+        6,
+        7
+      ],
+      "en": {
+        "title": "Tasks where the twin picked the hardware leader",
+        "caption": "Highest mean progress among five policies, 35 trials per setting.",
+        "lead": "Highest mean progress among five policies, 35 trials per setting.",
+        "labels": [
+          "Familiar starts",
+          "Shifted starts"
+        ]
+      },
+      "zh": {
+        "title": "仿真选对真机第一名的任务数",
+        "caption": "按五套系统的平均进度选第一名，每组 35 局。",
+        "lead": "按五套系统的平均进度选第一名，每组 35 局。",
+        "labels": [
+          "分布内",
+          "分布外"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-30/gradients",
+    "node": "2612.06199",
+    "section": "Toccata · Training",
+    "en": [
+      "What does a useful contact gradient buy?",
+      "Compare learning from sampled rewards and learning through contact gradients on the same reference motions."
+    ],
+    "zh": [
+      "接触梯度到底省了多少训练成本？",
+      "用同一组参考动作，比较从采样回报与接触梯度中学习。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        46.4,
+        32.9,
+        52.1,
+        50.2
+      ],
+      "en": {
+        "title": "Tracking success on Hard-50",
+        "caption": "Randomized tests of fifty bimanual training motions.",
+        "lead": "Randomized tests of fifty bimanual training motions.",
+        "labels": [
+          "PPO in physics",
+          "PPO in model",
+          "Toccata-WM",
+          "Toccata-Sim"
+        ]
+      },
+      "zh": {
+        "title": "Hard-50 跟踪成功率",
+        "caption": "在五十条双手训练动作上做随机化测试。",
+        "lead": "在五十条双手训练动作上做随机化测试。",
+        "labels": [
+          "物理仿真 PPO",
+          "世界模型 PPO",
+          "Toccata-WM",
+          "Toccata-Sim"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-30/search",
+    "node": "2609.33982",
+    "section": "Simify · Test-time search",
+    "en": [
+      "How much search time should go to checking the finalists?",
+      "Compare candidate generation with noisy validation on the same reconstructed scene."
+    ],
+    "zh": [
+      "搜索时间该留多少给最后复验？",
+      "在相同的重建场景里检验末轮扰动复验的价值。"
+    ],
+    "comparison": {
+      "unit": "score",
+      "scale": 100,
+      "values": [
+        64.0,
+        87.5
+      ],
+      "en": {
+        "title": "Mean normalized task score",
+        "caption": "Three simulation tasks. Hardware progress was assessed separately.",
+        "lead": "Three simulation tasks. Hardware progress was assessed separately.",
+        "labels": [
+          "No final check",
+          "Noisy validation"
+        ]
+      },
+      "zh": {
+        "title": "平均归一化得分",
+        "caption": "三项仿真任务，真机进度另测。",
+        "lead": "三项仿真任务，真机进度另测。",
+        "labels": [
+          "无末轮复验",
+          "加扰动复验"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-30/orders",
+    "node": "deploybench",
+    "section": "DeployBench · Factory",
+    "en": [
+      "Which factory orders left usable parts?",
+      "Command failures, retained output and stopping conditions across twelve systems."
+    ],
+    "zh": [
+      "180 张工单里，哪些留下了合格件？",
+      "对照十二套系统，区分指令失败、留存产出与停止原因。"
+    ],
+    "comparison": {
+      "unit": "count",
+      "scale": 180,
+      "values": [
+        149,
+        12,
+        16,
+        3,
+        0
+      ],
+      "en": {
+        "title": "How 180 trials ended",
+        "caption": "Nine trials retained some accepted output.",
+        "lead": "Nine trials retained some accepted output.",
+        "labels": [
+          "No new progress",
+          "Stall",
+          "Irreversible",
+          "Deadline",
+          "Finished"
+        ]
+      },
+      "zh": {
+        "title": "180 局的停止原因",
+        "caption": "其中九局保留了部分合格产出。",
+        "lead": "其中九局保留了部分合格产出。",
+        "labels": [
+          "没有新进度",
+          "停滞",
+          "不可恢复",
+          "超时",
+          "完成整单"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-30/manicycle",
     "node": "2612.30834",
     "section": "ManiCycle · Robotics Sandbox",

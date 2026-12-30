@@ -125,3 +125,8 @@ snapshot	node_id	significance	significance_en
 2026-12-30	2610.25376	回放同一段学生动作再换接管时刻，可以分别测量采集时救回多少局、重新训练的学生独立完成多少局。	Prefix replay supports a test of when to intervene. Measure how well a retrained student acts alone alongside the number of usable teacher recoveries.
 2026-12-30	simdagger	确认模式下先让原策略跑完，确认失败才回退。复位后等待 100 步，若跟踪物体位置、可动关节或手臂关节偏移超限，则拒绝接管。	In confirmation mode the original rollout finishes before the collector rewinds a confirmed failure. It rejects large drift in tracked objects, articulations or arm joints after 100 settling steps.
 2026-12-30	2611.23855	复现原有失败是局部仿真修订的验收条件。即使仿真投票通过，独立实物复测仍能发现不合格的设计。	Reproducing the original failure gates a local simulator edit. A separate physical test still rejects redesigns that survive the simulator vote.
+2026-12-30	2612.06199	从接触附近稳定下来的参考状态开始，策略可以学习如何调整接触。按接触阶段检查梯度方向，能补充单看预测误差遗漏的信息。	From settled reference starts the tracker can learn how to change contact. Checking gradients by contact phase explains more than measuring rollout prediction error alone.
+2026-12-30	2609.33982	把一部分推理预算留到最后，专门重测摆放误差。移除这一步的对照能直接检验复验的价值。	A solver can spend extra compute testing finalists against placement error. This provides a direct control for the value of verification at inference time.
+2026-12-30	2512.05955	分别核算仿真筛选和看过结果后修改方案的收益。	Separate the value of evaluating proposals from the benefit of revising them based on simulated outcomes.
+2026-12-30	2610.41970	固定后续执行可隔离排序错误，另外配对重跑检查异常观测。	A fixed continuation can isolate ranking errors. Paired reruns can separately identify invalid observations.
+2026-12-30	boston-atlas-hmgma	口头提示也是干预。衡量自主性时应记录恢复决定由谁提供。	A verbal correction is an intervention. Record who supplied the recovery decision when measuring autonomy.

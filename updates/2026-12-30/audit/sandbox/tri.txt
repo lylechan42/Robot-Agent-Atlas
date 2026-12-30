@@ -1,0 +1,68 @@
+tri-project.json f9db89e3870e781c3d702bf29a1c72afd56b17d21e05c88e763d42c57cbf83c7 https://raiden.tri.global/data/project.json
+tri-simulation.json fd9963e4db032d80691615fa81d51e9c31c8a4a10f6da12be55c0fddc37eff8c https://raiden.tri.global/data/simulation.json
+tri-eval_ics.json b0ae17ffb2176cdc7b73474de68c630b58d6655a14b5c71326111dbeab6a445c https://raiden.tri.global/data/eval_ics.json
+tri-results.json 99d8697581f0d3b8c9a4552a3fcf6471e8fe3017f6a7d0043f2b7682248d5885 https://raiden.tri.global/data/results.json
+tri-ood.json 8deb1fedd7e676750448b15fc4f16bd862d815641b4e0a4aedf3b132833d3e31 https://raiden.tri.global/data/ood.json
+tri-analyses.json d5dc570098395ea3bcf85d76a01796e608e44157b60f47d41f0a210fec2c5190 https://raiden.tri.global/data/analyses.json
+raiden.js bc96b660f2a64fcf812bb384216b32b4596bf8f553631c788dea203c6050f357 https://raiden.tri.global/app.js?v=202612230500
+2612.36361v1.html 979e5fca2cb4d31758148f72551b7ea4133a7f9364528b5bde32ad4e25a0dc07 https://arxiv.org/html/2612.36361v1
+Raiden 2.0 2026-12-20 20 Dec 2026
+
+ID 35 starts per task, policy and world
+Hang Mugs: r=0.95545 real best=Flex-π sim best=Flex-π
+Make Coffee: r=0.93915 real best=Flex-π sim best=Flex-π
+Place Tea Bag In Teapot: r=0.79712 real best=π0.5 sim best=π0.5
+Toast Bread: r=0.84009 real best=Flex-π sim best=Flex-π
+Clean Up Spill: r=0.54044 real best=Flex-π sim best=π0.5 real[Flex-π,π0.5]=0.93714,0.82857 sim[Flex-π,π0.5]=0.78857,0.81714
+Sort Utensils: r=0.90432 real best=Flex-π sim best=Flex-π
+Build Sprinkler: r=0.68087 real best=Flex-π sim best=π0.5 real[Flex-π,π0.5]=0.77142,0.27621 sim[Flex-π,π0.5]=0.37144,0.38097
+Bike Rotor Tool Use: r=0.80079 real best=Flex-π sim best=Flex-π
+Sweep Beans: r=0.93476 real best=Flex-π sim best=π0.5 real[Flex-π,π0.5]=0.73332,0.72381 sim[Flex-π,π0.5]=0.51429,0.56667
+real pooled progress Flex-π 0.752818 > π0.5 0.630954 > Cosmos3 0.578768 > ASPIRE 0.389852 > Foundry 0.375523
+sim pooled progress Flex-π 0.603249 > π0.5 0.540525 > Cosmos3 0.387876 > ASPIRE 0.321643 > Foundry 0.287200
+Mean r=0.821444 MMRV=0.077575 same/opposite/tied pairs=77/13/0 top matches=6/9
+Table 11 full-progress counts matching printed percentages 90/90
+Discrepancies: task, policy, world, site s, full-progress count (each /35), paper %
+Toast Bread Flex-π sim 3 4 11
+Sort Utensils π0.5 sim 10 8 23
+Sort Utensils Flex-π sim 9 5 14
+Sort Utensils Cosmos3 real 7 6 17
+Sort Utensils Cosmos3 sim 4 2 6
+Sort Utensils ASPIRE sim 19 17 49
+
+OOD 35 starts per task, policy and world
+Hang Mugs: r=0.87750 real best=Flex-π sim best=Flex-π
+Tied pair Make Coffee Foundry ASPIRE
+Make Coffee: r=0.90796 real best=Flex-π sim best=Flex-π
+Place Tea Bag In Teapot: r=0.92463 real best=Flex-π sim best=Flex-π
+Toast Bread: r=0.94622 real best=Flex-π sim best=Flex-π
+Clean Up Spill: r=0.64002 real best=Flex-π sim best=π0.5 real[Flex-π,π0.5]=0.76000,0.58857 sim[Flex-π,π0.5]=0.66857,0.67429
+Sort Utensils: r=0.93727 real best=Flex-π sim best=Flex-π
+Build Sprinkler: r=0.87069 real best=Flex-π sim best=Flex-π
+Bike Rotor Tool Use: r=0.91645 real best=Flex-π sim best=Flex-π
+Sweep Beans: r=0.73881 real best=Flex-π sim best=π0.5 real[Flex-π,π0.5]=0.59522,0.55238 sim[Flex-π,π0.5]=0.40476,0.44762
+real pooled progress Flex-π 0.668209 > π0.5 0.460582 > Cosmos3 0.416193 > ASPIRE 0.336667 > Foundry 0.189422
+sim pooled progress Flex-π 0.493988 > π0.5 0.367022 > Cosmos3 0.249764 > ASPIRE 0.225929 > Foundry 0.159669
+Mean r=0.862173 MMRV=0.041622 same/opposite/tied pairs=79/10/1 top matches=7/9
+Table 11 full-progress counts matching printed percentages 90/90
+Discrepancies: task, policy, world, site s, full-progress count (each /35), paper %
+Sort Utensils π0.5 real 5 4 11
+Sort Utensils π0.5 sim 3 2 6
+Sort Utensils Cosmos3 sim 2 0 0
+Sort Utensils ASPIRE real 16 15 43
+Sort Utensils ASPIRE sim 10 7 20
+
+SortUtensils successes, full-progress count, mean progress, successful median seconds
+earlier aspire real 16/35 15 0.531746 287.9
+earlier aspire sim 10/35 7 0.360311 36.5
+earlier pi05_real real 5/35 4 0.332137 69.2
+earlier pi05_real sim 3/35 2 0.255160 18.0
+later pi05_real real 5/40 5 0.431245 26.1
+later pi05_real sim 3/40 3 0.273612 32.0
+later pi05_aspire_sim real 12/40 12 0.680895 32.1
+later pi05_aspire_sim sim 12/40 8 0.623258 19.5
+Teacher/student ratio of successful real medians across sessions: 8.969
+Selected previews only 21
+Twin student preview IC 27 success 0.8333
+Twin student preview IC 28 success 0.8333
+Twin student preview IC 32 success 0.8333

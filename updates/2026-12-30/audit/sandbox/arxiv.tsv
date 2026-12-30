@@ -1,0 +1,221 @@
+﻿id	version	first	queries	status	title
+2612.39249	2612.39249v1	2026-12-23	ar0	screen	DashFORL: Stabilizing and Accelerating Contact-Rich First-Order Reinforcement Learning
+2612.29337	2612.29337v1	2026-12-17	ar0	covered	Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics
+2612.06199	2612.06199v4	2026-12-03	ar0	reviewed	Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
+2611.41579	2611.41579v1	2026-11-30	ar0	screen	DiffNeuSim: A Differentiable Neuromechanical Simulator for Full-Body Musculoskeletal Motion
+2611.39343	2611.39343v1	2026-11-29	ar0	screen	Amortizing Object-Trajectory Tracking with a Differentiable Contact World Model
+2611.32665	2611.32665v3	2026-11-24	ar0	screen	DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models
+2611.22990	2611.22990v1	2026-11-17	ar0	screen	Physics-Informed Tactile-based Shape Estimation of Deformable Linear Objects
+2611.11087	2611.11087v1	2026-11-08	ar0	screen	SoftPAT3D: Physics-Augmented Text-to-3D Scene Generation with Deformables
+2611.05754	2611.05754v1	2026-11-03	ar0	screen	GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting
+2610.41540	2610.41540v1	2026-10-30	ar0	screen	FOCUS: First-Order Control Using Optimal Transport Supervision for Imitation from Observations
+2610.19627	2610.19627v1	2026-10-14	ar0	screen	E2DRL: End-to-End Differentiable Reinforcement Learning for 3D Obstacle Avoidance in Quadruped Robots
+2610.17208	2610.17208v1	2026-10-12	ar0	screen	DexNinja: Learning Robust Dexterous Cutting Policy with a Real-to-Sim-to-Real Data Engine
+2610.06331	2610.06331v1	2026-10-05	ar0	reviewed	DexForge: High-Fidelity Physics-Informed Dexterous Retargeting
+2609.34666	2609.34666v1	2026-09-28	ar0	screen	On the Numerical Reliability of Differentiable Physics-Based Optimization for Robotic Material Manipulation
+2609.20575	2609.20575v1	2026-09-17	ar0	screen	Accelerating Visual Policy Learning with Sampling-Based Model Predictive Control
+2609.18164	2609.18164v1	2026-09-16	ar0	screen	Energy-Regularized Imitation Learning for Force- and Work-Aware Robotic Manipulation
+2608.02069	2608.02069v1	2026-08-03	ar0	screen	Open-DiffLoco: Open-Source Differentiable Learning for Deployable Blind Quadruped Locomotion
+2607.02954	2607.02954v1	2026-07-03	ar0	screen	Microcosmos: Reimagining Artificial Life for the GPU Era
+2606.25212	2606.25212v2	2026-06-23	ar0	reviewed	RigPI: Dynamic Parameter Identification of Rigid Body via VLM-Seeded Differentiable Simulation
+2606.23153	2606.23153v1	2026-06-22	ar0	screen	Asymmetric physics enables efficient learning in quadrupedal robot swarms
+2606.14188	2606.14188v1	2026-06-12	ar0 ar1	screen	Robustness without Wrinkles: Parallel Simulation and Robust MPC for Certified Deformable Manipulation
+2606.04206	2606.04206v1	2026-06-02	ar0	screen	DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics
+2605.29389	2605.29389v1	2026-05-28	ar0	screen	Automated design of soft-rigid hybrid robots for dynamic locomotion
+2605.14526	2605.14526v1	2026-05-14	ar0	screen	DiffPhD: A Unified Differentiable Solver for Projective Heterogeneous Materials in Elastodynamics with Contact-Rich GPU-Acceleration
+2605.12654	2605.12654v1	2026-05-12	ar0	screen	COSMIC: Concurrent Optimization of Structure, Material, and Integrated Control for robotic systems
+2605.09954	2605.09954v1	2026-05-11	ar0	screen	JODA: Composable Joint Dynamics for Articulated Objects
+2605.05053	2605.05053v1	2026-05-06	ar0	screen	Reduced-order Neural Modeling with Differentiable Simulation for High-Detail Tactile Perception
+2604.10351	2604.10351v2	2026-04-11	ar0	screen	Trajectory-based actuator identification via differentiable simulation
+2603.20992	2603.20992v1	2026-03-22	ar0	screen	Geometrically Plausible Object Pose Refinement using Differentiable Simulation
+2603.16478	2603.16478v3	2026-03-17	ar0	screen	Fast and Reliable Gradients for Deformables Across Frictional Contact Regimes
+2603.06218	2603.06218v2	2026-03-06	ar0	screen	Few-Shot Neural Differentiable Simulator: Real-to-Sim Rigid-Contact Modeling
+2602.22998	2602.22998v1	2026-02-26	ar0	screen	A Perspective on Open Challenges in Deformable Object Manipulation
+2602.09368	2602.09368v2	2026-02-10	ar0	screen	Certified Gradient-Based Contact-Rich Manipulation via Smoothing-Error Reachable Tubes
+2509.20917	2509.20917v1	2025-09-25	ar0	screen	Efficient Differentiable Contact Model with Long-range Influence
+2509.00215	2509.00215v2	2025-08-29	ar0	screen	First Order Model-Based RL through Decoupled Backpropagation
+2508.04696	2508.04696v1	2025-08-06	ar0	screen	Achieving Precise and Reliable Locomotion with Differentiable Simulation-Based System Identification
+2505.10646	2505.10646v2	2025-05-15	ar0	screen	Accelerating Visual-Policy Learning through Parallel Differentiable Simulation
+2503.10118	2503.10118v3	2025-03-13	ar0	screen	An Real-Sim-Real (RSR) Loop Framework for Generalizable Robotic Policy Transfer
+2612.47093	2612.47093v1	2026-12-29	ar1	screen	MixWorld: Sim-and-Real Co-Training for Robotic World Models
+2612.44652	2612.44652v1	2026-12-28	ar1	screen	GeoAct: Queryable Geometric Representations for Autonomous Driving
+2612.41881	2612.41881v1	2026-12-25	ar1	covered	Scaling Physical Intelligence through Verifiable Experience
+2612.36153	2612.36153v1	2026-12-22	ar1	screen	Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting
+2612.35514	2612.35514v1	2026-12-21	ar1	covered	Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots
+2612.12968	2612.12968v3	2026-12-08	ar1	screen	Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search
+2612.12919	2612.12919v1	2026-12-08	ar1	covered	PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies
+2612.12304	2612.12304v1	2026-12-08	ar1	screen	Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models
+2612.11710	2612.11710v1	2026-12-07	ar1	screen	How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
+2612.03325	2612.03325v1	2026-12-02	ar1	screen	Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models
+2612.03290	2612.03290v1	2026-12-02	ar1	screen	MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation
+2612.02941	2612.02941v1	2026-12-02	ar1	screen	Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models
+2611.31117	2611.31117v2	2026-11-23	ar1	screen	Self-Upgrading Embodied Agents
+2611.29383	2611.29383v1	2026-11-22	ar1	screen	Self-Refining VLA Sampling
+2611.26676	2611.26676v2	2026-11-19	ar1	screen	One Behavior, Out of Order: Deterministic Execution and Parallel Simulation of ROS 2 Applications
+2611.23050	2611.23050v1	2026-11-17	ar1	screen	Magflow: Differentiable Simulation of Industrial-Grade 6D Magnetic Levitation
+2611.21885	2611.21885v3	2026-11-16	ar1	screen	Language Models Can Rewrite Their Own Weights
+2611.20185	2611.20185v2	2026-11-15	ar1	screen	RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning
+2611.20010	2611.20010v1	2026-11-15	ar1	screen	PlanDiv: Test-Time Scaling with Latent Plans for Vision-Language-Action Models
+2611.19131	2611.19131v1	2026-11-14	ar1	screen	Wireless Edge-Assisted Adaptive Latent Reasoning for Vision-Language-Action Models in Physical AI
+2611.16422	2611.16422v1	2026-11-12	ar1	screen	BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU
+2611.10949	2611.10949v1	2026-11-07	ar1	screen	Explicitly capturing demonstrator multi-modality for distillation into diffusion policies
+2611.10769	2611.10769v1	2026-11-07	ar1	reviewed	Look Ahead: Search-Driven Reasoning in Embodied AI
+2611.03585	2611.03585v1	2026-11-02	ar1	screen	Seeing Through the Illusion: Test-Time Scaling for World Action Models
+2610.41970	2610.41970v3	2026-10-30	ar1	reviewed	When Does Test-Time Search Help World Action Models? An Empirical Audit of Candidate Selection and Simulator Integrity
+2610.37215	2610.37215v1	2026-10-27	ar1	screen	Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution
+2610.28623	2610.28623v2	2026-10-20	ar1	screen	Planning under Noise with Neural Operators
+2610.25785	2610.25785v1	2026-10-19	ar1	screen	Long-Horizon Multi-Object Rearrangement via Distilled Tree Search over Continuous Actions
+2610.37686	2610.37686v1	2026-10-16	ar1	screen	Where Planning Changes the Outcome of Orbital Games
+2610.14588	2610.14588v1	2026-10-10	ar1	screen	Flow-Support-Weighted Proposals for Test-Time Verified VLA Policies
+2610.13643	2610.13643v4	2026-10-09	ar1	screen	DexBioLab: Benchmarking Dexterous Manipulation with Dynamic Experimental Phenomena in Realistic Laboratories
+2610.12465	2610.12465v1	2026-10-08	ar1	screen	A Balanced Data Diet: Addressing the Exploration Bottleneck in Mega-Scale RL for Robot Control
+2610.10465	2610.10465v1	2026-10-07	ar1	screen	LLA-MPPI: Rapidly Adaptive Whole-body Control of Legged Robots with GPU-Accelerated Parallel Simulations
+2610.04933	2610.04933v2	2026-10-04	ar1	screen	DiVeR: Decision-Critical Verifier Learning for VLA Test-Time Scaling
+2610.03924	2610.03924v1	2026-10-02	ar1	screen	Barrier-Shaped Recurrent Reinforcement Learning for Autonomous Landing on a Heaving Ship Deck
+2610.02554	2610.02554v1	2026-10-01	ar1	screen	Test-time Multi-agent Coordination by Decomposed Value Gradient Flow
+2610.02505	2610.02505v1	2026-10-01	ar1	screen	Multi-Fidelity Policy Gradients Stabilize Data-Scarce Reinforcement Learning
+2610.02196	2610.02196v2	2026-10-01	ar1	screen	InterEvolve: Test-Time Evolution of Reward Programs for Humanoid Loco-Manipulation
+2610.01219	2610.01219v1	2026-10-01	ar1	screen	EIDA: Execution-Interface Dynamics Adaptation for Real-to-Sim-to-Real Robot Navigation
+2610.00368	2610.00368v1	2026-09-30	ar1	screen	DeepJEPA: Scaling World Models from Within
+2609.39038	2609.39038v1	2026-09-30	ar1	screen	Looking Back to Move Forward: Temporal Verification for Generative Robot Policies
+2609.33982	2609.33982v1	2026-09-27	ar1	reviewed	Test-Time Spatial Reasoning for Robot Manipulation Using Generative Real-to-Sim
+2609.21767	2609.21767v1	2026-09-18	ar1	screen	Scaling Vision-Language Reward Learning for Robot Manipulation in Parallel Simulation
+2609.18685	2609.18685v2	2026-09-16	ar1	screen	WeaveRL: Weaving Reconstruction into Scene-Aware Fabrics for Perceptive Reinforcement Learning
+2609.18016	2609.18016v1	2026-09-16	ar1	screen	Causal-History Test-Time Scaling for Failure Recovery in Autoregressive World-Action Models
+2609.17758	2609.17758v1	2026-09-15	ar1	screen	CALOS: Control-Affine Lyapunov On-manifold Safety Layer for Safe Deep Reinforcement Learning for Quadrotors
+2609.13053	2609.13053v1	2026-09-11	ar1	screen	Dynin-Robotics: Omnimodal Unified Diffusion Vision-Language-Action Model
+2609.06958	2609.06958v2	2026-09-07	ar1	screen	Mind the Phase: Effective Rank and Representation Health in Legged Locomotion
+2609.02159	2609.02159v1	2026-09-02	ar1	screen	World-Coherent Decoding: Self-Verifying Test-Time Planning for World Action Models
+2609.01679	2609.01679v1	2026-09-01	ar1	screen	A Survey on Self-Improving Test-Time Intelligence: Feedback-Driven Adapting, Learning, and Scaling at Inference
+2608.24479	2608.24479v1	2026-08-25	ar1	screen	WarpSAC: Towards the Pinnacle of Scalable Off-policy RL by Rethinking Exploration and Exploitation
+2608.22971	2608.22971v2	2026-08-24	ar1	screen	ParallelWorld: Test-Time Scaling for Agentic Embodied Reasoning
+2608.17163	2608.17163v1	2026-08-17	ar1	screen	Q-Learning With World Models
+2608.16556	2608.16556v1	2026-08-17	ar1	screen	DeepInsight II: One Trace from Benchmark to Robot
+2608.11350	2608.11350v2	2026-08-11	ar1	covered	Self-Evolving Embodied Agents via Skill-Harness Evolution
+2608.09898	2608.09898v2	2026-08-10	ar1	screen	Consilience for Verifier-Free Test-Time Scaling
+2608.01381	2608.01381v2	2026-08-02	ar1	screen	DreamTrajectory: Trajectory-Guided Action Generation with World Model Alignment for Mobile Manipulation
+2607.26991	2607.26991v3	2026-07-29	ar1	screen	RL$^2$-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models
+2607.25912	2607.25912v1	2026-07-28	ar1	screen	SAM3D-Guided Object-Centric Representation Alignment for Vision-Language-Action Models
+2607.19288	2607.19288v1	2026-07-21	ar1	screen	No Training, Better Flights: Test-Time Scaled VLMs for UAV Navigation
+2607.17454	2607.17454v1	2026-07-20	ar1	screen	Test-Time Scaling for World Action Models via Zero-Shot Geometric Evaluation
+2607.06337	2607.06337v1	2026-07-07	ar1	screen	OrchardBench: A Physically-Grounded, GPU-Parallel Apple-Orchard Simulation Benchmark for Agricultural Robotics
+2607.13059	2607.13059v1	2026-07-06	ar1	screen	GPUSimBench: Towards Scalable and Reliable GPU-Accelerated Simulators in Embodied AI
+2607.04616	2607.04616v1	2026-07-06	ar1	reviewed	SILO: Simulation-in-the-Loop Sim-to-Real Transfer for Multi-Stage Cable Routing
+2607.04434	2607.04434v3	2026-07-05	ar1	covered	RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies
+2607.03751	2607.03751v2	2026-07-04	ar1	screen	Look Before You Leap: Distilling Tree Search into Action Evaluation for Frozen VLA Models
+2607.02841	2607.02841v1	2026-07-03	ar1	screen	CLEAR: Closed-Loop Reinforcement Learning at Scale for End-to-End Autonomous Driving
+2606.31132	2606.31132v1	2026-06-30	ar1	screen	ELASTIC: Efficiently Learning to Adaptively Scale Test-Time Compute for Generative Control Policies
+2606.27268	2606.27268v1	2026-06-25	ar1	screen	E-TTS: A New Embodied Test-Time Scaling Framework for Robotic Manipulation
+2606.26265	2606.26265v1	2026-06-24	ar1	screen	NavIsaacLab: Generating Realistic Crowd via Parallel Robot Learning for Benchmarking Human-aware Navigation
+2606.24039	2606.24039v1	2026-06-23	ar1	screen	TurboMPC: Fast, Scalable, and Differentiable Model Predictive Control on the GPU
+2606.22998	2606.22998v2	2026-06-22	ar1	screen	TEXEDO : Test Time Scaling for Controller-aware Language-conditioned Humanoid Motion Generation
+2606.18589	2606.18589v1	2026-06-17	ar1	screen	DREAM-Chunk: Reactive Action Chunking with Latent World Model
+2606.17446	2606.17446v2	2026-06-16	ar1	screen	AnnotateAnything: Automatic Annotation of 3D Assets for Robot Manipulation
+2606.13861	2606.13861v1	2026-06-11	ar1	screen	Temporal Backtracking Search for Test-time Generative Video Reasoning
+2606.11628	2606.11628v1	2026-06-10	ar1	screen	LUCID: Learning Embodiment-Agnostic Intent Models from Unstructured Human Videos for Scalable Dexterous Robot Skill Acquisition
+2606.05979	2606.05979v1	2026-06-04	ar1	screen	World-Language-Action Model for Unified World Modeling, Language Reasoning, and Action Synthesis
+2606.03335	2606.03335v3	2026-06-02	ar1	screen	A GPU-Parallel Framework for Heterogeneous Multi-Task Reinforcement Learning
+2606.02313	2606.02313v1	2026-06-01	ar1	screen	Towards Precise Intent-Aligned VLA Aerial Navigation via Expert-Guided GRPO
+2605.30660	2605.30660v1	2026-05-28	ar1	screen	BOKBO (Best of K Bad Options): Calibrated Abstention for VLA Policies
+2605.30313	2605.30313v3	2026-05-28	ar1	screen	UniLab: A Heterogeneous Architecture for Robot RL Beyond GPU-Dominant Paradigms
+2605.24975	2605.24975v1	2026-05-24	ar1	screen	Bridging the Gap: Enabling Soft Actor Critic for High Performance Legged Locomotion
+2605.09595	2605.09595v3	2026-05-10	ar1	screen	Neuromorphic Reinforcement Learning for Quadruped Locomotion Control on Uneven Terrain
+2604.25459	2604.25459v2	2026-04-28	ar1	screen	GS-Playground: A High-Throughput Photorealistic Simulator for Vision-Informed Robot Learning
+2604.19730	2604.19730v1	2026-04-21	ar1	screen	FASTER: Value-Guided Sampling for Fast RL
+2604.17288	2604.17288v1	2026-04-19	ar1	screen	Clover: A Neural-Symbolic Agentic Harness with Stochastic Tree-of-Thoughts for Verified RTL Repair
+2603.28475	2603.28475v1	2026-03-30	ar1	screen	Tac2Real: Reliable and GPU Visuotactile Simulation for Online Reinforcement Learning and Zero-Shot Real-World Deployment
+2603.16536	2603.16536v2	2026-03-17	ar1	screen	Kamino: GPU-based Simulation of Rigid Multi-Body Physics with Kinematic Loops
+2603.16424	2603.16424v2	2026-03-17	ar1	screen	Early-Terminable Energy-Safe Iterative Coupling for Parallel Simulation of Partitioned Port-Hamiltonian Systems
+2603.08269	2603.08269v2	2026-03-09	ar1	screen	SAIL: Test-Time Scaling for In-Context Imitation Learning with VLM
+2603.04057	2603.04057v1	2026-03-04	ar1	screen	Sim2Sea: Sim-to-Real Policy Transfer for Maritime Vessel Navigation in Congested Waters
+2602.21203	2602.21203v2	2026-02-24	ar1	screen	Squint: Fast Visual Reinforcement Learning for Sim-to-Real Robotics
+2602.21198	2602.21198v3	2026-02-24	ar1	covered	Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs
+2602.12281	2602.12281v2	2026-02-12	ar1	screen	Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment
+2602.06099	2602.06099v1	2026-02-05	ar1	screen	Novel non-thermal Ablation Mechanics in the Laser Ablation of Silicon
+2602.04208	2602.04208v3	2026-02-04	ar1	screen	SCALE: Self-uncertainty Conditioned Adaptive Looking and Execution for Vision-Language-Action Models
+2601.21363	2601.21363v3	2026-01-29	ar1	screen	Towards Bridging the Gap between Large-Scale Pretraining and Efficient Finetuning for Humanoid Control
+2601.21037	2601.21037v1	2026-01-28	ar1	screen	Thinking in Frames: How Visual Context and Test-Time Scaling Empower Video Reasoning
+2601.08485	2601.08485v3	2026-01-13	ar1	screen	Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding
+2601.02295	2601.02295v2	2026-01-05	ar1	screen	CycleVLA: Proactive Self-Correcting Vision-Language-Action Models via Subtask Backtracking and Minimum Bayes Risk Decoding
+2512.13262	2512.13262v1	2025-12-15	ar1	screen	Post-Training and Test-Time Scaling of Generative Agent Behavior Models for Interactive Autonomous Driving
+2512.05955	2512.05955v2	2025-12-05	ar1	reviewed	SIMPACT: Simulation-Enabled Action Planning using Vision-Language Models
+2512.06017	2512.06017v1	2025-12-03	ar1	screen	Training-Free Robot Pose Estimation using Off-the-Shelf Foundational Models
+2512.03996	2512.03996v1	2025-12-03	ar1	screen	Highly Efficient Test-Time Scaling for T2I Diffusion Models with Text Embedding Perturbation
+2512.02834	2512.02834v1	2025-12-02	ar1	screen	Steering Vision-Language-Action Models as Anti-Exploration: A Test-Time Scaling Approach
+2512.01996	2512.01996v1	2025-12-01	ar1	screen	Learning Sim-to-Real Humanoid Locomotion in 15 Minutes
+2511.21051	2511.21051v1	2025-11-26	ar1	screen	MUSE: Manipulating Unified Framework for Synthesizing Emotions in Images via Test-Time Optimization
+2510.27492	2510.27492v3	2025-10-30	ar1	screen	ThinkMorph: Emergent Properties in Multimodal Interleaved Chain-of-Thought Reasoning
+2510.22126	2510.22126v3	2025-10-25	ar1	screen	EasyUUV: An LLM-Enhanced Universal and Lightweight Sim-to-Real Reinforcement Learning Framework for UUV Attitude Control
+2510.21150	2510.21150v3	2025-10-24	ar1	screen	String Seed of Thought: Prompting LLMs for Distribution-Faithful and Diverse Generation
+2511.01866	2511.01866v1	2025-10-21	ar1	screen	EdgeReasoning: Characterizing Reasoning LLM Deployment on Edge GPUs
+2510.10975	2510.10975v3	2025-10-13	ar1	screen	RoVer: Robot Reward Model as Test-Time Verifier for Vision-Language-Action Model
+2510.08049	2510.08049v3	2025-10-09	ar1	screen	A Survey of Process Reward Models: From Outcome Signals to Process Supervisions for Large Language Models
+2510.05681	2510.05681v2	2025-10-07	ar1	screen	Verifier-free Test-Time Sampling for Vision-Language-Action Models
+2510.01068	2510.01068v2	2025-10-01	ar1	screen	Compose Your Policies! Improving Diffusion-based or Flow-based Robot Policies via Test-time Distribution-level Composition
+2509.23328	2509.23328v1	2025-09-27	ar1	screen	Space Robotics Bench: Robot Learning Beyond Earth
+2509.22643	2509.22643v2	2025-09-26	ar1	screen	VLA-Reasoner: Empowering Vision-Language-Action Models with Reasoning via Online Monte Carlo Tree Search
+2509.15180	2509.15180v2	2025-09-18	ar1	screen	Parallel Simulation of Contact and Actuation for Soft Growing Robots
+2509.08435	2509.08435v2	2025-09-10	ar1	screen	PegasusFlow: Parallel Rolling-Denoising Score Sampling for Robot Diffusion Planner Flow Matching
+2509.07953	2509.07953v1	2025-09-09	ar1	screen	RaC: Robot Learning for Long-Horizon Tasks by Scaling Recovery and Correction
+2509.05475	2509.05475v1	2025-09-05	ar1	screen	Learning Tool-Aware Adaptive Compliant Control for Autonomous Regolith Excavation
+2509.00178	2509.00178v1	2025-08-29	ar1	screen	Poke and Strike: Learning Task-Informed Exploration Policies
+2508.11503	2508.11503v2	2025-08-15	ar1	screen	Sim2Dust: Mastering Dynamic Waypoint Tracking on Granular Media
+2507.23339	2507.23339v2	2025-07-31	ar1	screen	Learning to Drift with Individual Wheel Drive: Maneuvering Autonomous Vehicle at the Handling Limits
+2507.21981	2507.21981v1	2025-07-29	ar1	screen	DISCOVERSE: Efficient Robot Simulation in Complex High-Fidelity Environments
+2507.12508	2507.12508v2	2025-07-16	ar1	screen	MindJourney: Test-Time Scaling with World Models for Spatial Reasoning
+2507.11662	2507.11662v4	2025-07-15	ar1	screen	Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification
+2507.01152	2507.01152v1	2025-07-01	ar1	screen	SonoGym: High Performance Simulation for Challenging Surgical Tasks with Robotic Ultrasound
+2506.17811	2506.17811v2	2025-06-21	ar1	screen	RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models
+2506.17184	2506.17184v1	2025-06-20	ar1	screen	Judo: A User-Friendly Open-Source Package for Sampling-Based Model Predictive Control
+2506.09677	2506.09677v2	2025-06-11	ar1	screen	Benchmarking Gaslighting Negation Attacks Against Reasoning Models
+2506.07240	2506.07240v1	2025-06-08	ar1	screen	Overclocking LLM Reasoning: Monitoring and Controlling Thinking Path Lengths in LLMs
+2505.22642	2505.22642v3	2025-05-28	ar1	screen	FastTD3: Simple, Fast, and Capable Reinforcement Learning for Humanoid Control
+2504.13582	2504.13582v2	2025-04-18	ar1	screen	Hysteresis-Aware Neural Network Modeling and Whole-Body Reinforcement Learning Control of Soft Robots
+2503.24320	2503.24320v2	2025-03-31	ar1	screen	Can Test-Time Scaling Improve World Foundation Model?
+2503.22767	2503.22767v2	2025-03-28	ar1	screen	Co-design of magnetic soft robots with large deformation and contacts via material point method and topology optimization
+2503.08259	2503.08259v1	2025-03-11	ar1	screen	Multitask Reinforcement Learning for Quadcopter Attitude Stabilization and Tracking using Graph Policy
+2503.01471	2503.01471v1	2025-03-03	ar1	screen	Aerial Gym Simulator: A Framework for Highly Parallelized Simulation of Aerial Robots
+2612.41437	2612.41437v2	2026-12-24	ar2	covered	RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
+2612.33169	2612.33169v1	2026-12-20	ar2	screen	Experimental Study of Trajectory Planning for Positional Accuracy in Delta Parallel Robot
+2612.30179	2612.30179v1	2026-12-18	ar2	covered	CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence
+2612.17746	2612.17746v1	2026-12-10	ar2	screen	Continuous Manufacturing, Dynamic Control, and Array Synchronization of Long Supercoiled Artificial Muscle
+2612.13002	2612.13002v1	2026-12-08	ar2	screen	PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience
+2610.31779	2610.31779v1	2026-10-22	ar2	screen	FLORA: An Open Model Suite for Scaling Robotics Data Engines
+2610.20429	2610.20429v2	2026-10-14	ar2	screen	When Do Discrete Actions Make Good Continuous Controllers?
+2610.23882	2610.23882v1	2026-09-24	ar2	screen	Transmission Error Compensation for Industrial Robots Using Fourier Series
+2609.29112	2609.29112v1	2026-09-24	ar2	screen	Modeling Load-, Velocity-, and Temperature-Dependent Transmission Errors of Cycloidal Drives for Industrial Robots Using Fourier Series
+2609.23885	2609.23885v1	2026-09-20	ar2	screen	HumynexSurg-1: A Curated Expert Liposuction Dataset
+2609.18111	2609.18111v1	2026-09-16	ar2	screen	A Comprehensive Review of Generative Physical Artificial Intelligence
+2608.23937	2608.23937v1	2026-08-25	ar2	screen	An Echo Chamber of One: Should AI Psychosis Be a Distinct Clinical Entity?
+2608.17585	2608.17585v1	2026-08-18	ar2	screen	The Last Mile of Deepfake Speech Detection: An Industry-Academia Experience Report
+2608.02411	2608.02411v1	2026-08-03	ar2	screen	Human-Centered Reflections on Care Robots: A Comparative Study of Caregiver Perspectives
+2608.00927	2608.00927v1	2026-08-02	ar2	screen	AgriJetsonBench: External-Power-Referenced TensorRT Benchmarking of Agricultural Vision Models on Jetson Edge Platforms
+2608.00337	2608.00337v1	2026-07-31	ar2	screen	Action Chunk Scheduling for Batched Robot Policy Serving
+2607.23005	2607.23005v1	2026-07-25	ar2	screen	Mobile Tracking via Target-Mounted IRS-Assisted ISAC System
+2607.10172	2607.10172v1	2026-07-11	ar2	screen	On the Efficiency of LoRA Fine-Tuning for Vision-Language-Action Models in Industrial Robotic Manipulation
+2607.01088	2607.01088v1	2026-07-01	ar2	screen	ROSA: A Robotics Foundation Model Serving System for Robot Factories
+2606.10899	2606.10899v1	2026-06-09	ar2	screen	MV-Actor: Aligning Multi-View Semantics and Spatial Awareness for Bimanual Manipulation
+2606.00090	2606.00090v1	2026-05-23	ar2	screen	Silent Failures in Physical AI: A Literature Review of Runtime Action Authorization for Autonomous Systems
+2605.17086	2605.17086v3	2026-05-16	ar2	screen	Global Automation Atlas
+2605.03111	2605.03111v1	2026-05-04	ar2	screen	Benchmarking Local Language Models for Social Robots using Edge Devices
+2605.02983	2605.02983v1	2026-05-04	ar2	screen	Human-in-the-Loop Uncertainty Analysis in Self-Adaptive Robots Using LLMs
+2604.01991	2604.01991v1	2026-04-02	ar2	screen	Integrated Identification of Collaborative Robots for Robot Assisted 3D Printing Processes
+2603.06749	2603.06749v1	2026-03-06	ar2	screen	Robotic Foundation Models for Industrial Control: A Comprehensive Survey and Readiness Assessment Framework
+2602.18813	2602.18813v1	2026-02-21	ar2	screen	Habilis-$β$: A Fast-Motion and Long-Lasting On-Device Vision-Language-Action Model
+2602.12684	2602.12684v2	2026-02-13	ar2	screen	Xiaomi-Robotics-0: An Open-Sourced Vision-Language-Action Model with Real-Time Execution
+2512.01754	2512.01754v1	2025-12-01	ar2	screen	How to Capture Human Preference: Commissioning of a Robotic Use-Case via Preferential Bayesian Optimisation
+2512.00062	2512.00062v2	2025-11-24	ar2	screen	SpeedAug: Policy Acceleration via Tempo-Enriched Policy and RL Fine-Tuning
+2510.24972	2510.24972v1	2025-10-28	ar2	screen	Smooth path planning with safety margins using Piece-Wise Bezier curves
+2509.18869	2509.18869v1	2025-09-23	ar2	screen	On The Reproducibility Limitations of RAG Systems
+2508.10686	2508.10686v2	2025-08-14	ar2	screen	An Open-Source User-Friendly Interface for Simulating Magnetic Soft Robots using Simulation Open Framework Architecture (SOFA)
+2507.21638	2507.21638v3	2025-07-29	ar2	screen	Assistax: A Multi-Agent Hardware-Accelerated Reinforcement Learning Benchmark for Assistive Robotics
+2507.08717	2507.08717v3	2025-07-11	ar2	screen	Knowledge Graph-Based approach for Sustainable 6G End-to-End System Design
+2505.11879	2505.11879v1	2025-05-17	ar2	screen	Experimental Study on Automatically Assembling Custom Catering Packages With a 3-DOF Delta Robot Using Deep Learning Methods
+2505.11716	2505.11716v2	2025-05-16	ar2	screen	Employing Laban Shape for Generating Emotionally and Functionally Expressive Trajectories in Robotic Manipulators
+2504.17424	2504.17424v1	2025-04-24	ar2	screen	Object Pose Estimation by Camera Arm Control Based on the Next Viewpoint Estimation
+2504.05339	2504.05339v1	2025-04-06	ar2	screen	Optimized Path Planning for Logistics Robots Using Ant Colony Algorithm under Multiple Constraints
+2503.07576	2503.07576v1	2025-03-10	ar2	screen	Analyzing Symmetries of Swarms of Mobile Robots Using Equivariant Dynamical Systems
+2503.07404	2503.07404v1	2025-03-10	ar2	screen	Towards Safe Robot Foundation Models
+2502.14983	2502.14983v1	2025-02-20	ar2	screen	A novel step-by-step procedure for the kinematic calibration of robots using a single draw-wire encoder
+2502.12514	2502.12514v1	2025-02-18	ar2	screen	Memory-updated-based Framework for 100% Reliable Flexible Flat Cables Insertion
+2501.07343	2501.07343v2	2025-01-13	ar2	screen	Fast-Revisit Coverage Path Planning for Autonomous Mobile Patrol Robots Using Long-Range Sensor Information

@@ -65,3 +65,27 @@ Pixel Code Policy	2611.40331	Pixel Code Policy	added	paper	https://arxiv.org/abs
 RoboBuilder · Hardware loop	2611.23855	RoboBuilder · Hardware loop	added	paper	https://arxiv.org/abs/2611.23855v1
 ManiCycle · Sandbox checks	manicycle-reference	ManiCycle · Sandbox checks	added	code	https://github.com/ManiCycle/manicycle/blob/bd2883fabaedbfe1494b80d0cd221204861a1335/manicycle/eval/protocol.py#L72-L146
 Skills and curriculum · Selection code	graph-asl-selection	Skills and curriculum · Selection code	added	code	https://github.com/graph-robots/agentic-self-learning/blob/6987542273c3f2e6e360e5ff7e36ed67460860a2/asl/loop.py#L265-L290
+Toccata	2612.06199	Toccata	added	paper	https://arxiv.org/abs/2612.06199v4
+Simify	2609.33982	Simify	added	paper	https://arxiv.org/abs/2609.33982v1
+DeployBench (Factory)	deploybench	DeployBench (Factory)	revised	paper	https://robotdeploybench.org/protocol.html#opus-56
+NablaEngine	2612.14423	NablaEngine	added	paper	https://arxiv.org/abs/2612.14423v1
+∇Mimic	2610.41654	∇Mimic	added	paper	https://arxiv.org/abs/2610.41654v2
+∇PO	2611.39503	∇PO	added	paper	https://arxiv.org/abs/2611.39503v1
+Bundled Contact Gradients	2609.30951	Bundled Contact Gradients	added	paper	https://arxiv.org/abs/2609.30951v1
+DexForge	2610.06331	DexForge	added	paper	https://arxiv.org/abs/2610.06331v1
+RigPI	2606.25212	RigPI	added	paper	https://arxiv.org/abs/2606.25212v2
+SIMPACT	2512.05955	SIMPACT	added	paper	https://arxiv.org/abs/2512.05955v2
+VPTwin	2609.33104	VPTwin	added	paper	https://arxiv.org/abs/2609.33104v1
+WAM search audit	2610.41970	WAM search audit	added	paper	https://arxiv.org/abs/2610.41970v3
+Look Ahead	2611.10769	Look Ahead	added	paper	https://arxiv.org/abs/2611.10769v1
+SILO	2607.04616	SILO	added	paper	https://arxiv.org/abs/2607.04616v1
+Atlas at HMGMA	boston-atlas-hmgma	Atlas at HMGMA	added	paper	https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/
+LABIT	2610.16398	LABIT	added	paper	https://arxiv.org/abs/2610.16398v1
+HALTER	2609.19413	HALTER	added	paper	https://arxiv.org/abs/2609.19413v1
+Factory packaging	2605.27461	Factory packaging	added	paper	https://arxiv.org/abs/2605.27461v1
+Raiden	2612.36361	Raiden	revised	paper	https://arxiv.org/abs/2612.36361v1
+DexRetargetBench	dexretargetbench	DexRetargetBench	added	paper	https://github.com/DexRetargetBench/h2r-bench/blob/6adda6248e9ba84608a59bcb3aaec35b12774b46/docs/evaluation/protocol.md#conditions
+Raiden · Teleoperation	raiden-multitask-teleop	Raiden · Teleoperation	added	data	https://huggingface.co/datasets/TRI-ML/raiden-multitask-teleop/blob/92ab1495bfb0aec9e811ff53fbbed2f623b6432d/README.md
+Raiden · Hardware evaluations	raiden-multitask-eval-rollouts	Raiden · Hardware evaluations	added	data	https://huggingface.co/datasets/TRI-ML/raiden-multitask-eval-rollouts/blob/d1956db048b4a47777594766251b799007a3bb5f/README.md
+Raiden · Simulated evaluations	raiden-multitask-eval-rollouts-sim	Raiden · Simulated evaluations	added	data	https://huggingface.co/datasets/TRI-ML/raiden-multitask-eval-rollouts-sim/tree/8c2fa17d6ed2903089c535a5dbe22eb6e3f9ade4
+Raiden · Station assets	raiden-sim-assets	Raiden · Station assets	added	data	https://huggingface.co/datasets/TRI-ML/raiden-sim-assets/blob/e202f6b2118ac44083f1a1315aea6a5e0ca50adf/README.md

@@ -1,0 +1,306 @@
+﻿repository	queries	status
+https://github.com/DexRetargetBench/h2r-bench	q0	new implementation review
+https://github.com/DoHeyYeah/arXiV-favor	q0 q6	discovery only
+https://github.com/chang-xinhai/Awesome-Embodied-3DV	q0 q4 q5 q6	discovery only
+https://github.com/RLCL-EIT/robotics_arxiv_daily	q0 q4 q6	discovery only
+https://github.com/Vincentqyw/cv-arxiv-daily	q0 q6	discovery only
+https://github.com/20bytes/Aerial-VLN-Arxiv-Daily	q0 q4 q6	discovery only
+https://github.com/chang-xinhai/Awesome-Ego-Robotics	q0	discovery only
+https://github.com/chang-xinhai/Awesome-Dexterous-Manipulation	q0 q5 q6	discovery only
+https://github.com/chang-xinhai/Awesome-RGBDT-Manipulation	q0 q4	discovery only
+https://github.com/Programme404/embodied	q0	discovery only
+https://github.com/YanjieZe/agent-real2sim2real	q1 q5	discovery only
+https://github.com/robotdeploybench/deploybench	q2 q7	scoring file compared
+https://github.com/Tavish9/awesome-daily-AI-arxiv	q3	discovery only
+https://github.com/iszhanjiawei/TTS_arxiv_daily	q3	discovery only
+https://github.com/liutaocode/Video-Generation-arxiv-daily	q3 q4	discovery only
+https://github.com/iszhanjiawei/flow_matching_arxiv_daily	q3 q4 q6	discovery only
+https://github.com/BaiShuanghao/my_arXiv_daily	q3 q4 q6	discovery only
+https://github.com/hanjianhua44/Awesome-VLA-Papers	q3	discovery only
+https://github.com/XueruiSu/Reproduce-DeepSeek-R1-Survey	q3	discovery only
+https://github.com/luohongk/Embodied-AI-Daily	q3 q4 q5 q6	discovery only
+https://github.com/guoyue0412/DailyArxiv	q3 q5 q6	discovery only
+https://github.com/spacenship/newDailyArxiv	q3 q5 q6	discovery only
+https://github.com/Ed1sonChen/DailyArxiv	q3 q5 q6	discovery only
+https://github.com/Trustworthy-AI-Group/Adversarial_Examples_Papers	q3	discovery only
+https://github.com/OWD-AI/awesome-open-world-discovery	q3 q6	discovery only
+https://github.com/yunyiliu/paper-reading	q3	discovery only
+https://github.com/ThreeSR/Awesome-Inference-Time-Scaling	q3	discovery only
+https://github.com/afinitus/awesome-hill-climbing	q3 q4 q6	discovery only
+https://github.com/AlonzoLeeeooo/awesome-video-generation	q3	discovery only
+https://github.com/sukoji/awesome-self-evolving-agents	q3	discovery only
+https://github.com/kickingkeys/2026-reads	q3	discovery only
+https://github.com/Nanboy-Ronan/awesome-medical-ai-papers	q3	discovery only
+https://github.com/hulkbai-beep/ai-engineer-enhance	q3 q4	discovery only
+https://github.com/PRIV-Creation/Awesome-Controllable-T2I-Diffusion-Models	q3	discovery only
+https://github.com/1820112015/Paper-Research-KB	q3	discovery only
+https://github.com/AlonzoLeeeooo/awesome-text-to-image-studies	q3	discovery only
+https://github.com/aquamarine-bot/ai-safety-weekly	q3	discovery only
+https://github.com/HCPLab-SYSU/PREP	q3	discovery only
+https://github.com/rajiv-cse-iitb/top-100-ai-papers-2026	q3	discovery only
+https://github.com/w-xb/awesome-agentic-robotics	q3	discovery only
+https://github.com/boyuh/Awesome-Jev	q3	discovery only
+https://github.com/showlab/Awesome-Video-Diffusion	q3	discovery only
+https://github.com/enhansome/enhansome-Awesome-Video-Diffusion	q3	discovery only
+https://github.com/farewellIamLoser/awesome-gui-agent	q3	discovery only
+https://github.com/Oscar-dzy/Awesome-jev-papers	q3	discovery only
+https://github.com/ExuberantWitness/awesome-code-as-agent	q3	discovery only
+https://github.com/Ponkux/DailyArXiv-cp	q3 q6	discovery only
+https://github.com/QuenithAI/T2I-Generation-Paper-List	q3	discovery only
+https://github.com/ADNRs/arXivDaily	q3	discovery only
+https://github.com/chen742/Awesome_AI_Research_Ideas	q3 q5	discovery only
+https://github.com/JeremyChou28/Daily-Arxiv-Tools	q3	discovery only
+https://github.com/tue09/data-recipe-survey	q3	discovery only
+https://github.com/chrisliu298/awesome-rl-for-video-generation	q3	discovery only
+https://github.com/NIneeeeeem/Awesome-Embodied-Agents	q3	discovery only
+https://github.com/h9-tec/AI-Glossary-Handbook	q3	discovery only
+https://github.com/alyekseyenko/roadmap-to-Staff-Principal-in-AI	q3	discovery only
+https://github.com/JiwenJ/Awesome-MLLM-Agentic-Reasoning	q3	discovery only
+https://github.com/Noietch/Awesome-Learning-for-Manipulation	q3	discovery only
+https://github.com/keon/awesome-physical-ai	q3 q5	discovery only
+https://github.com/ruddra-922/Physical-AI-Roadmap	q3 q5	discovery only
+https://github.com/ChocoWu/Awesome-latent-space-multimodal-reasoning	q3	discovery only
+https://github.com/Emma2297/awesome-daily-AI-arxiv	q3	discovery only
+https://github.com/wendell0218/Awesome-RL-for-Video-Generation	q3	discovery only
+https://github.com/gabrielchua/daily-ai-papers	q3	discovery only
+https://github.com/Felix-Zhenghao/paper-distillation	q3	discovery only
+https://github.com/mem15381/awesome-generative-ai-guide	q3	discovery only
+https://github.com/codex-raj/awesome-generative-ai-guide	q3	discovery only
+https://github.com/MuQY1818/chunkresume	q4	discovery only
+https://github.com/superiorlu/AITreasureBox	q4	discovery only
+https://github.com/eve-frontier/awesome-eve-frontier	q4	discovery only
+https://github.com/sanketny8/ai-daily-digest	q4 q6	discovery only
+https://github.com/fire17/awesome-stars	q4	discovery only
+https://github.com/dodomouse/ai-station	q4	discovery only
+https://github.com/tigerneil/awesome-deep-rl	q4	discovery only
+https://github.com/YWXK2016/daily_arxiv	q4	discovery only
+https://github.com/erbanku/awesome	q4	discovery only
+https://github.com/erbanku/stars	q4	discovery only
+https://github.com/ZhuYingJessica/cv-daily	q4 q5	discovery only
+https://github.com/cold-young/robotics_paper_daily	q4	discovery only
+https://github.com/jiangjin1999/awesome-multimodal-agentic-coding-robotics	q4 q6	discovery only
+https://github.com/jiangjin1999/awesome-multimodal-agentic-coding	q4 q6	discovery only
+https://github.com/LambdaHumanoid/Awesome-UMI	q4	discovery only
+https://github.com/yifliu3/awesome-code-world-models	q4	discovery only
+https://github.com/svg153/awesome-stars	q4	discovery only
+https://github.com/manepalliteja37/awesome-free-electronics	q4	discovery only
+https://github.com/chang-xinhai/Awesome-Robot-Data-Engine	q4	discovery only
+https://github.com/drtikov/microbrainsforagents	q4	discovery only
+https://github.com/quanyushi/DailyArxiv	q4	discovery only
+https://github.com/dharmeshkakadia/github-bookmarks-stars	q4	discovery only
+https://github.com/seitlab/awesome-pai	q4 q5	discovery only
+https://github.com/engineai-robotics/Awaken-HI	q4	discovery only
+https://github.com/m-rui001/frontier-work-trajectories-zh	q4	discovery only
+https://github.com/kairunwen/Awesome-Robot-Use-Agent	q4 q6	discovery only
+https://github.com/pgeedh/pgeedh	q4	discovery only
+https://github.com/M1n9X/llm_agents_devtools	q4	discovery only
+https://github.com/xuejun7777/HumanoidEmbodiedRSI	q4	discovery only
+https://github.com/chonghanqin/Awesome-Agentic-Robots	q4	discovery only
+https://github.com/Huskynarr/robotics-directory	q4	discovery only
+https://github.com/KyleKWKim/awesome-surgical-world-models	q4	discovery only
+https://github.com/abhinav-nav/Kinetic	q4	discovery only
+https://github.com/cmivqa/ro-arxiv-daily	q4 q6	discovery only
+https://github.com/OvO11559/llm-arxiv-daily	q4	discovery only
+https://github.com/cnlinxi/LLM-paper-daily	q4	discovery only
+https://github.com/OvO11559/cv-arxiv-daily	q4	discovery only
+https://github.com/YuzeHao2023/daily-arxiv-ai4cheme	q4 q5	discovery only
+https://github.com/Rook1echen/arxiv-daily	q4 q5	discovery only
+https://github.com/YuzeHao2023/daily-arxiv-ai4bio	q4	discovery only
+https://github.com/YuzeHao2023/daily-arxiv-ai4economy	q4 q5	discovery only
+https://github.com/Lyz103/LLM-Agent-Paper-daily	q4	discovery only
+https://github.com/TsinghuaC3I/HandsOn	q4	discovery only
+https://github.com/Heavy02011/LLM-arxiv-daily	q4	discovery only
+https://github.com/CoMMALab/remu	q4	discovery only
+https://github.com/curieuxjy/Awesome_Manipulation	q4 q5	discovery only
+https://github.com/OpenFindings/equifuse	q4	discovery only
+https://github.com/Janga786/xembench	q4	discovery only
+https://github.com/kkakkkka/awesome-code-as-x	q4	discovery only
+https://github.com/Sentient-X/embodiments	q4	discovery only
+https://github.com/EmbodiedSafetyLab/esp100-sag	q4 q6	discovery only
+https://github.com/CorelliaLab/colonize	q4	discovery only
+https://github.com/zbrteamo/awesome-unitree-sdk2-ros2	q4	discovery only
+https://github.com/PAI-SG-Library/08_Vol_17_Manipulation_and_Grasping_AI	q4	discovery only
+https://github.com/open-embodied/open-embodied	q4	discovery only
+https://github.com/silveremartin-dev/Praxis	q4	discovery only
+https://github.com/SinceTodayL/Awesome-Mind2Act	q4 q6	discovery only
+https://github.com/yangminglee/Awesome-VLA-Uncertainty	q4	discovery only
+https://github.com/ZengZimeng-h/embodied-sim-physics-audit	q4	discovery only
+https://github.com/icclabo/Physical-AI-and-Networks	q4	discovery only
+https://github.com/The-Hidden-Canopy/OMNI-Q_Weird_Stuff_Machine	q4	discovery only
+https://github.com/Ivancheng7/SimLoop	q4	discovery only
+https://github.com/aaqibmahamood/egocentric-nvidia-v2d	q4	discovery only
+https://github.com/cocacola-lab/awesome-embodied-rsi	q4	discovery only
+https://github.com/ZaychikLiu/tpu-rtx	q4	discovery only
+https://github.com/whole-body-motion-discovery/whole-body-motion-discovery.github.io	q4	discovery only
+https://github.com/Hashwar-11/RealTimeRobotImitation	q4	discovery only
+https://github.com/songqiang321/Awesome-AI-Papers	q4	discovery only
+https://github.com/player0718/awesome-ego-video-datasets	q4	discovery only
+https://github.com/Statera-Library/08_Vol_17_Manipulation_and_Grasping_AI	q4	discovery only
+https://github.com/rogerioc/awesome-ai-arsenal	q4	discovery only
+https://github.com/longxiang-ai/awesome-video-diffusions	q4 q6	discovery only
+https://github.com/donutloop/donutloop-genesis	q4	discovery only
+https://github.com/StarDataCraft/awesome-ai-benchmarks	q4	discovery only
+https://github.com/ZhuoyangLiu2005/agentic-wam	q4	discovery only
+https://github.com/jackyabsee/egocentric-annotation-system	q4	discovery only
+https://github.com/ra1mj/POSTMAN	q4	discovery only
+https://github.com/Rick404ar/RUA-DualMode	q4	discovery only
+https://github.com/RoboBadgersRomania/TwinArm	q4	discovery only
+https://github.com/VisionAscend/Awesome-Agentic-Robotics	q4	discovery only
+https://github.com/enhansome/enhansome-Awesome_Manipulation	q4 q5	discovery only
+https://github.com/xuexinda01/awe-physical-agent-data	q4	discovery only
+https://github.com/enhansome/enhansome-mechatronics	q4	discovery only
+https://github.com/hiwe0305/denso-challenge	q4	discovery only
+https://github.com/enhansome/enhansome-ego-video-datasets	q4	discovery only
+https://github.com/ARISE-Initiative/simscale	q4	discovery only
+https://github.com/yayayru/AI	q4	discovery only
+https://github.com/neardws/awesome-embodied-ai-papers	q4	discovery only
+https://github.com/KvnWong216/FindingBench	q4	discovery only
+https://github.com/jandan138/scenario-forge	q4	discovery only
+https://github.com/Yuxing-Wang-THU/SurveyBrainBody	q5	discovery only
+https://github.com/facebookresearch/project_superdex	q5	discovery only
+https://github.com/tobias-weiss-ai-xr/agentic-vr-research	q5 q6	discovery only
+https://github.com/Blake-Jiang/ad-arxiv-daily	q5 q6	discovery only
+https://github.com/ttylerzh/robotics_paper_daily	q5 q6	discovery only
+https://github.com/Frank-ZY-Dou/ndm-gym	q5	discovery only
+https://github.com/dvlan26/daily-arxiv-ai4sensor	q5 q6	discovery only
+https://github.com/zihanwang0422/awesome-loco-manipulation	q5	discovery only
+https://github.com/Jianqiuer/Awesome6DPoseEstimation	q5	discovery only
+https://github.com/LMD0311/Awesome-World-Model	q5	discovery only
+https://github.com/lucidrains/supermimic-pytorch	q5	discovery only
+https://github.com/vergilshawn/Awesome-Humanoid-Robot-Learning	q5	discovery only
+https://github.com/YanjieZe/awesome-humanoid-robot-learning	q5	discovery only
+https://github.com/guozhihuan01-hash/embodied-nav-papers	q5	discovery only
+https://github.com/jiangnan030-del/ai-arxiv-daily	q5	discovery only
+https://github.com/IEEEAtCornell/2026-ECE-Internships	q5	discovery only
+https://github.com/curieuxjy/Awesome_Quadrupedal_Robots	q5	discovery only
+https://github.com/Gowindude/jobsearching	q5	discovery only
+https://github.com/codeofwhite/awesome-deformable-embodied-ai	q5 q6	discovery only
+https://github.com/haoxiangNtu/paper-reading-lab	q5	discovery only
+https://github.com/nellaivijay/awesome-agi-aci-asi	q5 q6	discovery only
+https://github.com/yangminglee/Awesome-Physical-Property-Perception	q5	discovery only
+https://github.com/Junzhou-Chen/Awesome-Physical-RSI	q5 q6	discovery only
+https://github.com/operatic-ai/corl-explorer	q5 q6	discovery only
+https://github.com/Real2SimHub/Awesome-Real2Sim	q5	discovery only
+https://github.com/YanjieZe/Paper-List	q5 q6	discovery only
+https://github.com/fjensen-nd/final_project	q5	discovery only
+https://github.com/enhansome/enhansome-humanoid-robot-learning	q5	discovery only
+https://github.com/enhansome/enhansome-embodied-vla-va-vln	q5	discovery only
+https://github.com/enhansome/enhansome-Awesome_Quadrupedal_Robots	q5	discovery only
+https://github.com/enhansome/enhansome-Awesome-World-Model	q5	discovery only
+https://github.com/enhansome/enhansome-neural-physics	q5	discovery only
+https://github.com/backblaze-labs/awesome-physical-ai	q5	discovery only
+https://github.com/Mondrianxx/awesome-iclr-2026-artist	q5	discovery only
+https://github.com/Studeas/corl-2026-paper-list	q5	discovery only
+https://github.com/CAB-Lab-Princeton/AwesomeGANN	q5	discovery only
+https://github.com/dex-ninja/dex-ninja.github.io	q5	discovery only
+https://github.com/ishandutta2007/Awesome-Robotics-Scientific-Computing	q5	discovery only
+https://github.com/JaimeParker/elegant-aerial-robotics	q5	discovery only
+https://github.com/TUM-AVS/survey-physics-embedded-robot-learning	q5	discovery only
+https://github.com/Abdoul-AzizLB/survey_physics-embedded-robot-learning	q5	discovery only
+https://github.com/Foruck/Awesome-Human-Motion	q5	discovery only
+https://github.com/ahmaddroobi99/found-300	q5	discovery only
+https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln	q5	discovery only
+https://github.com/robomotic/sim-benchmarks	q5	discovery only
+https://github.com/Studeas/corl-2025-paper-list	q5	discovery only
+https://github.com/Studeas/icra-2026-paper-list	q5	discovery only
+https://github.com/sun254667/Awesome-Real2Sim2Real	q5	discovery only
+https://github.com/ruiyli/Awesome-Flow-and-Diffusion-Daily	q5	discovery only
+https://github.com/diggerslab/Awesome-Embodied-Intelligence-Generalization	q5	discovery only
+https://github.com/EtachGu/Awesome-Physical-AI	q5	discovery only
+https://github.com/EvanLyu732/cursor	q5	discovery only
+https://github.com/Nolanwangth/awesome-robotics-papers	q5	discovery only
+https://github.com/Songwxuan/Embodied-AI-Paper-TopConf	q5	discovery only
+https://github.com/CrazyHao/cv-arxiv-deilei	q5	discovery only
+https://github.com/DoongLi/ICRA2026-Paper-List	q5	discovery only
+https://github.com/willipwk/dex-manipulation	q5	discovery only
+https://github.com/zwr-04/HPE-arxiv-daily	q5	discovery only
+https://github.com/awesome-physics/awesome-neural-physics	q5	discovery only
+https://github.com/louhz/D-rex	q5	discovery only
+https://github.com/yingchengyang/Reinforcement-Learning-Papers	q5	discovery only
+https://github.com/jrin771/Frontier_Robotics_Reading_List	q5	discovery only
+https://github.com/adb-123/Frontier_Robotics_Reading_List	q5	discovery only
+https://github.com/lif314/Awesome-Spatial-Intelligence	q5	discovery only
+https://github.com/aramisjiang-wq/EmbodiedPulse2026	q5	discovery only
+https://github.com/Mondrianxx/awesome-nips-2025-artist	q5	discovery only
+https://github.com/Fusica/Paper-Collection	q5	discovery only
+https://github.com/GateJustice/Awesome-Real2Sim2Real	q5	discovery only
+https://github.com/smallfryy/corl-2025-papers	q5	discovery only
+https://github.com/shu1ong/CORL2025-Paper-List	q5	discovery only
+https://github.com/DoongLi/IROS2025-Paper-List	q5	discovery only
+https://github.com/DoongLi/ICRA2025-Paper-List	q5	discovery only
+https://github.com/SajjadPSavoji/awesome-coding-agents-for-robot-control	q6	discovery only
+https://github.com/SajjadPSavoji/awesome-agentic-robotics	q6	discovery only
+https://github.com/iPPLab/embodied-ai-daily-papers	q6	discovery only
+https://github.com/CYandYue/Auto-Get-Papers-pro	q6	discovery only
+https://github.com/ai4s-research/awesome-ai-for-science	q6	discovery only
+https://github.com/creatorrr/awesome-stars	q6	discovery only
+https://github.com/saforem2/awesome-stars	q6	discovery only
+https://github.com/xingkonglxl/miniskydive-robotics	q6	discovery only
+https://github.com/DoraemonXia/ai-research-papers	q6	discovery only
+https://github.com/exopoiesis/arxiv-radar-physics	q6	discovery only
+https://github.com/AI-in-Transportation-Lab/awesome-mechanistic-interpretability	q6	discovery only
+https://github.com/enhansome/enhansome-agentic-world-modeling	q6	discovery only
+https://github.com/enhansome/enhansome-agi-cocosci	q6	discovery only
+https://github.com/enhansome/enhansome-3d-4d-world-models	q6	discovery only
+https://github.com/greasebig/daily-video-papers	q6	discovery only
+https://github.com/mengsiwei/Awesome-Physical-AIGC-lists	q6	discovery only
+https://github.com/zeaoji/MyDailyArXiv	q6	discovery only
+https://github.com/cakerdsp/geometry-vision-daily	q6	discovery only
+https://github.com/x-zheng16/Awesome-Embodied-AI-Safety	q6	discovery only
+https://github.com/liu-yi-xuan/arxiv-agent-science-of-science	q6	discovery only
+https://github.com/Executioner1939/awesome-engineering-research	q6	discovery only
+https://github.com/KIST-delight-robotics/drum_robot_RL3	q6	discovery only
+https://github.com/Ary7DXB/dual-arm-neural-ik	q6	discovery only
+https://github.com/chengwang96/Awesome-World-Models-for-Healthcare	q6	discovery only
+https://github.com/gaahrdner/starred	q6	discovery only
+https://github.com/BryanBradfo/awesome-stars	q6	discovery only
+https://github.com/okekeonna/tact_rl	q6	discovery only
+https://github.com/acensia/awesome-physical-harness	q6	discovery only
+https://github.com/mango-jeongi/awesome-gaussian-splatting	q6	discovery only
+https://github.com/YuzeHao2023/daily-arxiv-ai4polymer	q6	discovery only
+https://github.com/YuzeHao2023/daily-arxiv-ai4math	q6	discovery only
+https://github.com/suruoxi/WorldModel-VLA-arxiv-daily	q6	discovery only
+https://github.com/edwardtay/awesome-ai	q6	discovery only
+https://github.com/whut09/Awesome-AI-Engineering-Agents	q6	discovery only
+https://github.com/spatial-agi/awesome-spatial-intelligence	q6	discovery only
+https://github.com/EasonTuT/Awesome-Interactive-World-Model	q6	discovery only
+https://github.com/yanliang3612/Awesome-AI-for-Material-Discovery	q6	discovery only
+https://github.com/visitworld123/Awesome-Robot-Use-Agent	q6	discovery only
+https://github.com/jqtangust/Awesome-Code2Video	q6	discovery only
+https://github.com/srinidevar/cs_research_papers	q6	discovery only
+https://github.com/CMCC-TAO/open-rail	q6	discovery only
+https://github.com/worldbench/awesome-3d-4d-world-models	q6	discovery only
+https://github.com/worldbench/awesome-agentic-world-model	q6	discovery only
+https://github.com/sh1755/MiniVLA-Vision-Language-Action-Robotic-Manipulation	q6	discovery only
+https://github.com/Thinklab-SJTU/Awesome-LLM4AD	q6	discovery only
+https://github.com/LLM-Symbol/Awesome-Neuro-Symbolic	q6	discovery only
+https://github.com/benchflow-ai/awesome-rl	q6	discovery only
+https://github.com/boyuh/Awesome-Code2Generation	q6	discovery only
+https://github.com/memoryunreal/awesome-whole-body-control	q6	discovery only
+https://github.com/benchflow-ai/awesome-evals	q6	discovery only
+https://github.com/hongsw/clawfit	q6	discovery only
+https://github.com/vshmyhlo/rl2	q6	discovery only
+https://github.com/matrix-agent/awesome-agentic-world-modeling	q6	discovery only
+https://github.com/BurnyCoder/BurnyCoder	q6	discovery only
+https://github.com/whut09/Awesome-vision-language-model	q6	discovery only
+https://github.com/enhansome/enhansome-ai-for-science	q6	discovery only
+https://github.com/nicheroboticslab/UAV-Triage	q6	discovery only
+https://github.com/enhansome/enhansome-Awesome-LLM4AD	q6	discovery only
+https://github.com/PetroIvaniuk/llms-tools	q6	discovery only
+https://github.com/aitofound/awesome-robot-world-model	q6	discovery only
+https://github.com/MysterFarm/Ai-Code-Assistant	q6	discovery only
+https://github.com/EmilyWallner/awesome-ai-for-science	q6	discovery only
+https://github.com/HenryNVP/edge-vla-hil	q6	discovery only
+https://github.com/nirbhayborikar/Pollex	q6	discovery only
+https://github.com/domrigby/domrigby.github.io	q6	discovery only
+https://github.com/AimenAbdesslame/gnn_drone_project	q6	discovery only
+https://github.com/zsyverse/awesome-code2video	q6	discovery only
+https://github.com/SAIL-Research-Lab/Physical-RSI	q6	discovery only
+https://github.com/rrods/DeployBench	q7	discovery only
+https://github.com/DeployBench/DeployBench.github.io	q7	discovery only
+https://github.com/RAJDEEKSHITH/deploybench-backend-test	q7	discovery only
+https://github.com/RAJDEEKSHITH/deploybench-test	q7	discovery only
+https://github.com/pentium3/DeployBench	q7	discovery only
+https://github.com/Chrislysen/Constrained-ML-Deployment	q7	discovery only
+https://github.com/Chrislysen/deploy-agent	q7	discovery only
+https://github.com/ai-singhal/DeployBench	q7	discovery only

@@ -1,0 +1,24 @@
+Replay table SHA-256 6630f5be3972874edd6fa8a5031ee5f0d03fa837937fd86ee41e8ba79e3310f5
+Matched the original 165 and all 15 additional endpoints against the supplied viewer.
+12 systems, 180 scored trials
+gemini-4-neon 9.2593%
+gpt-6.3-astra 7.4074%
+claude-opus-5.5 0.7407%
+claude-fable-5.2 0.0000%
+claude-opus-5.6 0.0000%
+dream-1 0.0000%
+g0.5 0.0000%
+gr00t-n1.7 0.0000%
+grok-4.7 0.0000%
+lingbot-vla-v2-6b 0.0000%
+molmoact2 0.0000%
+pi0.5 0.0000%
+previous positive 9 stops [('deadline', 3), ('irreversible', 15), ('no_progress', 142), ('stall', 5)]
+additional positive 0 stops [('irreversible', 1), ('no_progress', 7), ('stall', 7)]
+combined positive 9 stops [('deadline', 3), ('irreversible', 16), ('no_progress', 149), ('stall', 12)]
+ArtichokeLoading-v0 episodes retaining output 0 units 0
+BoxFolding-v0 episodes retaining output 0 units 0
+BoxPacking-v0 episodes retaining output 6 units 26
+CamshaftTending-v0 episodes retaining output 0 units 0
+ScrewSorting-v0 episodes retaining output 3 units 4
+The replay endpoints cannot reconstruct API decisions, restarts or expert timings.

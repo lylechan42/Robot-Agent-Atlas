@@ -1,0 +1,30 @@
+Toccata I | Hard-50 tracking | success, strict success, total GPU-hours
+PPO | 46.4% | 32.9% | 28.2 h
+PPO on Toccata-WM’s world model | 32.9% | 28.6% | 17.2 h
+Toccata-WM | 52.1% | 50.1% | 15.1 h
+Toccata-Sim | 50.2% | 49.4% | 12.6 h
+PPO on Toccata-WM’s world model -> Toccata-WM | 32.9% -> 52.1% | +19.2 pp
+
+Toccata II | DexMimic divided by Toccata-WM in GPU-hours
+N | total training | first reaching DexMimic final training success | WM minus DexMimic on unseen motions (L2), unseen objects (L3)
+20 | 23.1/10.8 = 2.14x | 22.3/0.80 = 27.88x | -3.1 pp, -5.1 pp
+50 | 24.6/11.7 = 2.10x | 23.6/0.97 = 24.33x | -1.8 pp, -2.7 pp
+200 | 58.4/17.2 = 3.40x | 56.2/2.80 = 20.07x | -2.2 pp, -2.4 pp
+500 | 86.7/15.7 = 5.52x | 82.7/4.90 = 16.88x | -0.1 pp, -1.7 pp
+1425 | 172.2/33.0 = 5.22x | 163.7/12.7 = 12.89x | +1.4 pp, -0.4 pp
+At N=1425 the WM threshold cost covers two of five seeds. DexMimic has one seed at this scale.
+
+Toccata III | success within each ablation block
+WM | 200 motions, 12000 updates
+Toccata-WM (H=16) -> Stop gradients at switches | 35.1% -> 27.7% | -7.4 pp
+Sim | 20 motions, 6 GPU-hours
+Toccata-Sim (N=20) -> No action targets | 47.5% -> 46.1% | -1.4 pp
+Toccata-Sim (N=20) -> No per-sample clipping | 47.5% -> 27.8% | -19.7 pp
+Toccata-Sim (N=20) -> Neither | 47.5% -> 3.2% | -44.3 pp
+
+NablaEngine IV | 256 scenes per task, fixed settings on one B300
+Carry (1.95 s) and push (3.47 s) | exact gradient minus sampling, pp
+vs CMA-ES | +0.0 pp | -11.3 pp
+vs predictive sampling | +24.2 pp | -11.3 pp
+vs MPPI | +23.8 pp | -7.4 pp
+Later step-size schedule on push | 99.2 % | baselines not retuned

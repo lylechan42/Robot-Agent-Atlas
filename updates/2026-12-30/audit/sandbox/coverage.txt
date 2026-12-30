@@ -1,0 +1,40 @@
+SHA256 b4977b7f44a549622c83654666a4af71eabac5e5d7f53945a722468d6833f6f8 aspire/episodes/index.parquet
+SHA256 1024cc41253d33756dae84d19409c3568a2d47be492fff692ff8a6b9bbd2f725 meta/episodes/chunk-000/file-000.parquet
+
+Policy slots: 2919/3150. Missing: 231
+pi05: 583/630. Missing: 47
+vla_foundry: 582/630. Missing: 48
+flexpi: 579/630. Missing: 51
+cosmos3: 583/630. Missing: 47
+simbench__aspire_astra62: 592/630. Missing: 38
+LeRobot rows: 2327. Verdict differs from progress == 1: 2
+ASPIRE rows: 592. Verdict differs from progress == 1: 1
+
+Task distribution | pi05 Foundry FlexPi Cosmos3 ASPIRE | shared4 shared5 union
+BikeRotorToolUse ID | 35 34 34 35 35 | 33 33 35
+BikeRotorToolUse OOD | 35 35 35 35 35 | 35 35 35
+BuildSprinkler ID | 35 35 35 35 35 | 35 35 35
+BuildSprinkler OOD | 35 35 35 35 35 | 35 35 35
+CleanUpSpill ID | 10 10 10 10 10 | 10 10 10
+CleanUpSpill OOD | 35 35 34 35 35 | 34 34 35
+HangMugs ID | 35 35 35 35 35 | 35 28 42
+HangMugs OOD | 35 35 34 35 35 | 34 34 35
+MakeCoffee ID | 35 35 35 35 35 | 35 35 35
+MakeCoffee OOD | 35 35 35 35 35 | 35 35 35
+PlaceTeaBagInTeapot ID | 35 35 35 35 35 | 35 10 60
+PlaceTeaBagInTeapot OOD | 35 35 35 35 35 | 35 35 35
+SortUtensils ID | 35 35 35 35 35 | 35 35 35
+SortUtensils OOD | 35 35 34 35 35 | 34 34 35
+SweepBeans ID | 35 35 35 35 35 | 35 35 35
+SweepBeans OOD | 13 13 13 13 22 | 13 13 22
+ToastBread ID | 35 35 35 35 35 | 35 35 35
+ToastBread OOD | 35 35 35 35 35 | 35 35 35
+
+Unique keys across policies: 624
+All four LeRobot policies: 578 (288 ID, 290 OOD)
+All five policies: 546 (256 ID, 290 OOD)
+Four-way keys without ASPIRE: 32
+ASPIRE keys outside the four-way set: 46
+Five-way keys with different station or formal ID: 0
+All ASPIRE: 524/592 marked with trajectories, {'station_episode': 516, 'time_and_trace': 8, 'unavailable': 68}
+Five-way ASPIRE: 482/546 marked with trajectories, {'station_episode': 476, 'time_and_trace': 6, 'unavailable': 64}

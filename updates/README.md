@@ -10,6 +10,10 @@ The [24 December evaluation audit](2026-12-24/audit/harness/README.md) explains 
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 30 Dec 2026 | [Can Raiden pick the right policy for a specific job?](2026-12-30/raiden.md) | [仿真总排名一致，具体任务能选对策略吗？](2026-12-30/raiden-zh.md) |
+| 30 Dec 2026 | [What does a useful contact gradient buy?](2026-12-30/gradients.md) | [接触梯度到底省了多少训练成本？](2026-12-30/gradients-zh.md) |
+| 30 Dec 2026 | [How much search time should go to checking the finalists?](2026-12-30/search.md) | [搜索时间该留多少给最后复验？](2026-12-30/search-zh.md) |
+| 30 Dec 2026 | [Which factory orders left usable parts?](2026-12-30/orders.md) | [180 张工单里，哪些留下了合格件？](2026-12-30/orders-zh.md) |
 | 30 Dec 2026 | [When has a robot policy earned an update?](2026-12-30/manicycle.md) | [修过的机器人策略，什么时候值得换上去？](2026-12-30/manicycle-zh.md) |
 | 30 Dec 2026 | [Which robot tasks actually finished sooner?](2026-12-30/runtime.md) | [机器人到底有没有更快完成任务？](2026-12-30/runtime-zh.md) |
 | 30 Dec 2026 | [Can a better simulator pick the right policy?](2026-12-30/selection.md) | [仿真更准，就能选对上线策略吗？](2026-12-30/selection-zh.md) |
