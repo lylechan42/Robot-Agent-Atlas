@@ -1,0 +1,6 @@
+asset kind inertia friction viscous midpoint passive_effort_at_rest units
+drawer prismatic 13.7876 3.88002 8.37637 0.191152 -1.72672 m,N
+metal_door revolute 33.2177 2.06868e-21 47.3729 0.79388 -8.55521 rad,Nm
+oven revolute 0.630199 0.957596 0.565307 0.791298 -1.1804 rad,Nm
+sliding_door prismatic 54.693 2.07611 7.98727 0.698175 -1.98062 m,N
+wood_door revolute 14.1244 3.61834 7.30353 0.820475 -5.4952 rad,Nm

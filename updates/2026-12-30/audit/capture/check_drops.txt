@@ -1,0 +1,4 @@
+Concordant pairs 4 discordant pairs 24
+Kendall tau -0.714
+Synthetic stiffness error selects Student, 3D tracklets with real parameter distance 1.164
+Real parameter distance selects PhysReader (student, 2D tracklets) with real parameter distance 0.677

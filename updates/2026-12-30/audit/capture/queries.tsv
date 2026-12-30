@@ -1,0 +1,22 @@
+﻿service	query	found	returned
+arXiv	"(all:""real-to-sim"" OR all:""real2sim"" OR all:""digital twins"") AND (all:""manipulation"" OR all:""physics"") AND (all:""demonstration"" OR all:""video"" OR all:""interaction"")"	769	200
+arXiv	"(all:""cloth"" OR all:""garment"" OR all:""deformable"") AND (all:""parameter identification"" OR all:""material estimation"" OR all:""inverse simulation"" OR all:""system identification"" OR all:""material parameters"" OR all:""inverse physics"")"	97	97
+arXiv	"(all:""egocentric"" OR all:""human video"" OR all:""human demonstrations"" OR all:""UMI"") AND (all:""interactive simulation"" OR all:""simulation-ready"" OR all:""physics simulation"" OR all:""physics-based simulation"" OR all:""interactive digital"")"	38	38
+arXiv	"(all:""physical parameters"" OR all:""physical properties"" OR all:""system identification"") AND (all:""robot manipulation"" OR all:""robotic manipulation"" OR all:""pushing"" OR all:""robot interactions"")"	100	100
+arXiv	"(all:""liquid"" OR all:""fluid"" OR all:""pouring"") AND (all:""real-to-sim"" OR all:""real2sim"" OR all:""inverse physics"" OR all:""viscosity estimation"" OR all:""material inference"" OR all:""differentiable simulation"")"	31	31
+arXiv	"(all:""contact forces"" OR all:""friction coefficient"" OR all:""inverse dynamics"") AND (all:""human-object interaction"" OR all:""manipulation video"" OR all:""hand-object"" OR all:""demonstration"")"	446	200
+arXiv	"(all:""physical interaction"" OR all:""physics parameters"" OR all:""friction"" OR all:""simulation-ready"") AND (all:""action-conditioned"" OR all:""counterfactual"" OR all:""policy evaluation"" OR all:""robot video"")"	94	94
+GitHub	"""crobotia"" OR ""Human Archive System"" in:name,description,readme"	2	2
+GitHub	"""real2sim"" ""cloth"" in:readme"	81	81
+GitHub	"""cloth"" ""system identification"" in:description,readme"	82	82
+GitHub	"""real-to-sim"" ""video"" in:description"	7	7
+GitHub	"""system identification"" ""manipulation"" in:description"	7	7
+GitHub	"""physical parameters"" ""real2sim"" in:readme"	66	65
+GitHub	"""egocentric"" ""sim-ready"" in:readme"	45	44
+GitHub	"""robot"" ""real2sim"" ""liquid"" in:readme"	36	35
+GitHub	"""video"" ""inverse physics"" in:description"	5	5
+GitHub	"""robot"" ""digital twin"" ""interaction"" in:description"	8	8
+X recent	from:crobotia_ai	first page	2
+X recent	"(""real-to-sim"" OR ""real2sim"") (robot OR physics OR video OR ""digital twins"")"	first page	60
+X recent	"(""system identification"" OR ""inverse physics"" OR ""physical parameters"") (manipulation OR robot OR cloth OR video)"	first page	17
+X recent	"(""simulation-ready"" OR ""physical twins"") (robot OR video OR egocentric)"	first page	10

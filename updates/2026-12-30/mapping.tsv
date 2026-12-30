@@ -121,3 +121,37 @@ Drift	2611.31588	Drift	added	paper	https://arxiv.org/abs/2611.31588v1
 Alloy · Liquid and cloth	alloy-cloth-liquid	Alloy · Liquid and cloth	added	code	https://github.com/argonrobotics-ai/alloy/blob/2dd548c9bcbac5b42f0783c1352ccef47faa096d/alloy/coupling/liquid_cloth_absorb.py#L48-L96
 INVAR · Matched views	invar-views	INVAR · Matched views	added	code	https://github.com/iclrinvar/invar/blob/de19072a2b18a4b288635dce8e7bdd6a62e48520/index.html
 ManyWorlds · 81K	manyworlds-81k	ManyWorlds · 81K	added	data	https://huggingface.co/datasets/Suchenl/ManyWorlds-81K/blob/61e0f0ffc0807be515873fb48286f9c6eb6cdcc1/README.md
+Crobotia HAS	crobotia-has	Crobotia HAS	added	paper	https://x.com/crobotia_ai/status/2138276205103358017
+Vid2Sid	2602.19359	Vid2Sid	added	paper	https://arxiv.org/abs/2602.19359v1
+Active Real2Sim BT	2601.08454	Active Real2Sim BT	added	paper	https://arxiv.org/abs/2601.08454v2
+LatteSim	2612.20274	LatteSim	added	paper	https://arxiv.org/abs/2612.20274v2
+Harness4D	2612.08678	Harness4D	added	paper	https://arxiv.org/abs/2612.08678v3
+MonoPhysics	2605.30320	MonoPhysics	added	paper	https://arxiv.org/abs/2605.30320v2
+YAM reconstruction study	2610.00731	YAM reconstruction study	added	paper	https://arxiv.org/abs/2610.00731v2
+PhysMap	2612.01495	PhysMap	added	paper	https://arxiv.org/abs/2612.01495v1
+TwinScaler	2611.41005	TwinScaler	added	paper	https://arxiv.org/abs/2611.41005v1
+EMBODY	2612.10702	EMBODY	added	paper	https://arxiv.org/abs/2612.10702v1
+EgoMatrix	2610.18822	EgoMatrix	added	paper	https://arxiv.org/abs/2610.18822v2
+Track, Articulate, Act	2609.19119	Track, Articulate, Act	added	paper	https://arxiv.org/abs/2609.19119v1
+Touch2Robot	2609.24660	Touch2Robot	added	paper	https://arxiv.org/abs/2609.24660v2
+H2RBench	2609.24778	H2RBench	added	paper	https://arxiv.org/abs/2609.24778v3
+WorldMirror	2610.31834	WorldMirror	added	paper	https://arxiv.org/abs/2610.31834v1
+Ego2Sim2Humanoid	2611.19196	Ego2Sim2Humanoid	added	paper	https://arxiv.org/abs/2611.19196v2
+BioAgent-World	2611.38930	BioAgent-World	added	paper	https://arxiv.org/abs/2611.38930v1
+PhysTwin	2503.17973	PhysTwin	added	paper	https://arxiv.org/abs/2503.17973v1
+RGBench	2511.06434	RGBench	added	paper	https://arxiv.org/abs/2511.06434v2
+Same Action, Different Outcome	2610.10801	Same Action, Different Outcome	added	paper	https://arxiv.org/abs/2610.10801v1
+AuRA	2610.34452	AuRA	added	paper	https://arxiv.org/abs/2610.34452v1
+EMPM	2601.17251	EMPM	added	paper	https://arxiv.org/abs/2601.17251v1
+PhysWorld	2510.21447	PhysWorld	added	paper	https://arxiv.org/abs/2510.21447v1
+Memento	2612.29875	Memento	added	paper	https://arxiv.org/abs/2612.29875v1
+HermiteTwin	2611.27282	HermiteTwin	added	paper	https://arxiv.org/abs/2611.27282v1
+PhysReader	2611.34894	PhysReader	added	paper	https://arxiv.org/abs/2611.34894v1
+ForceTwin	2609.21751	ForceTwin	added	paper	https://arxiv.org/abs/2609.21751v1
+PhysVLMM	2610.40539	PhysVLMM	added	paper	https://arxiv.org/abs/2610.40539v1
+AP-SysID	2612.07122	AP-SysID	added	paper	https://arxiv.org/abs/2612.07122v1
+Video2DoorTraversal	2608.20251	Video2DoorTraversal	added	paper	https://arxiv.org/abs/2608.20251v1
+BoxTwin	2607.17132	BoxTwin	added	paper	https://arxiv.org/abs/2607.17132v1
+TouchTwin	2611.17619	TouchTwin	added	paper	https://arxiv.org/abs/2611.17619v1
+HAS · Viewer and VIO	has-viewer	HAS · Viewer and VIO	added	data	https://crobotia.com/has/atlas.js
+ForceTwin · Assets	forcetwin-assets	ForceTwin · Assets	added	data	https://huggingface.co/datasets/timengelbracht/forcetwin-assets/blob/3fbeaf1842ada03bc2d388cb4592feb058a77f6c/README.md

@@ -135,3 +135,9 @@ snapshot	node_id	significance	significance_en
 2026-12-30	2610.34745	撕纸示例在双手撤离后继续测遮盖面积，可以核验动作结束后物理效果能否保持。	The tearing example measures coverage after the hands withdraw. That persistence check complements the rendered motion.
 2026-12-30	2611.16312	Alloy 按材料调用已有求解器，按需交换作用力。并行环境各自记录仿真状态，便于区分物理计算异常和策略失败。	Alloy routes materials to existing solvers and exchanges forces where needed. A separate health record for each parallel world helps distinguish a broken simulation from a failed policy.
 2026-12-30	2612.43752	每个变体都保留原始回合与时间对应关系，才能核查改过的画面还能否沿用原动作。	Store source episode and time mappings with every variant so that appearance edits can be tested against the original action.
+2026-12-30	crobotia-has	简单运动基线能检验短时预测中物理模型究竟贡献了什么。	A simple motion baseline separates what a physics model adds from what a short recording already predicts.
+2026-12-30	2611.41005	先校准控制器并固定物体几何，再拟合质量、摩擦等参数。新动作能否回放和合成数据能否改善策略需要分别验收。	Calibrate the controller and freeze object geometry before fitting mass, friction and other parameters. Test new recorded actions separately from the resulting policy.
+2026-12-30	2610.10801	模型可能拟合平均轨迹，却漏掉比较动作鲁棒性所需的波动。引擎噪声甚至会在真机最稳定的动作上达到峰值。	A model can fit average motion while missing the spread that matters when ranking robust actions. Engine noise can even peak on the most repeatable real motion.
+2026-12-30	2612.29875	首帧可能已有夹持造成的张力。把它永久写进材料刚度，会影响后续交互。	The first frame can contain tension from the current grip. Saving that tension as permanent stiffness biases later interactions.
+2026-12-30	2609.21751	闭门器阻力随角度和速度变化。除了 USD 里的基础参数，公开的孪生模型还需要每步计算并施加学到的机构力矩。	A door closer can change its resistance with angle and speed. The released twins need a learned joint effort at each step in addition to the parameters stored in USD.
+2026-12-30	2610.40539	人会遇阻加力。保留实测动作，先与直接猜行程终点的基线比较，再判断模型是否学到了动力学。	A person can compensate for a stiff joint by pulling harder. Retain measured actions and compare with a simple stop prediction before crediting the dynamics model.

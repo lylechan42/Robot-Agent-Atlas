@@ -27,7 +27,7 @@
 .ra-summaryplot{display:grid;gap:16px;padding:25px 26px;background:var(--soft);border-radius:var(--panel-radius);margin-top:24px}
 .ra-summaryplot figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:5px;flex-wrap:wrap;margin-bottom:3px;font-size:15px;font-weight:610}
 .ra-summaryplot figcaption span{font-size:13px;font-weight:450;color:var(--sub)}
-.ra-measure{display:grid;grid-template-columns:150px minmax(0,1fr) 50px;gap:16px;font-size:14px;line-height:1.3;align-items:center;color:var(--sub)}
+.ra-measure{display:grid;grid-template-columns:150px minmax(0,1fr) 70px;gap:16px;font-size:14px;line-height:1.3;align-items:center;color:var(--sub)}
 .ra-measure>i{height:12px;border-radius:3px;background:color-mix(in srgb,var(--ac) 8%,var(--soft))}
 .ra-measure>i>i{height:100%;display:block;background:color-mix(in srgb,var(--ac) 50%,var(--bg));border-radius:3px}
 .ra-measure.best{font-weight:620;color:var(--ac)}
@@ -47,7 +47,7 @@
 @media(max-width:935px){
   .ra-paper{padding-block:25px;gap:15px}
   .ra-summaryplot{padding:18px;gap:13px}
-  .ra-measure{grid-template-columns:125px minmax(0,1fr) 43px;gap:8px;font-size:13px}
+  .ra-measure{grid-template-columns:125px minmax(0,1fr) 62px;gap:8px;font-size:13px}
 }
 @media(max-width:790px){
   .ra-index,.ra-desk.browsing .ra-paper{display:none}
@@ -61,7 +61,7 @@
   .ra-paper{gap:12px}
   .ra-tabbar{gap:17px}
   .ra-tabbar button{font-size:13px}
-  .ra-measure{grid-template-columns:104px minmax(0,1fr) 43px;gap:7px;font-size:12px}
+  .ra-measure{grid-template-columns:104px minmax(0,1fr) 56px;gap:7px;font-size:12px}
   .ra-summaryplot{padding:15px 12px;gap:14px;margin-top:17px}
   .ra-summaryplot figcaption{font-size:13px}
   .ra-summaryplot figcaption span{font-size:12px}

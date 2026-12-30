@@ -196,13 +196,22 @@ for(const fileName of ['research-graph.html','research-graph-zh.html']){
  await loc('query').fill('phail-ops');assert.equal(await count(),0);
  await loc('broaden').click();assert.equal(await count(),1);
  await set('all');
- for(const filter of ['expansion','verification','callable','policy-repair','sandbox-feedback','agent-for-simulation','visual-pretraining']){
+ for(const filter of ['expansion','verification','callable','policy-repair','sandbox-feedback','agent-for-simulation','visual-pretraining','capture-to-sim']){
   const matches=inScope(filter);
   if(!matches.length)continue;
   await loc('scope').selectOption(filter);await ready();
   assert.equal(await count(),matches.length);
   assert.ok(matches.some(item=>item.type==='paper'&&reviews[item.id]));
   assert.ok(matches.some(item=>item.type!=='paper'));
+  if(filter==='capture-to-sim'){
+   for(const id of ['crobotia-has','has-viewer','2611.41005','2609.21751','forcetwin-assets']){
+    assert.ok(matches.some(item=>item.id===id),id);
+   }
+   const has=matches.find(item=>item.id==='crobotia-has');
+   assert.ok(has.urls.includes('https://x.com/crobotia_ai/status/2138276205103358017'));
+   assert.ok(reviews['2612.26114'].history.some(change=>
+    change.date==='2026-12-30'&&change.before==='A'&&change.after==='B'));
+  }
   if(filter==='agent-for-simulation'){
    const series=matches.find(item=>item.id==='pantheon-simulation-demos');
    assert.ok(series);

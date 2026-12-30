@@ -1,0 +1,25 @@
+c01 take 17195 first 8089 clip 660 seconds 22.0 grip pairs 660 3D poses 330
+c02 take 3167 first 420 clip 660 seconds 22.0 grip pairs 660 3D poses 330
+Source frames in two take descriptions 20362
+example-01 427 samples 24.822 reported 24.8
+example-02 461 samples 15.709 reported 15.7
+example-03 463 samples 25.569 reported 25.6
+example-04 436 samples 11.074 reported 11.1
+example-05 368 samples 20.960 reported 21.0
+example-06 661 samples 20.451 reported 20.5
+example-07 428 samples 27.805 reported 27.8
+example-08 432 samples 45.285 reported 45.3
+example-09 411 samples 39.046 reported 39.0
+example-10 452 samples 19.748 reported 19.7
+example-11 556 samples 28.064 reported 28.1
+example-12 679 samples 22.629 reported 22.6
+example-13 445 samples 31.448 reported 31.4
+example-14 412 samples 25.698 reported 25.7
+example-15 446 samples 22.517 reported 22.5
+example-16 448 samples 30.365 reported 30.4
+example-17 448 samples 16.565 reported 16.6
+example-18 398 samples 13.109 reported 13.1
+example-19 789 samples 16.922 reported 16.9
+example-20 395 samples 22.119 reported 22.1
+Median trajectory RMSE (mm), recomputed 22.573 from published per-case numbers 22.55
+Across-case range of reported RMSE (mm) 11.1 45.3

@@ -1,5 +1,130 @@
 [
   {
+    "path": "2026-12-30/has",
+    "node": "crobotia-has",
+    "section": "Crobotia HAS · Real2Sim",
+    "en": [
+      "What can a recording tell us about cloth?",
+      "How much can a recorded motion tell us about cloth, and what should we test after the gripper lets go?"
+    ],
+    "zh": [
+      "有了操作录像，能预测松手后的布料吗？",
+      "从操作录像拟合布料运动，看看恒速外推能解释多少，以及松手后还要测什么。"
+    ],
+    "comparison": {
+      "unit": "mm",
+      "scale": 14,
+      "values": [
+        12.1,
+        6.1,
+        3.3
+      ],
+      "en": {
+        "title": "Mean position error · lower is better",
+        "caption": "Black shirt, 37 windows of 160 ms. The reference is reconstructed motion.",
+        "lead": "Crobotia changes cloth stiffness while keeping the motion fixed. How does its prediction compare with simply continuing the last velocity?",
+        "labels": [
+          "Initial fabric",
+          "Held-out phases",
+          "Constant velocity"
+        ]
+      },
+      "zh": {
+        "title": "平均位置误差，越低越好",
+        "caption": "黑衫录像中 37 个窗口，每段 160 毫秒。参考为重建运动。",
+        "lead": "Crobotia 让两种刚度的布料跟随同一段动作。检验哪种预测更准时，还需要和简单的恒速外推比较。",
+        "labels": [
+          "初始布料设置",
+          "留出阶段",
+          "恒速外推"
+        ]
+      },
+      "lowerIsBetter": true
+    }
+  },
+  {
+    "path": "2026-12-30/twinscaler",
+    "node": "2611.41005",
+    "section": "TwinScaler · Physics identification",
+    "en": [
+      "Does fitting object physics improve the deployed policy?",
+      "With geometry and data volume fixed, do better parameters still help after policy training?"
+    ],
+    "zh": [
+      "拟合物体参数，能让真机策略变好吗？",
+      "固定几何和数据量，比较辨识物性前后的策略表现。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        61.88,
+        68.13,
+        77.19
+      ],
+      "en": {
+        "title": "Real robot policy success",
+        "caption": "Eight tasks, four conditions and ten starts per cell. Compare the last two rows to isolate physics fitting.",
+        "lead": "TwinScaler fits object properties after aligning geometry. Each training set contains 300 synthetic trajectories per task.",
+        "labels": [
+          "Initial geometry",
+          "Aligned geometry",
+          "Aligned + fitted"
+        ]
+      },
+      "zh": {
+        "title": "真机策略成功率",
+        "caption": "八项任务、四种条件、每组十个起点。最后两行只改变物性辨识。",
+        "lead": "先对齐几何，再用实采动作回放拟合物性。每种方案每项任务都用 300 条合成轨迹训练。",
+        "labels": [
+          "初始几何",
+          "对齐几何",
+          "对齐后拟合物性"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-30/forcetwin",
+    "node": "2609.21751",
+    "section": "ForceTwin · Contact",
+    "en": [
+      "Let go of the door to test the model",
+      "Can measured forces tell us when a door will close on its own?"
+    ],
+    "zh": [
+      "人松手后，门多久能关上？",
+      "测过开门时的受力，能预测人松手后门何时关上吗？"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 70,
+      "values": [
+        57.7,
+        16.3
+      ],
+      "en": {
+        "title": "Closing time error · lower is better",
+        "caption": "Mean absolute relative error across two doors released at two angles.",
+        "lead": "People adjust their pull to compensate for resistance. A free release tests whether the model can predict how long the door takes to close.",
+        "labels": [
+          "Visual prior",
+          "ForceTwin"
+        ]
+      },
+      "zh": {
+        "title": "闭门时间误差，越低越好",
+        "caption": "两扇门各从两个角度释放，对四组绝对相对误差等权平均。",
+        "lead": "人拉门时会主动补偿阻力。松开把手后，看模型能否预测门自己关上需要多久。",
+        "labels": [
+          "视觉先验",
+          "ForceTwin"
+        ]
+      },
+      "lowerIsBetter": true
+    }
+  },
+  {
     "path": "2026-12-30/invar",
     "node": "2612.23888",
     "section": "INVAR · Visual pretraining",

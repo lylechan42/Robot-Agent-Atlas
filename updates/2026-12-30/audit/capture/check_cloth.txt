@@ -1,0 +1,17 @@
+Vertex mean real-to-sim Chamfer (mm), seven grasps by type
+PyBullet 38.63
+Isaac Sim 39.63
+GarmentDynamics 24.17
+Arm mean real-to-sim Chamfer (mm), seven grasps by type
+PyBullet 199.39
+Isaac Sim 133.69
+GarmentDynamics 40.99
+PhysTwin [27] 51/90
+PGRD [47] 40/90
+Goal-directed rule only 16/90
+Memento, policy only 46/90
+Memento, without the policy 44/90
+Memento, offsets not re-taken 52/90
+Memento 56/90
+Memento minus Memento, policy only +10 successful goals
+Memento minus Memento, offsets not re-taken +4 successful goals

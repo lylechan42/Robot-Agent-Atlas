@@ -112,10 +112,10 @@ function makeLibrary(api) {
     const label=create('figcaption','',data.title);
     label.append(create('span','',data.caption));
     fig.append(label);
-    const best=Math.max(...data.values);
+    const best=data.lowerIsBetter?Math.min(...data.values):Math.max(...data.values);
     data.values.forEach((v,i)=>{
       const bar=create('i'), fill=create('i'), row=create('div','ra-measure');
-      const val=data.unit==='percent'?v+'%':v+'/'+data.scale;
+      const val=data.unit==='mm'?v+' mm':data.unit==='percent'?v+'%':v+'/'+data.scale;
       fill.style.width=(100*v/data.scale)+'%';
       bar.append(fill);
       if(v===best) row.classList.add('best');

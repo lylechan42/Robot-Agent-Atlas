@@ -286,9 +286,10 @@ const currentBatch=batches[0];
 const scopePicks={
  'policy-repair':['2612.30834','2611.11894','2610.25376','simdagger','2612.16706','2612.07934','2612.32777','2611.30188'],
  'sandbox-feedback':['2612.06199','2609.33982','deploybench','2612.36361','dexretargetbench','2512.05955','2612.14423'],
+ 'capture-to-sim':['crobotia-has','2611.41005','2609.21751','2610.10801','2611.27282','2612.29875','2610.40539','2610.34452'],
  'agent-for-simulation':['pantheon-simulation-demos','2611.16312','2610.34745','2610.28585','steel','usd-content-agents','2612.38163','2612.00957'],
  'visual-pretraining':['2612.23888','2612.43752','2611.10061','2609.19661','2605.13105','2611.05320','2612.40013'],
- '2026-12-30':['pantheon-simulation-demos','2611.16312','2610.28585','2612.43752','2612.06199','2609.33982','deploybench','2612.36361','2612.30834','human2sim-persim','2612.47170','galbot-rua','actahead','sim-rua','zhu-rua-4b','2611.41502','fast-rua-9b-exam'],
+ '2026-12-30':['crobotia-has','2611.41005','2609.21751','pantheon-simulation-demos','2611.16312','2610.28585','2612.43752','2612.06199','2609.33982','deploybench','2612.36361','2612.30834','human2sim-persim','2612.47170','galbot-rua','actahead','sim-rua','zhu-rua-4b','2611.41502','fast-rua-9b-exam'],
  '2026-12-29':['rua-rsi','2612.45193','2612.41437','2612.26425','native-rua-robodojo-clock','recovery-ladder','2610.17427','hy4-hypa'],
  '2026-12-28':['mini-rua','drua','solvesim2real','dm1-flash'],
  '2026-12-27':['pyrua-robolab-audit','versalscope','rehearse-4b','2612.40615'],
@@ -297,6 +298,7 @@ const scopePicks={
  callable:['versal','versalscope','2610.15425','2603.17300']
 };
 const updateGroups={all:groups.all,
+ 'capture-to-sim':tr('实采到仿真与物性辨识','From recordings to simulation'),
  'agent-for-simulation':tr('智能体构建仿真','Agent for Simulation'),
  'visual-pretraining':tr('视觉预训练与数据复用','Visual pretraining and data reuse'),
  'sandbox-feedback':tr('仿真训练、搜索与验收','Simulation training, search and validation'),'policy-repair':tr('ManiCycle 与策略修复','ManiCycle and policy repair'),callable:tr('智能体调用策略评测','Agent-callable policies'),verification:tr('仿真自动验收','Automated simulation checks'),expansion:tr('12 月 25 日 · 检索与复核','25 Dec · Search and source checks'),independent:tr('资料复核 · 独立研究','Studies from the resource review'),realtime:tr('实时运行与评测','Real-time Agent Runtime & Evaluation')};

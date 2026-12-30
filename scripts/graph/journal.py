@@ -139,7 +139,8 @@ def journal(day, lang):
             if (not values or len(values) != len(chart[lang]['labels']) or chart['scale'] <= 0
                     or not all(0 <= value <= chart['scale'] for value in values)):
                 raise ValueError(f'Invalid comparison in {key}')
-            index[-1]['comparison'] = dict(chart[lang], values=values, unit=chart['unit'], scale=chart['scale'])
+            index[-1]['comparison'] = dict(chart[lang], values=values, unit=chart['unit'], scale=chart['scale'],
+                                            lowerIsBetter=chart.get('lowerIsBetter', False))
         body = render_body(lines, path, articles)
         templates.append(f'<template id="note-{key}">{body}</template>')
     return index, '\n'.join(templates)

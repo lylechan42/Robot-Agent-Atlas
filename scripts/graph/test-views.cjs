@@ -203,6 +203,14 @@ async function check(browser, lang) {
     if(view==='map')assert.deepEqual(await communityColors(),lightColors,'Community colors changed in dark mode');
     await snap(view+'-dark');
   }
+  await page.setViewportSize({width:390,height:844});
+  for (const [id, best] of [['crobotia-has','3.3 mm'],['2609.21751','16.3%'],['2611.41005','77.19%']]){
+    await page.goto(file(lang)+'?section=library&paper='+id);
+    const winner=loc('paper').locator('.ra-measure.best b');
+    await winner.waitFor();
+    assert.equal(await winner.textContent(),best,id);
+    assert.ok(await winner.evaluate(el=>el.scrollWidth<=el.clientWidth+1),id);
+  }
   assert.deepEqual(errors,[]);
   console.log(lang,'offline views, filters, history, language, charts and',visited.size,'notes OK');
   await page.close();

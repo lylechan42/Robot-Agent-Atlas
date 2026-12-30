@@ -1,0 +1,35 @@
+# From recorded interactions to a working simulator
+
+30 December 2026 · [Focused collection](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=capture-to-sim&rn-priority=all) · [Intake](intake.tsv) · [Study cards](review.tsv) · [Related reviews](peers.tsv) · [Competitive decisions](../../competition.tsv)
+
+The update adds 31 papers, one public demonstration series and two companion resources. It reassesses 26 previously rated studies, 14 of them already compared earlier on the same date. The [preceding release](https://github.com/lylechan42/Robot-Agent-Atlas/tree/f20d3f3bfec5d3edacbe83723116226d95292a4b) preserves those decisions. The shared list stays at 19 S and 61 A. The map filter includes earlier comparisons.
+
+| What can the data establish? | English | 中文 | Checks |
+|---|---|---|---|
+| Prediction from a recording | [Crobotia HAS](../../has.md) | [从录像预测布料运动](../../has-zh.md) | [Public viewer and tracking](check_has.txt) |
+| Interaction after a release | [ForceTwin](../../forcetwin.md) | [松手后的机构响应](../../forcetwin-zh.md) | [Five assets](check_twin.txt) |
+| A benefit after retraining | [TwinScaler](../../twinscaler.md) | [辨识物性对训练的价值](../../twinscaler-zh.md) | [Two paper tables](check_actions.txt) |
+
+## Reading decisions
+
+- **Crobotia HAS, B/L1.** The 16 December introduction and 30 December demonstration form one record. The [film](https://x.com/crobotia_ai/status/2138276205103358017) labels measured, estimated and assumed quantities differently. At 0:41–0:45 a jet profile yields an estimated 18.3 mL/s. At 1:15–1:18 the 142 g mass is assumed and the 1.45 N pull is an estimate. At 2:10–2:26 the evaluation compares brief predictions against a reconstruction. No underlying trajectories for these reported forecasts or independent force measurements were found. [LatteSim §4.3](https://arxiv.org/html/2612.20274v2#S4.SS3) instead checks integrated volume by weighing four pours, while its temporal reference uses two views scaled to the measured total.
+- **TwinScaler, A/L2.** For the decision to fit object properties after geometric alignment, Table 4 compares against a visual prior with the same geometry and the same 300 synthetic trajectories per task. It also measures physical policy performance. [Narcissus](https://arxiv.org/html/2612.26114v1#S4.T4) moves from A to B. Its calibration, guards and recovery change together. It remains the better reference for inspecting a complete long assembly sequence. RoboRAS retains A for the calibration-to-randomization step. Video2World retains A for finding errors that compensate across an action and its reconstructed scene. No earlier experiment was revised.
+- **ForceTwin, B/L3.** The closing-time test uses four door-angle combinations. Its released asset package enables a separate consistency check. Neither the two-door result nor a joint-effort unit check establishes general transfer across different mechanisms. The [Hoi!](https://arxiv.org/html/2512.04884v3#A4.SS4) capture hardware and data are related sources. The short controller tests there do not directly evaluate a fitted dynamics rollout.
+
+## Search and coverage
+
+Discovery cutoff was 30 December 2026 at 22:42 Asia/Shanghai (14:42 UTC). Source retrieval and verification continued after the cutoff. [Seven arXiv queries](queries.tsv) used submission dates from 1 January 2025 through the cutoff, newest first, up to 200 results per query. Two pages truncated 769 and 446 matches. They yielded [732 unique IDs](arxiv.tsv) in total across all seven queries. [Ten GitHub searches](github.tsv) were limited to public non-forks pushed during the same interval, up to 100 results per query sorted by update, with 246 unique repositories. The arXiv in_atlas flag refers to the stable ID in the previous review table. Search rows record discovery only.
+
+Four X recent searches requested the first 60 results per query before the cutoff. Retweets and the initial edit of the HAS announcement are not additional releases. We checked the author timeline separately for the earlier post. [Post digests](posts.tsv) use the returned UTF-8 post text without an added newline. Paper reference lists, project sites, public code, Hugging Face and additional web searches supplemented discovery. [Screening](screening.tsv) lists decisions on named candidates, including weaker leads and previously covered work. It is selective. [Citations](citations.tsv) link to original bibliography entries. Editorial comparisons use separate edges.
+
+## Reproduce the checks
+
+Use the exact public files in [inputs.tsv](inputs.tsv) and verify their SHA-256 values. The study cards also record source digests. The public viewer and report can change. Use Python 3.11 with lxml and NumPy. Put the specified inputs in a directory named INPUT under the listed filenames. Only scripts, metadata and summary results are distributed.
+
+1. Run `python3 check_has.py INPUT` with c01.js, c02.js, vio.html and compare.js. The two atlas clips are the embedded layered previews, distinct from other modes in [viewer.js](https://crobotia.com/has/viewer.js). Decode numeric arrays without executing JavaScript. Recompute Euclidean position errors for aligned pairs with available references, take the root mean square per recording, then the median across recordings. This checks published device tracks only. The separate iUMI rollout card defines an action as a next state and disclaims a full success evaluation.
+2. Run `python3 check_actions.py INPUT` with 2611.41005v1.html and 2609.21751v1.html. The script enumerates compatible counts from rates assuming equal cell sizes and conventional half-up percentage rounding. The inferred 218 and 247 successes out of 320 do not imply 29 paired recoveries. It recomputes mean absolute relative error from rounded door closing times.
+3. Run `python3 check_cloth.py INPUT` with 2511.06434v2.html and 2612.29875v1.html. [Results](check_cloth.txt) average seven garment categories within each grasp mode and tally 90 targets in Memento. Its 56 successes compare with 52 without re-estimating initial offsets and 46 with the policy alone. No paired outcome counts are inferred.
+4. Run `python3 check_drops.py INPUT` with 2611.34894v1.html. [Results](check_drops.txt) compare eight RGB methods on synthetic and real-reference parameter errors. Of 28 pairs, 24 reverse. The reference permits multiple parameter values consistent with real drops. See [PhysReader Appendix R.2](https://arxiv.org/html/2611.34894v1#A18.T20) for disjoint object selection.
+5. Obtain the [pinned ForceTwin release](https://huggingface.co/datasets/timengelbracht/forcetwin-assets/tree/3fbeaf1842ada03bc2d388cb4592feb058a77f6c) as forcetwin-assets. Verify `sha256sum -c assets.sha256` before running `python3 -B check_twin.py forcetwin-assets`. The script imports the released NumPy evaluator. It compares the manifest, scalar joint fields and companion parameters, then checks direct and inverse terms at nine states per asset.
+
+No new solver run, physical measurement, policy training or hardware trial was performed. The release and intervention experiments proposed in the notes are editorial recommendations.

@@ -1,0 +1,72 @@
+﻿id	name	source	decision	reason
+crobotia-has	Crobotia HAS	https://x.com/crobotia_ai/status/2138276205103358017	admit	A simple motion baseline separates what a physics model adds from what a short recording already predicts.
+2602.19359	Vid2Sid	https://arxiv.org/html/2602.19359v1#S5.T1	admit	A video can expose damping errors or introduce segmentation noise. Compare it with scalar feedback on new commands.
+2601.08454	Active Real2Sim BT	https://arxiv.org/html/2601.08454v2#S6.T5	admit	Ask which missing parameters justify another measurement before automating an entire survey.
+2612.20274	LatteSim	https://arxiv.org/html/2612.20274v2#S4.F4	admit	Predict discharge from motion, then check the integrated quantity with an independent measurement.
+2612.08678	Harness4D	https://arxiv.org/html/2612.08678v3#S4.T5	admit	Track contact timing and mesh violations together. A better event time can mask a new collision.
+2605.30320	MonoPhysics	https://arxiv.org/html/2605.30320v2#S3.F5	admit	Separate an accurate future image from an accurate parameter estimate, especially at uncertain scale.
+2610.00731	YAM reconstruction study	https://arxiv.org/html/2610.00731v2#S5.T4	admit	Measure the full pipeline first, then isolate object geometry and physics on the same trials.
+2612.01495	PhysMap	https://arxiv.org/html/2612.01495v1#S4.SS3	admit	A scene can share a measurement across similar objects, but the internal contents can defeat this transfer.
+2611.41005	TwinScaler	https://arxiv.org/html/2611.41005v1#S4.T4	admit	Calibrate the controller and freeze object geometry before fitting mass, friction and other parameters. Test new recorded actions separately from the resulting policy.
+2612.10702	EMBODY	https://arxiv.org/html/2612.10702v1#S4.F5	admit	The agent can lower a mass until the robot can lift the object. Feasibility alone cannot tell us what it weighed.
+2610.18822	EgoMatrix	https://arxiv.org/html/2610.18822v2#S4.T4	admit	Simulate robot hands and objects together, retain successful variants and render both from the resulting state. Measure usefulness separately on a physical robot.
+2609.19119	Track, Articulate, Act	https://arxiv.org/html/2609.19119v1#S5.T2	admit	Driving only the hand reveals whether reconstructed contact can move the object. Playing back both trajectories would hide contact misses.
+2609.24660	Touch2Robot	https://arxiv.org/html/2609.24660v2#S4.T4	admit	Simulated contact can guide a person during capture even when the predicted timing is imperfect. The mean onset error against robot sensors was 857.4 ms.
+2609.24778	H2RBench	https://arxiv.org/html/2609.24778v3#A4.T13	admit	A reconstructed workspace can compare training methods. Different training data and weights limit what the comparison establishes about physics.
+2610.31834	WorldMirror	https://arxiv.org/html/2610.31834v1#S4.T5	admit	The verifier can send the agent back to an earlier decision. After changing a scene component, the agent rebuilds the parts that depend on it.
+2611.19196	Ego2Sim2Humanoid	https://arxiv.org/html/2611.19196v2#S5.SS2	admit	A reconstructed scene can produce a successful motion that relies on an unintended support. Report its contacts and displacement alongside completion.
+2611.38930	BioAgent-World	https://arxiv.org/html/2611.38930v1#A1.T2	admit	When two reconstructions disagree about skill success, spend the next observation on the difference that would change which scene to use.
+2503.17973	PhysTwin	https://arxiv.org/html/2503.17973v1#S5.T2	admit	Separating continuation from a fresh interaction tests which parts of a captured motion survive a change of action.
+2511.06434	RGBench	https://arxiv.org/html/2511.06434v2#A3.T5	admit	A pinned vertex hides failed grasps. Replaying the measured arm with contact enabled exposes errors that fabric calibration alone cannot resolve.
+2610.10801	Same Action, Different Outcome	https://arxiv.org/html/2610.10801v1#S5.F8	admit	A model can fit average motion while missing the spread that matters when ranking robust actions. Engine noise can even peak on the most repeatable real motion.
+2610.34452	AuRA	https://arxiv.org/html/2610.34452v1#S4.T3	admit	Synchronizing robot states with RGB-D observations can rescue reconstruction when the hand blocks the camera. A higher yield leaves accuracy on new actions to be measured separately.
+2601.17251	EMPM	https://arxiv.org/html/2601.17251v1#S4.T2	admit	Distinguish parameter updates that improve current alignment from a material estimate that predicts the next manipulation without feedback.
+2510.21447	PhysWorld	https://arxiv.org/html/2510.21447v1#S4.T5	admit	A calibrated twin can supply new training motions. Perturbation structure matters because arbitrary parameter changes can reduce prediction accuracy.
+2612.29875	Memento	https://arxiv.org/html/2612.29875v1#S5.T2	admit	The first frame can contain tension from the current grip. Saving that tension as permanent stiffness biases later interactions.
+2611.27282	HermiteTwin	https://arxiv.org/html/2611.27282v1#S4.T2	admit	Replaying future contact times can validate deformation with a known grasp while leaving grasp prediction unresolved.
+2611.34894	PhysReader	https://arxiv.org/html/2611.34894v1#A18.T20	admit	Simulation may favor the wrong estimator even with matching training and validation distributions. Physical scene coverage and object holdouts change which estimator wins.
+2609.21751	ForceTwin	https://arxiv.org/html/2609.21751v1#S4.T3.fig2	admit	A door closer can change its resistance with angle and speed. The released twins need a learned joint effort at each step in addition to the parameters stored in USD.
+2610.40539	PhysVLMM	https://arxiv.org/html/2610.40539v1#S3.T2	admit	A person can compensate for a stiff joint by pulling harder. Retain measured actions and compare with a simple stop prediction before crediting the dynamics model.
+2612.07122	AP-SysID	https://arxiv.org/html/2612.07122v1#S4.T4	admit	The simulator can vary hidden mass while keeping appearance fixed. Score whether changed estimates improve the actual placement as well as overlap.
+2608.20251	Video2DoorTraversal	https://arxiv.org/html/2608.20251v1#S4.T5	admit	The system can use a geometric reconstruction to generate training actions even when the actual hinge resistance remains unknown.
+2607.17132	BoxTwin	https://arxiv.org/html/2607.17132v1#S3	admit	An identical command may produce different motion after earlier folds. A replay needs the prior condition of the crease as well as the panel angle.
+2611.17619	TouchTwin	https://arxiv.org/html/2611.17619v1#S3.T3	admit	Vary grip, mass or friction one at a time to produce simulated failures with contact labels in the same format as the glove data.
+has-viewer	HAS · Viewer and VIO	https://crobotia.com/has/atlas.js	attach	The viewer separates captured layers from estimates.
+forcetwin-assets	ForceTwin · Assets	https://huggingface.co/datasets/timengelbracht/forcetwin-assets/blob/3fbeaf1842ada03bc2d388cb4592feb058a77f6c/README.md	attach	Load the learned spring and directional damping alongside the geometry.
+2609.25653	PhyVisGen	https://arxiv.org/html/2609.25653v1	exclude	Soft gripper contact and synthetic policy training are relevant. Fitting a manipulated deformable object from interaction history is outside its main evaluation.
+2608.06164	BendTwin	https://arxiv.org/html/2608.06164v1#S3.SS2	defer	Bending regularization addresses coarse physics graphs. Prioritize separate action pairs and trials on physical robots for this comparison.
+2611.28815	ViTrust	https://arxiv.org/html/2611.28815v1	defer	Observation weighting for future motion after a recorded prefix. New controls are qualitative and the effect of changing probes needs a separate comparison.
+2605.09538	PhysHanDI	https://arxiv.org/html/2605.09538v1	defer	Reciprocal refinement of hand motion and object physics merits a separate review of hand reconstruction. Prioritize gripper controls measured independently.
+2609.07532	PhysReal	https://arxiv.org/html/2609.07532v3#S4.T2	defer	Hybrid constitutive models on ten new sequences. Prioritize explicit changes of interaction or repeated hardware comparison.
+2311.05141	Differentiable Cloth Parameter Identification	https://arxiv.org/abs/2311.05141	exclude	First release predates 2025.
+2204.03139	DiffCloud	https://arxiv.org/abs/2204.03139	exclude	First release predates 2025.
+2411.00554	Differentiable Physics-based System Identification	https://arxiv.org/abs/2411.00554	exclude	First release predates 2025.
+2606.24552	SILR-Cloth	https://arxiv.org/html/2606.24552v2#S4.T3	defer	Single RGB state reconstruction and inference-time trajectory refinement on hardware. Retain for control studies as physical parameter identification is not its core test.
+2507.21288	SpringTime	https://arxiv.org/html/2507.21288v3#S4.SS5	exclude	Trains against simulated cloth. Generalizing to novel supports is distinct from identifying real material parameters.
+2612.04049	PhysVerse	https://arxiv.org/html/2612.04049v1#S4.T2	defer	Compares maps under the same geometry and external force. Reserve for a separate study of dense material labels in surgical video.
+2608.29935	Admittance models	https://arxiv.org/html/2608.29935v1#S4	exclude	Bench instrument calibration on a door and wheelbarrow. Section IV reports a 2.19 Nm torque residual on the door. Testing within a robot control loop is future work. ForceTwin adds release and policy tests.
+2612.25144	PokeBot	https://arxiv.org/abs/2612.25144	covered	Already reviewed for comparison with and without force measurements.
+2606.25212	RigPI	https://arxiv.org/abs/2606.25212	covered	Already reviewed for dynamics on new force sequences. PhysVLMM modifies the prior and excludes failed fits.
+2610.18835	RoboSimStudio	https://arxiv.org/abs/2610.18835	covered	Existing simulation tuning and contact model record.
+2512.04884	Hoi!	https://arxiv.org/html/2512.04884v3#A4.SS4	related	Physical data source for PhysVLMM and the gripper design for ForceTwin. Only the instrumented Hoi! condition among four human setups measures wrist force. Appendix D.4 applies a learned force prior on Spot with five trials per part. No fitted dynamics rollout.
+2607.25895	HiFi-UMI	https://arxiv.org/html/2607.25895v1#S3.SS3.SSS3	exclude	Uses simulation to filter reconstructed gripper trajectories for robot feasibility. No benchmark of reconstructed object responses.
+2608.04842	RORA	https://arxiv.org/html/2608.04842v2#S4.SS3	exclude	Interactive assets from a static scan, with operators gathering new teleoperation examples. Recorded action replay and joint physical inference remain outside this study.
+crobotia-iumi	Crobotia iUMI	https://huggingface.co/datasets/Crobotia/iUMI	related	Real demonstrations. Their existence does not identify the sequences used to fit the shirt.
+crobotia-rollouts	Crobotia iUMI Inference	https://huggingface.co/Crobotia/iUMI_Inference/blob/main/rollout_data/README.md	related	Two physical examples. The action field is next state. The release reports no task success evaluation.
+roro-labs	RORO Labs	https://www.rorolabs.ai/technology	defer	Measurement and solver selection are described. No matched new-action report or public implementation found in the inspected pages.
+2503.04720	FluidNexus	https://arxiv.org/html/2503.04720v2#S4.SS2	defer	New interactions and synthesized views. The counterfactual examples do not check discharge against a separately weighed quantity.
+2610.16167	Interactive 4D liquid forecasting	https://arxiv.org/html/2610.16167v1#S6	exclude	Synthetic data and known solid motion. No captured robot system to calibrate.
+2611.39513	FSI-WM	https://arxiv.org/html/2611.39513v1	exclude	Control-oriented online simulation learning. No matched physical capture needed for this comparison.
+2607.23268	Sling2Sim2Real	https://arxiv.org/html/2607.23268v1#S5.T1	defer	One-shot elastic calibration evaluated through a downstream task in a dedicated setup. The table includes unscored outcomes and does not directly assess new cloth or tool interactions.
+2609.37089	Real2Gym	https://arxiv.org/html/2609.37089v2#S4.T3	covered	A failed simulation can yield a reusable rule for what to observe, how to move and when to check the result.
+2612.34071	CoSiT	https://arxiv.org/html/2612.34071v1#S5.T2	covered	Physical action counts compare rehearsal tools. Single development runs leave overall savings including resets uncertain.
+2612.31059	ExecWorld	https://arxiv.org/html/2612.31059v1#S4.T3	covered	Task probes expose Real2Sim defects that survive rendering and static physics checks.
+2612.46009	Failure-Driven Flywheel	https://arxiv.org/html/2612.46009v1#S3.T4	covered	A sensor mismatch can remain invisible on one task and dominate another. Use both tasks to test a twin before collecting new data.
+2612.45572	Sim2SimBench	https://arxiv.org/html/2612.45572v1#S4.T2	covered	Reserve unseen actions to test the frozen twin and measure physical repeatability. A low mass error on the objects the agent can lift says little about contact prediction elsewhere.
+2612.00957	RoboSimReady	https://arxiv.org/html/2612.00957v1#S6.SS1.p3.1	covered	Loading, physics and robot interaction checks make the usability of generated scenes independently measurable.
+2612.26114	Narcissus	https://arxiv.org/html/2612.26114v1#S4.T4.2.3	covered	Video reconstruction, action replay and contact calibration test whether the replica guides later manipulation.
+2612.12589	RoboRAS	https://arxiv.org/html/2612.12589v3#S3.SS2	covered	Calibration informs the center, spread and correlations of randomization. The published sampler and a separate synthetic projection can be checked, making this a direct reference for simulated data generation.
+2610.04432	Video2World	https://arxiv.org/html/2610.04432v3#S10.T15.4.3	covered	Swapping generated worlds and controllers can uncover compensating errors.
+2612.28265	Act, Observe, Evolve	https://arxiv.org/html/2612.28265v1#S4.SS3.p1.1	covered	Replaying physical actions helps refine deformable models. One feedback round leaves the value of repeated revision open.
+2607.19190	Agentic Real2Sim	https://arxiv.org/html/2607.19190v5#S4.SS2.SSS0.Px1.p1.1	covered	A vision-language agent builds physics models from recordings.
+2610.28585	SceneRig	https://arxiv.org/html/2610.28585v1#S5.T6	covered	Replaying the same commands tests whether a scene edit restores the interaction that worked on hardware.

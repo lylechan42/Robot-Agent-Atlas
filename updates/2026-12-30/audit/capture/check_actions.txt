@@ -1,0 +1,8 @@
+TwinScaler Table 4. Counts inferred from displayed rates and equal cell sizes.
+w/o Scale & Pose Opt. replay 92 / 160 policy 198 / 320 position 5.81 cm
+w/o Physics ID. replay 126 / 160 policy 218 / 320 position 3.24 cm
+TwinScaler Full replay 151 / 160 policy 247 / 320 position 2.21 cm
+Separate frozen replay in section 4.4 75 / 80
+ForceTwin Table III. Errors from rounded closing times (%).
+prior [62.5, 70.24, 45.95, 52.0] mean 57.67
+fitted [5.36, 4.76, 35.14, 20.0] mean 16.31
