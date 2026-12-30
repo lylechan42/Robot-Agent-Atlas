@@ -1,0 +1,564 @@
+﻿id	version	first	queries	status	title
+2612.47064	2612.47064v1	2026-12-29	ar0	screen	Discovering Efficient Formulas from Code World Models
+2612.45392	2612.45392v1	2026-12-28	ar0	screen	Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation
+2612.45318	2612.45318v1	2026-12-28	ar0	covered	ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation
+2612.43061	2612.43061v1	2026-12-26	ar0	covered	RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves
+2612.42716	2612.42716v1	2026-12-26	ar0	screen	BIRD: On-Policy Reasoning Distillation for Efficient Embodied AI
+2612.41040	2612.41040v1	2026-12-24	ar0 ar1	covered	Manicraft: Agentic Manipulation of Articulated Objects
+2612.39604	2612.39604v1	2026-12-23	ar0	screen	Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs
+2612.38067	2612.38067v1	2026-12-22	ar0	screen	Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments
+2612.37228	2612.37228v1	2026-12-22	ar0	reviewed	World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis
+2612.36544	2612.36544v1	2026-12-22	ar0	screen	Multi-Domain Scenario Specification and Simulation
+2612.36513	2612.36513v1	2026-12-22	ar0	covered	TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics
+2612.36140	2612.36140v1	2026-12-22	ar0	screen	EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics
+2612.35350	2612.35350v1	2026-12-21	ar0 ar1	covered	Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents
+2612.34577	2612.34577v1	2026-12-21	ar0	covered	LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans
+2612.33857	2612.33857v1	2026-12-21	ar0	screen	Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives
+2612.33436	2612.33436v2	2026-12-20	ar0	covered	Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation
+2612.32893	2612.32893v1	2026-12-20	ar0	screen	SwiftDSR: Large Language Model Policy Learning for Efficient Distribution System Service Restoration
+2612.32725	2612.32725v1	2026-12-20	ar0	covered	WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control
+2612.31562	2612.31562v1	2026-12-18	ar0	screen	Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios
+2612.31059	2612.31059v1	2026-12-18	ar0 ar1	covered	ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback
+2612.29704	2612.29704v1	2026-12-17	ar0	screen	SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving
+2612.25603	2612.25603v2	2026-12-15	ar0	screen	Model Specializer: An Agentic System to Democratize LLM Fine-Tuning
+2612.25287	2612.25287v2	2026-12-15	ar0	covered	RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents
+2612.25122	2612.25122v1	2026-12-15	ar0	covered	RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents
+2612.23756	2612.23756v1	2026-12-15	ar0 ar2	screen	SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning
+2612.23116	2612.23116v1	2026-12-14	ar0	covered	AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing
+2612.21056	2612.21056v1	2026-12-13	ar0	screen	CoReGen: Coupled Planning and Hierarchical Revision for Physically Interactive Building-Scale Scene Generation
+2612.20635	2612.20635v1	2026-12-13	ar0	covered	ArtiLogic: Manual-Grounded Generation of 3D Appliances with Physically Executable Logic
+2612.19022	2612.19022v1	2026-12-11	ar0	screen	PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics
+2612.17324	2612.17324v1	2026-12-10	ar0	screen	PhysHow: Grounding Procedural Knowledge into Physical Experience
+2612.16165	2612.16165v1	2026-12-10	ar0	covered	Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents
+2612.14354	2612.14354v1	2026-12-09	ar0	screen	DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks
+2612.14289	2612.14289v1	2026-12-09	ar0	screen	Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control
+2612.13168	2612.13168v2	2026-12-08	ar0	screen	WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models
+2612.11989	2612.11989v1	2026-12-07	ar0	screen	HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks
+2612.11226	2612.11226v1	2026-12-07	ar0	covered	ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction
+2612.11035	2612.11035v1	2026-12-07	ar0	screen	Practice Makes Perfect: Evolving Requirements Interviewer Agents via Skill Accumulation
+2612.07009	2612.07009v1	2026-12-04	ar0	screen	Being Before Seeing: Persistent Video Worlds on Geometric Scaffolds
+2612.06777	2612.06777v1	2026-12-04	ar0	screen	LLM-Guided Multi-Agent Evacuation Coordination via Episodic Memory and Cognitive Task Analysis
+2612.06021	2612.06021v3	2026-12-03	ar0	covered	Fast-RUA: Post-Training a Real-Time Robot-Use Agent
+2612.06015	2612.06015v1	2026-12-03	ar0	screen	CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows
+2612.05419	2612.05419v1	2026-12-03	ar0	screen	InterPlay: Bridging Physical Simulation and Flexible Video Generation
+2612.02821	2612.02821v1	2026-12-01	ar0	screen	DR Tulu 2: Scaling Simulated Environments for Deep Research Agents
+2612.00969	2612.00969v2	2026-12-01	ar0	screen	WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image
+2611.41797	2611.41797v1	2026-11-30	ar0	screen	RoMA: VLM as Universal Robot Policy via Environment Scaling
+2611.40798	2611.40798v2	2026-11-30	ar0	screen	AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly
+2611.39340	2611.39340v1	2026-11-29	ar0	screen	PoliticalSim: Multi-Layer Political Dynamics Simulation by LLM Agents
+2611.38492	2611.38492v2	2026-11-28	ar0	screen	Multitask Adaptation of World Model with Capabilities Retention
+2611.37932	2611.37932v1	2026-11-27	ar0	screen	Mundo: Towards Customizable World Models
+2611.37012	2611.37012v1	2026-11-27	ar0	screen	Who and Where Am I? Embodied Cognition-Aware Humanoid Agents
+2611.35490	2611.35490v1	2026-11-26	ar0	screen	Integrating Simulation and Machine Learning for Autonomous Aerial Combat Agents
+2611.34671	2611.34671v1	2026-11-25	ar0	covered	DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering
+2611.33705	2611.33705v1	2026-11-25	ar0 ar1	covered	Lab2Sim: Agentic Generation of Interactive Laboratory Equipment from Operation Videos
+2611.33407	2611.33407v1	2026-11-24	ar0	screen	An Adversarial Multi-Agent Pursuit Game for Locomotor Agility Pretraining
+2611.33144	2611.33144v2	2026-11-24	ar0	covered	PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
+2611.32683	2611.32683v2	2026-11-24	ar0	screen	DeCoNav-Act: Benchmarking Collective Physical Capability in Multi-Robot Mobile Manipulation
+2611.32534	2611.32534v1	2026-11-24	ar0	screen	EmbodiedStudio: A Task-Driven Simulation Generation Platform for Embodied Learning and Evaluation
+2611.27483	2611.27483v1	2026-11-20	ar0	screen	From Manufacturing Event Logs to Simulation: Enabling SMEs with Agentic AI for SimPy Simulation Generation
+2611.27467	2611.27467v1	2026-11-20	ar0	screen	ROSWORLD: When Digital Task Competence Meets Physical Execution
+2611.27127	2611.27127v1	2026-11-20	ar0	screen	OpenRing: Deadlock-Free Execution of Any Planner on AGV Floors with One-Way Lanes
+2611.26595	2611.26595v2	2026-11-19	ar0	screen	Coda-DaVinci: Reimagining Video Generation with Code2Video
+2611.25043	2611.25043v1	2026-11-18	ar0	screen	Closing the Analyze-to-Design Gap: An Authorization-Bounded Agent for Self-Driving Laboratories
+2611.23473	2611.23473v1	2026-11-17	ar0	screen	Reliability by Architecture: Agentic Workflows for Validated Multi-Physics Simulation from Natural Language
+2611.22291	2611.22291v1	2026-11-17	ar0	covered	When the World Is the Test Suite: Agentic Intelligence for the Physical World
+2611.21095	2611.21095v1	2026-11-16	ar0	screen	SWE-WhatIf: Simulating Real Users of Coding Agents from Recorded Session
+2611.20956	2611.20956v1	2026-11-16	ar0	screen	From Vision to Interaction: Evaluating Dynamic Social Intelligence of VLM Agents in ALIVE-World
+2611.18562	2611.18562v2	2026-11-13	ar0	covered	Training Reasoning Models in Simulation to Natively Use Real Robots
+2611.11941	2611.11941v1	2026-11-09	ar0	covered	Flip Anything with Agentic Robotics Self-Learning
+2611.11789	2611.11789v1	2026-11-09	ar0 ar1	screen	HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks
+2611.11469	2611.11469v1	2026-11-08	ar0	screen	RealEmbedBench: Benchmarking LLMs on Real-World Application-Layer Embedded Software Tasks
+2611.10602	2611.10602v2	2026-11-07	ar0 ar2	screen	Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case
+2611.09413	2611.09413v1	2026-11-06	ar0	screen	SmartBloch-Agent: An Agentic Framework for Automated MRI Sequence Design and Optimization
+2611.08281	2611.08281v2	2026-11-05	ar0	screen	Multimodal-SEA: Benchmarking AI Agent Security under Multimodal Social Engineering Attacks
+2611.04086	2611.04086v2	2026-11-02	ar0	screen	Permitted but Unauthorized: Affordance-Induced Delegated-Scope Violations in Multi-Agent LLM Systems
+2611.03626	2611.03626v1	2026-11-02	ar0	screen	Isekai3D SDG: A Platform for Diverse Synthetic Gameplay Visual Data
+2611.03765	2611.03765v1	2026-11-02	ar0	screen	VagueBench: Benchmarking the Robustness of Embodied Agents on Ambient Context Illusions
+2610.40565	2610.40565v1	2026-10-29	ar0	covered	Gym-Anything for Robotics: Scaling physical simulations with digital agents
+2610.40476	2610.40476v1	2026-10-29	ar0	screen	Training language models in simulation for psychiatric intake
+2610.40333	2610.40333v3	2026-10-29	ar0 ar1	screen	RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories
+2610.39018	2610.39018v1	2026-10-28	ar0	screen	Tunable Spatial Task Allocation with Application to Maritime Swarms
+2610.38101	2610.38101v1	2026-10-28	ar0	screen	AI-Driven Digital Twin Framework for Warehouse Logistics Automation Optimization
+2610.37702	2610.37702v1	2026-10-26	ar0	screen	Balancing Mobility Efficiency and Environmental Exposure During Mega Events: A Multi-agent Routing Framework
+2610.34745	2610.34745v1	2026-10-26	ar0	reviewed	SceneAgent: An Agentic Pipeline from 3D and 4D Captures to Simulation Environments
+2610.34163	2610.34163v1	2026-10-25	ar0	screen	Reinforcement Learning for Adaptive Crowd Flow Control Using Dynamic Barriers
+2610.33582	2610.33582v1	2026-10-24	ar0	screen	Replicate What Varies: Resource Sharing for Domain-Randomized Embodied Simulation
+2610.32460	2610.32460v1	2026-10-23	ar0	screen	CoCarry: Contact-Support-Structured Retargeting for Dual-Humanoid Cooperative Carrying
+2610.30851	2610.30851v2	2026-10-22	ar0	screen	ADAPT for Science: A Multi-Agent System for Self-Evolving Scientific Optimization
+2610.30679	2610.30679v1	2026-10-22	ar0	screen	AgentDreamer: Agentic 3D Motion Reasoning for Text-Controllable Physics Simulation
+2610.30043	2610.30043v1	2026-10-21	ar0	covered	TARSphere: A Robot-Oriented Full-Stack Framework for Long-Horizon Embodied Agents in Evolving Physical and Social Environments
+2610.28585	2610.28585v1	2026-10-20	ar0 ar1	reviewed	SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images
+2610.27132	2610.27132v1	2026-10-19	ar0	screen	Glass-Box Deep Reinforcement Learning for High-Speed Flow Control
+2610.26861	2610.26861v1	2026-10-19	ar0	screen	Can It Actually Work? Synthesizing Functional CAD Mechanisms
+2610.26852	2610.26852v1	2026-10-19	ar0	screen	CoopUQ: Robust Multi-Robot Social Navigation via Uncertainty-Aware Cooperative Forecasting
+2610.25130	2610.25130v1	2026-10-18	ar0	screen	Structure over Reasoning: Unified Zero-Shot Navigation with a Small Vision-Language Model
+2610.37686	2610.37686v1	2026-10-16	ar0	screen	Where Planning Changes the Outcome of Orbital Games
+2610.24016	2610.24016v3	2026-10-16	ar0	screen	CLARO: Clutter Aware Robot Orchestrator for Open-Vocabulary Grasping using VLM Agents
+2610.20597	2610.20597v2	2026-10-14	ar0	screen	Co-Evolving Acting and Forecasting for Language Agents
+2610.20560	2610.20560v1	2026-10-14	ar0	screen	PhySGA: A Physics-Space Grounded Agentic Framework for Generalizable and Interactive 3D Composition
+2610.19420	2610.19420v1	2026-10-14	ar0	screen	From Failures to Learnable Worlds: Policy-Conditioned Environment Generation for Navigation Agents
+2610.19188	2610.19188v1	2026-10-13	ar0	screen	Identity, Incentives, and Cooperative Behavior for AI: Reverse-Engineering Multiagent Cooperation
+2610.18835	2610.18835v2	2026-10-13	ar0	covered	RoboSimStudio: An Interactive Toolkit for Human and Agent Rapid Real2Sim of Robot Manipulation Tasks
+2610.18579	2610.18579v1	2026-10-13	ar0	screen	Reading Right, Acting Wrong: Diagnosing Decision Failures of System One Models in Agent Loops
+2611.09932	2611.09932v1	2026-10-13	ar0	screen	Preference-Augmented Distributional Reinforcement Learning for Risk-Sensitive Navigation
+2610.17288	2610.17288v1	2026-10-12	ar0	covered	PhysCodeGym: Benchmarking Coding Agents for Physically Verifiable 4D Reconstruction
+2610.16523	2610.16523v1	2026-10-12	ar0	screen	EAU: Environment-Agent-User Co-evolution for Training User-Centric Agents
+2610.16369	2610.16369v1	2026-10-12	ar0	screen	RoboBugBench: Benchmarking Automated Repair of Real Robot Software Under an Audited Behavioral Oracle
+2610.15582	2610.15582v1	2026-10-11	ar0 ar1	screen	Inverse Garment Design with Visual Agents
+2610.14397	2610.14397v2	2026-10-09	ar0	screen	RealityBench: Simulated Environments to Evaluate a Vision Language Model's Ability to Document Human Physical Work
+2610.14346	2610.14346v2	2026-10-09	ar0	screen	Evaluating LLMs as Agentic Workflow Executors in Real-World Customer Support Skills
+2610.13947	2610.13947v3	2026-10-09	ar0	covered	Towards Physically Grounded Articulated 3D Assets: A Multi-Agent Pipeline and Benchmark
+2612.25151	2612.25151v1	2026-10-09	ar0	screen	Deep Monkey Studio: An AI-Native Platform for Programmable 3D Worlds
+2610.12457	2610.12457v2	2026-10-08	ar0	covered	SpatialHarness: Augmenting Spatial Observability for Precise Robotic Manipulation
+2610.10984	2610.10984v1	2026-10-07	ar0	screen	Fluid-Gen-Zero: Grounding Pretrained Video Generators in Physics without Training
+2610.10768	2610.10768v1	2026-10-07	ar0	screen	Strategic Investment Decision Making for Value Creation in Energy Transition: A Reinforcement Learning Approach
+2610.10487	2610.10487v1	2026-10-07	ar0	screen	LOCAA: An Agentic System for Automated Lossy Compressor Tuning
+2610.10367	2610.10367v1	2026-10-07	ar0	screen	Temporally Interpretable Differentiable Decision Trees
+2610.09781	2610.09781v2	2026-10-07	ar0	screen	End-to-End Autonomous Generation of Human Assembly Plans
+2610.09484	2610.09484v2	2026-10-07	ar0	screen	MIMESIS: Learning User Simulators as Training Environments for Interactive Agents
+2610.08720	2610.08720v1	2026-10-06	ar0	covered	WorldSolver: Can LLM Agents Simulate the Physical Dynamics via Solver Generation?
+2610.06400	2610.06400v1	2026-10-05	ar0	screen	Visual Swarm Navigation via Deep Reinforcement Learning and Evolutionary Hybrid Design
+2610.05003	2610.05003v1	2026-10-04	ar0	screen	How corner is a corner case? Percentile control for highway scenario generation
+2610.04802	2610.04802v1	2026-10-03	ar0	screen	Multi-Agent Spectrum Sharing
+2610.04432	2610.04432v3	2026-10-03	ar0	covered	Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos
+2610.04132	2610.04132v1	2026-10-02	ar0	screen	PB-GRPO: Learning Socially Adaptive LLM Agents from Persona-Driven Simulation with Preference-Batched GRPO
+2610.03715	2610.03715v1	2026-10-02	ar0	screen	4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes
+2610.02460	2610.02460v1	2026-10-01	ar0	screen	CUEing User Simulators: Calibrated User Embeddings for Multi-Turn Benchmarking
+2610.02452	2610.02452v1	2026-10-01	ar0	screen	Reinforcement Learning Techniques for the Optimization of Target Polarization in Nuclear Physics Scattering Experiments
+2610.01834	2610.01834v3	2026-10-01	ar0	screen	Code Owns the Simulation, Jev Owns the Evaluation
+2609.40325	2609.40325v1	2026-09-30	ar0	screen	WorldAuditBench: Interactive 3D World Auditing with Multimodal Agents
+2609.39903	2609.39903v1	2026-09-30	ar0	screen	OSWorld-Science: A Benchmark of Computer Use Agents for Learning and Using Scientific Software
+2609.37655	2609.37655v1	2026-09-29	ar0	screen	Exemplar2VQA: A Scalable Exemplar-Driven Visual Question Answering Generation Framework via Multi-Agent Coding
+2609.37089	2609.37089v2	2026-09-29	ar0	reviewed	Real2Gym: Building Gyms from Videos, Bringing Skills to Robots
+2609.36593	2609.36593v2	2026-09-29	ar0	covered	Text2Sim: Agentic Physics-Based Simulation Generation with Distilled Expertise
+2609.36292	2609.36292v1	2026-09-28	ar0	screen	Fully Decentralized and Safety-Aware Multi-Agent Reinforcement Learning for Control on Networks
+2609.36171	2609.36171v1	2026-09-28	ar0	deferred	SkillWeaver: Agentic Exploration over Neural Interaction Skills for Scalable Robot Data Generation
+2609.36151	2609.36151v1	2026-09-28	ar0	screen	KPI: A Promptable Kernel for Physical Interaction on Humanoids
+2609.36024	2609.36024v3	2026-09-28	ar0 ar1	reviewed	CoDimRecon: Agentic Reconstruction of Sim-Ready 3D Scenes with Deformable Curves, Surfaces, and Volumes
+2609.35639	2609.35639v2	2026-09-28	ar0	covered	GPUPhysBench: Benchmarking Coding Agents for Correct and Efficient GPU Physics Simulation
+2609.35576	2609.35576v1	2026-09-28	ar0	screen	Share-Borne AI Virus: Memory-Hopping Attacks Across LLM Agents
+2610.13989	2610.13989v2	2026-09-26	ar0	screen	PsyBer-Agent: A Psychology-Driven User Agent for Recommender Systems
+2609.30594	2609.30594v2	2026-09-24	ar0	screen	HuGo: LLMs as Whole-Body Policy Code Designers for Humanoid Loco-Manipulation
+2609.30450	2609.30450v1	2026-09-24	ar0	screen	LensDesigner: A Self-Improving Agent for Optical Lens Design
+2609.30233	2609.30233v1	2026-09-24	ar0	covered	Coding Agents for Generalized Task and Motion Planning Problems
+2610.10549	2610.10549v2	2026-09-24	ar0	screen	Synthesis Through Simulation: Generating Coherent Enterprise Data via Scalable Agent-System Interaction
+2609.31715	2609.31715v1	2026-09-21	ar0 ar1	screen	Fysiverse-3D-SimReady Technical Report: Agentic Physical Simulation for Pragmatic 3D World Reconstruction
+2609.23103	2609.23103v1	2026-09-19	ar0 ar1	covered	DiagGen: Agentic Generation of Deformable Assets with Sim-based Diagnostics for Robotic Simulation
+2609.18639	2609.18639v2	2026-09-16	ar0	screen	CoRe-MARL: Cooperative Redistribution Under Unknown Dynamics Using Recurrent Multi-Agent Reinforcement Learning
+2609.18073	2609.18073v1	2026-09-16	ar0	screen	Characterizing Refraction-Induced Ranging Bias in Underwater Collaborative Localization
+2609.17788	2609.17788v2	2026-09-15	ar0	screen	SAiFE-gym: Model-based Environments for Automated Market Making with Concentrated Liquidity
+2609.17745	2609.17745v1	2026-09-15	ar0 ar2	covered	REVERSAL-BENCH: A Reversibility Axis and Reset Oracle for Measuring the Reset-Free RL Cliff
+2609.17628	2609.17628v1	2026-09-15	ar0	screen	LEAP: Learning Emergent Active Perception for Quadruped Navigation
+2609.12322	2609.12322v1	2026-09-11	ar0	screen	Affective Agent: On-Device Personalized Intervention Reasoning for Wearable Systems
+2609.11478	2609.11478v1	2026-09-10	ar0	screen	CARLAverse: A Highly Modular, Distributed, and Multimodal Framework for Human-in-the-Loop Simulation
+2609.11993	2609.11993v1	2026-09-09	ar0	screen	FINESSE: An Agent-Based Simulator and Benchmark Dataset for Multimodal Financial Event Sequences
+2609.09821	2609.09821v1	2026-09-09	ar0 ar2	screen	InstantMimic: A High Performance System for Learning Physics-based Skills in Seconds
+2609.08920	2609.08920v2	2026-09-08	ar0	screen	Robot Motion as a Keyed Communication Channel
+2609.05569	2609.05569v1	2026-09-04	ar0	screen	Information-Guided Safe Reinforcement Learning for Autonomous Gas Source Localization using sUAS
+2609.03588	2609.03588v1	2026-09-03	ar0	screen	KC-Bench: A Dynamic Interactive Benchmark for Evaluating Knowledge Conflicts in LLM Agents
+2609.03067	2609.03067v1	2026-09-02	ar0	screen	GPU-Accelerated Astrodynamics World Models for Spacecraft Rendezvous and Proximity Operations
+2609.02462	2609.02462v1	2026-09-02	ar0	screen	VIPS: Vehicle-Infrastructure Cooperative Planning Benchmark via Pseudo-Simulation
+2609.02302	2609.02302v2	2026-09-02	ar0	screen	Improving Evaluation Realism with Inference-Time Compute and Deployment Scaffolds
+2609.26184	2609.26184v1	2026-09-02	ar0	screen	Silent Sabotage: Internal State Triggered Backdoor Attacks on LLM-Powered Robotic Systems
+2609.00384	2609.00384v1	2026-08-31	ar0	screen	RestoreBench: Can AI Agents Restore Power Flow Convergence?
+2609.00377	2609.00377v1	2026-08-31	ar0	screen	FoldingAgent: Inferring Parametric Origami Procedures from Demonstration Videos
+2608.29910	2608.29910v1	2026-08-30	ar0	screen	Matrix-Game 3.5: Enhancing Real-Time Streaming Interactive World Models with Patch Memory
+2609.01641	2609.01641v2	2026-08-28	ar0	screen	SocialBuddy: Tailoring Search Agent for Social Scenarios
+2608.27406	2608.27406v2	2026-08-27	ar0	screen	CLAP: Cross-Embodiment Video World Models are Zero-Shot Physical Simulators
+2608.26849	2608.26849v2	2026-08-27	ar0	screen	LiveSim: Simulating Environment-Shaped Users in Multi-Agent Live-Stream Ecosystems
+2608.25664	2608.25664v2	2026-08-26	ar0	screen	AffectSim: A Controllable Interactive 3D Simulation Benchmark for Embodied Affective Perception
+2608.23035	2608.23035v3	2026-08-24	ar0	screen	MobilePA-Bench: Benchmarking Mobile Planner Agents on Complex Real-World Tasks
+2608.16710	2608.16710v1	2026-08-17	ar0	screen	The Ethical Decision Head: Operationalizing Normative Ethics in Autonomous Vehicles via Reinforcement Learning from Human Feedback
+2608.16024	2608.16024v1	2026-08-17	ar0	screen	Moving Horizon Estimation for Underwater Target Tracking Based on Time-Difference-of-Arrival Measurements
+2608.15881	2608.15881v1	2026-08-16	ar0 ar2	screen	Deploying Frontier Agentic Technology in MOOSEnger, a Multiphysics-Capable AI Assistant
+2608.16955	2608.16955v1	2026-08-16	ar0	screen	WONDER: A Radio World Model-based Negotiation Framework for Multi-Agent UAV Coverage Optimization
+2608.11876	2608.11876v1	2026-08-12	ar0	screen	D3D-GEN: Robot-Aware Domain-Grounded Interactive 3D World Generation for Social Robotics
+2608.06020	2608.06020v1	2026-08-06	ar0	screen	From Economic Agents to Agentic Economies: A Systems Blueprint for Economic World Models
+2608.05891	2608.05891v1	2026-08-06	ar0	screen	AppDeltaWorld: Transition-Grounded Delta Code World Model for Mobile GUI Agents
+2608.03485	2608.03485v1	2026-08-04	ar0	screen	SkillSentry: Adaptive Honey Worlds for Dynamic Safety Testing of Agent Skills
+2608.01868	2608.01868v1	2026-08-03	ar0	screen	No One Wins in Nuclear War: A Social Simulation of Military Decision-making
+2608.01761	2608.01761v1	2026-08-03	ar0	screen	DecoupleGS: Interactive 3D Gaussian Splatting for End-to-End Autonomous Driving Testing
+2608.07557	2608.07557v2	2026-08-02	ar0	screen	AeroDPO: Unleashing Lightweight UAV Navigation with High-Fidelity Perception and Automated Preference Optimization
+2608.02645	2608.02645v1	2026-07-31	ar0	screen	Verified Tool Calls Improve LLM Agent Reliability Under Non-Atomic Failures
+2607.29389	2607.29389v1	2026-07-31	ar0 ar2	screen	Simulation Code Generation for Fluid Systems using Large Language Models: Benchmarking Models and Prompting Strategies
+2607.27494	2607.27494v1	2026-07-29	ar0	screen	Simulation of Surgical Suturing Using Position-Based Dynamics and the Material Point Method for Robot Reinforcement Learning
+2607.23792	2607.23792v2	2026-07-26	ar0	screen	GNN-based Multi-Agent Control of Traffic Shockwaves in Sparse Vehicular Ad-hoc Networks
+2607.23340	2607.23340v2	2026-07-25	ar0	screen	ABISS: Evaluating Text-to-SQL Systems Through Agent Interaction
+2607.22014	2607.22014v2	2026-07-24	ar0	screen	Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents
+2607.21960	2607.21960v1	2026-07-24	ar0	screen	Adaptive Undulatory Locomotion of Snake-like Robots in Dynamic Viscous Environments via Deep Reinforcement Learning
+2607.21571	2607.21571v1	2026-07-23	ar0	screen	Beyond Episodic Evaluation: Memory Architectural Bottlenecks in Sequential Embodied Question Answering
+2607.19190	2607.19190v5	2026-07-21	ar0	covered	Agentic Real2Sim: Physics-based World Modeling with Vision-Language Agents
+2607.18557	2607.18557v1	2026-07-20	ar0	screen	AGENTS4GEOS: agentic platform for open-source multi-physics simulation
+2607.17640	2607.17640v1	2026-07-20	ar0	screen	A Digital Twin-Based Method for Evaluating Local Collective Tariffs in Distribution-Level Energy Systems
+2607.17038	2607.17038v1	2026-07-19	ar0	screen	Reward-Driven LLM Agent Workflows: Synthesizing POMDP Routing and Self-Correction for Autonomous Decision-Making
+2607.15935	2607.15935v1	2026-07-17	ar0 ar2	screen	Learning Reach-Avoid Task with Reinforcement Learning: Vectorized Simulation and Benchmark
+2607.16355	2607.16355v1	2026-07-17	ar0	screen	PhysAgent: Reflective Agentic Physics Control for Physically Plausible Video Generation
+2607.14865	2607.14865v1	2026-07-16	ar0	screen	The Energy Society: A Simulation Environment for Studying Agent Cooperation under Survival Pressure
+2607.13354	2607.13354v1	2026-07-15	ar0	screen	A Hybrid Sampling-Based Trajectory Planner with Game-Theoretic Guidance for Autonomous Racing
+2607.11624	2607.11624v3	2026-07-13	ar0	screen	SKooP: Symmetric Koopman Predictions for Faster and More Generalizable Legged Robot Locomotion with Reinforcement Learning
+2607.09789	2607.09789v1	2026-07-08	ar0	screen	PHITSBench: an execution-scored benchmark for AI-assisted PHITS radiation-transport input generation using natural language
+2607.07601	2607.07601v2	2026-07-08	ar0	screen	CARLA-GS: Decoupling Representation, Reasoning, and Physics Simulation for Autonomous Driving Corner-Case Synthesis
+2607.07459	2607.07459v3	2026-07-08	ar0 ar1	reviewed	EmbodiedGen V2: An Agentic, Simulation-Ready 3D World Engine for Embodied AI
+2607.07403	2607.07403v1	2026-07-08	ar0	screen	Multi-Agent Robotic Control with Onboard Vision-Language Models
+2607.06701	2607.06701v1	2026-07-07	ar0	screen	SPEAR: A Simulator for Photorealistic Embodied AI Research
+2607.09766	2607.09766v1	2026-07-07	ar0	screen	Norm Enforcement for AI Agents: Robustly Shaping Behavior in Multi-Agent Systems
+2607.05773	2607.05773v1	2026-07-07	ar0	screen	Beyond Static Evaluation: Building Simulation Environments for Scalable Agentic Reinforcement Learning
+2607.05369	2607.05369v3	2026-07-06	ar0	covered	GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks
+2607.03220	2607.03220v1	2026-07-03	ar0	screen	CONTRA: Red-Teaming Configurations of Personalizable Agents
+2607.03193	2607.03193v1	2026-07-03	ar0	screen	Self-Specializing Vision-Language Transmon Chip Calibration in a Physics-Grounded Environment
+2607.00527	2607.00527v2	2026-07-01	ar0	screen	AI Native Games: A Survey and Roadmap
+2606.31410	2606.31410v2	2026-06-30	ar0	screen	Xiaomi-GUI-0 Technical Report
+2606.31347	2606.31347v1	2026-06-30	ar0	screen	Smart charging of large fleets of Electric Vehicles: Independent Multi-Agent Reinforcement Learning approaches
+2606.31071	2606.31071v1	2026-06-30	ar0	screen	Hierarchical 3D Scene Graph Construction and Belief-based Planning for Semantic Navigation
+2606.31038	2606.31038v1	2026-06-30	ar0	screen	LLM-Driven Personalities for Decision Making in Emergency Simulations
+2606.29592	2606.29592v1	2026-06-28	ar0	screen	STEMGym: Benchmarking Sequential Decision-Making under Dose Budgets in Autonomous Electron Microscopy
+2606.23296	2606.23296v1	2026-06-22	ar0	screen	IOI: Decoupling Kinematics and Physics for Interactive World Models
+2606.22682	2606.22682v2	2026-06-21	ar0	screen	Integrated hybrid edge-cloud architecture for multi-robot and human-robot collaboration using ROS 2-MQTT-FIWARE in Mediterranean Greenhouses
+2606.20401	2606.20401v1	2026-06-18	ar0	screen	PowerAgentBench-Dyn: A Benchmark for Agentic AI in Power System Dynamic Studies
+2606.19893	2606.19893v1	2026-06-18	ar0	screen	MetaResearcher: Scaling Deep Research via Self-Reflective Reinforcement Learning in Adversarial Virtual Environments
+2606.19267	2606.19267v1	2026-06-17	ar0	screen	A Mixed-Reality Testbed for Autonomous Vehicles
+2606.17520	2606.17520v1	2026-06-16	ar0	screen	GASE: Gaussian Splatting-Based Automated System for Reconstructing Embodied-Simulation Environments
+2606.14879	2606.14879v2	2026-06-12	ar0	screen	VANDERER: Map-Free Exploration using Future-Aware and Visual-Curiosity-Guided Diffusion Policy
+2606.13848	2606.13848v1	2026-06-11	ar0	screen	Temporally Consistent Graph Q-Networks for Intelligent Network Control
+2606.12318	2606.12318v3	2026-06-10	ar0	screen	Chain of Operators: An Inference-Time Harness for In-Context Operator Learning
+2606.14763	2606.14763v1	2026-06-08	ar0	screen	Bayesian Optimization for Learning Nonlinear MPC in Autonomous Agent Navigation
+2606.09039	2606.09039v2	2026-06-08	ar0	screen	Agent Economics: An Entropy-Controlled Pluralistic Alignment Framework for Preventing Artificial Hivemind in Autonomous Agents
+2606.08200	2606.08200v1	2026-06-06	ar0	screen	Online Agent-as-a-Judge: Situation-Generating Evaluation for Interactive Agents
+2606.07855	2606.07855v1	2026-06-05	ar0	screen	Path Planning Using Deep Deterministic Policy Gradient: A Reinforcement Learning Approach
+2606.04206	2606.04206v1	2026-06-02	ar0	screen	DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics
+2606.02951	2606.02951v1	2026-06-01	ar0	screen	SCOPE: Real-Time Natural Language Camera Agent at the Edge
+2606.02867	2606.02867v1	2026-06-01	ar0	screen	The Epi-LLM Framework: probing LLM behavioral priors through epidemiological agent-based models
+2606.01725	2606.01725v2	2026-06-01	ar0	screen	Characterizing How Complex Agentic AI Systems Handle General Tasks: A Trace-Based Simulation Study
+2606.01538	2606.01538v2	2026-06-01	ar0	screen	MPMWorlds: Material-Point-Method Simulations for Inferring and Extrapolating Physical Dynamics
+2606.01230	2606.01230v1	2026-05-31	ar0	screen	HomeFlow: A Data Flywheel for Smart Home Agent Training with Verifiable Simulation
+2605.30915	2605.30915v3	2026-05-29	ar0	screen	DiTTo: Scalable Order-aware All-in-One Image Restoration Agent
+2605.30338	2605.30338v2	2026-05-28	ar0 ar1	screen	REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image
+2605.27761	2605.27761v1	2026-05-26	ar0	screen	AndroidDaily: A Verifiable Benchmark for Mobile GUI Agents on Real-World Closed-Source Applications
+2605.27143	2605.27143v1	2026-05-26	ar0	screen	Container Unloading via Reinforcement Learning: Picking Order, Deadlock Avoidance, and Proof-of-Concept Simulation
+2605.25011	2605.25011v1	2026-05-24	ar0	screen	A perspective on fluid mechanical environments for challenges in reinforcement learning
+2605.20917	2605.20917v1	2026-05-20	ar0	screen	SubTGraph: Large-Scale Subterranean Environment Synthesis with Controllable Topological Variability for Robotic Autonomy Validation
+2605.19587	2605.19587v1	2026-05-19	ar0 ar1	screen	SceneCode: Executable World Programs for Editable Indoor Scenes with Articulated Objects
+2605.16530	2605.16530v2	2026-05-15	ar0	screen	SWoMo: Neuro-Symbolic World Model for Cataract Surgery Simulation
+2605.15654	2605.15654v1	2026-05-15	ar0	screen	PCASim: Promptable Closed-loop Adversarial Simulation for Urban Traffic Environment
+2605.14911	2605.14911v1	2026-05-14	ar0	screen	Chrono-Gymnasium: An Open-Source, Gymnasium-Compatible Distributed Simulation Framework
+2605.14879	2605.14879v3	2026-05-14	ar0	screen	Temporal Fair Division in Multi-Agent Systems: From Precise Alternation Metrics to Scalable Coordination Proxies
+2605.14700	2605.14700v1	2026-05-14	ar0	deferred	SR-Platform: An Agentic Pipeline for Natural Language-Driven Robot Simulation Environment Synthesis
+2612.34728	2612.34728v1	2026-12-21	ar1	screen	RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects
+2612.33100	2612.33100v1	2026-12-20	ar1	covered	ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds from Lightweight LLMs
+2612.32424	2612.32424v1	2026-12-19	ar1	covered	VibeArena: Self-Evolving Executable Worlds for Embodied Agents
+2612.27848	2612.27848v1	2026-12-17	ar1	screen	DreamTeam4D: Collaborative Motion Understanding via Forecasting
+2612.26777	2612.26777v1	2026-12-16	ar1	screen	CommunityWeaver: Hierarchical Generation of Connected Indoor-Outdoor Communities for Embodied AI
+2612.22690	2612.22690v1	2026-12-14	ar1	screen	MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset
+2612.18550	2612.18550v2	2026-12-11	ar1 ar2	screen	EmbodiChain: Generative Simulation and Model Learning for Physical AI
+2612.17240	2612.17240v1	2026-12-10	ar1	screen	PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents
+2612.17181	2612.17181v2	2026-12-10	ar1	screen	3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications
+2612.10470	2612.10470v3	2026-12-07	ar1	covered	RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation
+2612.04937	2612.04937v1	2026-12-03	ar1	screen	ArticuLatent: Grounding Articulation in Generative Latent Space
+2612.03411	2612.03411v1	2026-12-02	ar1	covered	USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation
+2612.03058	2612.03058v2	2026-12-02	ar1	screen	CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models
+2612.01946	2612.01946v1	2026-12-01	ar1	screen	ARGO: Agentic Reconstruction of Physics-Grounded Growing Orchards from Videos
+2612.00957	2612.00957v1	2026-12-01	ar1	covered	RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?
+2611.41540	2611.41540v1	2026-11-30	ar1	screen	RealMobility-117K: A Realistic Articulated Object Dataset via Aligning Video Motion with 3D Generation
+2611.41502	2611.41502v1	2026-11-30	ar1	covered	SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning
+2611.39453	2611.39453v1	2026-11-29	ar1	covered	Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation
+2611.36896	2611.36896v1	2026-11-27	ar1	screen	PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents
+2611.36394	2611.36394v1	2026-11-26	ar1	screen	ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure
+2611.33013	2611.33013v3	2026-11-24	ar1	screen	RFW-W: Scaling Physical Asset Universes for Generative Embodied Simulation
+2611.18078	2611.18078v1	2026-11-13	ar1	reviewed	TelePhysica: Agentic Reconstruction of Physically Interactive Scenes
+2610.40754	2610.40754v1	2026-10-29	ar1	screen	DyCraft: An Agentic System for Long-Horizon 4D Scene Generation
+2610.37326	2610.37326v2	2026-10-27	ar1	screen	ScIntBench: Physical Interaction Plausibility in 3D Scene Generation
+2610.32978	2610.32978v1	2026-10-23	ar1	screen	SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning
+2610.27690	2610.27690v2	2026-10-20	ar1	screen	NeoWorld-3: From Pixels to Code-Defined Physical Worlds
+2610.17651	2610.17651v1	2026-10-13	ar1 ar2	reviewed	Code2Worlds-2: Physically Plausible Agent Harness for Embodied World Simulation
+2610.11322	2610.11322v1	2026-10-08	ar1	covered	USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation
+2610.11215	2610.11215v1	2026-10-08	ar1	screen	GATOR: Generative and Agentic 3D Object Reconstruction From Casual Images
+2610.09447	2610.09447v1	2026-10-07	ar1	screen	BenchmarkAnything: Agent-Driven Construction of Simulator-Ready Microarchitecture Benchmarks
+2610.06643	2610.06643v3	2026-10-05	ar1	screen	AffordCraft: Scalable Construction of Task-Ready Simulation Assets from Single Images
+2610.05771	2610.05771v2	2026-10-05	ar1 ar5	screen	Controllable Road Marking Generation
+2610.05249	2610.05249v1	2026-10-04	ar1	screen	ArticuTable: Generating Instance-Level Interactive Rigid-Articulated 3D Tabletop Scenes from a Single Image
+2610.01943	2610.01943v2	2026-10-01	ar1	screen	TouchTherm: Building Multimodal Digital Twins of Objects for Tactile and Thermal Rendering
+2610.01863	2610.01863v1	2026-10-01	ar1	reviewed	LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction
+2609.37067	2609.37067v2	2026-09-29	ar1	screen	FACT: Fidelity-Aware Construction of Articulated Twins
+2609.23425	2609.23425v1	2026-09-20	ar1	screen	Semi-automated reconstruction of indoor geometry from 360-degree video for CFD-based airflow analysis in classrooms
+2609.07362	2609.07362v1	2026-09-07	ar1	screen	BlueprintAgent: Constraint-Triggered Targeted Revisits for Simulation-Ready Generation from Scanned Structural Blueprints
+2609.05594	2609.05594v1	2026-09-04	ar1	screen	SceneMosaic: Efficient and Diverse Simulation-Ready Scene Generation via Hybrid Agentic Layout Evolution
+2608.28877	2608.28877v2	2026-08-28	ar1 ar2	screen	HALO: A Physics-Aware LLM Agent Framework for Nanophotonic Design
+2608.26947	2608.26947v1	2026-08-27	ar1	screen	4DSynth: Controllable Procedural World Synthesis for Dynamic Embodied Simulation
+2608.24212	2608.24212v3	2026-08-25	ar1 ar2	screen	NeoWorld-Pro: Programming Interactive Scenes from Monocular Images for Embodied Simulation
+2608.20251	2608.20251v1	2026-08-20	ar1	screen	Video2DoorTraversal: Push Door Traversal via Simulated Door Twins
+2608.18840	2608.18840v1	2026-08-19	ar1	screen	Beyond Placement and Articulation: Usage-Driven Code Scenes for Embodied Interaction
+2608.04475	2608.04475v1	2026-08-05	ar1	screen	Super-Gaussian: Interactive Scene Editing for 3D Gaussian Splatting and NLI-Based Volume Visualization in Virtual Reality
+2607.21017	2607.21017v1	2026-07-23	ar1	screen	TableVerse: A Large-scale Tabletop Dataset with Real-world Grounded Layouts for Generalizable Manipulation
+2607.17250	2607.17250v1	2026-07-19	ar1	screen	EvolvingWorld: An Open-Schema Framework for Co-Evolving Role-Play Agents and World Model in Interactive Literary World
+2607.05765	2607.05765v1	2026-07-07	ar1	screen	Image2Sim: Scaling Embodied Navigation via Generative Neural Simulator
+2606.31388	2606.31388v1	2026-06-30	ar1	screen	One Video, One World: Turning Monocular Video into Physical 4D Scenes
+2606.19169	2606.19169v1	2026-06-17	ar1	screen	RespGeomLib: A Reproducible Parametric Engine for Generating Analysis-Ready Human Airway Lumen Geometry
+2606.03994	2606.03994v2	2026-06-02	ar1	screen	SimuScene: Simulation-Ready Compositional 3D Scene Reconstruction from a Single Image
+2606.01808	2606.01808v2	2026-06-01	ar1	screen	Personalized 3D Myocardial Infarct Geometry Reconstruction from Cine MRI for Cardiac Digital Twins
+2605.19136	2605.19136v1	2026-05-18	ar1	screen	Automatically Improving Simulation Physics for Articulated Objects
+2605.15187	2605.15187v1	2026-05-14	ar1	screen	Articraft: An Agentic System for Scalable Articulated 3D Asset Generation
+2605.08528	2605.08528v1	2026-05-08	ar1 ar2	screen	SceneFactory: GPU-Accelerated Multi-Agent Driving Simulation with Physics-Based Vehicle Dynamics
+2605.05163	2605.05163v1	2026-05-06	ar1	screen	PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World
+2604.26509	2604.26509v5	2026-04-29	ar1 ar3	screen	3D Generation for Embodied AI and Robotic Simulation: A Survey
+2604.19257	2604.19257v1	2026-04-21	ar1	screen	Unposed-to-3D: Learning Simulation-Ready Vehicles from Real-World Images
+2604.18468	2604.18468v1	2026-04-20	ar1	screen	Asset Harvester: Extracting 3D Assets from Autonomous Driving Logs for Simulation
+2603.27573	2603.27573v1	2026-03-29	ar1	screen	SPREAD: Spatial-Physical REasoning via geometry Aware Diffusion
+2603.18811	2603.18811v2	2026-03-19	ar1	screen	V-Dreamer: Automating Robotic Simulation and Trajectory Synthesis via Video Generation Priors
+2603.16861	2603.16861v3	2026-03-17	ar1	covered	MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation
+2603.15612	2603.15612v1	2026-03-16	ar1	screen	HSImul3R: Physics-in-the-Loop Reconstruction of Simulation-Ready Human-Scene Interactions
+2603.01142	2603.01142v2	2026-03-01	ar1	screen	ArtLLM: Generating Articulated Assets via 3D LLM
+2603.19241	2603.19241v1	2026-02-12	ar1	screen	Engineering-Oriented Symbolic Regression: LLMs as Physics Agents for Discovery of Simulation-Ready Constitutive Laws
+2602.10116	2602.10116v2	2026-02-10	ar1	screen	SAGE: Scalable Agentic 3D Scene Generation for Embodied AI
+2602.09153	2602.09153v2	2026-02-09	ar1	reviewed	SceneSmith: Agentic Generation of Simulation-Ready Indoor Scenes
+2602.04672	2602.04672v4	2026-02-04	ar1	screen	AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation
+2602.02137	2602.02137v3	2026-02-02	ar1	screen	DCoPilot: Generative AI-Empowered Policy Adaptation for Dynamic Data Center Operations
+2601.16964	2601.16964v1	2026-01-23	ar1	screen	AgentDrive: An Open Benchmark Dataset for Agentic AI Reasoning with LLM-Generated Scenarios in Autonomous Systems
+2512.07661	2512.07661v4	2025-12-08	ar1	screen	Optimization-Guided Diffusion for Interactive Scene Generation
+2512.00294	2512.00294v1	2025-11-29	ar1	screen	Words into World: A Task-Adaptive Agent for Language-Guided Spatial Retrieval in AR
+2511.21978	2511.21978v2	2025-11-26	ar1	screen	PAT3D: Physics-Augmented Text-to-3D Scene Generation
+2510.19944	2510.19944v1	2025-10-22	ar1 ar2 ar3	screen	Seed3D 1.0: From Images to High-Fidelity Simulation-Ready 3D Assets
+2508.05899	2508.05899v4	2025-08-07	ar1	screen	HOLODECK 2.0: Vision-Language-Guided 3D World Generation with Editing
+2507.07887	2507.07887v2	2025-07-10	ar1	screen	Automating MD simulations for Proteins using Large language Models: NAMD-Agent
+2506.06190	2506.06190v1	2025-06-06	ar1	screen	NAT: Neural Acoustic Transfer for Interactive Scenes in Real Time
+2505.20129	2505.20129v3	2025-05-26	ar1	screen	Agentic 3D Scene Generation with Spatially Contextualized VLMs
+2505.12650	2505.12650v2	2025-05-19	ar1	screen	AutoMat: Enabling Automated Crystal Structure Reconstruction from Microscopy via Agentic Tool Use
+2505.10755	2505.10755v3	2025-05-15	ar1	screen	Procedural Generation of Articulated Simulation-Ready Assets
+2505.02836	2505.02836v1	2025-05-05	ar1	screen	Scenethesis: A Language and Vision Agentic Framework for 3D Scene Generation
+2612.47147	2612.47147v1	2026-12-29	ar2	screen	PixelWorld: Physically Consistent Video Generation with Pixel Programming
+2612.40964	2612.40964v1	2026-12-24	ar2	covered	MoRA-World: A World Robots Can Practice In
+2612.40699	2612.40699v2	2026-12-24	ar2	covered	LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning
+2612.38163	2612.38163v2	2026-12-23	ar2	covered	Litchi: A Multiscale Agentic Simulator for Physical AI
+2612.36309	2612.36309v1	2026-12-22	ar2	screen	Use, but Verify: The Promise and Limits of AI in Psychological Research
+2612.34071	2612.34071v1	2026-12-21	ar2	covered	CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation
+2612.31262	2612.31262v1	2026-12-18	ar2	screen	PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?
+2612.17172	2612.17172v1	2026-12-10	ar2	covered	PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
+2612.13082	2612.13082v2	2026-12-08	ar2	screen	OpticsLab: Can LLM Agents Run Laboratory Experiments?
+2612.08604	2612.08604v2	2026-12-05	ar2	screen	The Autonomous Research Compiler for Physics-Verified Device Design
+2612.04410	2612.04410v1	2026-12-01	ar2	screen	CROss Domain Platform Simulation (CROPS): Holistic Simulation of Human Populations Across Platforms
+2612.01303	2612.01303v1	2026-12-01	ar2	screen	Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow Solvers
+2611.41871	2611.41871v1	2026-11-30	ar2	screen	Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models
+2611.41314	2611.41314v2	2026-11-30	ar2	screen	RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?
+2611.40007	2611.40007v1	2026-11-29	ar2	screen	PhysDesignBench: Can AI Agents Perform Real-World Physics Engineering Design?
+2611.36206	2611.36206v1	2026-11-26	ar2	screen	ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes
+2611.33346	2611.33346v1	2026-11-24	ar2	screen	NEVA: Natural-Language Co-Evolution and Validation of Microarchitectures
+2612.00034	2612.00034v1	2026-11-24	ar2	screen	KiriSMILES: a line notation and open platform for kirigami design, simulation, and AI agents
+2611.31976	2611.31976v1	2026-11-24	ar2	reviewed	CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction
+2611.30017	2611.30017v3	2026-11-23	ar2	screen	OWE-Bench: A long-horizon benchmark for measuring real-world engineering
+2611.29772	2611.29772v1	2026-11-22	ar2	screen	py4radiation: a framework for generating heating/cooling functions and ion fractions from custom radiation fields for astrophysical simulations
+2611.25438	2611.25438v1	2026-11-19	ar2	screen	BOOMerang: Autonomous Translation from RTL to Microarchitectural Simulators and Back
+2611.21964	2611.21964v1	2026-11-16	ar2	screen	Solver to System: LLM Reasoning Across Representations and Execution in Scientific Simulation
+2611.16312	2611.16312v1	2026-11-12	ar2	reviewed	Alloy: A Multi-Material Physics Engine for Robot Learning
+2611.16116	2611.16116v1	2026-11-11	ar2	screen	Robo-SWE: An Executable Issue-Resolution Dataset Mined from Robot Software Repositories
+2611.15515	2611.15515v1	2026-11-11	ar2	screen	Incentive-Responsive Agents: A Principal-Agent Framework, Metric Suite, and Runtime Architecture for Long-Lived Personal AI Agents
+2611.06881	2611.06881v1	2026-11-04	ar2	screen	VABAR: A Variational Automation Benchmark for Agentic Robotics
+2610.38672	2610.38672v1	2026-10-28	ar2	screen	Differentiable Schwarz-Coupled Solvers for Thin Boundary Layer Transport: Inverse Modeling via Agentic AI Optimization
+2610.34203	2610.34203v2	2026-10-25	ar2	screen	MatOS: An Agent Operating System for Materials Research
+2610.30537	2610.30537v2	2026-10-21	ar2	screen	PLE: Physical-Engineering's Last Exam
+2610.16910	2610.16910v1	2026-10-12	ar2	screen	QUARZ: a quasi-static particle-in-cell code with non-uniform radial grids for plasma wakefields
+2610.09280	2610.09280v1	2026-10-07	ar2	screen	Evaluating the Transfer of Co-Evolved Communication from 2D to 3D Simulation
+2610.08156	2610.08156v1	2026-10-06	ar2	screen	Vibe Building
+2610.01048	2610.01048v1	2026-10-01	ar2	screen	Network World Models as Environments for Algorithm Design on Complex Systems
+2609.39135	2609.39135v2	2026-09-30	ar2	screen	Asking the World: Generalist Physical Reasoning through Agentic World Modeling and Probing
+2609.35047	2609.35047v1	2026-09-28	ar2	screen	EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning
+2609.32692	2609.32692v2	2026-09-26	ar2	screen	WorldAgent: Toward Executable and Event-Driven Interactive Worlds
+2609.28730	2609.28730v1	2026-09-23	ar2	screen	AI-Accelerated Gyrokinetic Predictions of Turbulent Transport for Stellarator Design Optimization and Experimental Planning
+2610.00208	2610.00208v1	2026-09-20	ar2	screen	Decentralized Safe Path Following for Multiple Quadrotors on Intersecting Paths with Theoretical Guarantees
+2609.14952	2609.14952v1	2026-09-14	ar2	screen	Cloud Workflow Scheduling Based on Graph Attention-Driven Hierarchical Reinforcement Learning
+2609.01394	2609.01394v2	2026-09-01	ar2	screen	Autonomous robotic bridging using distributed swarm control without inter-agent communication
+2608.21976	2608.21976v1	2026-08-22	ar2	screen	Closed-loop AI achieves certifiable engineering design
+2608.18227	2608.18227v1	2026-08-18	ar2	screen	"Revisiting the ""Push-T"" Robot Manipulation Task with Agentic Robotics"
+2608.17504	2608.17504v2	2026-08-18	ar2	screen	Agentic Porting, Construction and Initial Verification and Validation of Libraries within the Open Source Unified TRAnsient Multi-Phase Advanced Reactor simulation Kit (Outram Park) Part I: A Software Engineering Log for Thermal Hydraulics
+2608.15052	2608.15052v2	2026-08-15	ar2	screen	Andy: A Mathematical Agent for Rigorous Proof and Autonomous Research
+2608.13122	2608.13122v1	2026-08-13	ar2	screen	Validation-Centric AI-Assisted GPU Porting of a 250,000+ Line Legacy Weather Simulation Code
+2608.13095	2608.13095v1	2026-08-13	ar2	screen	Semantic Radiance Fields as Simulators for Spatial Reasoning in Real-World Scenes
+2612.15494	2612.15494v1	2026-08-10	ar2	screen	Silent Degeneracy in Agent-Based Models: How Compensating Defects Produce Plausible Simulation Results
+2608.08045	2608.08045v2	2026-08-08	ar2	screen	Lingjing: A Simulation Testbed for Multi-Agent Embodied Tasks in Open-Ended Cities
+2608.06088	2608.06088v1	2026-08-06	ar2	screen	IcFuzz: Fuzzing Isaac Sim with Semantic Stage Guidance and Multi-level Mutation
+2607.24341	2607.24341v3	2026-07-27	ar2	screen	Simulating Tenant Responses to Energy Policy Interventions with Transaction-Cost-Aware LLM Agent
+2607.22997	2607.22997v1	2026-07-25	ar2	screen	Real2Sim2Real for Vision-Language-Action Manipulation: An AMD ROCm-Based Pipeline
+2607.21522	2607.21522v1	2026-07-23	ar2	reviewed	GS-Agent: Creating 4D Physical Worlds With Generative Simulation
+2607.20346	2607.20346v1	2026-07-22	ar2	screen	IteraSim RAG: A Multi-Stage Retrieval-Augmented Agentic Back-End for OpenFOAM-Based Computational Fluid Dynamics
+2607.18308	2607.18308v1	2026-07-17	ar2	screen	Agentic Calibration of Grey-Box Simulation Models: An LLM-Driven Alternative
+2607.15518	2607.15518v1	2026-07-17	ar2	screen	A Tool-Invariant Framework for Teaching and Assessing Computational Methods in the Age of Agentic AI
+2607.13930	2607.13930v1	2026-07-15	ar2	screen	NNStar: An end-to-end AI agent for nuclear matter and neutron star physics
+2607.03601	2607.03601v2	2026-07-03	ar2	screen	ArchEval v0.5: Measuring AI Agents as Computer Architects
+2607.01766	2607.01766v1	2026-07-02	ar2	screen	SimWorlds: A Multi-Agent System for Dynamic 3D Scene Creation
+2607.16262	2607.16262v1	2026-06-28	ar2	screen	Autonomous mechanistic discovery of colorectal cancer vulnerabilities via multi-scale AI swarms
+2606.21841	2606.21841v3	2026-06-20	ar2	screen	False Summit and Silent Drift: A Failure Taxonomy and Efficiency Analysis of LLM-Assisted Multiphysics Simulation in an Open-Source Framework
+2606.20376	2606.20376v4	2026-06-18	ar2	screen	CRAX: Fast Safe Reinforcement Learning Benchmarking
+2606.19121	2606.19121v2	2026-06-17	ar2	screen	Written by AI, Managed by AI: Semantic Space Control and Index Sickness Elimination Across 391 Consecutive Sessions
+2606.08710	2606.08710v1	2026-06-07	ar2	screen	Structuring agentic AI for HPC code modernization
+2606.08039	2606.08039v1	2026-06-06	ar2	screen	MuJoCo-Drones-Gym: A GPU-Accelerated Multi-Drone Simulator for Control and Reinforcement Learning
+2605.22647	2605.22647v2	2026-05-21	ar2	screen	Agentic metasurface design with self-correcting language-model systems
+2605.16191	2605.16191v1	2026-05-15	ar2	screen	Optimized Three-Dimensional Photovoltaic Structures with LLM guided Tree Search
+2605.14398	2605.14398v3	2026-05-14	ar2	covered	ChronoAgentic: A Code-based Multi-Agent World Simulator for Physically Grounded Simulation Construction
+2605.12116	2605.12116v1	2026-05-12	ar2	screen	MPEX AI Digital Twins Milestone Report
+2605.09360	2605.09360v2	2026-05-10	ar2	screen	Your Simulation Runs but Solves the Wrong Physics: Verifying What LLM-Generated Simulation Code Encodes
+2605.02537	2605.02537v1	2026-05-04	ar2	screen	Orchestrating Spatial Semantics via a Zone-Graph Paradigm for Intricate Indoor Scene Generation
+2604.23580	2604.23580v2	2026-04-26	ar2	covered	PhysCodeBench: Benchmarking Physics-Aware Symbolic Simulation of 3D Scenes via Self-Corrective Multi-Agent Refinement
+2604.19146	2604.19146v2	2026-04-21	ar2	screen	RL-ABC: Reinforcement Learning for Accelerator Beamline Control
+2604.11805	2604.11805v1	2026-04-13	ar2	screen	Solving Physics Olympiad via Reinforcement Learning on Physics Simulators
+2604.02688	2604.02688v3	2026-04-03	ar2	screen	MatClaw: An Autonomous Code-First LLM Agent for End-to-End Materials Exploration
+2603.25898	2603.25898v3	2026-03-26	ar2	screen	On Integrating Resilience and Human Oversight into LLM-Assisted Modeling Workflows for Digital Twins
+2603.25780	2603.25780v2	2026-03-26	ar2	screen	A Judge Agent Closes the Reliability Gap in AI-Generated Scientific Simulation
+2603.20151	2603.20151v2	2026-03-20	ar2	screen	Design-OS: A Specification-Driven Framework for Engineering System Design with a Control-Systems Design Case
+2603.11346	2603.11346v2	2026-03-11	ar2	screen	Learning to Assist: Physics-Grounded Human-Human Control via Multi-Agent Reinforcement Learning
+2603.09875	2603.09875v1	2026-03-10	ar2	screen	The Bureaucracy of Speed: Structural Equivalence Between Memory Consistency Models and Multi-Agent Authorization Revocation
+2603.05904	2603.05904v2	2026-03-06	ar2	screen	LUMINA: LLM-Guided GPU Architecture Exploration via Bottleneck Analysis
+2603.13333	2603.13333v1	2026-03-06	ar2	screen	STL-SVPIO: Signal Temporal Logic guided Stein Variational Path Integral Optimization
+2603.03686	2603.03686v3	2026-03-04	ar2	screen	AI4S-SDS: A Neuro-Symbolic Solvent Design System via Sparse MCTS and Differentiable Physics Alignment
+2602.17169	2602.17169v1	2026-02-19	ar2	screen	SimulatorCoder: DNN Accelerator Simulator Code Generation and Optimization via Large Language Models
+2602.14968	2602.14968v1	2026-02-16	ar2	screen	PhyScensis: Physics-Augmented LLM Agents for Complex Physical Scene Arrangement
+2602.14561	2602.14561v1	2026-02-16	ar2	screen	Simulation-based Learning of Electrical Cabinet Assembly Using Robot Skills
+2602.12311	2602.12311v1	2026-02-12	ar2	screen	Perceptual Self-Reflection in Agentic Physics Simulation Code Generation
+2602.11757	2602.11757v1	2026-02-12	ar2	screen	Code2Worlds: Empowering Coding LLMs for 4D World Generation
+2601.06633	2601.06633v2	2026-01-10	ar2	screen	KASER: Knowledge-Aligned Student Error Simulator for Open-Ended Coding Tasks
+2512.20795	2512.20795v1	2025-12-23	ar2	screen	RHAPSODY: Execution of Hybrid AI-HPC Workflows at Scale
+2512.19021	2512.19021v1	2025-12-22	ar2	screen	VLNVerse: A Benchmark for Vision-Language Navigation with Versatile, Embodied, Realistic Simulation and Evaluation
+2511.19932	2511.19932v1	2025-11-25	ar2	screen	Collaborate sim and real: Robot Bin Packing Learning in Real-world and Physical Engine
+2512.00050	2512.00050v1	2025-11-18	ar2	screen	Reinforcement Learning from Implicit Neural Feedback for Human-Aligned Robot Control
+2510.24251	2510.24251v2	2025-10-28	ar2	screen	GRAPHIA: Harnessing Social Graph Data to Enhance LLM-Based Social Simulation
+2510.18551	2510.18551v2	2025-10-21	ar2	screen	SOCIA-Nabla: Textual Gradient Meets Multi-Agent Orchestration for Automated Simulator Generation
+2510.17904	2510.17904v3	2025-10-19	ar2	screen	BreakFun: Jailbreaking LLMs via Object Instantiation under Simulated Code Execution
+2510.08697	2510.08697v3	2025-10-09	ar2	screen	BigCodeArena: Unveiling More Reliable Human Preferences in Code Generation via Execution
+2510.01264	2510.01264v2	2025-09-26	ar2	screen	HARL-A: An Extensible Benchmark Framework for Heterogeneous Multi-Agent Adversarial Reinforcement Learning in IsaacLab
+2509.00571	2509.00571v1	2025-08-30	ar2	screen	Gray-Box Computed Torque Control for Differential-Drive Mobile Robot Tracking
+2508.14893	2508.14893v3	2025-08-20	ar2	screen	Virtual Community: An Open World for Humans, Robots, and Society
+2508.13975	2508.13975v1	2025-08-19	ar2	screen	ChronoLLM: Customizing Language Models for Physics-Based Simulation Code Generation
+2507.18223	2507.18223v1	2025-07-24	ar2	screen	GenAI for Automotive Software Development: From Requirements to Wheels
+2507.13171	2507.13171v2	2025-07-17	ar2	screen	Aligning Humans and Robots via Reinforcement Learning from Implicit Human Feedback
+2507.11014	2507.11014v1	2025-07-15	ar2	screen	SIMCODE: A Benchmark for Natural Language to ns-3 Network Simulation Code Generation
+2507.08619	2507.08619v2	2025-07-11	ar2	screen	Agentic Large Language Models for Conceptual Systems Engineering and Design
+2507.07498	2507.07498v2	2025-07-10	ar2	screen	Teaching LLM to Reason: Reinforcement Learning from Algorithmic Problems without Code
+2506.22653	2506.22653v2	2025-06-27	ar2	screen	URSA: The Universal Research and Scientific Agent
+2505.22696	2505.22696v1	2025-05-28	ar2	screen	When Does Neuroevolution Outcompete Reinforcement Learning in Transfer Learning Tasks?
+2506.15695	2506.15695v2	2025-05-28	ar2	screen	SimuGen: Multi-modal Agentic Framework for Constructing Block Diagram-Based Simulation Models
+2505.17607	2505.17607v3	2025-05-23	ar2	screen	Symbolic Intermediaries as a Linguistic-Numerical Interface for LLM-Driven Geometric Reasoning
+2505.12006	2505.12006v5	2025-05-17	ar2	screen	SOCIA-$\nabla$: Textual Gradient Meets Multi-Agent Orchestration for Automated Simulator Generation
+2505.08443	2505.08443v1	2025-05-13	ar2	screen	A nonlocal-to-local approach to aggregation-diffusion equations
+2505.07581	2505.07581v3	2025-05-12	ar2	screen	YuLan-OneSim: Towards the Next Generation of Social Simulator with Large Language Models
+2505.04068	2505.04068v1	2025-05-07	ar2	screen	Shadow Wireless Intelligence: Large Language Model-Driven Reasoning in Covert Communications
+2504.19394	2504.19394v2	2025-04-27	ar2	screen	LLMs for Engineering: Teaching Models to Design High Powered Rockets
+2503.02834	2503.02834v1	2025-03-04	ar2	screen	MuBlE: MuJoCo and Blender simulation Environment and Benchmark for Task Planning in Robot Manipulation
+2503.04798	2503.04798v3	2025-03-03	ar2	screen	Advancing MAPF Toward the Real World: A Scalable Multi-Agent Realistic Testbed (SMART)
+2503.05783	2503.05783v1	2025-02-26	ar2	screen	Knowledge representation and scalable abstract reasoning for simulated democracy in Unity
+2502.18437	2502.18437v3	2025-02-25	ar2	screen	CRESSim-MPM: A Material Point Method Library for Surgical Soft Body Simulation with Cutting and Suturing
+2501.01652	2501.01652v3	2025-01-03	ar2	screen	MIRAGE: Exploring How Large Language Models Perform in Complex Social Interactive Environments
+2612.39800	2612.39800v1	2026-12-23	ar3	covered	From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets
+2612.01678	2612.01678v3	2026-12-01	ar3	screen	LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation
+2611.23056	2611.23056v3	2026-11-17	ar3	screen	RFW-S: Everyday Deformable Objects with Independent Simulation Verification
+2610.18846	2610.18846v1	2026-10-13	ar3	screen	WorldRecon: Generative Multi-View Mesh Reconstruction for Large-Scale 3D World
+2610.14163	2610.14163v1	2026-10-09	ar3	screen	AutoEnvScaling: Automating the Data Flywheel with Terminal Agents
+2610.11248	2610.11248v1	2026-10-08	ar3	screen	SimVLA: Zero-Shot Sim-to-Real VLA Learning for Mobile Manipulation
+2610.07652	2610.07652v1	2026-10-06	ar3	screen	SMART: Zero-Shot Sim-to-Real Articulated Object Manipulation via Large-Scale Synthetic Pretraining
+2609.33982	2609.33982v1	2026-09-27	ar3	covered	Test-Time Spatial Reasoning for Robot Manipulation Using Generative Real-to-Sim
+2606.20324	2606.20324v2	2026-06-18	ar3	screen	A Model-Driven Approach for Developing Families of Reinforcement Learning Environments
+2606.05160	2606.05160v2	2026-06-03	ar3	screen	GRAIL: Generating Humanoid Loco-Manipulation from World Models
+2604.25788	2604.25788v2	2026-04-28	ar3	screen	KinDER: A Physical Reasoning Benchmark for Robot Learning and Planning
+2604.23001	2604.23001v1	2026-04-24	ar3	screen	Vision-Language-Action in Robotics: A Survey of Datasets, Benchmarks, and Data Engines
+2604.18543	2604.18543v4	2026-04-20	ar3	screen	ClawEnvKit: Automatic Environment Generation for Claw-Like Agents
+2604.15805	2604.15805v2	2026-04-17	ar3	covered	WorldComposer: Generative High-Fidelity Simulation with Digital Cousins for Generalizable Robot Learning and Evaluation
+2604.04664	2604.04664v1	2026-04-06	ar3	screen	ROSClaw: A Hierarchical Semantic-Physical Framework for Heterogeneous Multi-Agent Collaboration
+2602.06366	2602.06366v1	2026-02-06	ar3	screen	Towards Adaptive Environment Generation for Training Embodied Agents
+2508.11503	2508.11503v2	2025-08-15	ar3	screen	Sim2Dust: Mastering Dynamic Waypoint Tracking on Granular Media
+2506.18088	2506.18088v2	2025-06-22	ar3	screen	RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation
+2503.03984	2503.03984v3	2025-03-06	ar3	screen	GRaD-Nav: Efficiently Learning Visual Drone Navigation with Gaussian Radiance Fields and Differentiable Dynamics
+2612.42822	2612.42822v1	2026-12-26	ar4	deferred	FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions
+2612.42819	2612.42819v1	2026-12-26	ar4	screen	MELT: Multiscale Point Tokens for Zero-Shot Sim-to-Real Pick-and-Place
+2612.23888	2612.23888v1	2026-12-15	ar4 ar6	reviewed	INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real
+2611.31588	2611.31588v1	2026-11-23	ar4	reviewed	One Phase Is Enough: Sim-to-Real Transfer with Direct Visual Reinforcement Learning
+2611.13499	2611.13499v1	2026-11-10	ar4	screen	DeRep: Learning Depth Representations for End-to-End Navigation in Cluttered Environments
+2611.02171	2611.02171v1	2026-11-01	ar4	screen	GoalDex: Learning Image-Goal-Conditioned Policies for Dexterous In-Hand Manipulation
+2610.18447	2610.18447v3	2026-10-13	ar4	screen	Thinker-WM: A Unified World Model with Shared Multimodal Representations for Embodied Intelligence
+2608.04842	2608.04842v2	2026-08-05	ar4	screen	RORA: Realistic Object Reconstruction with Articulation
+2607.29622	2607.29622v1	2026-07-31	ar4	screen	RayViT: Ray-Conditioned Visual Representations for Viewpoint-Robust Imitation Learning
+2607.14643	2607.14643v1	2026-07-16	ar4	screen	NavCMPO: Critic-Guided MeanFlow Policy Optimization for Adaptive Navigation
+2606.29548	2606.29548v1	2026-06-28	ar4	screen	VISTA-DZ: Visual Semantic Trajectory Adaptation for Personalized Dilemma Zone Prediction
+2510.05692	2510.05692v1	2025-10-07	ar4	screen	Oracle-Guided Masked Contrastive Reinforcement Learning for Visuomotor Policies
+2509.11791	2509.11791v2	2025-09-15	ar4	screen	Synthetic vs. Real Training Data for Visual Navigation
+2508.12394	2508.12394v2	2025-08-17	ar4	screen	SIGN: Safety-Aware Image-Goal Navigation for Autonomous Drones via Reinforcement Learning
+2612.43752	2612.43752v1	2026-12-27	ar5	reviewed	One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering
+2612.42774	2612.42774v1	2026-12-26	ar5	screen	POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation
+2612.42431	2612.42431v1	2026-12-25	ar5	screen	Evaluating LoRA on Visual Spatial Reasoning with Matched, Shuffled, Blank, and Text-Only Inputs
+2612.40013	2612.40013v1	2026-12-23	ar5	reviewed	Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion
+2612.38470	2612.38470v1	2026-12-23	ar5	screen	RoboGeo: Benchmarking Camera-Geometry Robustness in Multi-Camera BEV Perception
+2612.29342	2612.29342v1	2026-12-17	ar5	screen	SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation
+2612.10781	2612.10781v1	2026-12-07	ar5	covered	The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies
+2612.05956	2612.05956v1	2026-12-03	ar5	screen	The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences
+2611.34862	2611.34862v1	2026-11-25	ar5	screen	BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding
+2611.24455	2611.24455v3	2026-11-18	ar5	screen	Homeward: No Place Like the Training View
+2611.08372	2611.08372v1	2026-11-05	ar5	deferred	MOMASPLAT: Dynamic Novel-View Demonstration Augmentation for Mobile Manipulation
+2611.01190	2611.01190v1	2026-10-31	ar5	screen	ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding
+2610.34186	2610.34186v1	2026-10-25	ar5	screen	HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience
+2610.25711	2610.25711v1	2026-10-19	ar5	screen	SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance
+2610.24738	2610.24738v2	2026-10-17	ar5	screen	Editing Images into Reusable Layers via Compositional Edit-Prior Distillation
+2610.17114	2610.17114v1	2026-10-12	ar5	screen	D-World: An Explicit World-Language-Action Model with Recursive Self-Improvement under Dual Control
+2610.14685	2610.14685v1	2026-10-10	ar5	screen	Demiurge: Forging Navigable 4D Worlds via Autoregressive Video Rerendering
+2610.09952	2610.09952v1	2026-10-07	ar5	screen	MSU Team at the Explainable Deepfake Detection Challenge 2026: Grounded Artifact Evidence for Deepfake Detection
+2610.07231	2610.07231v3	2026-10-05	ar5	screen	Monocular Navigation Relative to Unknown Spacecraft Using a Transformer-Aided Kalman Filter
+2610.04883	2610.04883v1	2026-10-04	ar5	screen	Reflection-Robust 6DoF Object Tracking with Light Fields
+2610.02527	2610.02527v2	2026-10-01	ar5	screen	CriticHack: Evaluating Visual Rewards Under Robot Policy Optimization
+2609.34550	2609.34550v1	2026-09-28	ar5	screen	Gaze Prompts: Temporally Dense Human Attention for Vision-Language-Action Fine-Tuning
+2609.25750	2609.25750v1	2026-09-22	ar5	screen	Fisheye-VLA: Decoupling Coverage and Acuity for Manipulation with a Single Fisheye Camera
+2609.22829	2609.22829v2	2026-09-19	ar5	screen	Whole-Body UMI: Transferring UMI Manipulation Skills to Humanoid Whole-Body Manipulation via Real-Time Motion Generation
+2609.20414	2609.20414v1	2026-09-17	ar5	screen	TouchSight: Bare-Handed Tactile Prediction from Egocentric Video via Generative Visual Augmentation
+2609.19661	2609.19661v1	2026-09-17	ar5	reviewed	ReShoot: Generative Visual Domain Randomization of Recorded Robot Demonstrations for Visuomotor Policy Learning
+2609.00901	2609.00901v2	2026-09-01	ar5	screen	HELIOS: From midnight to noon, continuous outdoor urban scene relighting
+2608.01066	2608.01066v2	2026-08-02	ar5	screen	OC-VLA++: Monocular Geometry-Guided Cross-View Consistency for Viewpoint-Robust Robotic Manipulation
+2607.27865	2607.27865v1	2026-07-30	ar5	screen	Learning to Understand Body Language from Flight through Robust 3D Avatar Placing
+2607.26005	2607.26005v1	2026-07-28	ar5	screen	Pictura: Perspective-View Self-Play at Scale for Driving
+2609.19040	2609.19040v1	2026-07-20	ar5	screen	Learning to Stack: Cube-Stacking Imitation Learning from Virtual Reality Demonstrations
+2607.17559	2607.17559v1	2026-07-20	ar5	screen	COLIP-2: Olfaction-Vision-Language Embeddings
+2606.23675	2606.23675v1	2026-06-22	ar5	screen	IMAGIN-4D: Image-Guided Controllable Interaction Generation
+2606.01458	2606.01458v2	2026-05-31	ar5	screen	LEGS: Fine-Tuning Teleop-Free VLAs for Humanoid Loco-manipulation in an Embodied Gaussian Splatting World
+2604.27590	2604.27590v1	2026-04-30	ar5	screen	Fake3DGS: A Benchmark for 3D Manipulation Detection in Neural Rendering
+2604.21279	2604.21279v1	2026-04-23	ar5	screen	LatRef-Diff: Latent and Reference-Guided Diffusion for Facial Attribute Editing and Style Manipulation
+2604.07230	2604.07230v3	2026-04-08	ar5	screen	PhyEdit: Towards Real-World Object Manipulation via Physically-Grounded Image Editing
+2604.03462	2604.03462v1	2026-04-03	ar5	screen	SpectralSplat: Appearance-Disentangled Feed-Forward Gaussian Splatting for Driving Scenes
+2603.27209	2603.27209v1	2026-03-28	ar5	screen	LightMover: Generative Light Movement with Color and Intensity Controls
+2602.11440	2602.11440v1	2026-02-11	ar5	screen	Ctrl&Shift: High-Quality Geometry-Aware Object Manipulation in Visual Generation
+2602.00937	2602.00937v3	2026-01-31	ar5	screen	CLAMP: Contrastive Learning for 3D Multi-View Action-Conditioned Robotic Manipulation Pretraining
+2601.05239	2601.05239v1	2026-01-08	ar5	screen	Plenoptic Video Generation
+2512.25075	2512.25075v1	2025-12-31	ar5	screen	SpaceTimePilot: Generative Rendering of Dynamic Scenes Across Space and Time
+2512.11098	2512.11098v2	2025-12-11	ar5	screen	Vision-Language Models for Infrared Industrial Sensing in Additive Manufacturing Scene Description
+2512.05106	2512.05106v3	2025-12-04	ar5	screen	NeuralRemaster: Phase-Preserving Diffusion for Structure-Aligned Generation
+2512.01446	2512.01446v1	2025-12-01	ar5	screen	$\mathbf{M^3A}$ Policy: Mutable Material Manipulation Augmentation Policy through Photometric Re-rendering
+2509.10759	2509.10759v3	2025-09-13	ar5	screen	Every Camera Effect, Every Time, All at Once: 4D Gaussian Ray Tracing for Physics-based Camera Effect Data Generation
+2508.05186	2508.05186v5	2025-08-07	ar5	screen	Learning to See and Act: Task-Aware Virtual View Exploration for Robotic Manipulation
+2506.19488	2506.19488v1	2025-06-24	ar5	screen	SceneCrafter: Controllable Multi-View Driving Scene Editing
+2504.20496	2504.20496v1	2025-04-29	ar5	screen	Large-scale visual SLAM for in-the-wild videos
+2503.05911	2503.05911v2	2025-03-07	ar5	screen	Generalizable Image Repair for Robust Visual Control
+2612.38754	2612.38754v1	2026-12-23	ar6	screen	Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning
+2612.17077	2612.17077v1	2026-12-10	ar6	screen	L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning
+2612.08606	2612.08606v1	2026-12-05	ar6	screen	RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs
+2612.08489	2612.08489v1	2026-12-05	ar6	covered	Curating Synthetic Robot Data via Replay Consistency in Learned Dynamics
+2611.31843	2611.31843v1	2026-11-24	ar6	screen	Co-DRIS: Physics-Informed Predictive Belief and Variable-Impedance Learning for Reactive Catching under Coupled Uncertainty
+2611.07261	2611.07261v1	2026-11-05	ar6	screen	An Empirical Study of Reinforcement Learning for Keypoint Positioning of Deformable Linear Objects
+2609.18293	2609.18293v1	2026-09-16	ar6	screen	Function-Preserving Data Generation for Zero-Shot Real-to-Sim-to-Real Manipulation
+2608.09762	2608.09762v1	2026-08-10	ar6	screen	Efficient Real-World Online Reinforcement Learning for Robot Manipulation via Centralized Training and Critic Decomposition
+2607.11481	2607.11481v1	2026-07-13	ar6	screen	Towards Human-level Dexterous Teleoperation
+2607.02642	2607.02642v1	2026-07-02	ar6	screen	GigaWorld-1: A Roadmap to Build World Models for Robot Policy Evaluation
+2607.00442	2607.00442v2	2026-07-01	ar6	screen	Learning Gait-Aware Quadruped Locomotion with Temporal Logic Specifications
+2606.21148	2606.21148v1	2026-06-19	ar6	screen	Pose-Agnostic Robotic Functional Grasping via Observation-Action Canonicalization
+2605.30795	2605.30795v1	2026-05-29	ar6	screen	Feat2Go: Visual Feature-Grounded Value Estimation for Embodied Reinforcement Learning
+2605.11762	2605.11762v1	2026-05-12	ar6	screen	NavOL: Navigation Policy with Online Imitation Learning
+2604.19102	2604.19102v1	2026-04-21	ar6	screen	Multi-Gait Learning for Humanoid Robots Using Reinforcement Learning with Selective Adversarial Motion Prior
+2604.11138	2604.11138v1	2026-04-13	ar6	screen	ViserDex: Visual Sim-to-Real for Robust Dexterous In-hand Reorientation
+2603.16188	2603.16188v1	2026-03-17	ar6	screen	ECHO: Edge-Cloud Humanoid Orchestration for Language-to-Motion Control
+2602.23972	2602.23972v2	2026-02-27	ar6	screen	Learning Robust Control Policies for Inverted Pose on Miniature Blimp Robots
+2602.21141	2602.21141v4	2026-02-24	ar6	screen	SynthRender and I-AsSET: Open-Source Framework and Dataset for Bidirectional Sim-Real Transfer in Industrial Object Perception
+2602.06273	2602.06273v1	2026-02-06	ar6	screen	A High-Fidelity Robotic Manipulator Teleoperation Framework for Human-Centered Augmented Reality Evaluation
+2512.04731	2512.04731v1	2025-12-04	ar6	screen	Bridging Simulation and Reality: Cross-Domain Transfer with Semantic 2D Gaussian Splatting
+2511.23241	2511.23241v1	2025-11-28	ar6	screen	Synthetic Industrial Object Detection: GenAI vs. Feature-Based Methods
+2510.20974	2510.20974v2	2025-10-23	ar6	screen	Robust Point Cloud Reinforcement Learning via PCA-Based Canonicalization
+2510.20808	2510.20808v1	2025-10-23	ar6	screen	The Reality Gap in Robotics: Challenges, Solutions, and Best Practices
+2510.11689	2510.11689v2	2025-10-13	ar6	screen	Phys2Real: Fusing VLM Priors with Interactive Online Adaptation for Uncertainty-Aware Sim-to-Real Manipulation
+2510.02252	2510.02252v1	2025-10-02	ar6	screen	Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking
+2509.21231	2509.21231v1	2025-09-25	ar6	screen	SEEC: Stable End-Effector Control with Model-Enhanced Residual Learning for Humanoid Loco-Manipulation
+2508.17468	2508.17468v2	2025-08-24	ar6	screen	A Synthetic Dataset for Manometry Recognition in Robotic Applications
+2508.11200	2508.11200v1	2025-08-15	ar6	screen	Visuomotor Grasping with World Models for Surgical Robots
+2506.07539	2506.07539v1	2025-06-09	ar6	screen	Domain Randomization for Object Detection in Manufacturing Applications using Synthetic Data: A Comprehensive Study
+2506.02507	2506.02507v3	2025-06-03	ar6	screen	AURA: Autonomous Upskilling with Retrieval-Augmented Agents
+2505.18899	2505.18899v1	2025-05-24	ar6	screen	Beyond Domain Randomization: Event-Inspired Perception for Visually Robust Adversarial Imitation from Videos
+2505.11719	2505.11719v1	2025-05-16	ar6	deferred	Zero-Shot Visual Generalization in Robot Manipulation

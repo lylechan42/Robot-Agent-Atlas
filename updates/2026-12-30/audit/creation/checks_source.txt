@@ -1,0 +1,12 @@
+Steel | control | ok
+Steel | missing independent check | suspect
+Steel | lost contacts | unstable
+Steel | 15 mm sustained overlap | suspect
+Steel | 25 mm sustained overlap | unstable
+OpenUSD schema | same sweep | evidence attached | True
+OpenUSD schema | other sweep | evidence attached | False
+OpenUSD schema | same sweep | no evidence digest | False
+Alloy E15 | 7/10 in plan view | height 0.02 m | endpoint checks pass
+Alloy E15 | 7/10 in plan view | height 0.5 m | endpoint checks pass
+Alloy E15 | 6/10 in plan view | height 0.02 m | failed ['pour_in_bowl']
+Alloy E15 | 7/10 in plan view | height -0.01 m | failed ['pour_below_ground']

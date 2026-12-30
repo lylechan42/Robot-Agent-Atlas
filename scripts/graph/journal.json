@@ -1,5 +1,144 @@
 [
   {
+    "path": "2026-12-30/invar",
+    "node": "2612.23888",
+    "section": "INVAR · Visual pretraining",
+    "en": [
+      "Which parts of visual randomization can be shared across tasks?",
+      "Same state, different appearance. Compare what a reusable encoder learns and what each action policy still needs."
+    ],
+    "zh": [
+      "视觉随机化里，哪部分工作可以跨任务复用？",
+      "固定物理状态、改变画面外观。查看哪些能力可以跨任务复用，哪些仍要单独训练。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        42,
+        84
+      ],
+      "en": {
+        "title": "Three-task hardware ablation",
+        "caption": "Table 5. The comparison changes both the pairing and the teacher view.",
+        "lead": "Table 5. The comparison changes both the pairing and the teacher view.",
+        "labels": [
+          "Shared image",
+          "Separate renders"
+        ]
+      },
+      "zh": {
+        "title": "三项真机消融汇总",
+        "caption": "表 5 同时改变配对方式和教师画面。",
+        "lead": "表 5 同时改变配对方式和教师画面。",
+        "labels": [
+          "同图增强",
+          "同状态两次渲染"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-30/pantheon",
+    "node": "pantheon-simulation-demos",
+    "section": "Agent for Simulation",
+    "en": [
+      "What should survive the next action?",
+      "Eric Li’s demos suggest a practical test for a simulator. Can a later action reveal what happened on the previous one?"
+    ],
+    "zh": [
+      "擦完桌面，下一步还能挤出多少水？",
+      "从 Eric Li 的演示出发，区分可见效果、持续状态和求解器验证。"
+    ]
+  },
+  {
+    "path": "2026-12-30/worlds",
+    "node": "2610.28585",
+    "section": "SceneRig · Replay",
+    "en": [
+      "Does a generated world predict the same failures?",
+      "A simulated and a physical robot both succeed 33 times. Which of those trials actually match?"
+    ],
+    "zh": [
+      "智能体建出的场景，能预测同一次失败吗？",
+      "仿真和真机都成功三十三次，哪些回合的判定真正一致？"
+    ],
+    "comparison": {
+      "unit": "count",
+      "scale": 50,
+      "values": [
+        26,
+        7,
+        7,
+        10
+      ],
+      "en": {
+        "title": "SceneRig · Matched π₀.₅ outcomes",
+        "caption": "Five tasks, ten starts each.",
+        "lead": "Five tasks, ten starts each.",
+        "labels": [
+          "Both passed",
+          "Hardware only",
+          "Simulation only",
+          "Both failed"
+        ]
+      },
+      "zh": {
+        "title": "SceneRig · π₀.₅ 配对结果",
+        "caption": "五项任务，每项十个起点。",
+        "lead": "五项任务，每项十个起点。",
+        "labels": [
+          "两边都成功",
+          "仅真机成功",
+          "仅仿真成功",
+          "两边都失败"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-30/manyworlds",
+    "node": "2612.43752",
+    "section": "ManyWorlds · SDG",
+    "en": [
+      "When can a new image keep an old action label?",
+      "Check whether an edited video still matches the original action and count which robots survive screening."
+    ],
+    "zh": [
+      "换了画面，原来的动作标签还能用吗？",
+      "检查生成视频能否沿用原动作标签，再看筛选后还剩哪些本体。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        29.2,
+        32.9,
+        38.3
+      ],
+      "en": {
+        "title": "RoboTwin mean across six conditions",
+        "caption": "Four tasks. The two generated pools use the same variant counts per source.",
+        "lead": "Four tasks. The two generated pools use the same variant counts per source.",
+        "labels": [
+          "Random edits",
+          "2D Aug+",
+          "Screened edits"
+        ]
+      },
+      "zh": {
+        "title": "RoboTwin 六种条件均分",
+        "caption": "四项任务。两组生成视频按来源配平变体数。",
+        "lead": "四项任务。两组生成视频按来源配平变体数。",
+        "labels": [
+          "随机选视频",
+          "2D Aug+",
+          "筛选后视频"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-30/raiden",
     "node": "2612.36361",
     "section": "Raiden 2.0 · Evaluation",

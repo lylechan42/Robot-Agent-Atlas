@@ -130,3 +130,8 @@ snapshot	node_id	significance	significance_en
 2026-12-30	2512.05955	分别核算仿真筛选和看过结果后修改方案的收益。	Separate the value of evaluating proposals from the benefit of revising them based on simulated outcomes.
 2026-12-30	2610.41970	固定后续执行可隔离排序错误，另外配对重跑检查异常观测。	A fixed continuation can isolate ranking errors. Paired reruns can separately identify invalid observations.
 2026-12-30	boston-atlas-hmgma	口头提示也是干预。衡量自主性时应记录恢复决定由谁提供。	A verbal correction is an intervention. Record who supplied the recovery decision when measuring autonomy.
+2026-12-30	2609.36024	关键结果在接触结束后才出现。只检查数值稳定会漏掉这个失败。	The important outcome appears after contact ends. A stability check alone missed the failure.
+2026-12-30	2610.28585	重放相同指令，可以检验场景修正后能否再现真机上成功的交互。	Replaying the same commands tests whether a scene edit restores the interaction that worked on hardware.
+2026-12-30	2610.34745	撕纸示例在双手撤离后继续测遮盖面积，可以核验动作结束后物理效果能否保持。	The tearing example measures coverage after the hands withdraw. That persistence check complements the rendered motion.
+2026-12-30	2611.16312	Alloy 按材料调用已有求解器，按需交换作用力。并行环境各自记录仿真状态，便于区分物理计算异常和策略失败。	Alloy routes materials to existing solvers and exchanges forces where needed. A separate health record for each parallel world helps distinguish a broken simulation from a failed policy.
+2026-12-30	2612.43752	每个变体都保留原始回合与时间对应关系，才能核查改过的画面还能否沿用原动作。	Store source episode and time mappings with every variant so that appearance edits can be tested against the original action.

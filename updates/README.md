@@ -10,6 +10,10 @@ The [24 December evaluation audit](2026-12-24/audit/harness/README.md) explains 
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 30 Dec 2026 | [Which parts of visual randomization can be shared across tasks?](2026-12-30/invar.md) | [视觉随机化里，哪部分工作可以跨任务复用？](2026-12-30/invar-zh.md) |
+| 30 Dec 2026 | [What should survive the next action?](2026-12-30/pantheon.md) | [擦完桌面，下一步还能挤出多少水？](2026-12-30/pantheon-zh.md) |
+| 30 Dec 2026 | [Does a generated world predict the same failures?](2026-12-30/worlds.md) | [智能体建出的场景，能预测同一次失败吗？](2026-12-30/worlds-zh.md) |
+| 30 Dec 2026 | [When can a new image keep an old action label?](2026-12-30/manyworlds.md) | [换了画面，原来的动作标签还能用吗？](2026-12-30/manyworlds-zh.md) |
 | 30 Dec 2026 | [Can Raiden pick the right policy for a specific job?](2026-12-30/raiden.md) | [仿真总排名一致，具体任务能选对策略吗？](2026-12-30/raiden-zh.md) |
 | 30 Dec 2026 | [What does a useful contact gradient buy?](2026-12-30/gradients.md) | [接触梯度到底省了多少训练成本？](2026-12-30/gradients-zh.md) |
 | 30 Dec 2026 | [How much search time should go to checking the finalists?](2026-12-30/search.md) | [搜索时间该留多少给最后复验？](2026-12-30/search-zh.md) |

@@ -1,0 +1,5 @@
+path	sha256	source
+collect.py	749d6ea41c9d7d5fa4a8fec19dad6e5210c37cc35cbeab46b154c0cd3d27ffcd	https://github.com/skild-ai/steel/blob/6386f2a0fb0006b2998a05e890b7140f75b079de/examples/scripts/render_audit/collect.py
+tuning_contract.py	c2339456c6ba37adc86b9b2629e3ecf3f91e1aa6dee05399e8480379b5366368	https://github.com/NVIDIA-Omniverse/usd-content-agents/blob/0709377ed35fb066361a0d6735d21984b885fe36/agentic/packages/content_agent_workflows/content_agent_workflows/physics/tuning_contract.py
+cup_pour.py	87aea0c20f4f1af3f4b2f9e67887c36e9f643628846776ba52ff1357318199d5	https://github.com/argonrobotics-ai/alloy/blob/2dd548c9bcbac5b42f0783c1352ccef47faa096d/bench/newenv/checkers/cup_pour.py
+bench/newenv/checkers/common.py	550b2e64bc7e691a5da0bb2ad5464d2c6ba44bf4d2eede91dbf7f1fe648b071f	https://github.com/argonrobotics-ai/alloy/blob/2dd548c9bcbac5b42f0783c1352ccef47faa096d/bench/newenv/checkers/common.py

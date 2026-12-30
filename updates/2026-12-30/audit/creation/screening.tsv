@@ -1,0 +1,84 @@
+﻿search	id	name	source	decision	reason
+creators	moonlake-3d-agent	Moonlake 3D Agent	https://moonlakeai.com/blog/evaluating-3d-agent#summary	admitted	August vendor study. Recomputed 22 ranked authoring, geometry and visual proxies. One competitor generated only five assets. Ideal gripper checks are described separately. No independent training linkage.
+creators	moonlake-3d-agent	Moonlake 3D Agent announcement	https://moonlakeai.com/blog/3d-agent	companion	Earlier overview of editable 3D assets and computer use. Use the later measurements for the main result.
+creators	moonlake-scaling	Moonlake policy scaling	https://moonlakeai.com/blog/simulation-enabled-scaling-paradigm#sim-real-correlation	admitted	Independent October experiment. Fifteen paired policy scores on three tasks. The globally high correlation hides different leading choices on two tasks. Includes failure-guided randomization and downstream training.
+creators	moonlake-env-builder	Moonlake simulation environment builder	https://github.com/MoonlakeAI/sim-env-builder	defer	Indexed by search. Public repository and README could not be fetched at the cutoff. No implementation credit.
+creators	usd-content-agents	NVIDIA USD Content Agents	https://github.com/NVIDIA-Omniverse/usd-content-agents/blob/0709377ed35fb066361a0d6735d21984b885fe36/agentic/docs/benchmarks.md#physics-authoring	admitted	Property inference and runtime tuning have separate tests. The tire example replays the final file. Checked code and protocol only.
+creators	nvidia-scene-preparation	NVIDIA Blender to OpenUSD workflow	https://developer.nvidia.com/blog/how-to-use-ai-agents-to-prepare-3d-scenes-for-simulation/	companion	Related workflow starts from an artist-authored scene and routes uncertain properties to people. No evidence that this blog evaluated the later pinned code.
+creators	simforge-agent	Simforge Agent	https://github.com/mondaywmd/simforge-agent	defer	Discovery only. No comparative measurement verified.
+creators	2612.00957	RoboSimReady	https://arxiv.org/abs/2612.00957	existing	Compare interactive reconstruction from captured observations with a generated demonstration environment.
+creators	2612.38163	Litchi	https://arxiv.org/abs/2612.38163	existing	Checks on solver authoring, a different claim from tuning an existing physics material.
+creators	2612.10470	RoboCodeVerse	https://arxiv.org/abs/2612.10470	existing	Controlled asset defects and policy tests go beyond the authoring proxy comparison.
+creators	2612.03411	USDCraft v2	https://arxiv.org/abs/2612.03411	existing	Already covers programmatic physical asset authoring.
+creators	2612.10354	Nanolize	https://arxiv.org/abs/2612.10354	existing	Companion implementation checks simulation and rendering separately.
+creators	2612.36361	Raiden 2.0	https://raiden.tri.global/	existing	Check pooled transfer and task-specific selection independently.
+env	2610.28585	SceneRig	https://arxiv.org/html/2610.28585v1#S5.T6	admitted	Tests the bounded movement tool with identical recorded actions. Also reports hardware and simulation agreement by episode across two learned policies.
+env	2609.37089	Real2Gym	https://arxiv.org/html/2609.37089v2#S4.T3	admitted	Cross-checks Blender and native MuJoCo execution after edits. Compares reusable skill instructions on four physical tasks.
+env	2607.07459	EmbodiedGen V2	https://arxiv.org/html/2607.07459v3#S3.T4	admitted	Tracks asset retries and manual acceptance of 150 worlds. Keep its downstream numbers linked to the original experiment.
+env	2603.18532	Scaling Sim-to-Real RL for Robot VLAs	https://arxiv.org/html/2603.18532v4#S4.T1	admitted	Fixed-compute scene sweep and separate pick-and-place hardware tests of a VLA trained with generated environments.
+env	2602.09153	SceneSmith	https://arxiv.org/html/2602.09153v2#A12.T12	admitted	Separates prompt generation, changes to scene state, rollback and policy evaluation on 100 generated scenes.
+env	2606.28276	NVIDIA SimFoundry	https://arxiv.org/html/2606.28276v4#S5.T2	admitted	Builds video-derived twins and variations. Distinct from the program-validation paper of the same name. Real transfer depends on task inclusion.
+env	2610.34745	SceneAgent	https://arxiv.org/html/2610.34745v1#S4.SS4	admitted	Offers an explicit post-release criterion for material interactions. The demonstration sweep has very different peaks in simulation and on hardware.
+env	2612.44077	SimFoundry for program validation	https://arxiv.org/abs/2612.44077v1	existing	A separate system for refining executable programs with task and simulation feedback.
+env	2612.33569	Embodied Studio	https://arxiv.org/abs/2612.33569	existing	Agent-driven task authoring and evaluation already have a review.
+env	2612.45318	ABot-Sim 0	https://arxiv.org/abs/2612.45318	existing	Asset creation and downstream manipulation are covered by the existing study.
+env	2612.00957	RoboSimReady	https://arxiv.org/abs/2612.00957	existing	Interaction-based tests of reconstructed scenes are a prior comparison.
+env	2612.10470	RoboCodeVerse	https://arxiv.org/abs/2612.10470	existing	Tests generated articulated assets through execution and downstream learning.
+env	2612.42928	TACER	https://arxiv.org/abs/2612.42928	existing	Verified tabletop scene generation is already represented.
+env	2611.26046	AgenticTask	https://arxiv.org/abs/2611.26046	existing	Simulation task generation for synthetic data and evaluation is represented in the graph.
+env	2612.10836	AffordArt	https://arxiv.org/abs/2612.10836v1	defer	Abstract screen. Local affordance and kinematic prediction on articulated assets. Follow up with the grasp and contact studies.
+env	2609.36171	SkillWeaver	https://arxiv.org/abs/2609.36171v1	defer	Abstract screen. Exploration over neural skills and demonstration construction address a separate data-selection question.
+env	2601.13556	LogicEnvGen	https://arxiv.org/abs/2601.13556v2	defer	Abstract screen. Logical diversity of task specifications is a separate test from measured interaction fidelity.
+env	2605.11151	RankQ	https://arxiv.org/abs/2605.11151v4	defer	Separate offline-to-online action ranking study referenced by EmbodiedGen. Do not count its stacking outcomes as generation-quality tests.
+solvers	2611.16312	Alloy	https://arxiv.org/html/2611.16312v1#S4.T2	admitted	Agents trained in held-out-seed tests on an existing multi-solver platform. Separate CPU reference tests and version-specific caveats limit physical claims.
+solvers	alloy-limits	Alloy known limits	https://alloy.argonrobotics.ai/docs/known-limits/	companion	Opt-in absorption stores water mass per vertex. The wet-cloth control uses a mass-matched dry twin. No measured squeezing calibration was identified.
+solvers	steel	Steel	https://www.skild.ai/blogs/steel	admitted	Paired solver regression, trace review and transfer steps for coding agents are public. The release presents speed tests separately from the workflow.
+solvers	steel-workflows	Steel agent workflows	https://github.com/skild-ai/steel/blob/main/agents/workflows/validate-a-solver-change/README.md	companion	Check two frozen revisions on the same scenes and inspect both physics and rendering before accepting a solver change.
+solvers	2611.31976	CodeHOI	https://arxiv.org/html/2611.31976v1#A3.T4	admitted	Separate internal approval from hidden success and from retargeted motion in another simulator. Grasp attachments assist cross-engine transfer.
+solvers	2610.17651	Code2Worlds-2	https://arxiv.org/html/2610.17651v1#S5.T5	admitted	The matched feedback comparison separates state checks and rendered views. Fusion rejects more invalid candidates but does not maximize repaired task success.
+solvers	2607.21522	GS-Agent	https://arxiv.org/html/2607.21522v1#S4.T1	admitted	Executable scene repair and material tuning in Genesis. The leak patch is a single case. Engine and video scores have different measurement paths.
+solvers	2606.08688	PhysAgent	https://arxiv.org/html/2606.08688v1#S4.T2	defer	Feedback from tracked motion selects force fields. The main ablation grades preference and text-image alignment, leaving physical calibration and task outcomes open.
+solvers	2610.41267	From 1D benchmarks to complex 3D geometries	https://arxiv.org/abs/2610.41267v1	defer	Abstract screen. Checks conversion into PDE input specifications rather than contact-model authoring or robot execution.
+solvers	2610.30292	GAV	https://arxiv.org/abs/2610.30292v1	defer	Abstract screen. A related verification method for PDE programs with no robot task comparison in the abstract.
+solvers	2605.09636	PDEAgent-Bench	https://arxiv.org/abs/2605.09636	defer	Search lead for numerical-solver benchmarks. No direct coupled robotic contact study established in this pass.
+solvers	2612.38163	Litchi	https://arxiv.org/abs/2612.38163	existing	The comparison for task-specific agent extensions.
+solvers	2612.40699	LitchiCore	https://arxiv.org/abs/2612.40699	existing	Compares enabling extensions to a fixed material library.
+solvers	2609.35639	GPUPhysBench	https://arxiv.org/abs/2609.35639	existing	Tests throughput and correctness on specified algorithms.
+solvers	2610.08720	WorldSolver	https://arxiv.org/abs/2610.08720	existing	Tests generated solvers with physics and visual checks.
+solvers	2612.10354	Nanolize	https://arxiv.org/abs/2612.10354	existing	The companion proof harness distinguishes visual correspondence from numerical and causal tests.
+solvers	2609.23103	DiagGen	https://arxiv.org/abs/2609.23103	existing	Deformable asset diagnostics and targeted correction.
+solvers	2612.03471	PhysVideo	https://arxiv.org/abs/2612.03471	existing	Simulation and measurement in a video generation pipeline.
+encoders	2612.23888	INVAR	https://arxiv.org/html/2612.23888v1#S4.T1	reassessed	Paired rendering at fixed pretraining budget supports a distinct priority question. See the reassessment history.
+encoders	2611.10061	UniLatent	https://arxiv.org/html/2611.10061v1#S5.T2	admitted	Paired robot observations with matched hand pose in simulation. Real adaptation uses ten target demonstrations per task.
+encoders	2605.13105	PAIR-VLA	https://arxiv.org/html/2605.13105v1#S5.T2	admitted	Pairs that should preserve actions and pairs that require different actions receive distinct PPO losses. One simulated manipulation task.
+encoders	2609.19661	ReShoot	https://arxiv.org/html/2609.19661v1#S5.T3	admitted	Reuses recorded actions across appearance edits. Includes new-color transfers and a possible original-color regression.
+encoders	2512.05230	Invariance Co-training	https://arxiv.org/html/2512.05230v1#S5.F6	admitted	Separate sweeps over static environments and perturbations per state. Encoder jointly trained with demonstrations.
+encoders	2603.15759	SimDist	https://arxiv.org/html/2603.15759v2#S5.T1	admitted	Controls pretraining volume when including suboptimal trajectories and perturbations. Freezes encoder while adapting dynamics.
+encoders	2606.17256	CAIP	https://arxiv.org/html/2606.17256v1#A4.SS3	admitted	Direct frozen visual control comparator. Its original manipulation results include partial credit.
+encoders	2607.01410	BIFROST	https://arxiv.org/abs/2607.01410	existing	Observation-space transfer with feature invariance is already covered.
+encoders	2611.05320	PyRUA-DataFarm	https://arxiv.org/abs/2611.05320	existing	Fixed actions under changed observations anchor a related data-generation comparison.
+encoders	2610.09254	RoboRender	https://arxiv.org/abs/2610.09254	existing	Depth and mask conditioned video generation reuses simulator state and action labels.
+encoders	2612.40948	SplatWorlds	https://arxiv.org/abs/2612.40948	existing	Reuses interaction seeds across visual environments.
+encoders	2611.12251	RAIL	https://arxiv.org/abs/2611.12251	existing	Teacher compatibility and representation alignment already have a separate review.
+encoders	2611.08372	MoMaSplat	https://arxiv.org/html/2611.08372v1#S4.F4	defer	Relevant novel-view augmentation under mobile base shift. A separate investigation should account for changed base poses and reconstruction quality.
+encoders	2601.09605	MANGO	https://arxiv.org/html/2601.09605v3#S4.T4	defer	Unpaired translation and viewpoint variation are adjacent. Kept ReShoot for measured effects of changed instructions and original recordings.
+encoders	2606.16776	JoyAI-Sim	https://arxiv.org/abs/2606.16776v3	defer	Abstract screen. The toolchain combines reconstruction, retargeting and rendering rather than isolating same-state visual pretraining.
+encoders	2610.13578	RARA	https://arxiv.org/abs/2610.13578	defer	Search lead on retrieval-anchored policy adaptation. No controlled paired rendering result verified.
+encoders	1812.07252	RCAN	https://arxiv.org/abs/1812.07252	exclude	The canonical adaptation precedent predates the collection cutoff.
+cross-checks	pantheon-simulation-demos	Eric Li · Pantheon	https://x.com/ericli_/status/2135032958772015216	admitted	A wiping sequence raises a testable question. Does liquid removed from the surface change what the tool can release later? The development times are self-reported.
+cross-checks	2610.01863	LiteReality-Agent	https://arxiv.org/html/2610.01863v1#S4.T3.fig2	admitted	Check support and collisions separately from image similarity when revising generated rooms.
+cross-checks	2609.36024	CoDimRecon	https://arxiv.org/html/2609.36024v3#S4.F5.fig3	admitted	The important outcome appears after contact ends. A stability check alone missed the failure.
+cross-checks	2611.18078	TelePhysica	https://arxiv.org/html/2611.18078v1#S4.T1	admitted	Track how many original requests survive each screening step, including those that never compile.
+cross-checks	2612.37228	World Before Pixels	https://arxiv.org/html/2612.37228v1#S4.T3	admitted	Separate the ability to generate a valid simulation from the measured quality of surviving videos.
+cross-checks	2612.43752	ManyWorlds	https://arxiv.org/html/2612.43752v1#S8.T5	admitted	Store source episode and time mappings with every variant so that appearance edits can be tested against the original action.
+cross-checks	2609.20107	AnyViewDex	https://arxiv.org/html/2609.20107v1#S4.T3	admitted	A viewpoint pair can teach geometry only if it retains the control-relevant information in each view.
+cross-checks	2611.31588	Drift	https://arxiv.org/html/2611.31588v1#S6.T1	admitted	A frozen image encoder also enables a comparison between learning from rewards and imitating a privileged controller.
+cross-checks	2612.40013	Virtual Hand	https://arxiv.org/html/2612.40013v1#S4.T4	reassessed	Keep the matched rendering ablation as a specialist reference. Each new part needs a twin and an estimator. INVAR has broader evidence on reusing one visual representation across tasks.
+cross-checks	alloy-cloth-liquid	Alloy · Liquid and cloth	https://github.com/argonrobotics-ai/alloy/blob/2dd548c9bcbac5b42f0783c1352ccef47faa096d/alloy/coupling/liquid_cloth_absorb.py#L48-L96	attached	Absorption state can be inspected after the initial contact ends.
+cross-checks	invar-views	INVAR · Matched views	https://github.com/iclrinvar/invar/blob/de19072a2b18a4b288635dce8e7bdd6a62e48520/index.html	attached	Frame and camera identity are part of the supervision.
+cross-checks	manyworlds-81k	ManyWorlds · 81K	https://huggingface.co/datasets/Suchenl/ManyWorlds-81K/blob/61e0f0ffc0807be515873fb48286f9c6eb6cdcc1/README.md	attached	Preserve the source episode so that coverage is measured after deduplication.
+cross-checks	2612.42822	FakeVLA	https://arxiv.org/abs/2612.42822v1	defer	Action retrieval probe. No paired appearance intervention on a fixed task-independent encoder identified in this screen.
+cross-checks	2605.14700	SR-Platform	https://arxiv.org/abs/2605.14700v1	defer	Scene authoring latency is estimated in part. No comparable physical replay evidence identified in this screen.
+cross-checks	2505.11719	Zero-Shot Visual Generalization	https://arxiv.org/abs/2505.11719v1	defer	Adjacent visual generalization study. Defer pending a comparison under matched rendering and action budgets.
+organization	RP1	RP1	https://github.com/Pantheon-Industries-Inc/RP1/blob/c70059c99a15c1c79c0d6fdf6150112ebb092cba/README.md	defer	Distinct research topic. The repository does not document the demonstrated scene generator.
+organization	what-happens-to-the-goal	what-happens-to-the-goal	https://github.com/Pantheon-Industries-Inc/what-happens-to-the-goal/blob/9566935a4113ef35afad1fc72d5ffabc10c0b993/README.md	defer	Distinct research topic. The repository does not document the demonstrated scene generator.

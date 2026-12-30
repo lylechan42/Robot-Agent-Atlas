@@ -1,0 +1,47 @@
+SceneRig | Tables 5, 6, 9, 10 and 11
+25 successful physical demonstrations, identical commands replayed in simulation
+SimFoundry 9/25, edits only 11/25, full 20/25
+Tasks with more successes than edits only: 4
+pi0.5 / SimFoundry: real 33/50, sim 27/50, agree 24/50
+  Both succeeded, real only, sim only, both failed: 17 16 10 7
+pi0.5 / SceneRig: real 33/50, sim 33/50, agree 36/50
+  Both succeeded, real only, sim only, both failed: 26 7 7 10
+LingBot-VLA 2 / SimFoundry: real 20/50, sim 10/50, agree 30/50
+  Both succeeded, real only, sim only, both failed: 5 15 5 25
+LingBot-VLA 2 / SceneRig: real 20/50, sim 13/50, agree 33/50
+  Both succeeded, real only, sim only, both failed: 8 12 5 25
+Correct episode verdicts out of 100: {'SimFoundry': 54, 'SceneRig': 69}. Gained 25, lost 10.
+Exact two-sided McNemar p = 0.01667 (episode pairs, no clustering adjustment)
+
+Real2Gym | Table 3, 10 trials per task per method
+Task order: Toast Bread / Place Cup in Microwave / Hang the Mug / Place Plate on Shelf
+GPT-6 Astra Medium [10, 10, 0, 0] 20/40
+Ours (w/o skill) [5, 10, 3, 0] 18/40
+Ours (w/ skill) [10, 10, 10, 10] 40/40
+Aggregate rates do not identify individual gains or losses.
+
+EmbodiedGen V2 | Table 4, sequential world generation
+778 objects across 150 worlds. Manual acceptance 83.3% implies 125/150 at 0.1-point rounding.
+Choi et al. | Tables 1 and 2, separate downstream study cited by EmbodiedGen V2 Table 5
+N=1: ID 94.3%, OOD 53.2%, gap 41.1 points
+N=3: ID 88.7%, OOD 61.3%, gap 27.4 points
+N=10: ID 87.0%, OOD 72.4%, gap 14.6 points
+N=25: ID 84.3%, OOD 77.6%, gap 6.7 points
+N=50: ID 80.5%, OOD 77.9%, gap 2.6 points
+Real pick and place, Imitation: 26/120 (21.7%)
+Real pick and place, RL on 100 scenes: 90/120 (75.0%)
+
+SceneSmith | Table 12, four tasks and 25 simulated scenes each
+Standard 16/100, degraded 12/100, tasks improved 3/4
+NVIDIA SimFoundry | Table 2, real success percentages
+Real before and after DROID fine-tuning 28% -> 46%, base fine-tuned 45%
+Real – held out before and after DROID fine-tuning 26% -> 26%, base fine-tuned 29%
+SceneAgent | Table 2, simulated demonstration count sweep
+20 demonstrations: sim 13/200, real 0/50
+40 demonstrations: sim 57/200, real 24/50
+100 demonstrations: sim 55/200, real 20/50
+200 demonstrations: sim 90/200, real 10/50
+400 demonstrations: sim 76/200, real 12/50
+2k demonstrations: sim 114/200, real 11/50
+4k demonstrations: sim 127/200, real 6/50
+Best in simulation and on hardware among those tested in both: 4k 40

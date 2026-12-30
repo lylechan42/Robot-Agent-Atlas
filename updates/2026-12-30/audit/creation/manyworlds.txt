@@ -1,0 +1,31 @@
+d54f6ec23c59209d7c03b1ab1fb3c5f4497bc97f8336a4e069f08a0e1efcd970 2612.43752v1.html
+0d25fa6ae217241fb49f5088f872b84fb65abc0fdfd10eb15e7881e1cbc06a65 pairs.parquet
+474aa70878316cd46ec9d578cffa51e938e7e7bf4371303d70b36bd6d2a4b301 sources.parquet
+Table 5 | RoboTwin success totals inferred from six settings of 600 trials
+  Source: 562/3600 = 15.6%
+  2D Aug: 1071/3600 = 29.8%
+  2D Aug+: 1185/3600 = 32.9%
+  2D Aug + Verified: 1363/3600 = 37.9%
+  Unverified: 1052/3600 = 29.2%
+  Verified (ours): 1380/3600 = 38.3%
+Table 6 | drawn, screened, shared: 625 625 400
+Table 9 | separate hardware comparison, 60 trials per condition
+  Source: clean 44/60, shifts [14, 11, 6], combined 31/180 = 17.2%
+  2D Aug: clean 46/60, shifts [27, 17, 10], combined 54/180 = 30.0%
+  Unverified: clean 43/60, shifts [23, 21, 20], combined 64/180 = 35.6%
+  Verified: clean 46/60, shifts [29, 27, 25], combined 81/180 = 45.0%
+  2D Aug + Verified: clean 47/60, shifts [30, 28, 26], combined 84/180 = 46.7%
+These totals cannot recover trial-level pairings or variation over training runs.
+Original source IDs 6414, stored source IDs 6413.
+Eight pairs redirected. Repeated source/request IDs 4.
+All pair IDs, video digest fields and source/edit text keys are unique.
+Variants per stored source: 1 to 27, median 14, mean 12.61.
+At least two variants: 6222/6413 sources.
+Pairs by origin: [('real', 60864), ('sim', 20030)]
+Pairs by action_kind: [('mixed', 7622), ('next_state', 24053), ('recorded', 49219)]
+14020620 frame references, 162.28 hours at output fps.
+48303 pairs have repeated indices. All maps are nondecreasing and in range.
+released: 80894 pairs, 6413 sources, 25 embodiment labels, 14 domains
+all checks: 63512 pairs, 5050 sources, 25 embodiment labels, 14 domains
+strict: 20990 pairs, 2111 sources, 12 embodiment labels, 7 domains
+Table S5: 14 domain rows and three totals matched.

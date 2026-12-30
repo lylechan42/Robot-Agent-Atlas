@@ -1,0 +1,59 @@
+Table 7 | episodes and clean/randomized image pairs
+dexterous grasping (20 objects) | head | 10,216 | 4,425,179 (70.286%)
+parallel-gripper manipulation (5 tasks) | overhead, 2 wrist | 3,615 | 1,852,485 (29.423%)
+humanoid loco-manipulation | head, wrist | 131 | 18,324 (0.291%)
+Total: 13,962 episodes, 6,295,988 pairs and 12,591,976 image slots
+The three ABC views count separately. Image slots do not identify unique states.
+Tables 8 and 11 | nominal sample slots if every update fills one global batch
+20k (selected) | 20,000 x 96 = 1,920,000
+24k (final) | 24,000 x 96 = 2,304,000
+No per-domain training weights or distinct-state counts inferred.
+
+Table 9 | successful simulation demonstrations for task-specific heads
+Dexterous hand: 6 tasks, 6,230 training, 1,545 validation
+Parallel gripper: 2 tasks, 3,500 training, 390 validation
+Figure 4 | main hardware evaluation per method: 125 + 25 + 2 x 24 = 198 rollouts. Separate ablation budgets.
+
+Table 1 | bottle in bin | compatible successes from rounded hardware rates | nominal sim | visual DR sim
+INVAR (ours, full) / clean | 20/24 | 0.94 | 0.54
+INVAR (ours, dex-only) / clean | 16/24 | 0.90 | 0.52
+DINOv3 / clean | 5/24 | 0.60 | 0.38
+DINOv3 (fine-tuned) / DR | 10/24 | 0.86 | 0.44
+DINOv3 / DR | 8/24 | 0.80 | 0.34
+CAIP / clean | 8/24 | 0.90 | 0.52
+CAIP / DR | 11/24 | 0.92 | 0.54
+All six shared methods agree with Table 13 across the three conditions.
+
+Table 3 | real dex / gripper, cross-checked against Table 18
+Invar (ours) | 0.84 / 0.83
+no humanoid | 0.71 / 0.67
+one embodiment each | 0.63 / 0.58
+50% of pairs | 0.71 / 0.67
+25% of pairs | 0.58 / 0.50
+Table 4 | real, nominal, randomized. Fixed-budget within-embodiment comparisons.
+20 objects | 0.63 | 0.96 | 0.54
+10 objects | 0.58 | 0.88 | 0.55
+5 objects | 0.54 | 0.84 | 0.52
+5 tasks | 0.58 | 0.96 | 0.44
+2 tasks | 0.50 | 0.94 | 0.44
+Table 5 | summary rates, real / nominal / randomized as published
+Invar (ours) | 0.84 | 0.95 | 0.61
+symmetric-DR | 0.42 | 0.94 | 0.43
+ConvNeXt-T, ours | 0.65 | 0.97 | 0.58
+ConvNeXt stock, unfroz.+DR | 0.38 | 0.73 | 0.39
+Invar (ours) enc., DR BC data | 0.79 | 0.85 | 0.61
+Table 6 | clean teacher minus independently randomized teacher, percentage points
+Grasp hammer: 0.90 -> 0.92 real, deltas [2, 2, 8]
+Grasp spray bottle: 0.68 -> 0.76 real, deltas [8, -4, 6]
+Put bottle in bin: 0.71 -> 0.83 real, deltas [12, 2, 2]
+Table 6 two-grasp means vs Table 3 dex full row (printed values):
+real: 0.84 vs 0.84
+nominal: 0.92 vs 0.96
+visual DR: 0.84 vs 0.67
+No episode-level matching assumed across these tables.
+
+Table 17 | patch match / content gap
+Invar (ours) | 0.898 | 0.272
+DINOv3 (frozen) | 0.763 | 0.181
+CAIP | 0.482 | 0.146
+Invar (ours) + masked-patch (iBOT) | 1.000 | 0.005

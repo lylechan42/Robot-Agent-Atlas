@@ -89,3 +89,35 @@ Raiden · Teleoperation	raiden-multitask-teleop	Raiden · Teleoperation	added	da
 Raiden · Hardware evaluations	raiden-multitask-eval-rollouts	Raiden · Hardware evaluations	added	data	https://huggingface.co/datasets/TRI-ML/raiden-multitask-eval-rollouts/blob/d1956db048b4a47777594766251b799007a3bb5f/README.md
 Raiden · Simulated evaluations	raiden-multitask-eval-rollouts-sim	Raiden · Simulated evaluations	added	data	https://huggingface.co/datasets/TRI-ML/raiden-multitask-eval-rollouts-sim/tree/8c2fa17d6ed2903089c535a5dbe22eb6e3f9ade4
 Raiden · Station assets	raiden-sim-assets	Raiden · Station assets	added	data	https://huggingface.co/datasets/TRI-ML/raiden-sim-assets/blob/e202f6b2118ac44083f1a1315aea6a5e0ca50adf/README.md
+Eric Li · Pantheon	pantheon-simulation-demos	Eric Li · Pantheon	added	paper	https://x.com/ericli_/status/2135032958772015216
+Steel	steel	Steel	added	paper	https://github.com/skild-ai/steel/blob/6386f2a0fb0006b2998a05e890b7140f75b079de/examples/scripts/render_audit/collect.py#L26-L115
+USD Content Agents	usd-content-agents	USD Content Agents	added	paper	https://github.com/NVIDIA-Omniverse/usd-content-agents/blob/0709377ed35fb066361a0d6735d21984b885fe36/agentic/packages/content_agent_workflows/content_agent_workflows/physics/tuning_contract.py#L134-L266
+Moonlake 3D Agent	moonlake-3d-agent	Moonlake 3D Agent	added	paper	https://moonlakeai.com/blog/evaluating-3d-agent#summary
+Moonlake · Policy scaling	moonlake-scaling	Moonlake · Policy scaling	added	paper	https://moonlakeai.com/blog/simulation-enabled-scaling-paradigm#sim-real-correlation
+LiteReality-Agent	2610.01863	LiteReality-Agent	added	paper	https://arxiv.org/abs/2610.01863v1
+CoDimRecon	2609.36024	CoDimRecon	added	paper	https://arxiv.org/abs/2609.36024v3
+TelePhysica	2611.18078	TelePhysica	added	paper	https://arxiv.org/abs/2611.18078v1
+World Before Pixels	2612.37228	World Before Pixels	added	paper	https://arxiv.org/abs/2612.37228v1
+SceneRig	2610.28585	SceneRig	added	paper	https://arxiv.org/abs/2610.28585v1
+Real2Gym	2609.37089	Real2Gym	added	paper	https://arxiv.org/abs/2609.37089v2
+EmbodiedGen V2	2607.07459	EmbodiedGen V2	added	paper	https://arxiv.org/abs/2607.07459v3
+Scaling VLA RL	2603.18532	Scaling VLA RL	added	paper	https://arxiv.org/abs/2603.18532v4
+SceneSmith	2602.09153	SceneSmith	added	paper	https://arxiv.org/abs/2602.09153v2
+SimFoundry · NVIDIA	2606.28276	SimFoundry · NVIDIA	added	paper	https://arxiv.org/abs/2606.28276v4
+SceneAgent	2610.34745	SceneAgent	added	paper	https://arxiv.org/abs/2610.34745v1
+Alloy	2611.16312	Alloy	added	paper	https://arxiv.org/abs/2611.16312v1
+CodeHOI	2611.31976	CodeHOI	added	paper	https://arxiv.org/abs/2611.31976v1
+Code2Worlds-2	2610.17651	Code2Worlds-2	added	paper	https://arxiv.org/abs/2610.17651v1
+GS-Agent	2607.21522	GS-Agent	added	paper	https://arxiv.org/abs/2607.21522v1
+UniLatent	2611.10061	UniLatent	added	paper	https://arxiv.org/abs/2611.10061v1
+PAIR-VLA	2605.13105	PAIR-VLA	added	paper	https://arxiv.org/abs/2605.13105v1
+ReShoot	2609.19661	ReShoot	added	paper	https://arxiv.org/abs/2609.19661v1
+Invariance Co-training	2512.05230	Invariance Co-training	added	paper	https://arxiv.org/abs/2512.05230v1
+SimDist	2603.15759	SimDist	added	paper	https://arxiv.org/abs/2603.15759v2
+CAIP	2606.17256	CAIP	added	paper	https://arxiv.org/abs/2606.17256v1
+ManyWorlds	2612.43752	ManyWorlds	added	paper	https://arxiv.org/abs/2612.43752v1
+AnyViewDex	2609.20107	AnyViewDex	added	paper	https://arxiv.org/abs/2609.20107v1
+Drift	2611.31588	Drift	added	paper	https://arxiv.org/abs/2611.31588v1
+Alloy · Liquid and cloth	alloy-cloth-liquid	Alloy · Liquid and cloth	added	code	https://github.com/argonrobotics-ai/alloy/blob/2dd548c9bcbac5b42f0783c1352ccef47faa096d/alloy/coupling/liquid_cloth_absorb.py#L48-L96
+INVAR · Matched views	invar-views	INVAR · Matched views	added	code	https://github.com/iclrinvar/invar/blob/de19072a2b18a4b288635dce8e7bdd6a62e48520/index.html
+ManyWorlds · 81K	manyworlds-81k	ManyWorlds · 81K	added	data	https://huggingface.co/datasets/Suchenl/ManyWorlds-81K/blob/61e0f0ffc0807be515873fb48286f9c6eb6cdcc1/README.md

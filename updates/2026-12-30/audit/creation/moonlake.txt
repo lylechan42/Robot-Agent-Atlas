@@ -1,0 +1,15 @@
+August | rank points over 22 metrics, normalized score and first places including ties
+  Moonlake: 43/66, 65.2, 14/22
+  Astra: 31/66, 47.0, 7/22
+  Lightwheel: 27/66, 40.9, 6/22
+  Palatial: 31/66, 47.0, 11/22
+  Excluded the SDF triangle row without four published values.
+  Palatial covers five of ten assets. These ranks are not functional pass rates.
+October | 15 rounded points, r=0.92513, MMRV=0.09373
+  bottles-in-the-bin n=4: sim picks 334 (74.9% real), real picks 100 (77.5% real), gap 2.6 pp
+  sort-from-tote n=7: sim picks e56 (65.9% real), real picks 332 (78.7% real), gap 12.8 pp
+  mug-flipping n=4: sim picks 200 (31.9% real), real picks 200 (31.9% real), gap 0.0 pp
+  Same top checkpoint on 1/3 tasks by displayed progress. No uncertainty test.
+  Numeric labels are demonstration counts. An e prefix denotes a sorting RL epoch.
+  Sorting on hardware, 50 demos to RL epoch 56: 26.9% to 65.9%, change 39.0 pp across the whole update.
+  Last shared simulation epoch 16: 48.5% with rejection fine-tuning, 22.3% without. The former includes 10k additional training steps.
