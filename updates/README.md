@@ -10,6 +10,7 @@ The [24 December evaluation audit](2026-12-24/audit/harness/README.md) explains 
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 30 Dec 2026 | [What can a simulator teach a robot-use agent?](2026-12-30/teacher.md) | [仿真能教会机器人智能体什么？](2026-12-30/teacher-zh.md) |
 | 29 Dec 2026 | [How much live time did rehearsal save on RoboDojo?](2026-12-29/rehearsal.md) | [先在自建场景里预演，能为 RoboDojo 的正式执行省多少时间？](2026-12-29/rehearsal-zh.md) |
 | 29 Dec 2026 | [What moved before Native-RUA’s first command?](2026-12-29/clock.md) | [Native-RUA 发出第一条指令前，传送带上的物体走了多远？](2026-12-29/clock-zh.md) |
 | 28 Dec 2026 | [Can a low score tell a robot what to practise?](2026-12-28/momainf.md) | [能力得分低，就知道该练什么了吗？](2026-12-28/momainf-zh.md) |

@@ -1,0 +1,4 @@
+﻿file	url	sha256
+final_exam_episodes.csv	https://raw.githubusercontent.com/xxtentionTT/fast-rua-sft-rl/e48e147abc7af567eab4ad7334ffc07ea37e6c68/results/final_exam_episodes.csv	0d22c54da92e7f6e1a54abc7a2aa219d76e103c8f3667103151bae5abdccb810
+refind_after_missed_grasp.csv	https://raw.githubusercontent.com/xxtentionTT/fast-rua-sft-rl/e48e147abc7af567eab4ad7334ffc07ea37e6c68/results/refind_after_missed_grasp.csv	5f1c74b73c99ca8b7d0eecbe6fe75729ac870f7d27df8947b585d21b9eba67ee
+rl_rounds_by_task.csv	https://raw.githubusercontent.com/xxtentionTT/fast-rua-sft-rl/e48e147abc7af567eab4ad7334ffc07ea37e6c68/results/rl_rounds_by_task.csv	90f4d193f670a68dd9d279c62180242fa8728f75d9a2b542f031ab39ecd031ea

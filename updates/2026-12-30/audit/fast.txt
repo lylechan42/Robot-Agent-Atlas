@@ -1,0 +1,6 @@
+RL practice True tasks 8 unique starts 64 attempts 128
+SFT 53 RL 51 gained 26 lost 28
+RL practice False tasks 32 unique starts 64 attempts 64
+SFT 39 RL 32 gained 4 lost 11
+sft next-turn queries and eligible events 52 344
+sft_rl next-turn queries and eligible events 131 237

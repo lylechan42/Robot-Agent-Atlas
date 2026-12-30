@@ -1,0 +1,17 @@
+﻿intake	id	node	action	type	source
+Sim-RUA	sim-rua	Sim-RUA	added	paper	https://henrymaoye.github.io/sim-rua/#results
+He Zhu · 4B RUA	zhu-rua-4b	He Zhu · 4B RUA	added	paper	https://zhuchichi56.github.io/blog/intro-to-rua-part-1/#case-shortcut
+GRID · Auto Engineering	grid-auto-engineering	GRID · Auto Engineering	added	paper	https://www.generalrobotics.company/post/introducing-auto-engineering-for-robotics
+AnyTask	2512.17853	AnyTask	added	paper	https://arxiv.org/abs/2512.17853v3
+ExpertGen	2603.15956	ExpertGen	added	paper	https://arxiv.org/abs/2603.15956v4
+SimScale	2611.41502	SimScale	added	paper	https://arxiv.org/abs/2611.41502v1
+Fast-RUA · 9B retraining	fast-rua-9b-exam	Fast-RUA · 9B retraining	added	paper	https://github.com/xxtentionTT/fast-rua-sft-rl/blob/e48e147abc7af567eab4ad7334ffc07ea37e6c68/README_EN.md#L123-L155
+Stable grasp curriculum	grasp-recovery-curriculum	Stable grasp curriculum	added	paper	https://github.com/Znic11/robot-use-agent/blob/48b5200d160b0f43fa5735c267921e8a2cc6cd72/RESULTS.md#L57-L67
+EVA-RUA	eva-rua	EVA-RUA	added	paper	https://raw.githubusercontent.com/eva-rua/eva-rua.github.io/0acdf28dfb3b119c123ead52ff6a4772779731bd/paper.pdf#page=14
+SynthDemo-RL	2609.21650	SynthDemo-RL	added	paper	https://arxiv.org/abs/2609.21650v1
+RoboLab	2604.09860	RoboLab	added	paper	https://arxiv.org/abs/2604.09860v4
+BAIR · Teacher gap	bair-teacher-gap	BAIR · Teacher gap	added	blog	https://bairblog.github.io/2026/12/06/agentic-data-curation/#the-gap-lies-in-the-data
+ZAP · Training	zap-training-blog	ZAP · Training	added	blog	https://zero-real.github.io/#training
+RAI · Simulation data	rai-simulation-data	RAI · Simulation data	added	blog	https://rai-inst.com/resources/blog/scaling-simulation-data-generation/
+Fast-RUA · Transfer	fast-rua-blog	Fast-RUA · Transfer	added	blog	https://roboterax.github.io/Fast-RUA/#robolab
+PEAR · Transfer	pear-training-blog	PEAR · Transfer	added	blog	https://mit-han-lab.github.io/pear-blog/#tab-A4

@@ -1,5 +1,44 @@
 [
   {
+    "path": "2026-12-30/teacher",
+    "node": "sim-rua",
+    "section": "Sim-RUA · SDG",
+    "en": [
+      "What can a simulator teach a robot-use agent?",
+      "Separate practice on generated tasks, feedback after each turn and reuse of successful attempts."
+    ],
+    "zh": [
+      "仿真能教会机器人智能体什么？",
+      "分别看自动出题、逐轮反馈和成功轨迹复用的证据。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        52.7,
+        69.7
+      ],
+      "en": {
+        "title": "RoboLab-120 · 27B success rate",
+        "caption": "Each evaluation covered two starts per task. Fast-RUA ran twice and Sim-RUA four times. Both used the same tools, prompts and decoding.",
+        "lead": "The gain was 17 points across all tasks and about 13 after excluding the three largest category gains.",
+        "labels": [
+          "Fast-RUA",
+          "Sim-RUA"
+        ]
+      },
+      "zh": {
+        "title": "RoboLab-120 · 27B 任务成功率",
+        "caption": "每遍评测每项两个起点。Fast-RUA 复测两遍，Sim-RUA 四遍。工具、提示和解码相同。",
+        "lead": "全部任务提高 17 个百分点。去掉涨幅最大的三类物体，仍提高约 13 个点。",
+        "labels": [
+          "Fast-RUA",
+          "Sim-RUA"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-29/rehearsal",
     "node": "rua-rsi",
     "section": "RUA-RSI · ORA",

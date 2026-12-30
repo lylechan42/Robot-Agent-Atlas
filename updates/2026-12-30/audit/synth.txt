@@ -1,0 +1,15 @@
+Position 29
+Ctrl PPO rescues 2 of 15 losses 1 of 14 nonzero 15 at least five 14
+Ours (SFT) rescues 15 of 15 losses 0 of 14 nonzero 29 at least five 26
+Ours (+RL) rescues 15 of 15 losses 0 of 14 nonzero 29 at least five 29
+Ctrl PPO losses [(('Position', 'Object', 3), 1)]
+Task 28
+Ctrl PPO rescues 8 of 12 losses 2 of 16 nonzero 22 at least five 21
+Ours (SFT) rescues 12 of 12 losses 0 of 16 nonzero 28 at least five 27
+Ours (+RL) rescues 12 of 12 losses 0 of 16 nonzero 28 at least five 28
+Ctrl PPO losses [(('Task', 'Object', 7), 6), (('Task', 'Goal', 1), 10)]
+All 57
+Ctrl PPO rescues 10 of 27 losses 3 of 30 nonzero 37 at least five 35
+Ours (SFT) rescues 27 of 27 losses 0 of 30 nonzero 57 at least five 53
+Ours (+RL) rescues 27 of 27 losses 0 of 30 nonzero 57 at least five 57
+Ctrl PPO losses [(('Position', 'Object', 3), 1), (('Task', 'Object', 7), 6), (('Task', 'Goal', 1), 10)]

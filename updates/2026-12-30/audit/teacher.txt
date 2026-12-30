@@ -1,0 +1,27 @@
+Category | tasks | Fast-RUA, Sim-RUA (%) from SVG | change (points)
+Bowls, plates, measuring cups | 9 | 58.3 88.9 +30.6
+Blocks, cubes, toys | 16 | 68.8 86.7 +17.9
+Cans, bottles | 16 | 64.1 85.2 +21.1
+Fruit, vegetables, bagels | 30 | 75.8 82.5 +6.7
+Electronics, glasses | 7 | 57.1 67.9 +10.8
+Spoons, spatulas, pens | 9 | 41.7 56.9 +15.2
+Boxes, cartons | 10 | 47.5 56.2 +8.7
+Mugs | 10 | 10.0 38.8 +28.8
+Tools | 9 | 2.8 33.3 +30.5
+Jugs, pitchers, pots | 4 | 6.2 25.0 +18.8
+All 120 tasks 52.71 69.69 change +16.98 points
+Implied totals from rounded coordinates, NOT released episode records 253 / 480 and 669 / 960
+Three largest displayed improvements ['Bowls, plates, measuring cups', 'Tools', 'Mugs']
+Remaining categories, post hoc 92 tasks 61.69 74.73 change +13.04 points
+Fraction of the net gain in the three largest categories 0.411
+Episode positive turns []
+Per-turn positive turns [1, 3, 6, 10]
+Progress [3, 6, 10] positive after [3, 6, 10]
+Miss [2, 4, 5, 20] positive after []
+Spatial, Object, Goal, LIBERO-10 implied counts none (control) [464, 500, 424, 0]
+Spatial, Object, Goal, LIBERO-10 implied counts lan (paraphrased instruction) [439, 500, 386, 0]
+Spatial, Object, Goal, LIBERO-10 implied counts object (appearance change) [426, 430, 253, 0]
+Spatial, Object, Goal, LIBERO-10 implied counts task (new goal in same scene) [341, 25, 85, 0]
+Spatial, Object, Goal, LIBERO-10 implied counts swap (object positions swapped) [6, 136, 8, 0]
+CaPtain, physical and strict successes per 240 CaPtain-4B (round 128) 174 (72.5) 159 (66.2) – –
+CaPtain, physical and strict successes per 240 w/o critic credit 157 (65.4) 142 (59.2) −7.1 −7.1
