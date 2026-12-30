@@ -1,0 +1,4 @@
+file	url	sha256
+labels.jsonl	https://raw.githubusercontent.com/dongdongbh/selection-regret/c237530f4021dbe6cf63d8a44da1877110c20674/runs/armnet-2026-11/index/labels.jsonl	e0f5b722fa500f9763582e8bc0ac3acff68bcadad3e0c7584f95768c643e303f
+durations.json	https://raw.githubusercontent.com/dongdongbh/selection-regret/c237530f4021dbe6cf63d8a44da1877110c20674/runs/armnet-2026-11/durations/durations.json	83ea5fa310df63e3a4dd71e4524393be8f82b29a19ba903282a1fd6174aa3805
+scores-armnet.tar.xz	https://raw.githubusercontent.com/dongdongbh/selection-regret/c237530f4021dbe6cf63d8a44da1877110c20674/data/scores-armnet.tar.xz	34a9c9b226a760dd20ce7e44cf93e955f0612e5987b227a39a78276862d89800

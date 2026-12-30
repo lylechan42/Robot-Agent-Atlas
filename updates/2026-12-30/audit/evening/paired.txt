@@ -1,0 +1,27 @@
+ActAhead raw [(('goal', 'A'), 50), (('goal', 'C'), 50), (('goal', 'D'), 50), (('none', 'A'), 52), (('none', 'C'), 52), (('none', 'D'), 52), (('switch', 'A'), 38), (('switch', 'D'), 40), (('target', 'A'), 52), (('target', 'C'), 52), (('target', 'D'), 52)]
+C none pairs 52 both 47 gain 0 loss 1 relative duration on joint wins (%) -7.76
+C target pairs 51 both 45 gain 1 loss 1 relative duration on joint wins (%) -6.31
+C goal pairs 46 both 44 gain 1 loss 0 relative duration on joint wins (%) -1.19
+C pooled 149 both 136 gain 2 loss 2
+D none pairs 52 both 46 gain 0 loss 2 relative duration on joint wins (%) -25.73
+D target pairs 51 both 45 gain 0 loss 1 relative duration on joint wins (%) -18.71
+D goal pairs 45 both 44 gain 0 loss 0 relative duration on joint wins (%) -20.59
+D switch pairs 38 both 17 gain 6 loss 3 relative duration on joint wins (%) -17.17
+D pooled 186 both 152 gain 6 loss 6
+E5prit 1 mean of rounded group rates 94.375 92.83500000000001 offline better/ties/worse 7 10 17
+E5prit 2 mean of rounded group rates 96.98 92.83500000000001 offline better/ties/worse 3 11 20
+fold clothes online/offline (90.0, 92.0) to (100.0, 92.0)
+make toast online/offline (90.0, 82.0) to (100.0, 82.0)
+pack objects into box online/offline (40.0, 66.0) to (60.0, 66.0)
+fill egg holder online/offline (60.0, 84.1) to (50.0, 84.1)
+organize table online/offline (90.0, 60.0) to (100.0, 60.0)
+insert key online/offline (70.0, 98.0) to (100.0, 98.0)
+play xylophone online/offline (90.0, 100.0) to (80.0, 100.0)
+pour balls into vase online/offline (90.0, 98.0) to (100.0, 98.0)
+cover blocks online/offline (80.0, 100.0) to (100.0, 100.0)
+DRUA robocasa 15 31 [('atomic_unseen', 20, 36.0), ('composite_unseen', 16, 1.2)]
+DRUA robocasa 17 31 [('atomic_unseen', 20, 38.0), ('composite_unseen', 16, 1.2)]
+DRUA robodojo 2 12 [('unseen_tasks', 15, 1.2)]
+DRUA robodojo 3 20 [('unseen_tasks', 15, 1.3)]
+DRUA ruabench 1 4 [('unseen_tasks', 12, 2.7)]
+DRUA ruabench 7 19 [('unseen_tasks', 12, 2.5)]

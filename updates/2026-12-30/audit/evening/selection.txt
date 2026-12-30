@@ -1,0 +1,16 @@
+act 69 / 360 19.2%
+diffusion 96 / 360 26.7%
+grootn1.7 106 / 360 29.4%
+molmoact2 68 / 360 18.9%
+pi0 126 / 359 35.1%
+pi0.5 171 / 359 47.6%
+smolvla 54 / 360 15.0%
+cosmos_reason2_8b 2517 pi0.5 regret 0.0 pp AUROC 0.652
+internvl3_8b 2518 pi0.5 regret 0.0 pp AUROC 0.615
+llmv_qwen35_9b 2476 pi0.5 regret 0.0 pp AUROC 0.823
+qwen25vl_72b 2518 pi0.5 regret 0.0 pp AUROC 0.573
+qwen25vl_7b 2518 smolvla regret 32.6 pp AUROC 0.453
+roboreward_4b 2518 pi0 regret 12.5 pp AUROC 0.667
+roboreward_8b 2518 pi0.5 regret 0.0 pp AUROC 0.627
+shorter 2518 grootn1.7 regret 18.2 pp AUROC 0.879
+siglip2_b16 2518 diffusion regret 21.0 pp AUROC 0.522

@@ -15,3 +15,31 @@ ZAP · Training	zap-training-blog	ZAP · Training	added	blog	https://zero-real.g
 RAI · Simulation data	rai-simulation-data	RAI · Simulation data	added	blog	https://rai-inst.com/resources/blog/scaling-simulation-data-generation/
 Fast-RUA · Transfer	fast-rua-blog	Fast-RUA · Transfer	added	blog	https://roboterax.github.io/Fast-RUA/#robolab
 PEAR · Transfer	pear-training-blog	PEAR · Transfer	added	blog	https://mit-han-lab.github.io/pear-blog/#tab-A4
+ActAhead	actahead	ActAhead	added	paper	https://github.com/thr-0731/ActAhead/blob/8b5783a12b24916b216dd25cbe09f8dc816eec6c/experiments/actahead_formal.csv
+Galbot-RUA	galbot-rua	Galbot-RUA	added	paper	https://github.com/linhxkkkk/galbot-rua-blog/blob/70a6f3153a6e26dc1be1cd8391f9d230b88deb1a/index.html#L451-L480
+LiveRUA · Drift tracking	liverua-drift-a100	LiveRUA · Drift tracking	added	paper	https://github.com/latentstride/live-rua/blob/f66d568ed983f44575db07174fc08ac0aff962f5/docs/results/comparison.csv
+RoboX	2612.46910	RoboX	added	paper	https://arxiv.org/abs/2612.46910v1
+WoRV-0	2612.47164	WoRV-0	added	paper	https://arxiv.org/abs/2612.47164v1
+Failure-Driven Flywheel	2612.46009	Failure-Driven Flywheel	added	paper	https://arxiv.org/abs/2612.46009v1
+Sim2SimBench	2612.45572	Sim2SimBench	added	paper	https://arxiv.org/abs/2612.45572v1
+Selection Regret	2612.47170	Selection Regret	added	paper	https://arxiv.org/abs/2612.47170v1
+SO-101 twin audit	2612.45470	SO-101 twin audit	added	paper	https://arxiv.org/abs/2612.45470v1
+Gripper cut audit	2612.46019	Gripper cut audit	added	paper	https://arxiv.org/abs/2612.46019v1
+BAAI REAL	2612.46224	BAAI REAL	added	paper	https://arxiv.org/abs/2612.46224v1
+DuoRUA	2612.46803	DuoRUA	added	paper	https://arxiv.org/abs/2612.46803v1
+Robota-PD	robota-pd	Robota-PD	revised	paper	https://arxiv.org/abs/2612.46308v1
+Instant-RUA	instant-rua	Instant-RUA	revised	paper	https://arxiv.org/abs/2612.46283v1
+DM1-Flash · RoboLab audit	dm1-robolab-verdict	DM1-Flash · RoboLab audit	added	paper	https://huggingface.co/datasets/TalentBoy/robolab-results-dm1-flash/blob/bb1251898fe92bdfdca871ad39844dd34c7ee7aa/robolab-results-dm1-flash.zip
+RoboWild · Prompt audit	robowild-prompts	RoboWild · Prompt audit	added	paper	https://huggingface.co/datasets/cuikq/robowild-rua-trajectories/blob/664c0dda6dd9382d6df939263b967395f7ac61d7/scoreboard.csv
+SchemaRUA	2612.45878	SchemaRUA	added	paper	https://arxiv.org/abs/2612.45878v1
+CGPL	2612.46251	CGPL	added	paper	https://arxiv.org/abs/2612.46251v1
+LAW	2612.45610	LAW	added	paper	https://arxiv.org/abs/2612.45610v1
+DriveSys²	2612.46665	DriveSys²	added	paper	https://arxiv.org/abs/2612.46665v1
+ChunkResume	2612.46317	ChunkResume	added	paper	https://arxiv.org/abs/2612.46317v1
+RoSTA-0.1	2612.46256	RoSTA-0.1	added	paper	https://arxiv.org/abs/2612.46256v1
+RS2R · Human2Sim	human2sim-persim	RS2R · Human2Sim	revised	paper	https://arxiv.org/abs/2612.46234v1
+E5prit	2612.43366	E5prit	revised	paper	https://arxiv.org/abs/2612.43366v2
+PreAct	2612.34891	PreAct	revised	paper	https://arxiv.org/abs/2612.34891v2
+DRUA	drua	DRUA	revised	paper	https://github.com/SMU-DIGA/drua/blob/be386ae40e63604f91751b78c96177199fe6acf2/data.json
+Robo-Pi · Time to completion	robo-pi-time	Robo-Pi · Time to completion	added	blog	https://henryliu0405.github.io/robo-pi/blog/#supplement
+PRIORA · BEHAVIOR-1K audit	priora-behavior-301	PRIORA · BEHAVIOR-1K audit	added	data	https://github.com/EchO-NN/PRIORA/blob/c368d9f85284b27631c21dc57ea2b28184819509/website/behavior/assisted-301.csv

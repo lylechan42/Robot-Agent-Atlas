@@ -1,0 +1,13 @@
+15c4ec4d3f567bb55fab07f0ea1a00f8637b5f7f5731db9a4a3b97fe41829f64
+deepseek-flash 6 Counter({('False', 'False'): 6})
+elapsed_min 296.94 186.69
+robot_events 347.0 448.0
+plan_motion_calls 127.0 98.0
+solve_ik_calls 61.0 102.0
+shorter prompt batches Counter({'claude-dpsk-flash-clean-6': 6})
+gpt-6.3-astra 12 Counter({('False', 'False'): 8, ('True', 'True'): 2, ('True', 'False'): 2})
+elapsed_min 289.42 178.58
+robot_events 1203.0 553.0
+plan_motion_calls 41.0 0.0
+solve_ik_calls 7.0 0.0
+shorter prompt batches Counter({'codex-63astra-clean-12': 8, 'codex-63astra-bareA-nobudget-4': 2, 'codex-63astra-bareA-rtsem-2': 2})

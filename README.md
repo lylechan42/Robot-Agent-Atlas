@@ -6,11 +6,13 @@
 
 Follow a robot learning result from a point on the map to its experimental setup, its closest comparisons and the evidence that might change its rating. Each paper has a short review in English and Chinese.
 
-**30 December 2026** · 923 papers and research reports · 289 related resources · 2,801 citations within the collection · 1,581 reassessments
+**30 December 2026** · 943 papers and research reports · 291 related resources · 2,922 citations within the collection · 1,624 reassessments
 
 ## Explore the Atlas
 
 [Read the 80 selections by question](updates/2026-12-28/shortlist.md) · [按问题看精选与逐项理由](updates/2026-12-28/shortlist-zh.md) · [Explore all 245 comparisons](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=shortlist-review&rn-priority=all)
+
+See [how to judge simulation choices](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-30%2Fselection), [when runtime gains survive on shared successes](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-30%2Fruntime) and [the evening evidence audit](updates/2026-12-30/audit/evening/README.md).
 
 Read [what a simulator can teach a robot-use agent](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-30%2Fteacher), explore [the 30 December collection](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=2026-12-30&rn-priority=all) or inspect the [source audit and three recounts](updates/2026-12-30/audit/README.md).
 
@@ -26,10 +28,10 @@ See the [26 December update](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-
 
 Browse [Evaluation for Agent-callable Policies](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=callable&rn-priority=all) or read [the Versal and VersalScope comparison](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-25%2Fcallable). Explore [automated simulation checks](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=verification&rn-priority=all), [Cardea](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-25%2Fcardea) or the earlier [25 December search results](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=expansion&rn-priority=all). Try [Litchi in the reader](https://lylechan42.github.io/Robot-Agent-Atlas/?section=library&paper=2612.38163) or [the field note on what to simulate](https://lylechan42.github.io/Robot-Agent-Atlas/?section=journal&note=2026-12-24%2Frehearsal). Explore the [Real-time Agent Runtime & Evaluation collection](https://lylechan42.github.io/Robot-Agent-Atlas/?rn-scope=realtime) across grades. The [desktop map](docs/atlas.png) groups papers into eight research communities. The [reading list](data/reading.md) is also available as plain Markdown.
 
-For offline use, extract the ZIP and open `research-graph.html` in a browser. Each page contains the map, the paper library and thirty [field notes](updates/README.md). Keep `research-graph-zh.html` beside it to switch languages without losing the current selection or filters. Keep the repository folders to open local audit files. External sources need an internet connection.
+For offline use, extract the ZIP and open `research-graph.html` in a browser. Each page contains the map, the paper library and thirty-two [field notes](updates/README.md). Keep `research-graph-zh.html` beside it to switch languages without losing the current selection or filters. Keep the repository folders to open local audit files. External sources need an internet connection.
 
-- **Map** opens with 80 studies in the **S + A** view. Choose **Full library** for all 1,212 entries, including code and datasets. Rings mark S papers. Select a node to explore its references or open the paper in **Library**. **Original layout** restores the saved graph coordinates.
-- **Library** lists 923 papers and reports. Switch between **Overview**, **Evidence** and **Related** to compare results, inspect limitations and follow changes in priority. On a phone, use **All papers** to open the list.
+- **Map** opens with 80 studies in the **S + A** view. Choose **Full library** for all 1,234 entries, including code and datasets. Rings mark S papers. Select a node to explore its references or open the paper in **Library**. **Original layout** restores the saved graph coordinates.
+- **Library** lists 943 papers and reports. Switch between **Overview**, **Evidence** and **Related** to compare results, inspect limitations and follow changes in priority. On a phone, use **All papers** to open the list.
 - **Journal** connects each field note to its sources and its place on the map. Select a title in the date index or search for a project.
 
 Press `/` to search the current view. When the map has keyboard focus, use the arrow keys to move between nodes and Enter to open one. The browser address records your selection. Existing links such as `?node=2612.12589` still open the named node.
@@ -38,6 +40,8 @@ Press `/` to search the current view. When the map has keyboard focus, use the a
 
 | If you want to know… | Start here | What to compare |
 | --- | --- | --- |
+| Can simulation pick the best policy? | [RS2R and Selection Regret](updates/2026-12-30/selection.md) | Compare agreement over the full archive with the cost of choosing among finalists. |
+| When does the robot finish sooner? | [Robo-Pi, ActAhead and Galbot-RUA](updates/2026-12-30/runtime.md) | Count gains and losses before comparing time on joint successes. |
 | What carries over to unseen tasks? | [Sim-RUA and related training reports](updates/2026-12-30/teacher.md) | Separate generated tasks, turn feedback and reuse of successes. |
 | Does rehearsal save robot time or total time? | [RUA-RSI and ORA](updates/2026-12-29/rehearsal.md) | Compare 420 paired layouts and separate preparation, execution and step limits. |
 | Which tasks change when physics advances during inference? | [Native-RUA on RoboDojo](updates/2026-12-29/clock.md) | Match 250 starts and separate waiting time from action steps. |
@@ -75,8 +79,8 @@ S and A share a budget of 80 studies. A challenger is compared with an existing 
 | --- | --- | ---: |
 | S | The result could change a research direction. | 19 |
 | A | Read this first for a specific question or a decisive counterexample. | 61 |
-| B | The work answers a narrower technical question. | 681 |
-| C | The work provides background or a related example. | 162 |
+| B | The work answers a narrower technical question. | 702 |
+| C | The work provides background or a related example. | 161 |
 
 Depth ranges from **L0** (discovered) and **L1** (abstract or project overview) through **L2** (paper and experimental conditions), **L3** (implementation or data checked) and **L4** (independent verification of a specific claim).
 

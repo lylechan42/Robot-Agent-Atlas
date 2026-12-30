@@ -1,0 +1,6 @@
+LAW Table 9, +y shift of the agent camera only, 400 trials
+ANN clean 367 shifted 81 kept 78 lost 289 gained 3
+SNN clean 374 shifted 312 kept 301 lost 73 gained 11
+DriveSys2 Table 11, 220 routes. Native SimLingo successes 150
+6.2 solved 174 kept 137 lost 13 gained 37
+6.3 solved 202 kept 147 lost 3 gained 55

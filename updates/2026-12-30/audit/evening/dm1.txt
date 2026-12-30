@@ -1,0 +1,14 @@
+all 1200 735 0.693981
+simple 640 392 0.649219
+moderate 390 266 0.772222
+complex 170 77 0.683004
+success, full score, count
+False False 427
+False True 38
+True False 47
+True True 688
+zero score with success 28
+mismatches by task, success False
+[('FruitsOnPlateTask', 1), ('GrabABagelTask', 10), ('GreenSpoonsInPotTask', 2), ('PickDrillTask', 8), ('PutMugsOnShelfTask', 2), ('PutTwoMugsOnShelfTask', 2), ('RedItemsInBinTask', 1), ('ReorientWhiteMugsTask', 2), ('TakeMugsOffOfShelfTask', 2), ('ToolsPickingAllHammersTask', 1), ('ToolsPickingHammerTask', 6), ('WhiteMugsInBinTask', 1)]
+mismatches by task, success True
+[('ButterAboveRaisinTask', 10), ('CookingClearPlateTask', 10), ('CubesAndBlocksInBinTask', 2), ('MouseOnKeyboardTask', 1), ('MustardAboveRaisinTask', 9), ('OneBottleOnShelfTask', 6), ('PutBowlOnShelfTopTask', 2), ('StackWhiteMugsTask', 7)]

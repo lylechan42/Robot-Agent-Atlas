@@ -1,5 +1,83 @@
 [
   {
+    "path": "2026-12-30/runtime",
+    "node": "actahead",
+    "section": "Robo-Pi · ActAhead",
+    "en": [
+      "Which robot tasks actually finished sooner?",
+      "Count gained and lost tasks, then compare completion time on shared wins."
+    ],
+    "zh": [
+      "机器人到底有没有更快完成任务？",
+      "先数新增和丢失的成功，再看共同做成的任务省了多少时间。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 20,
+      "values": [
+        17,
+        1.7
+      ],
+      "en": {
+        "title": "Robo-Pi · Reduction in time",
+        "caption": "GPT-6.1 Sol at medium effort. Both harnesses solved 26 of 79 tasks, with 17 in common.",
+        "lead": "The choice of trials changes the estimate of time saved.",
+        "labels": [
+          "All trials",
+          "Shared wins"
+        ]
+      },
+      "zh": {
+        "title": "Robo-Pi · 平均耗时降幅",
+        "caption": "GPT-6.1 Sol 使用中等推理强度。两种框架在 79 项里各成功 26 项，共同做成 17 项。",
+        "lead": "选哪些试验来比较，直接影响对提速的判断。",
+        "labels": [
+          "全部试验",
+          "共同成功"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-30/selection",
+    "node": "human2sim-persim",
+    "section": "RS2R · Selection Regret",
+    "en": [
+      "Can a better simulator pick the right policy?",
+      "Compare a better fit on past trials with choosing a policy for the robot."
+    ],
+    "zh": [
+      "仿真更准，就能选对上线策略吗？",
+      "在标定用过的历史记录上更准，能否选对要上线的策略？"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        29.4,
+        47.6
+      ],
+      "en": {
+        "title": "ArmnetBench · Observed success",
+        "caption": "A duration rule chose GR00T N1.7 with 106/360 successes. The reference winner, π0.5, finished 171/359. Starts were sampled separately.",
+        "lead": "The cost of that choice was 18.2 percentage points.",
+        "labels": [
+          "Duration pick",
+          "Best observed"
+        ]
+      },
+      "zh": {
+        "title": "ArmnetBench · 现场成功率",
+        "caption": "按时长选出 GR00T N1.7，成功 106/360。现场最优的 π0.5 成功 171/359。两者独立采样起点。",
+        "lead": "这次选择损失了 18.2 个百分点。",
+        "labels": [
+          "按时长选",
+          "实测最优"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-30/teacher",
     "node": "sim-rua",
     "section": "Sim-RUA · SDG",

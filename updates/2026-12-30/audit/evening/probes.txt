@@ -1,0 +1,8 @@
+Both, left only, right only, neither 62 86 213 139
+Left misses and left misses reaching 0.9 352 273
+stack trimmed n 5 close, release, success 3 1 0
+stack re-exported n 5 close, release, success 4 4 4
+stack same-position successes [(('0', '0'), 1), (('0', '1'), 4)]
+pour trimmed n 5 close, release, success 0 0 0
+pour re-exported n 10 close, release, success 5 0 0
+pour same-position successes [(('0', '0'), 5)]
