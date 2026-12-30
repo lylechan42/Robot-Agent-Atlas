@@ -1,0 +1,5 @@
+π0.5\pi_{0.5} 125 of 300
+Pixel Code Policy (Ours) 254 of 300
+RoboTwin official co-trained comparator and selected programs 3533 3912 of 5000
+better/tied/worse on tasks 28 4 18
+largest positive and negative margins (64, 'Place Cans Plasticbox') (-38, 'Place Dual Shoes')

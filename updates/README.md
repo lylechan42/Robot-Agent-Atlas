@@ -10,6 +10,7 @@ The [24 December evaluation audit](2026-12-24/audit/harness/README.md) explains 
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 30 Dec 2026 | [When has a robot policy earned an update?](2026-12-30/manicycle.md) | [修过的机器人策略，什么时候值得换上去？](2026-12-30/manicycle-zh.md) |
 | 30 Dec 2026 | [Which robot tasks actually finished sooner?](2026-12-30/runtime.md) | [机器人到底有没有更快完成任务？](2026-12-30/runtime-zh.md) |
 | 30 Dec 2026 | [Can a better simulator pick the right policy?](2026-12-30/selection.md) | [仿真更准，就能选对上线策略吗？](2026-12-30/selection-zh.md) |
 | 30 Dec 2026 | [What can a simulator teach a robot-use agent?](2026-12-30/teacher.md) | [仿真能教会机器人智能体什么？](2026-12-30/teacher-zh.md) |

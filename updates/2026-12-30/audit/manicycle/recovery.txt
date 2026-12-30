@@ -1,0 +1,16 @@
+Single disturbance ACT 22 of 120
+Single disturbance Rewind 92 of 120
+Single disturbance FAIL-Detect 81 of 120
+Single disturbance TIDE+Sig 25 of 120
+Single disturbance FM 24 of 120
+Single disturbance FM+Rewind 86 of 120
+TILDE, relative timing sAD−50 106/136 (77.9) 75.8
+TILDE, relative timing sAD−20 74/136 (54.4) 79.0
+TILDE, relative timing sAD 75/136 (55.1) 80.8
+TILDE, relative timing sAD+20 69/136 (50.7) 79.2
+TILDE, relative timing sAD+50 58/135 (43.0) 76.2
+RoboCoEvo BEHAVIOR-1K gain in restored subtask recovery, points 51
+RoboCoEvo RoboTwin gain in restored subtask recovery, points 50
+RoboCoEvo RoboCasa gain in restored subtask recovery, points 24
+SimDAgger `stack_blocks_two` (round 1) saved per failure (%) 60.7 saved per attempt (%) 43.3
+SimDAgger `stack_blocks_two` (round 2) saved per failure (%) 70.4 saved per attempt (%) 25.3

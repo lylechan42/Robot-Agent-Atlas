@@ -1,0 +1,11 @@
+Repeatable action error False unfamiliar pose False route dagger
+Repeatable action error True unfamiliar pose False route wsp
+Repeatable action error True unfamiliar pose True route both
+complete pairs 2 repaired 1 lost 1 selected parent
+regression missing pairs 1 repaired 1 lost 0 selected edit
+Unverified reset retained in pair count 2
+Assisted completion recorded separately 1 net 0
+Linear replay passed True head change in mm 15
+Jaw gap in mm 20 normalized command before and after -1.0 -1.0
+Jaw gap in mm 55 normalized command before and after 0.5 -1.0
+Geometry screen with endpoints only True with midpoint False

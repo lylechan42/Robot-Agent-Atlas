@@ -43,3 +43,25 @@ PreAct	2612.34891	PreAct	revised	paper	https://arxiv.org/abs/2612.34891v2
 DRUA	drua	DRUA	revised	paper	https://github.com/SMU-DIGA/drua/blob/be386ae40e63604f91751b78c96177199fe6acf2/data.json
 Robo-Pi · Time to completion	robo-pi-time	Robo-Pi · Time to completion	added	blog	https://henryliu0405.github.io/robo-pi/blog/#supplement
 PRIORA · BEHAVIOR-1K audit	priora-behavior-301	PRIORA · BEHAVIOR-1K audit	added	data	https://github.com/EchO-NN/PRIORA/blob/c368d9f85284b27631c21dc57ea2b28184819509/website/behavior/assisted-301.csv
+ManiCycle	2612.30834	ManiCycle	revised	paper	https://arxiv.org/abs/2612.30834v1
+Twin-DAgger	2612.33920	Twin-DAgger	added	paper	https://arxiv.org/abs/2612.33920v1
+REVERSAL-BENCH	2609.17745	REVERSAL-BENCH	added	paper	https://arxiv.org/abs/2609.17745v1
+Reshaping Action Flow	2612.19798	Reshaping Action Flow	added	paper	https://arxiv.org/abs/2612.19798v1
+Mixture of Policies · BEHAVIOR	2612.00939	Mixture of Policies · BEHAVIOR	added	paper	https://arxiv.org/abs/2612.00939v1
+OopsieRecover	2611.08462	OopsieRecover	added	paper	https://arxiv.org/abs/2611.08462v1
+LetThereBeSims	let-there-be-sims	LetThereBeSims	added	paper	https://github.com/zglyn/Let-There-Be-Sims/blob/1a8e9dfde2facb21c7eccc758beef0d3a86f30a3/src/server/pipelineOrchestrator.ts#L945-L959
+WeightSmith	2611.11894	WeightSmith	added	paper	https://arxiv.org/abs/2611.11894v1
+Targeted RFM repair	2611.31715	Targeted RFM repair	added	paper	https://arxiv.org/abs/2611.31715v2
+DriveSurgeon	2612.16385	DriveSurgeon	added	paper	https://arxiv.org/abs/2612.16385v1
+Lexical weight repair	2611.09376	Lexical weight repair	added	paper	https://arxiv.org/abs/2611.09376v1
+V2W	2612.46069	V2W	added	paper	https://arxiv.org/abs/2612.46069v1
+Astra Weight Edit	astra-weight-edit	Astra Weight Edit	added	paper	https://lingxiao-guo.github.io/blog/astra-weight-edit/#vla-all
+RoboCoEvo	2611.19081	RoboCoEvo	added	paper	https://arxiv.org/abs/2611.19081v1
+TILDE · AutoDAgger	2610.25376	TILDE · AutoDAgger	added	paper	https://arxiv.org/abs/2610.25376v2
+SimDAgger	simdagger	SimDAgger	added	paper	https://github.com/ClubbedBHS/SimDAgger/blob/55bbb5c0a8d2aac4d5dbe340a0a2400fc5e9d58e/README.md#L116-L148
+Rewind-IL	2604.16683	Rewind-IL	added	paper	https://arxiv.org/abs/2604.16683v2
+Skill-Space Shooting	2609.38178	Skill-Space Shooting	added	paper	https://arxiv.org/abs/2609.38178v1
+Pixel Code Policy	2611.40331	Pixel Code Policy	added	paper	https://arxiv.org/abs/2611.40331v1
+RoboBuilder · Hardware loop	2611.23855	RoboBuilder · Hardware loop	added	paper	https://arxiv.org/abs/2611.23855v1
+ManiCycle · Sandbox checks	manicycle-reference	ManiCycle · Sandbox checks	added	code	https://github.com/ManiCycle/manicycle/blob/bd2883fabaedbfe1494b80d0cd221204861a1335/manicycle/eval/protocol.py#L72-L146
+Skills and curriculum · Selection code	graph-asl-selection	Skills and curriculum · Selection code	added	code	https://github.com/graph-robots/agentic-self-learning/blob/6987542273c3f2e6e360e5ff7e36ed67460860a2/asl/loop.py#L265-L290

@@ -1,0 +1,26 @@
+R1 240 / 372 64.52%
+Rand 276 / 372 74.19%
+R2 296 / 372 79.57%
+R3 315 / 372 84.68%
+task starts R1 Rand R2 R3
+L09 20 15 18 20 20
+L13 20 6 11 12 14
+L19 24 7 9 10 15
+L21 20 12 14 15 17
+L37 20 13 15 16 17
+L38 30 20 25 24 26
+L39 20 1 14 11 12
+L42 30 29 25 28 28
+L43 20 17 16 18 18
+L49 20 6 9 10 13
+L51 20 13 16 17 17
+L58 20 16 16 18 18
+L60 20 19 18 19 19
+L69 20 13 16 17 17
+L85 20 12 11 14 17
+S02 24 17 21 23 23
+S08 24 24 22 24 24
+R1 to R2 increased/equal/decreased tasks 14 2 1 net successes 56
+R2 to R3 increased/equal/decreased tasks 8 9 0 net successes 19
+Rand to R3 increased/equal/decreased tasks 16 0 1 net successes 39
+R2 and R3 both solved, gained, lost, neither 293 22 3 54

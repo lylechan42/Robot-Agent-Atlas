@@ -1,0 +1,2 @@
+v2mi-f 90000 90127 base 27 new 106 gains 81 losses 2 both 25 neither 20
+p1 91008 91071 base 11 new 27 gains 22 losses 6 both 5 neither 31

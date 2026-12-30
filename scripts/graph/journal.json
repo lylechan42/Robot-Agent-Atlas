@@ -1,5 +1,47 @@
 [
   {
+    "path": "2026-12-30/manicycle",
+    "node": "2612.30834",
+    "section": "ManiCycle · Robotics Sandbox",
+    "en": [
+      "When has a robot policy earned an update?",
+      "Compare an edit on recorded inputs, the command sent to a controller and a policy tested from matched starts."
+    ],
+    "zh": [
+      "修过的机器人策略，什么时候值得换上去？",
+      "从动作回放到控制指令，再看同一起点的闭环得失，判断修改是否值得保留。"
+    ],
+    "comparison": {
+      "unit": "percent",
+      "scale": 100,
+      "values": [
+        64.52,
+        79.57,
+        84.68
+      ],
+      "en": {
+        "title": "LIBERO · Success on 372 held-out starts",
+        "caption": "Development and test starts were separate. The random demonstration baseline reached 74.19%.",
+        "lead": "The second update repaired 22 failures and lost three earlier successes.",
+        "labels": [
+          "Initial ACT",
+          "First update",
+          "Second update"
+        ]
+      },
+      "zh": {
+        "title": "LIBERO · 372 个留出起点的成功率",
+        "caption": "开发与测试起点分开。随机补示范的对照为 74.19%。",
+        "lead": "第二次更新修好 22 局，丢失 3 局原有成功。",
+        "labels": [
+          "初始 ACT",
+          "第一次更新",
+          "第二次更新"
+        ]
+      }
+    }
+  },
+  {
     "path": "2026-12-30/runtime",
     "node": "actahead",
     "section": "Robo-Pi · ActAhead",

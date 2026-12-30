@@ -284,7 +284,8 @@ const batches=[...new Set(papers.flatMap(p=>p.sets))]
  .sort((a,b)=>batchDate(b).localeCompare(batchDate(a)));
 const currentBatch=batches[0];
 const scopePicks={
- '2026-12-30':['human2sim-persim','2612.47170','galbot-rua','actahead','sim-rua','zhu-rua-4b','2611.41502','fast-rua-9b-exam'],
+ 'policy-repair':['2612.30834','2611.11894','2610.25376','simdagger','2612.16706','2612.07934','2612.32777','2611.30188'],
+ '2026-12-30':['2612.30834','human2sim-persim','2612.47170','galbot-rua','actahead','sim-rua','zhu-rua-4b','2611.41502','fast-rua-9b-exam'],
  '2026-12-29':['rua-rsi','2612.45193','2612.41437','2612.26425','native-rua-robodojo-clock','recovery-ladder','2610.17427','hy4-hypa'],
  '2026-12-28':['mini-rua','drua','solvesim2real','dm1-flash'],
  '2026-12-27':['pyrua-robolab-audit','versalscope','rehearse-4b','2612.40615'],
@@ -292,7 +293,7 @@ const scopePicks={
  realtime:['flashcua','2612.08593','2612.08038','asyncrobosim'],
  callable:['versal','versalscope','2610.15425','2603.17300']
 };
-const updateGroups={all:groups.all,callable:tr('智能体调用策略评测','Agent-callable policies'),verification:tr('仿真自动验收','Automated simulation checks'),expansion:tr('12 月 25 日 · 检索与复核','25 Dec · Search and source checks'),independent:tr('资料复核 · 独立研究','Studies from the resource review'),realtime:tr('实时运行与评测','Real-time Agent Runtime & Evaluation')};
+const updateGroups={all:groups.all,'policy-repair':tr('ManiCycle 与策略修复','ManiCycle and policy repair'),callable:tr('智能体调用策略评测','Agent-callable policies'),verification:tr('仿真自动验收','Automated simulation checks'),expansion:tr('12 月 25 日 · 检索与复核','25 Dec · Search and source checks'),independent:tr('资料复核 · 独立研究','Studies from the resource review'),realtime:tr('实时运行与评测','Real-time Agent Runtime & Evaluation')};
 for(const key of batches){
  const legacy=key.startsWith('dec'),day=key.slice(-2);
  const suffix=legacy?day:'-'+key;
