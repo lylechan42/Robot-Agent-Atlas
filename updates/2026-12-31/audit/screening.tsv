@@ -1,0 +1,56 @@
+﻿id	name	source	decision	reason
+2612.48092	ThinkTime-Bench	https://arxiv.org/html/2612.48092v1#S5.T1	admit	A calibrated token clock delays delivery by fixed overhead, uncached input and generation time. This lets evaluators change compute assumptions without changing the model.
+2612.47970	RoboMurphy	https://arxiv.org/html/2612.47970v1#S4.T4	admit	Pairing normal and obstructed scenes shows which failures remain without obstacles. A separate settling test detects failures caused by when the evaluator stops.
+2612.47935	Reflex-RUA	https://arxiv.org/html/2612.47935v1#S5.T3	admit	The intervention that changes the action interface also changes recovery options. Measure it separately from verification cost.
+2612.47752	CellRUA	https://arxiv.org/html/2612.47752v1#S4.T1	admit	Timing, optional sensing and acceptance share a queue. A separate report check rejected 540 mismatched operation identities that would otherwise pass.
+2612.47702	Second Nature	https://arxiv.org/html/2612.47702v1#A8.T19	admit	Learning a successful recovery can make the initial mistake more frequent. Replay the entire episode and score first violations separately from final completion.
+2612.48312	AVeG	https://arxiv.org/html/2612.48312v1#S3.T5	admit	Replacing an object can leave a valid scene pointing to a stale task target. Test that binding after each scene edit.
+2612.47917	RoGeTA	https://arxiv.org/html/2612.47917v1#S4.T3	admit	Check the state handed to the local skill and the total cost of reaching it.
+2612.47436	World model action replay	https://arxiv.org/html/2612.47436v1#S4.T1	admit	Store the proposed commands alongside the initial state. Use fixed-action replay to test a demonstration and fresh observations to test a policy.
+2612.47408	Outcome grounding	https://arxiv.org/html/2612.47408v1#S4.T1	admit	A swapped prediction can preserve the appearance distribution while reversing which action has the intended effect.
+2612.47800	TOWER	https://arxiv.org/html/2612.47800v1#S4.T3	admit	Task length influences cross-domain correlation. Report normalized progress and collateral disturbance alongside raw counts.
+2612.34118	HATSUNE	https://arxiv.org/html/2612.34118v1#S6.p1.1	admit	A retry can save a reset while cutting off access to later states. Log both attempts and the furthest stage reached.
+2605.10094	Retrieve-then-Steer	https://arxiv.org/html/2605.10094v3#S6.T5	admit	Retrieved actions guide sampling. Even a successful trajectory can include a tail that hurts later attempts.
+2612.45266	LARGE-TRE	https://arxiv.org/html/2612.45266v1#S4.T3	admit	A fast proxy can produce supervision before expensive execution. Keep a separate count of plans that survive physics.
+2612.48047	ActMirror	https://arxiv.org/html/2612.48047v1#S5.p7.1	admit	Separating hand pose from object motion lets two robots reuse a recording with their own grasps.
+2612.47093	MixWorld	https://arxiv.org/html/2612.47093v1#S5.SS3	admit	Check a data mixture against the decisions that will depend on its predictions.
+2612.46774	SOLVER	https://arxiv.org/html/2612.46774v1#S5.T3	admit	The effect of a failure signal can change with the tasks used to consolidate it.
+2612.47340	HY-VLA-Geo	https://arxiv.org/html/2612.47340v1#S3.T3	admit	Separating camera alignment from the policy changes avoids crediting the full gain to the last intervention.
+2612.47940	Rocade	https://arxiv.org/html/2612.47940v1#S6.SS3	admit	A runtime can satisfy a service target without showing whether the command still fits the scene.
+sparta-magenta	SPARTA	https://sparta.blog/#scaling-deployment-1	admit	The scheduling unit is a repeatable interaction. A task that yields no learning signal today can be probed again after updates elsewhere.
+contrapt	Contrapt	https://contrapt.io/bench	admit	The assembly task requires each of six pieces to be stamped before its final sorting check. The drawing task requires failure with motors off. A usable sandbox can test both the result and whether the mechanism caused it.
+rua-crossbench	RUA CrossBench	https://github.com/terrense/rua-crossbench/blob/118ff65fa8f239e4bfbd589d5aedea7a358d6988/docs/ablate32-full/README.md#L1-L69	admit	Record whether a feature changes the executed action. In a separate Qwen3-1.7B Spatial retest, seven of nine new grasp proposals reached comparison and none executed. Both versions passed only task 0 of ten.
+fast-rua-27b-pairs	Fast-RUA · Paired LIBERO	https://huggingface.co/datasets/0o0yrl/fast-rua-27b-rl-libero-eval-results/resolve/6db1fe8dd1b93bc5cbf43fe3e45534672413abed/results.jsonl	admit	Comparing outcomes by ID separates gains and regressions while exposing the difference between matched and held-out starts.
+2612.27471	COHERE	https://arxiv.org/html/2612.27471v3#S4.T1	revise	Separating practice from a fresh agent test reveals what the library carries across sessions. Ten of the 13 extra failures without the planner occur on long tasks.
+2612.36489	Demonstration repair	https://arxiv.org/html/2612.36489v2#S5.T3	revise	A control that keeps the flagged placements and source rule fixed distinguishes the effect of screening replacement candidates from the decision to replace.
+looprua-phyrc	LoopRUA · PhyRC	https://arxiv.org/html/2612.40549v2#S5.SS4.p4.1	revise	A replay can screen a proposed program change cheaply. The independent test begins from reset on fresh layouts and checks complete execution.
+2612.37328	AgenDexGrasp	https://arxiv.org/html/2612.37328v3#S4.SS3.SSS0.Px1.p2.1	revise	Count adaptation trials separately for grasp transfer across arms. Other manipulation tasks still require their own programs.
+2612.40577	SCTC	https://arxiv.org/html/2612.40577v2#A3.T10	revise	Separate changes in appearance and dynamics reveal which module an agent can safely leave fixed. The evaluator holds the simulator state and the program acts locally from images.
+2612.35592	World-model RL	https://arxiv.org/pdf/2612.35592v3#page=30	revise	Agents derive tasks from video. Training inside a world model improves hardware performance, with regressions on some tasks as scale grows.
+2612.33436	Demo2Eval	https://arxiv.org/html/2612.33436v2#S4.T4	revise	Asynchrony corrects one policy ordering across five tasks. This informs clock calibration, with agent selection still open.
+dm1-flash	DM1-Flash	https://arxiv.org/html/2612.44337v2#S6.SS2.SSS1.p2.1	revise	The strongest comparison holds the policy fixed. On the same real task collection Skydive used keyboard commands and different stopping rules applied to Skydive and GPT-6.3 Astra. A system ranking cannot isolate the value of reasoning.
+2612.32913	Hidden force regimes	https://arxiv.org/html/2612.32913v2#S5.F5	revise	A visually identical contact task can conceal missing resistance regimes.
+2612.25717	RoboQuiz 1.0	https://arxiv.org/html/2612.25717v2#S5.T12.9.12	revise	A shared interface improves held-out tasks for all three development executors, supporting independent interface tests.
+2612.39037	SKIM	https://arxiv.org/html/2612.39037v2#S2.T1	revise	Success changes in opposite directions across suites. Counting only shared successes excludes expensive failures.
+2612.26417	XR-Harness	https://arxiv.org/html/2612.26417v3#S4.T4	revise	v2 compares another model under the same primitive interface with calibrated RGB, proprioception and action receipts.
+zenodo-25306657	StreamingRUA	https://arxiv.org/html/2612.37232v2#S1.T1	revise	Correct answers can arrive after the last viable action. An intervention on contact separates the value of waiting from the effect of better predictions.
+2612.32182	Hidden Solver Dependencies · Withdrawn	https://arxiv.org/abs/2612.32182v2	revise	Treat solver sensitivity as an open question until a corrected evaluation is available.
+github-rlinf-ruabench	RUABench · GitHub	https://github.com/RLinf/RUABench/blob/6ba72c993056dfe43eaab9995c4ac8523303a6df/ruabench/task/config/motion_prediction/fetch_tool_from_box_dual/task.yaml#L116-L133	revise	Keep the task and collision configuration with the layout ID.
+instant-rua	Instant-RUA	https://arxiv.org/abs/2612.46283	covered	Existing project alias already covers the paper.
+robota-pd	Robota-PD	https://arxiv.org/abs/2612.46308	covered	Existing project alias already covers the paper.
+2612.47916	RASP	https://arxiv.org/abs/2612.47916	defer	Task insertion scheduling is adjacent. CellRUA separates dispatch decisions and calibration under a shared clock.
+2612.48061	LaGym	https://arxiv.org/abs/2612.48061v1	exclude	Autonomous driving in latent worlds. No manipulation or robot agent evaluation in the abstract.
+2612.47804	StreetWorld	https://arxiv.org/abs/2612.47804v1	exclude	Street simulation for automated driving. Separate domain and deployment targets.
+2612.47745	IRL4IDM	https://arxiv.org/abs/2612.47745v1	defer	Inverse dynamics for a robot video planner. Screened as adjacent to replay reliability.
+human2sim-persim	Recursive Sim-to-Real	https://arxiv.org/html/2612.46234v1#S4.T4	covered	The earlier stable ID already points to this version and separates broad and finalist rank correlations.
+2612.45018	WARM	https://arxiv.org/abs/2612.45018	defer	Forecast-guided retrieval from a demonstration bank. Prioritize evidence on adding and removing experience after deployment.
+galbot-rua	Galbot-RUA	https://x.com/GalbotRobotics/status/2138207882449654007	covered	An already indexed system and a leaderboard announcement. No independent new evaluation identified.
+2612.15470	Phycoder	https://arxiv.org/abs/2612.15470	covered	The December 31 discussion points back to the existing paper.
+x-heuristic	Physical heuristic learning	https://x.com/Winniechen02/status/2138287478314504196	defer	Plans for a self-resetting physical setup. The quoted pen example does not test the proposed physical training loop.
+x-jepa	INTACT-JEPA insertion	https://x.com/Vishalsubbiah/status/2138425183895802289	defer	Author compares the same 280 synthetic demonstrations to a prior GR00T run. A matched physical denominator and direct comparison were not found in the posts.
+open-skydive-games	Open-Skydive benchmarks	https://huggingface.co/datasets/Valen-Team/Open-Skydive-Benchmarks	exclude	Recorded game benchmark without robot control or a new paired runtime study.
+cyberorigin-physics	Real2Sim Physics	https://huggingface.co/datasets/cyberorigin/Real2Sim_Physics	defer	Dataset card lacks a calibration comparison or verified measurement protocol in the inspected release.
+hy4-hypa	Hypa	https://hy.tencent.com/research/hypa?langVersion=zh	covered	Prior technical release already has a stable project node.
+2612.45193	ORA	https://github.com/fast-rua/ORA	covered	Existing paper and implementation. No new trial protocol identified in the readme.
+ruabench-hf	RUABench assets	https://huggingface.co/datasets/RLinf/RUABench	covered	Retain the earlier versioned asset census. The task orientation change belongs to the repository.
+2612.47575	Agentic meta-prompting	https://arxiv.org/abs/2612.47575	exclude	Preference inference about robot behavior does not establish a new execution or simulator validation protocol.

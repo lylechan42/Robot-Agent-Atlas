@@ -1,0 +1,21 @@
+ThinkTime-Bench Table 1. Mean 60-second subgoal score, Slow minus Fast Text.
+Qwen3.8 paused, k=1, k=4 +0.088 -0.341 -0.430
+DeepSeek-V4.1 paused, k=1, k=4 +0.033 -0.178 -0.298
+Gemma-4 31B paused, k=1, k=4 +0.079 -0.302 -0.328
+RoboMurphy Table 4. Both pass, normal only, trap only, neither.
+GPT-6.3 Astra 72 24 1 4
+GPT-6.2 Astra 61 34 3 3
+GPT-6.2 Sol 39 45 6 11
+DeepSeek-V4.1-Flash 2 48 0 51
+Kimi-K3.1-Pro 3 15 3 14
+Reflex-RUA Table 3. Full Turbo minus ablation, success percentage points.
+slow 50.3
+advisor 7.8
+fast judge 4.4
+CellRUA Table 1. Verified orders. Parts, calibration requests.
+EDD 7 mm 1,215 1,904
+Rollout 7 mm 1,250 1,964
+Rollout (CellRUA) Guarded 1,250 1,925
+Second Nature Table 19. Two stove goals, 20 episodes each over three habit runs.
+captured goals [2, 19, 24] of 120 per habit
+object ever on the stove (captured goals) [49, 77, 91] of 120 per habit

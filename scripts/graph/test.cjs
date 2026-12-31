@@ -164,6 +164,11 @@ for(const fileName of ['research-graph.html','research-graph-zh.html']){
  const latest=keys.filter(k=>/^\d{4}-\d\d-\d\d$/.test(k)).sort().at(-1)
    ||keys.filter(k=>/^dec\d\d$/.test(k)).sort().at(-1);
  const update=inScope(latest);
+ const withdrawal=reviews['2612.32182'].history.find(event=>event.date==='2026-12-31');
+ assert.ok(withdrawal);
+ assert.deepEqual([withdrawal.before,withdrawal.after],['A','C']);
+ assert.ok(inScope('2026-12-31').some(item=>item.id==='sparta-magenta'));
+
  const byGrade=key=>key==='all'?data.length:papers.filter(item=>key.includes(reviews[item.id].priority)).length;
  const index=id=>String(data.findIndex(item=>item.id===id));
  assert.equal(await count(),byGrade('SA'));
@@ -204,6 +209,8 @@ for(const fileName of ['research-graph.html','research-graph-zh.html']){
   assert.ok(matches.some(item=>item.type==='paper'&&reviews[item.id]));
   assert.ok(matches.some(item=>item.type!=='paper'));
   if(filter==='capture-to-sim'){
+   assert.ok(matches.some(item=>item.id==='2612.48047'),'ActMirror in the capture collection');
+
    for(const id of ['crobotia-has','has-viewer','2611.41005','2609.21751','forcetwin-assets']){
     assert.ok(matches.some(item=>item.id===id),id);
    }

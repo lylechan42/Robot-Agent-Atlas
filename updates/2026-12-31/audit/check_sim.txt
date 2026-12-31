@@ -1,0 +1,18 @@
+AVeG detected, located rules and visual (30, 27)
+AVeG detected, located all (39, 36)
+AVeG task geometry gain by defect [0, 0, 0, 4, 2, 0, 0, 0, 3]
+Replay failures of accepted 865 3207 26.97%
+Fresh policy successes among those failures 617 865 71.33%
+None successes and failures kept 173 86
+Task-specific logistic regression successes and failures kept 142 27
+Action classifier successes and failures kept 138 32
+Visual classifier successes and failures kept 147 41
+Within-task voting successes and failures kept 148 33
+Qwen3.5 no examples successes and failures kept 0 1
+Qwen3.5 retrieval successes and failures kept 82 17
+TOWER progress raw Pearson 0.8796
+TOWER progress normalized Pearson 0.6678
+TOWER pooled disturbance, SIM and REAL Fast-WAM 0.502 0.493
+TOWER pooled disturbance, SIM and REAL OpenWAM 0.386 0.296
+TOWER pooled disturbance, SIM and REAL StarVLA-α\alpha 0.369 0.428
+TOWER pooled disturbance, SIM and REAL π0.5\pi_{0.5} 0.851 0.556

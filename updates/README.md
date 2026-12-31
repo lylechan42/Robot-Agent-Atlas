@@ -4,12 +4,20 @@
 
 These notes follow the questions that changed during each review. Each English entry links to the evidence and to a longer Chinese account. Counts and grades describe what was known on the listed date. The [current reviews](../data/paper-reviews.tsv) incorporate later reassessments.
 
+[31 December update and evidence audit](2026-12-31/audit/README.md) · [Correction for arXiv 2612.32182](2026-12-31/notice.md) · [撤回说明](2026-12-31/notice-zh.md)
+
 The 28 December shortlist review compares 245 studies on 29 questions. Browse the decisions in [English](2026-12-28/shortlist.md) or [Chinese](2026-12-28/shortlist-zh.md). The [comparison table](2026-12-28/competition.tsv) records both retained and changed priorities.
 
 The [24 December evaluation audit](2026-12-24/audit/harness/README.md) explains why the embodied harness survey moved to A and checks the authors’ 26 entries.
 
 | Date | Research question | Chinese edition |
 | --- | --- | --- |
+| 31 Dec 2026 | [When learning to recover makes the first mistake more likely](2026-12-31/habit.md) | [学会补救后，为什么更容易放错地方？](2026-12-31/habit-zh.md) |
+| 31 Dec 2026 | [Can the robot repeat what the video shows?](2026-12-31/replay.md) | [视频里成功的动作，回放能做成吗？](2026-12-31/replay-zh.md) |
+| 31 Dec 2026 | [What survives a fresh start in COHERE?](2026-12-31/cohere.md) | [COHERE 换一批智能体，还能用上多少经验？](2026-12-31/cohere-zh.md) |
+| 31 Dec 2026 | [How much reasoning fits in a minute?](2026-12-31/clock.md) | [给机器人一分钟，还值得每步都推理吗？](2026-12-31/clock-zh.md) |
+| 31 Dec 2026 | [Which simulation trials should SPARTA run again?](2026-12-31/sparta.md) | [SPARTA 怎样决定下一批仿真该跑什么？](2026-12-31/sparta-zh.md) |
+| 31 Dec 2026 | [Withdrawal of Hidden Solver Dependencies](2026-12-31/notice.md) | [Hidden Solver Dependencies 已撤回](2026-12-31/notice-zh.md) |
 | 30 Dec 2026 | [What can a recording tell us about cloth?](2026-12-30/has.md) | [有了操作录像，能预测松手后的布料吗？](2026-12-30/has-zh.md) |
 | 30 Dec 2026 | [Does fitting object physics improve the deployed policy?](2026-12-30/twinscaler.md) | [拟合物体参数，能让真机策略变好吗？](2026-12-30/twinscaler-zh.md) |
 | 30 Dec 2026 | [Let go of the door to test the model](2026-12-30/forcetwin.md) | [人松手后，门多久能关上？](2026-12-30/forcetwin-zh.md) |

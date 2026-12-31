@@ -141,3 +141,8 @@ snapshot	node_id	significance	significance_en
 2026-12-30	2612.29875	首帧可能已有夹持造成的张力。把它永久写进材料刚度，会影响后续交互。	The first frame can contain tension from the current grip. Saving that tension as permanent stiffness biases later interactions.
 2026-12-30	2609.21751	闭门器阻力随角度和速度变化。除了 USD 里的基础参数，公开的孪生模型还需要每步计算并施加学到的机构力矩。	A door closer can change its resistance with angle and speed. The released twins need a learned joint effort at each step in addition to the parameters stored in USD.
 2026-12-30	2610.40539	人会遇阻加力。保留实测动作，先与直接猜行程终点的基线比较，再判断模型是否学到了动力学。	A person can compensate for a stiff joint by pulling harder. Retain measured actions and compare with a simple stop prediction before crediting the dynamics model.
+2026-12-31	2612.48092	按固定开销、未缓存输入和输出生成时间延迟交付，能在同一模型上检验不同算力假设。	A calibrated token clock delays delivery by fixed overhead, uncached input and generation time. This lets evaluators change compute assumptions without changing the model.
+2026-12-31	2612.47702	学会补救后，最初的错误可能更常发生。回放完整轨迹，分别检查首次违规与最终完成。	Learning a successful recovery can make the initial mistake more frequent. Replay the entire episode and score first violations separately from final completion.
+2026-12-31	2612.47436	把候选指令和起点一起保存。验示范时原样回放动作，验策略时让它读取新观测重新决策。	Store the proposed commands alongside the initial state. Use fixed-action replay to test a demonstration and fresh observations to test a policy.
+2026-12-31	sparta-magenta	可重复的交互也是调度单位。当前全败的任务，可以在其他任务训练后再探测。	The scheduling unit is a repeatable interaction. A task that yields no learning signal today can be probed again after updates elsewhere.
+2026-12-31	2612.32182	求解器敏感性仍需经过更正的独立实验检验。	Treat solver sensitivity as an open question until a corrected evaluation is available.

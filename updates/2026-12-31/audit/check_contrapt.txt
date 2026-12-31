@@ -1,0 +1,22 @@
+Total, machine record present, passed 234 190 30
+Tasks with at least one pass 12
+Model, machine record present, passed
+claude-opus-5.6 18 9
+claude-sonnet-5.6 18 3
+deepseek-v4.1-flash-1214 12 0
+gemini-4-neon 18 4
+gemini-helium 17 1
+gpt-6.1-terra 18 1
+gpt-6.2-sol 18 2
+gpt-6.3-astra 17 9
+inkling-2-small 3 0
+kimi-k3.2-flash 16 1
+minimax-m4 13 0
+muse-ember-1.1 10 0
+qwen4-max 12 0
+Both passed ['binary_marble_adder', 'factory_assembly_line', 'imperial_compass_odometer', 'mechanical_calligrapher', 'mechanical_turing_machine', 'two_mode_transformer']
+Only Astra of the two ['multi_program_turing_machine', 'programmable_turing_machine', 'tiltjet_carrier_rescue']
+Only Opus of the two ['antikythera_orrery_clock', 'pelican_unicycle_circus', 'wooden_ox_shudao']
+Neither passed ['clockwork_whale_leviathan', 'crank_walker', 'double_chasm_avlb_relay', 'mars_cliff_climber', 'orbital_sat_recycle', 'piston_gear_locomotive']
+factory_assembly_line seconds per input 34 inputs 5 inputs with sensor noise 0
+mechanical_calligrapher seconds per input 28 inputs 3 inputs with sensor noise 0

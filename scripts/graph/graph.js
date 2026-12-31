@@ -41,6 +41,7 @@ const briefNames=new Map([
  ['Demonstration quality & learnability',tr('示范与可学习性','Demo quality')],
  ['Navigation & spatial reasoning',tr('导航','Navigation')],
  ['Whole-body control & humanoid manipulation',tr('全身控制','Whole-body control')],
+ ['Leaderboard audits & runtime records',tr('榜单与运行记录','Leaderboard audits')],
  ['Inference deployment & execution monitoring',tr('推理与部署','Runtime systems')]
 ]);
 const shortNames=names.map((n,i)=>briefNames.get(n[1])||groupNames[i]);
@@ -289,6 +290,7 @@ const scopePicks={
  'capture-to-sim':['crobotia-has','2611.41005','2609.21751','2610.10801','2611.27282','2612.29875','2610.40539','2610.34452'],
  'agent-for-simulation':['pantheon-simulation-demos','2611.16312','2610.34745','2610.28585','steel','usd-content-agents','2612.38163','2612.00957'],
  'visual-pretraining':['2612.23888','2612.43752','2611.10061','2609.19661','2605.13105','2611.05320','2612.40013'],
+ '2026-12-31':['2612.47702','sparta-magenta','2612.47436','2612.27471','2612.48092','2612.47970','2612.48047','contrapt','fast-rua-27b-pairs'],
  '2026-12-30':['crobotia-has','2611.41005','2609.21751','pantheon-simulation-demos','2611.16312','2610.28585','2612.43752','2612.06199','2609.33982','deploybench','2612.36361','2612.30834','human2sim-persim','2612.47170','galbot-rua','actahead','sim-rua','zhu-rua-4b','2611.41502','fast-rua-9b-exam'],
  '2026-12-29':['rua-rsi','2612.45193','2612.41437','2612.26425','native-rua-robodojo-clock','recovery-ladder','2610.17427','hy4-hypa'],
  '2026-12-28':['mini-rua','drua','solvesim2real','dm1-flash'],

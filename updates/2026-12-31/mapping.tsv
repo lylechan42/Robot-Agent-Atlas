@@ -1,0 +1,38 @@
+﻿intake	id	node	action	type	source
+ThinkTime-Bench	2612.48092	ThinkTime-Bench	added	paper	https://arxiv.org/abs/2612.48092v1
+RoboMurphy	2612.47970	RoboMurphy	added	paper	https://arxiv.org/abs/2612.47970v1
+Reflex-RUA	2612.47935	Reflex-RUA	added	paper	https://arxiv.org/abs/2612.47935v1
+CellRUA	2612.47752	CellRUA	added	paper	https://arxiv.org/abs/2612.47752v1
+Second Nature	2612.47702	Second Nature	added	paper	https://arxiv.org/abs/2612.47702v1
+AVeG	2612.48312	AVeG	added	paper	https://arxiv.org/abs/2612.48312v1
+RoGeTA	2612.47917	RoGeTA	added	paper	https://arxiv.org/abs/2612.47917v1
+World model action replay	2612.47436	World model action replay	added	paper	https://arxiv.org/abs/2612.47436v1
+Outcome grounding	2612.47408	Outcome grounding	added	paper	https://arxiv.org/abs/2612.47408v1
+TOWER	2612.47800	TOWER	added	paper	https://arxiv.org/abs/2612.47800v1
+HATSUNE	2612.34118	HATSUNE	added	paper	https://arxiv.org/abs/2612.34118v1
+Retrieve-then-Steer	2605.10094	Retrieve-then-Steer	added	paper	https://arxiv.org/abs/2605.10094v3
+LARGE-TRE	2612.45266	LARGE-TRE	added	paper	https://arxiv.org/abs/2612.45266v1
+ActMirror	2612.48047	ActMirror	added	paper	https://arxiv.org/abs/2612.48047v1
+MixWorld	2612.47093	MixWorld	added	paper	https://arxiv.org/abs/2612.47093v1
+SOLVER	2612.46774	SOLVER	added	paper	https://arxiv.org/abs/2612.46774v1
+HY-VLA-Geo	2612.47340	HY-VLA-Geo	added	paper	https://arxiv.org/abs/2612.47340v1
+Rocade	2612.47940	Rocade	added	paper	https://arxiv.org/abs/2612.47940v1
+SPARTA	sparta-magenta	SPARTA	added	paper	https://sparta.blog/#scaling-deployment-1
+Contrapt	contrapt	Contrapt	added	paper	https://contrapt.io/bench
+RUA CrossBench	rua-crossbench	RUA CrossBench	added	paper	https://github.com/terrense/rua-crossbench/blob/118ff65fa8f239e4bfbd589d5aedea7a358d6988/docs/ablate32-full/README.md#L1-L69
+Fast-RUA · Paired LIBERO	fast-rua-27b-pairs	Fast-RUA · Paired LIBERO	added	paper	https://huggingface.co/datasets/0o0yrl/fast-rua-27b-rl-libero-eval-results/resolve/6db1fe8dd1b93bc5cbf43fe3e45534672413abed/results.jsonl
+COHERE	2612.27471	COHERE	revised	paper	https://arxiv.org/abs/2612.27471v3
+Demonstration repair	2612.36489	Demonstration repair	revised	paper	https://arxiv.org/abs/2612.36489v2
+LoopRUA · PhyRC	looprua-phyrc	LoopRUA · PhyRC	revised	paper	https://arxiv.org/abs/2612.40549v2
+AgenDexGrasp	2612.37328	AgenDexGrasp	revised	paper	https://arxiv.org/abs/2612.37328v3
+SCTC	2612.40577	SCTC	revised	paper	https://arxiv.org/abs/2612.40577v2
+World-model RL	2612.35592	World-model RL	revised	paper	https://arxiv.org/abs/2612.35592v3
+Demo2Eval	2612.33436	Demo2Eval	revised	paper	https://arxiv.org/abs/2612.33436v2
+DM1-Flash	dm1-flash	DM1-Flash	revised	paper	https://arxiv.org/abs/2612.44337v2
+Hidden force regimes	2612.32913	Hidden force regimes	revised	paper	https://arxiv.org/abs/2612.32913v2
+RoboQuiz 1.0	2612.25717	RoboQuiz 1.0	revised	paper	https://arxiv.org/abs/2612.25717v2
+SKIM	2612.39037	SKIM	revised	paper	https://arxiv.org/abs/2612.39037v2
+XR-Harness	2612.26417	XR-Harness	revised	paper	https://arxiv.org/abs/2612.26417v3
+StreamingRUA	zenodo-25306657	StreamingRUA	revised	paper	https://arxiv.org/abs/2612.37232v2
+Hidden Solver Dependencies · Withdrawn	2612.32182	Hidden Solver Dependencies · Withdrawn	revised	paper	https://arxiv.org/abs/2612.32182v2
+RUABench · GitHub	github-rlinf-ruabench	RUABench · GitHub	revised	code	https://github.com/RLinf/RUABench/blob/6ba72c993056dfe43eaab9995c4ac8523303a6df/ruabench/task/config/motion_prediction/fetch_tool_from_box_dual/task.yaml#L116-L133

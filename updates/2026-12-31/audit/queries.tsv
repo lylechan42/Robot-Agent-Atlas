@@ -1,0 +1,27 @@
+﻿group	query	found	returned
+g0	"""robot-use agent"" in:readme"	128	100
+g1	"""robot-using agent"" in:readme"	128	100
+g2	"""robot-dev agent"" in:readme"	9	9
+g3	"""RoboDojo"" in:readme"	145	100
+g4	"""RUABench"" in:readme"	24	24
+g5	"""Skydive"" robot in:readme"	188	100
+g6	"""Real2Sim"" in:description,readme"	81	81
+g7	"""robotics"" ""coding agent"" in:readme"	2139	100
+g8	"""robot policy"" evaluation in:description"	3	3
+g9	"""skill library"" ""robot"" in:readme"	183	100
+g10	"""robot manipulation"" ""self-improvement"" in:readme"	113	100
+g11	"""RDA"" ""robot"" in:readme"	22	22
+g12	"""RUA"" ""robot"" in:readme"	215	100
+g13	"""agentic robotics"" in:readme"	260	100
+g14	"""robot"" ""simulation"" ""agent"" in:name,description"	26	26
+g15	"""physics"" ""simulation"" ""agents"" in:readme ""mujoco"""	327	100
+g16	"""synthetic data"" ""manipulation"" in:readme"	308	100
+g17	"""sim-to-real"" ""agent"" in:description"	2	2
+g18	"""robotics"" ""simulation"" ""benchmark"" in:description"	8	8
+g19	"""agent"" ""robot"" ""harness"" in:readme"	1972	100
+x0	"(""robot-use"" OR ""robot use agent"" OR ""robot agent"" OR ""robotics agent"" OR ""robotic agent"" OR ""RUA"" OR ""skydive"") (robot OR robotics OR robots OR embodied OR VLA)"	first page	80
+x1	"(""robot-dev"" OR ""coding agents"" OR ""coding agent"" OR ""harness"" OR ""self-improvement"" OR ""self-evolving"") (robot OR robotics OR MuJoCo OR embodied)"	first page	80
+x2	"(""real-to-sim"" OR ""Real2Sim"" OR ""sim-to-real"" OR ""sim2real"" OR ""physics engine"" OR ""digital twins"") (robotics OR robot OR manipulation OR VLA)"	first page	78
+x3	"(""synthetic data"" OR ""simulator"" OR ""benchmark"" OR ""evaluation"") (VLA OR ""robot manipulation"" OR ""robot policy"" OR ""robot agents"")"	first page	30
+x4	"(""robot learning"" OR ""robotics"" OR ""robot manipulation"") (""arxiv"" OR ""open-source"" OR ""project page"" OR ""we introduce"")"	first page	80
+x5	"(""RoboDojo"" OR ""RUABench"" OR ""OpenRUA"" OR ""RoboSimReady"" OR ""Robot-Use Agent"" OR ""Robot User Agent"" OR ""PyRUA"" OR ""RoboAgentLab"" OR ""OpenSauce"" OR ""RoboRSI"")"	first page	80

@@ -1,5 +1,145 @@
 [
   {
+    "path": "2026-12-31/habit",
+    "node": "2612.47702",
+    "section": "Second Nature · Self-evolution",
+    "en": [
+      "When learning to recover makes the first mistake more likely",
+      "After learning from recoveries, a robot completes more goals and repeats more of the mistakes that called for help."
+    ],
+    "zh": [
+      "学会补救后，为什么更容易放错地方？",
+      "学习成功补救记录后，最终完成次数增加，起初放错位置的次数也增加。"
+    ],
+    "comparison": {
+      "unit": "count",
+      "scale": 120,
+      "values": [
+        49,
+        77,
+        91
+      ],
+      "en": {
+        "title": "Episodes with a wrong placement",
+        "caption": "Two changed goals, 120 evaluations per condition. Fewer is better.",
+        "lead": "Final successes rose from 2 to 19 or 24 out of 120. Replay also reveals what happened before completion.",
+        "labels": [
+          "Initial habit",
+          "Whole episodes",
+          "After intervention"
+        ]
+      },
+      "zh": {
+        "title": "途中放错位置的回合",
+        "caption": "两项目标，每种方案共 120 次，越少越好。",
+        "lead": "120 次测试中，最终成功从 2 次升到 19 次或 24 次。回放还能查出完成之前发生了什么。",
+        "labels": [
+          "初始策略",
+          "学习完整记录",
+          "只学接管之后"
+        ]
+      },
+      "lowerIsBetter": true
+    }
+  },
+  {
+    "path": "2026-12-31/replay",
+    "node": "2612.47436",
+    "section": "LIBERO · Action replay",
+    "en": [
+      "Can the robot repeat what the video shows?",
+      "Replaying commands and running a policy again give different answers on the same initial states."
+    ],
+    "zh": [
+      "视频里成功的动作，回放能做成吗？",
+      "回放同一条动作与从同一起点重新运行策略，检验的是两种能力。"
+    ]
+  },
+  {
+    "path": "2026-12-31/cohere",
+    "node": "2612.27471",
+    "section": "COHERE · Skill library",
+    "en": [
+      "What survives a fresh start in COHERE?",
+      "Fresh sessions isolate what later agents can use from a frozen skill library."
+    ],
+    "zh": [
+      "COHERE 换一批智能体，还能用上多少经验？",
+      "换新会话、冻结技能库，检验下一批智能体能用上多少经验。"
+    ],
+    "comparison": {
+      "unit": "count",
+      "scale": 50,
+      "values": [
+        12,
+        23,
+        28,
+        41
+      ],
+      "en": {
+        "title": "Successful hardware trials",
+        "caption": "Ten tasks, five trials each. Each attempt has a 90-minute limit.",
+        "lead": "After 311 practice episodes, the authors froze the library and tested fresh agents.",
+        "labels": [
+          "ASPIRE",
+          "No library",
+          "No planner",
+          "Full COHERE"
+        ]
+      },
+      "zh": {
+        "title": "真机成功次数",
+        "caption": "十项任务，每项五次，每次限时 90 分钟。",
+        "lead": "练习 311 回合后冻结共享库，重新启动智能体验收。",
+        "labels": [
+          "ASPIRE",
+          "无技能库",
+          "无高层规划器",
+          "完整 COHERE"
+        ]
+      }
+    }
+  },
+  {
+    "path": "2026-12-31/clock",
+    "node": "2612.48092",
+    "section": "ThinkTime-Bench · Timing",
+    "en": [
+      "How much reasoning fits in a minute?",
+      "Three models switch their preferred reasoning mode when deliberation consumes the task budget."
+    ],
+    "zh": [
+      "给机器人一分钟，还值得每步都推理吗？",
+      "当推理也占用任务时间，三款模型中得分更高的推理方式都变了。"
+    ]
+  },
+  {
+    "path": "2026-12-31/sparta",
+    "node": "sparta-magenta",
+    "section": "SPARTA · RL",
+    "en": [
+      "Which simulation trials should SPARTA run again?",
+      "Compare simulator scheduling, evaluation costs and the starts that training can reach."
+    ],
+    "zh": [
+      "SPARTA 怎样决定下一批仿真该跑什么？",
+      "如何分配仿真预算，怎样比较评测成本，哪些起点参加过训练？"
+    ]
+  },
+  {
+    "path": "2026-12-31/notice",
+    "node": "2612.32182",
+    "section": "Correction · 2612.32182",
+    "en": [
+      "Withdrawal of Hidden Solver Dependencies",
+      "The authors withdrew the paper over evaluation flaws. The Atlas has retired its numerical conclusions."
+    ],
+    "zh": [
+      "Hidden Solver Dependencies 已撤回",
+      "作者因评测实验缺陷撤回论文，图谱停止采用其定量结论。"
+    ]
+  },
+  {
     "path": "2026-12-30/has",
     "node": "crobotia-has",
     "section": "Crobotia HAS · Real2Sim",

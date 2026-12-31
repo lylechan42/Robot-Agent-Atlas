@@ -1,0 +1,12 @@
+32 trials, Qwen3.5-0.8B. Native passes, calls, post-injection lift receipts, post-injection passes.
+bare [] 64 3 0
+rua ['soup-31-clean-rua'] 114 2 0
+nomem ['soup-31-clean-nomem'] 114 2 0
+nocf ['soup-31-clean-nocf'] 116 2 0
+Full queries, nonempty reads, writes 28 0 0
+Reported first exclusions {'center_shift_gt_35': 1, 'not_two_grasps': 10, 'point_shift_gt_35': 14, 'shape_changed': 2}
+nomem reported equal controls 8 equal choice sequences 8 native outcome flips 0
+nocf reported equal controls 6 equal choice sequences 6 native outcome flips 0
+Separate Qwen3-1.7B Spatial passes. Native pass IDs and off-menu proposals, admitted, dispatched.
+5ad342e ['0'] 0 0 0
+3f21570 ['0'] 9 7 0
